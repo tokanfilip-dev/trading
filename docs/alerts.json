@@ -1,0 +1,10 @@
+{
+  "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, BTC, ETH, SOL, ADA. Úroveň se ohlásí jednou při překročení a znovu až po návratu zpět.",
+  "alerts": [
+    {"id": "btc-55k", "asset": "BTC", "dir": "below", "price": 55000, "note": "Pod listopadovým minimem, další propad"},
+    {"id": "btc-70k", "asset": "BTC", "dir": "above", "price": 70000, "note": "Návrat nad 70 tisíc, konec výprodeje"},
+    {"id": "eth-1500", "asset": "ETH", "dir": "below", "price": 1500, "note": "Psychologická hranice"},
+    {"id": "nvda-140", "asset": "NVDA", "dir": "below", "price": 140, "note": "Pokračování propadu AI čipů"},
+    {"id": "tsla-450", "asset": "TSLA", "dir": "above", "price": 450, "note": "Průraz nahoru"}
+  ]
+}

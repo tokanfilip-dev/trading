@@ -1,0 +1,57 @@
+# Trading platform
+
+Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA.
+
+- **Dashboard** (`docs/`): běží na GitHub Pages zdarma. Živé ceny a grafy z TradingView, poslední AI analýza a předpovědi, páka a likvidace BTC (živě z OKX, Bybit a Hyperliquid), kalendář událostí a halving.
+- **Briefing** (`scripts/briefing.py`): GitHub Actions ho spouští každé ráno.
+  - **Po–ne:** skript stáhne ceny a zprávy. Email přijde jen tehdy, když se něco děje: velký pohyb ceny, důležitá událost včera, dnes nebo zítra, nebo zpráva, kterou Claude vyhodnotí jako důležitou.
+  - **Pondělí:** vždy přijde týdenní přehled. Claude navíc na webu ověří termíny událostí v `docs/events.json`.
+  - Každá předpověď (směr na 7 dní a pravděpodobnost) se uloží a po 7 dnech se automaticky vyhodnotí proti skutečné ceně. Úspěšnost uvidíš v emailu i na dashboardu.
+
+## Náklady
+
+- GitHub Actions a Pages, TradingView widgety, Yahoo Finance a Google News jsou zdarma.
+- Jediný náklad jsou kredity Claude API. Odhad je zhruba 5–8 USD měsíčně: denní kontrola za pár centů, analýza s vyhledáváním na webu za 0,20–0,40 USD a obvykle 2–4 emaily týdně.
+- Model se dá změnit bez úpravy kódu proměnnou `CLAUDE_MODEL` (viz níže), třeba na levnější `claude-sonnet-5-5`.
+
+## Nastavení (jednorázově, asi 15 minut)
+
+1. **Repozitář:** na github.com založ nový **veřejný** repozitář, třeba `trading`. GitHub Pages je zdarma jen pro veřejné repozitáře. Hesla jsou v Secrets, ta nikdo nevidí. Veřejně budou jen analýzy a kalendář.
+2. **Nahraj kód** (z této složky):
+   ```bash
+   git init && git add . && git commit -m "Trading platform"
+   git branch -M main
+   git remote add origin https://github.com/TVUJ-UCET/trading.git
+   git push -u origin main
+   ```
+3. **Secrets:** Settings → Secrets and variables → Actions → *New repository secret*:
+
+   | Secret | Hodnota |
+   |---|---|
+   | `ANTHROPIC_API_KEY` | klíč z console.anthropic.com → API Keys |
+   | `SMTP_HOST` | SMTP server tvého emailu (např. `smtp.gmail.com` nebo server hostingu tokan.cz) |
+   | `SMTP_PORT` | `587` (nebo `465`) |
+   | `SMTP_USER` | přihlašovací email |
+   | `SMTP_PASS` | heslo; u Gmailu „heslo aplikace“ |
+   | `EMAIL_TO` | kam posílat |
+   | `EMAIL_FROM` | volitelné, jinak se použije `SMTP_USER` |
+
+4. **Proměnné (volitelné):** na stejné stránce, záložka *Variables*. Emaily jsou zapnuté. Pokud je chceš dočasně vypnout, přidej proměnnou `EMAIL_ENABLED` = `false`. Analýza se pak objeví jen na dashboardu a náhled emailu se uloží do `docs/email-preview.html`. Další proměnné:
+   - `DASHBOARD_URL`: adresa dashboardu (odkaz v patičce emailu)
+   - `CLAUDE_MODEL`: jiný model, výchozí je `claude-opus-5-5`
+5. **Dashboard:** Settings → Pages → *Deploy from a branch* → `main` / `/docs`. Za minutu poběží na `https://TVUJ-UCET.github.io/trading/`.
+6. **Test:** Actions → *Market briefing* → *Run workflow*. Pro zkušební email zaškrtni „Poslat email i když se nic neděje“.
+
+## Přenos na jiný účet
+
+Celý systém je tenhle jeden repozitář. Na novém účtu ho stačí nahrát (nebo přes Settings → *Transfer ownership*) a znovu zadat Secrets. Nic jiného na firemním účtu nezávisí.
+
+## Úpravy
+
+- **Sledovaná aktiva:** `ASSETS` v `scripts/briefing.py` a stejný seznam `ASSETS` v `docs/index.html`.
+- **Prahy pro upozornění:** pole `th` u každého aktiva (denní pohyb v %).
+- **Hlídané cenové hladiny:** `docs/alerts.json`. Na GitHubu stačí kliknout na „Upravit hladiny“ na dashboardu. Každá hladina má `asset`, `dir` (`below` = pod, `above` = nad), `price` a poznámku. Překročení se ohlásí jednou, znovu až po návratu ceny zpět.
+- **Události:** `docs/events.json`. Claude je každé pondělí ověřuje sám, ale ručně je upravit jde taky.
+- **Lokální náhled** bez Claude a bez emailu: `python scripts/briefing.py --dry-run` (vytvoří `preview.html`).
+
+Analýzy jsou informativní, nejde o investiční doporučení.

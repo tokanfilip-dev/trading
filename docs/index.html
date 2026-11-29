@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ranní briefing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#F4F2EC;--sf:#FFFFFF;--sf2:#EFECE4;--sf3:#E7E3D9;
+  --tx:#15181D;--tx2:#4A505A;--tx3:#868B94;
+  --bd:#E3DFD5;--bd2:#D3CEC2;
+  --ac:#C2410C;--ac-bg:#FBEBDD;
+  --up:#16834F;--up-bg:#E1F2E8;
+  --dn:#C2382F;--dn-bg:#F8E3E1;
+  --short:#2F6FD0;--long:#E0533D;
+  --stk:#2F6FD0;--stk-bg:#E3ECFA;
+  --cry:#7C4DCC;--cry-bg:#EEE7FA;
+  --mac:#0F766E;--mac-bg:#DFF2EF;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0B0E13;--sf:#11151C;--sf2:#171C25;--sf3:#1E2430;
+    --tx:#E9EDF2;--tx2:#A3ACB8;--tx3:#6C7684;
+    --bd:#212833;--bd2:#2C3441;
+    --ac:#F7931A;--ac-bg:#2A1C0B;
+    --up:#2EBD85;--up-bg:#0C2A1F;
+    --dn:#F6465D;--dn-bg:#2E1217;
+    --short:#4A88E0;--long:#E25A3E;
+    --stk:#6FA3EE;--stk-bg:#132238;
+    --cry:#A98BF0;--cry-bg:#21183A;
+    --mac:#3CC9B6;--mac-bg:#0D2A27;
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:var(--sans);font-size:14px;line-height:1.5;
+  background:var(--bg);color:var(--tx);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 32px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--ac);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+
+/* Masthead */
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 14px;border-bottom:2px solid var(--tx)}
+.mast h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5vw,44px);letter-spacing:-.02em;line-height:1}
+.mast-sub{font-size:12px;color:var(--tx2);margin-top:6px;letter-spacing:.01em}
+.mast-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:12px;color:var(--tx2);text-align:right}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--up)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--up);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.live i{animation:none}}
+
+.tape{border-bottom:1px solid var(--bd);min-height:46px;margin-top:-18px}
+
+/* Sections */
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--bd)}
+.sec-n{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--ac)}
+.sec-t{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.sec-d{font-size:12px;color:var(--tx3);flex:1 1 220px}
+
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:12px;min-width:0}
+.pad{padding:16px 18px}
+.eyebrow{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--tx3)}
+.muted{color:var(--tx3);font-size:13px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:960px){.hero{grid-template-columns:minmax(0,1fr)}}
+.brief{padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+.brief-h{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.brief-reason{font-size:13px;color:var(--tx2)}
+.pts{list-style:none;counter-reset:p;display:flex;flex-direction:column}
+.pts li{counter-increment:p;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:14px 0;border-top:1px solid var(--bd)}
+.pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx3);padding-top:3px}
+.pt-t{font-weight:600;font-size:15px;line-height:1.35;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pt-w{font-size:14px;color:var(--tx2);margin-top:4px;max-width:68ch}
+.pt-w b{color:var(--tx);font-weight:600}
+.imp{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0;transform:translateY(-1px)}
+.imp.pozitivní{background:var(--up)} .imp.negativní{background:var(--dn)} .imp.neutrální{background:var(--tx3)}
+
+.pulse{display:flex;flex-direction:column;gap:12px}
+.pc{padding:15px 18px;display:flex;flex-direction:column;gap:8px}
+.big{font-family:var(--mono);font-weight:700;font-size:34px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.big small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--tx2);letter-spacing:0;margin-left:6px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.bar{position:relative;height:6px;border-radius:3px;background:var(--sf3);overflow:visible}
+.bar-fill{position:absolute;inset:0 auto 0 0;border-radius:3px;background:var(--ac)}
+.fg-scale{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--dn),var(--sf3) 50%,var(--up));position:relative}
+.fg-mark{position:absolute;top:-5px;width:4px;height:16px;border-radius:2px;background:var(--tx);box-shadow:0 0 0 2px var(--sf);transform:translateX(-2px)}
+.scale-l{display:flex;justify-content:space-between;font-size:10.5px;color:var(--tx3)}
+.small{font-size:12px;color:var(--tx2)}
+.cd{display:flex;gap:6px;font-family:var(--mono);font-size:12px;color:var(--tx2)}
+.cd b{color:var(--tx);font-weight:700}
+
+.soon-list{display:flex;flex-direction:column}
+.soon-i{display:grid;grid-template-columns:58px auto minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--bd);font-size:13px}
+.soon-i:first-child{border-top:none}
+.soon-i .d{font-family:var(--mono);font-size:12px;font-weight:700}
+.soon-i .w{grid-column:3;font-size:11px;color:var(--ac);font-weight:600}
+
+/* Badges */
+.ab{display:inline-block;min-width:46px;text-align:center;padding:2px 6px;border-radius:4px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:-.01em}
+.ab-btc{background:var(--ac-bg);color:var(--ac)}
+.ab-cry{background:var(--cry-bg);color:var(--cry)}
+.ab-stk{background:var(--stk-bg);color:var(--stk)}
+.ab-mac{background:var(--mac-bg);color:var(--mac)}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10.5px;font-weight:600;white-space:nowrap}
+.t-ok{background:var(--up-bg);color:var(--up)}
+.t-est{background:var(--sf2);color:var(--tx2)}
+.t-hi{background:var(--dn-bg);color:var(--dn)}
+
+/* Forecasts */
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fcc{padding:15px 16px;display:flex;flex-direction:column;gap:8px}
+.fcc-h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.fcc-s{font-family:var(--mono);font-weight:700;font-size:15px}
+.dir{font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px}
+.dir.up{background:var(--up-bg);color:var(--up)} .dir.down{background:var(--dn-bg);color:var(--dn)} .dir.flat{background:var(--sf2);color:var(--tx2)}
+.prob{display:flex;align-items:center;gap:10px}
+.prob .bar{flex:1}
+.prob .bar-fill{background:var(--tx2)}
+.fcc p{font-size:13px;color:var(--tx2);line-height:1.5}
+.fcc .inv{font-size:12px;color:var(--tx3);border-top:1px dashed var(--bd2);padding-top:8px}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.track .pc .big{font-size:26px}
+
+/* Leverage */
+.lev{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.lev{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.lev{grid-template-columns:minmax(0,1fr)}}
+.lev .big{font-size:26px}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--tx2)}
+.key i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.liq-chart{position:relative;padding:4px 18px 14px}
+.liq-chart svg{display:block;width:100%;height:220px;overflow:visible}
+.ax{position:absolute;left:18px;font-family:var(--mono);font-size:10.5px;color:var(--tx3)}
+.ticks{position:relative;height:16px;margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--tx3)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.tip{position:absolute;pointer-events:none;background:var(--tx);color:var(--bg);font-size:12px;padding:8px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .1s;z-index:5}
+.tip b{font-family:var(--mono)}
+.read{padding:12px 18px;border-top:1px solid var(--bd);font-size:13px;color:var(--tx2);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.read b{color:var(--tx)}
+details.tbl-v{padding:0 18px 14px}
+details.tbl-v summary{font-size:12px;color:var(--tx3);cursor:pointer}
+details.tbl-v table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+details.tbl-v td,details.tbl-v th{padding:4px 6px;border-bottom:1px solid var(--bd);text-align:right}
+details.tbl-v th:first-child,details.tbl-v td:first-child{text-align:left}
+
+/* Chart + quotes */
+.g2{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
+@media(max-width:960px){.g2{grid-template-columns:minmax(0,1fr)}}
+.ch-h{padding:12px 16px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ch-t{font-family:var(--serif);font-size:18px;font-weight:600}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.chipb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:3px 8px;border-radius:6px;font-family:var(--mono);font-size:11px;font-weight:700;cursor:pointer}
+.chipb:hover{background:var(--sf2)}
+.chipb[aria-pressed="true"]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.chart{min-height:500px;border-radius:0 0 12px 12px;overflow:hidden}
+@media(max-width:600px){.chart{min-height:380px}}
+.chart iframe,.quotes iframe{display:block}
+.quotes{height:574px;border-radius:12px;overflow:hidden}
+
+/* Stocks + calendar */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:10px 14px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
+.tbl td{padding:11px 14px;font-size:13px;border-bottom:1px solid var(--bd);vertical-align:top}
+.tbl tbody tr:last-child td{border-bottom:none}
+.tbl tr.rw{cursor:pointer}
+.tbl tr.rw:hover td{background:var(--sf2)}
+.rk{font-family:var(--mono);color:var(--tx3);width:30px}
+.sym{font-family:var(--mono);font-weight:700}
+.sname{font-size:11.5px;color:var(--tx3);white-space:nowrap}
+.nev{min-width:190px;line-height:1.4}
+.nev-d{font-size:11.5px;color:var(--tx3);margin-top:2px}
+.when{font-family:var(--mono);font-size:12px;font-weight:700;white-space:nowrap;color:var(--tx2)}
+.when.soon{color:var(--ac)}
+.r{text-align:right}
+.exp td{background:var(--sf2);padding:8px 14px 14px}
+.exp ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.exp li{font-size:12.5px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.exp .d{font-family:var(--mono);color:var(--tx2);min-width:96px;font-size:12px}
+.caret{color:var(--tx3);font-size:9px;margin-left:5px;display:inline-block;transition:transform .15s}
+tr.open .caret{transform:rotate(90deg)}
+
+.cal-h{padding:12px 16px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.filters{display:flex;gap:4px;flex-wrap:wrap}
+.fb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:4px 10px;border-radius:999px;font-size:12px;cursor:pointer;font-family:inherit}
+.fb:hover{background:var(--sf2)}
+.fb[aria-pressed="true"]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.cal{max-height:720px;overflow-y:auto}
+.mon{position:sticky;top:0;z-index:1;font-family:var(--serif);font-size:15px;font-weight:600;padding:10px 16px 6px;background:var(--sf2);border-bottom:1px solid var(--bd);text-transform:capitalize}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:12px;padding:11px 16px;border-bottom:1px solid var(--bd)}
+.ev:last-child{border-bottom:none}
+.ev.soon{box-shadow:inset 3px 0 0 var(--ac)}
+.ev-d{font-family:var(--mono);font-weight:700;font-size:13px;line-height:1.2}
+.ev-d small{display:block;font-family:var(--sans);font-weight:400;font-size:10.5px;color:var(--tx3);margin-top:2px}
+.ev-t{font-size:13.5px;font-weight:500;line-height:1.35;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ev-n{font-size:12.5px;color:var(--tx2);margin-top:3px;line-height:1.45}
+.ev-m{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.ev-w{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx3);white-space:nowrap;text-align:right}
+.ev.soon .ev-w{color:var(--ac)}
+@media(max-width:520px){.ev{grid-template-columns:54px minmax(0,1fr)}.ev-w{grid-column:2;text-align:left}}
+
+/* Crypto, risks */
+.g3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.g3{grid-template-columns:minmax(0,1fr)}}
+.coin{padding:14px 16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.coin:hover{border-color:var(--bd2);background:var(--sf2)}
+.coin-h{display:flex;justify-content:space-between;align-items:baseline}
+.coin-n{font-family:var(--serif);font-size:19px;font-weight:600}
+.coin p{font-size:12.5px;color:var(--tx2);line-height:1.5}
+.coin p b{color:var(--tx);font-weight:600}
+.coin .go{font-size:12px;color:var(--ac);font-weight:500}
+.risks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.risks{grid-template-columns:minmax(0,1fr)}}
+.risk{padding:15px 16px;display:flex;flex-direction:column;gap:8px}
+.risk-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.risk-t{font-family:var(--serif);font-size:17px;font-weight:600}
+.lvl{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.lvl.lo{background:var(--up-bg);color:var(--up)}
+.lvl.md{background:var(--ac-bg);color:var(--ac)}
+.meter{display:flex;gap:3px}
+.meter span{flex:1;height:4px;border-radius:2px;background:var(--sf3)}
+.meter span.on{background:var(--ac)}
+.risk p{font-size:12.5px;color:var(--tx2);line-height:1.5}
+.risk .trig{color:var(--tx3);border-top:1px dashed var(--bd2);padding-top:8px}
+.cze{display:flex;gap:8px;flex-wrap:wrap}
+.cze a{border:1px solid var(--bd);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--tx2);background:var(--sf)}
+.cze a b{font-family:var(--mono);color:var(--tx);margin-right:4px}
+.cze a:hover{border-color:var(--bd2);text-decoration:none}
+
+.lvls{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.lv{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.lv.hit{border-color:var(--ac);box-shadow:inset 3px 0 0 var(--ac)}
+.lv-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.lv-l{font-family:var(--mono);font-weight:700;font-size:18px;letter-spacing:-.02em}
+.lv-l small{font-family:var(--sans);font-size:12px;font-weight:500;color:var(--tx2);letter-spacing:0;margin-right:4px}
+.lv p{font-size:12.5px;color:var(--tx2)}
+.lv .bar-fill{background:var(--tx2)}
+.lv.hit .bar-fill{background:var(--ac)}
+.pa{width:100%;border-collapse:collapse;font-size:12.5px}
+.pa th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:9px 14px;text-align:left;border-bottom:1px solid var(--bd)}
+.pa td{padding:8px 14px;border-bottom:1px solid var(--bd)}
+.pa tr:last-child td{border-bottom:none}
+.pa .bar{width:120px;display:inline-block;vertical-align:middle;margin-left:8px}
+.net{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11.5px;color:var(--tx3);border-top:1px solid var(--bd);padding-top:8px}
+.net b{font-family:var(--mono);color:var(--tx2);font-weight:700}
+.hi{border-bottom:1px solid var(--bd)}
+.hi:last-child{border-bottom:none}
+.hi summary{list-style:none;cursor:pointer;padding:11px 16px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px}
+.hi summary::-webkit-details-marker{display:none}
+.hi summary:hover{background:var(--sf2)}
+.hi-d{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx2)}
+.hi-d small{display:block;font-family:var(--sans);font-weight:400;font-size:10.5px;color:var(--tx3)}
+.hi-t{font-family:var(--serif);font-size:16px;font-weight:600;line-height:1.3}
+.hi-b{padding:0 16px 12px 112px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--tx2)}
+@media(max-width:520px){.hi-b{padding-left:16px}}
+.hi-b b{color:var(--tx)}
+.fh{width:100%;border-collapse:collapse;font-size:12.5px}
+.fh th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:9px 12px;text-align:left;border-bottom:1px solid var(--bd);position:sticky;top:0;background:var(--sf)}
+.fh td{padding:9px 12px;border-bottom:1px solid var(--bd);white-space:nowrap}
+.res{font-weight:700}
+.res.ok{color:var(--up)} .res.no{color:var(--dn)} .res.wait{color:var(--tx3);font-weight:500}
+.foot{font-size:11.5px;color:var(--tx3);line-height:1.7;border-top:1px solid var(--bd);padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <h1>Ranní briefing</h1>
+      <div class="mast-sub" id="today">—</div>
+    </div>
+    <div class="mast-r">
+      <span class="live"><i></i>Ceny živě</span>
+      <span id="ai-when">—</span>
+    </div>
+  </header>
+
+  <div class="card pad" id="file-warn" hidden style="border-color:var(--ac);background:var(--ac-bg)">
+    <b>Stránka je otevřená přímo ze souboru.</b> Grafy, kalendář a analýza se takhle nenačtou. Otevři ji přes GitHub Pages, nebo lokálně příkazem
+    <code class="num">python3 -m http.server 8000</code> ve složce <code class="num">docs</code> a pak adresu <code class="num">http://localhost:8000</code>.
+  </div>
+
+  <div class="tape tradingview-widget-container" id="tv-tape"></div>
+
+  <!-- 01 Briefing -->
+  <div class="hero">
+    <article class="card brief" id="brief">
+      <div class="eyebrow" id="brief-eyebrow">01 · Analýza</div>
+      <p class="muted">Načítám…</p>
+    </article>
+
+    <aside class="pulse">
+      <div class="card pc">
+        <div class="row"><span class="eyebrow">Do 7 dní</span><span class="small" id="soon-count"></span></div>
+        <div class="soon-list" id="soon"></div>
+      </div>
+      <div class="card pc">
+        <div class="eyebrow">Strach a chamtivost · krypto</div>
+        <div class="row"><span class="big" id="fg">—</span><span class="small" id="fg-l"></span></div>
+        <div class="fg-scale"><span class="fg-mark" id="fg-m" hidden></span></div>
+        <div class="scale-l"><span>panika</span><span>euforie</span></div>
+      </div>
+      <div class="card pc">
+        <div class="eyebrow">Bitcoin halving</div>
+        <div class="big"><span id="hv-d">—</span><small>dní</small></div>
+        <div class="cd"><span><b id="cd-h">—</b> h</span><span><b id="cd-m">—</b> min</span><span><b id="cd-s">—</b> s</span><span style="margin-left:auto" id="hv-date"></span></div>
+        <div class="bar"><span class="bar-fill" id="hv-p"></span></div>
+        <div class="small" id="hv-phase"></div>
+        <div class="net" id="hv-net"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 02 Forecasts -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">02</span><h2 class="sec-t">Předpovědi na 7 dní</h2><span class="sec-d">Každá se po týdnu porovná se skutečnou cenou. „Do ±2 %“ znamená, že se cena skoro nepohne.</span></div>
+    <div class="track" id="track"></div>
+    <div class="card" id="per-asset" hidden></div>
+    <div class="fc" id="fc"></div>
+  </section>
+
+  <!-- 03 Price levels -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">03</span><h2 class="sec-t">Hlídané hladiny</h2><span class="sec-d">Když cena hladinu překročí, ranní analýza to rozebere. Krypto živě, akcie podle ranního uzavření. <a id="alerts-edit" hidden target="_blank" rel="noopener">Upravit hladiny ↗</a></span></div>
+    <div class="lvls" id="lvls"><p class="muted">Načítám…</p></div>
+  </section>
+
+  <!-- 03 Leverage -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">04</span><h2 class="sec-t">Páka a likvidace · Bitcoin</h2><span class="sec-d">Kdo na trhu sází s půjčenými penězi a koho trh právě vyhazuje. Živě z OKX, Bybit a Hyperliquid.</span></div>
+    <div class="lev">
+      <div class="card pc"><div class="eyebrow">Likvidace 24 h · OKX</div><div class="big num" id="liq-tot">—</div><div class="small" id="liq-split">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Funding · ročně</div><div class="big num" id="fund">—</div><div class="small" id="fund-l">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Open interest · perpetuals</div><div class="big num" id="oi">—</div><div class="small" id="oi-l">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Účty long : short · OKX</div><div class="big num" id="ls">—</div><div class="small" id="ls-l">z denní aktualizace</div></div>
+    </div>
+    <div class="card">
+      <div class="ch-h">
+        <span class="ch-t">Likvidace po hodinách</span>
+        <span style="display:flex;gap:14px;flex-wrap:wrap"><span class="key"><i style="background:var(--short)"></i>Shorty ↑ (cena rostla)</span><span class="key"><i style="background:var(--long)"></i>Longy ↓ (cena padala)</span></span>
+      </div>
+      <div class="liq-chart" id="liq-chart"><div class="tip" id="tip"></div><p class="muted" style="padding:40px 0;text-align:center">Načítám likvidace…</p></div>
+      <details class="tbl-v"><summary>Zobrazit jako tabulku</summary><div class="tscroll" id="liq-table"></div></details>
+      <div class="read" id="liq-read"></div>
+    </div>
+  </section>
+
+  <!-- 04 Chart -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">05</span><h2 class="sec-t">Graf a ceny</h2><span class="sec-d">TradingView. Graf přepneš kliknutím na ticker, akcii v tabulce nebo kartu kryptoměny.</span></div>
+    <div class="g2">
+      <div class="card">
+        <div class="ch-h"><span class="ch-t" id="chart-ttl">Bitcoin</span><div class="chips" id="chips"></div></div>
+        <div class="chart tradingview-widget-container" id="tv-chart"></div>
+      </div>
+      <div class="card quotes tradingview-widget-container" id="tv-quotes"></div>
+    </div>
+  </section>
+
+  <!-- 05 Calendar -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">06</span><h2 class="sec-t">Kalendář</h2><span class="sec-d">Výsledky, nové produkty, Fed a krypto. Termíny se každé pondělí ověřují na webu. <span id="ev-verified"></span></span></div>
+    <div class="g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+      <div class="card">
+        <div class="cal-h"><span class="ch-t">Top 10 akcií</span><span class="small">kapitalizace k 11/2026</span></div>
+        <div class="tscroll"><table class="tbl"><thead><tr><th>#</th><th>Firma</th><th>Nejbližší událost</th><th class="r">Kdy</th></tr></thead><tbody id="st-body"></tbody></table></div>
+      </div>
+      <div class="card">
+        <div class="cal-h">
+          <span class="ch-t">Všechny události</span>
+          <div class="filters" id="filters" role="group" aria-label="Filtr událostí">
+            <button class="fb" data-f="all" aria-pressed="true">Vše</button>
+            <button class="fb" data-f="btc" aria-pressed="false">Bitcoin</button>
+            <button class="fb" data-f="cry" aria-pressed="false">Krypto</button>
+            <button class="fb" data-f="stk" aria-pressed="false">Akcie</button>
+            <button class="fb" data-f="mac" aria-pressed="false">Makro</button>
+          </div>
+        </div>
+        <div class="cal" id="cal"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Crypto & risks -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">07</span><h2 class="sec-t">Krypto a rizika</h2><span class="sec-d">Na co se dívat u každé mince a co by mohlo ohrozit Bitcoin dlouhodobě.</span></div>
+    <div class="g3" id="coins"></div>
+    <div class="risks" id="risks"></div>
+    <div class="cze"><span class="eyebrow" style="align-self:center;margin-right:4px">Praha</span><span id="cze" style="display:contents"></span></div>
+  </section>
+
+  <!-- 07 Archive -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">08</span><h2 class="sec-t">Archiv</h2><span class="sec-d">Předchozí analýzy a jak dopadly jednotlivé předpovědi.</span></div>
+    <div class="g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+      <div class="card">
+        <div class="cal-h"><span class="ch-t">Předchozí analýzy</span><span class="small" id="hist-n"></span></div>
+        <div class="cal" id="hist"></div>
+      </div>
+      <div class="card">
+        <div class="cal-h"><span class="ch-t">Historie předpovědí</span><span class="small" id="fh-n"></span></div>
+        <div class="cal tscroll" id="fh"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Ceny a grafy: TradingView. Páka a likvidace: veřejná data OKX, Bybit a Hyperliquid. OKX je jen část trhu, odhad budoucích likvidačních hladin najdeš na <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">CoinGlass</a>.
+    Analýzy a předpovědi píše Claude každé ráno. Nejde o investiční doporučení.
+  </footer>
+</div>
+
+<script>
+const ASSETS = [
+  {sym:'AAPL', name:'Apple',              tv:'NASDAQ:AAPL',   kind:'stk'},
+  {sym:'NVDA', name:'NVIDIA',             tv:'NASDAQ:NVDA',   kind:'stk'},
+  {sym:'MSFT', name:'Microsoft',          tv:'NASDAQ:MSFT',   kind:'stk'},
+  {sym:'GOOGL',name:'Alphabet',           tv:'NASDAQ:GOOGL',  kind:'stk'},
+  {sym:'AMZN', name:'Amazon',             tv:'NASDAQ:AMZN',   kind:'stk'},
+  {sym:'TSM',  name:'TSMC',               tv:'NYSE:TSM',      kind:'stk'},
+  {sym:'AVGO', name:'Broadcom',           tv:'NASDAQ:AVGO',   kind:'stk'},
+  {sym:'META', name:'Meta',               tv:'NASDAQ:META',   kind:'stk'},
+  {sym:'TSLA', name:'Tesla',              tv:'NASDAQ:TSLA',   kind:'stk'},
+  {sym:'BRK.B',name:'Berkshire Hathaway', tv:'NYSE:BRK.B',    kind:'stk'},
+  {sym:'BTC',  name:'Bitcoin',            tv:'BITSTAMP:BTCUSD', kind:'btc'},
+  {sym:'ETH',  name:'Ethereum',           tv:'BITSTAMP:ETHUSD', kind:'cry'},
+  {sym:'SOL',  name:'Solana',             tv:'COINBASE:SOLUSD', kind:'cry'},
+  {sym:'ADA',  name:'Cardano',            tv:'COINBASE:ADAUSD', kind:'cry'},
+];
+const BY = Object.fromEntries(ASSETS.map(a => [a.sym, a]));
+const STOCKS = ASSETS.filter(a => a.kind === 'stk');
+const COINS = ASSETS.filter(a => a.kind !== 'stk');
+const CZE = [{sym:'CEZ',name:'ČEZ'},{sym:'KOMB',name:'Komerční banka'},{sym:'ERBAG',name:'Erste'},{sym:'MONET',name:'Moneta'}];
+
+const RISKS = [
+  {t:'Kvantové počítače', lvl:'md', lvlT:'sledovat', bars:2,
+   p:'Dnes žádný kvantový počítač podpisy Bitcoinu prolomit neumí. IOSCO (19. 11. 2026) čeká reálnou hrozbu v letech 2030–2035. Asi 6–7 mil. BTC leží na adresách s veřejně viditelným klíčem.',
+   trig:'Spouštěč: stroj s tisíci logických qubitů (IBM plánuje „Starling“ na 2029).'},
+  {t:'Ochrana BIP-360', lvl:'md', lvlT:'návrh', bars:2,
+   p:'Adresy odolné vůči kvantovým počítačům jsou zatím jen návrh bez data aktivace. Vývojáři se přou, zda staré mince „zmrazit“, nebo nechat přechod dobrovolný.',
+   trig:'Spouštěč: přijetí BIP-360 nebo start signalizace soft forku.'},
+  {t:'EU Quantum Act', lvl:'lo', lvlT:'nízké', bars:1,
+   p:'Komise 25. 11. 2026 navrhla zabezpečit kritické systémy v EU proti kvantovým počítačům do roku 2030. Bitcoinu se to týká nepřímo, přes správce a burzy.',
+   trig:'Spouštěč: povinná kvantová odolnost pro správce kryptoaktiv.'},
+];
+const COIN_NOTE = {
+  ETH:'Upgrade <b>Glamsterdam</b>: rychlejší bloky a levnější transakce. Termín zatím není stanovený.',
+  SOL:'Konsenzus <b>Alpenglow</b> a klient <b>Firedancer</b>. Hlídej termín nasazení na mainnet.',
+  ADA:'On-chain <b>hlasování o pokladně</b> a rozpočtu Cardana. Výsledky mohou pohnout cenou.',
+};
+
+const DARK = matchMedia('(prefers-color-scheme: dark)').matches;
+const $ = id => document.getElementById(id);
+if (location.protocol === 'file:') $('file-warn').hidden = false;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usdM = x => '$' + (x / 1e6).toLocaleString('cs-CZ', {maximumFractionDigits: x >= 1e8 ? 0 : 1}) + ' M';
+const usdB = x => '$' + (x / 1e9).toLocaleString('cs-CZ', {maximumFractionDigits: 2}) + ' mld.';
+const pct = (x, d = 1) => (x > 0 ? '+' : '') + x.toLocaleString('cs-CZ', {maximumFractionDigits: d, minimumFractionDigits: d}) + ' %';
+
+// ---------- TradingView ----------
+function tv(el, type, cfg) {
+  el.innerHTML = '';
+  const w = document.createElement('div');
+  w.className = 'tradingview-widget-container__widget';
+  w.style.height = '100%';
+  el.appendChild(w);
+  const s = document.createElement('script');
+  s.src = `https://s3.tradingview.com/external-embedding/embed-widget-${type}.js`;
+  s.async = true;
+  s.textContent = JSON.stringify({...cfg, colorTheme: DARK ? 'dark' : 'light', locale: 'cs', isTransparent: true});
+  el.appendChild(s);
+}
+tv($('tv-tape'), 'ticker-tape', {symbols: ASSETS.map(a => ({proName: a.tv, title: a.sym})), showSymbolLogo: true, displayMode: 'adaptive'});
+tv($('tv-quotes'), 'market-quotes', {width: '100%', height: 574, showSymbolLogo: true, symbolsGroups: [
+  {name: 'Akcie', symbols: STOCKS.map(a => ({name: a.tv, displayName: a.name}))},
+  {name: 'Krypto', symbols: COINS.map(a => ({name: a.tv, displayName: a.name}))},
+]});
+function showChart(sym, scroll) {
+  $('chart-ttl').textContent = BY[sym].name;
+  document.querySelectorAll('#chips .chipb').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === sym ? 'true' : 'false'));
+  tv($('tv-chart'), 'advanced-chart', {autosize: false, width: '100%', height: innerWidth < 600 ? 380 : 500, symbol: BY[sym].tv, interval: 'D', timezone: 'Europe/Prague',
+    theme: DARK ? 'dark' : 'light', style: '1', allow_symbol_change: true, hide_side_toolbar: true, calendar: false,
+    support_host: 'https://www.tradingview.com'});
+  if (scroll) $('tv-chart').scrollIntoView({behavior: 'smooth', block: 'center'});
+}
+$('chips').innerHTML = ASSETS.map(a => `<button class="chipb" data-s="${a.sym}" aria-pressed="false">${a.sym}</button>`).join('');
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chipb'); if (b) showChart(b.dataset.s); });
+showChart('BTC');
+
+// ---------- Dates & events ----------
+const DAY = 864e5;
+const dayStart = d => { const x = new Date(d); x.setHours(0,0,0,0); return x; };
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const iso = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+const fmt = d => d.getDate() + '. ' + (d.getMonth()+1) + '.';
+const dow = d => d.toLocaleDateString('cs-CZ',{weekday:'short'});
+const TODAY = dayStart(new Date());
+$('today').textContent = new Date().toLocaleDateString('cs-CZ',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ' · Bitcoin, krypto, top 10 akcií, makro';
+
+const span = ev => { const s = Math.round((parse(ev.d) - TODAY) / DAY); return {s, e: ev.e ? Math.round((parse(ev.e) - TODAY) / DAY) : s}; };
+function whenText(ev) {
+  const {s, e} = span(ev);
+  if (s <= 0 && e >= 0) return s === 0 && e === 0 ? 'dnes' : 'probíhá';
+  if (s === 1) return 'zítra';
+  return 'za ' + s + (s < 5 ? ' dny' : ' dní');
+}
+const LAST_HV = Date.UTC(2024,3,20,0,9,27);
+let NEXT_HV = LAST_HV + 210000 * 10 * 60 * 1000;
+let hvDate = dayStart(new Date(NEXT_HV));
+let chain = null;
+
+async function loadChain() {
+  const [h, adj, hr] = await Promise.all([
+    fetch('https://mempool.space/api/blocks/tip/height').then(r => r.ok ? r.text() : null).catch(() => null),
+    getJSON('https://mempool.space/api/v1/difficulty-adjustment'),
+    getJSON('https://mempool.space/api/v1/mining/hashrate/3d'),
+  ]);
+  const height = parseInt(h, 10);
+  if (!height) return;
+  const avg = (Date.now() - LAST_HV) / (height - 840000);
+  NEXT_HV = Date.now() + avg * (1050000 - height);
+  hvDate = dayStart(new Date(NEXT_HV));
+  chain = {height, left: 1050000 - height, avgMin: avg / 6e4, adj: adj?.difficultyChange, hashrate: hr?.currentHashrate};
+}
+const lastFriday = (y, m) => { const d = new Date(y, m + 1, 0); while (d.getDay() !== 5) d.setDate(d.getDate() - 1); return d; };
+const firstFriday = (y, m) => { const d = new Date(y, m, 1); while (d.getDay() !== 5) d.setDate(d.getDate() + 1); return d; };
+function computedEvents() {
+  const out = [
+    {d:iso(new Date(hvDate - 30*DAY)), a:'BTC', cat:'btc', t:'Měsíc do halvingu', n:'Historicky roste pozornost médií a volatilita v týdnech před halvingem.', ok:false},
+    {d:iso(new Date(hvDate - 7*DAY)), a:'BTC', cat:'btc', t:'Týden do halvingu', n:'Poslední týden před snížením odměny. Sleduj hashrate a poplatky.', ok:false, hi:true},
+    {d:iso(hvDate), a:'BTC', cat:'btc', t:'Bitcoin halving: odměna 3,125 → 1,5625 BTC', n:'Blok 1 050 000. Nová nabídka BTC klesne na polovinu.', ok:false, hi:true},
+  ];
+  for (let i = 0; i < 6; i++) {
+    const b = new Date(TODAY.getFullYear(), TODAY.getMonth() + i, 1), y = b.getFullYear(), m = b.getMonth(), q = m % 3 === 2;
+    out.push({d:iso(lastFriday(y, m)), a:'BTC', cat:'btc', t: q ? 'Čtvrtletní expirace BTC opcí a futures' : 'Měsíční expirace BTC opcí',
+      n: q ? 'Největší expirace čtvrtletí, kolem ní bývá vyšší volatilita.' : 'Deribit v 9:00, CME v 16:00 SEČ.', ok:true, hi:q});
+    out.push({d:iso(firstFriday(y, m)), a:'USA', cat:'mac', t:'Trh práce USA (NFP)', n:'14:30 SEČ. Silná data snižují šanci na pokles sazeb.', ok:false});
+  }
+  return out;
+}
+const badge = ev => `<span class="ab ab-${esc(ev.cat)}">${esc(ev.a)}</span>`;
+const chips = ev => (ev.ok ? '<span class="tag t-ok">potvrzeno</span>' : '<span class="tag t-est">odhad</span>') + (ev.hi ? '<span class="tag t-hi">vysoký dopad</span>' : '');
+
+let ALL = [], filter = 'all';
+function renderEvents() {
+  const soon = ALL.filter(ev => span(ev).s <= 7 && (ev.hi || ev.cat !== 'mac'));
+  $('soon-count').textContent = soon.length ? soon.length + (soon.length === 1 ? ' událost' : soon.length < 5 ? ' události' : ' událostí') : '';
+  $('soon').innerHTML = soon.map(ev => `<div class="soon-i"><span class="d">${fmt(parse(ev.d))}</span>${badge(ev)}<span>${esc(ev.t)}</span><span class="w">${whenText(ev)}</span></div>`).join('')
+    || '<p class="muted">Žádná důležitá událost. Klidný týden.</p>';
+
+  const tb = $('st-body');
+  tb.innerHTML = '';
+  STOCKS.forEach((s, i) => {
+    const evs = ALL.filter(e => e.a === s.sym), nx = evs[0];
+    const tr = document.createElement('tr');
+    tr.className = 'rw';
+    tr.innerHTML = `<td class="rk">${String(i+1).padStart(2,'0')}</td>
+      <td><div class="sym">${s.sym}<span class="caret">▶</span></div><div class="sname">${s.name}</div></td>
+      <td class="nev">${nx ? esc(nx.t) + `<div class="nev-d">${fmt(parse(nx.d))} · ${nx.ok ? 'potvrzeno' : 'odhad'}</div>` : '<span class="muted">—</span>'}</td>
+      <td class="r"><span class="when ${nx && span(nx).s <= 7 ? 'soon' : ''}">${nx ? whenText(nx) : ''}</span></td>`;
+    const ex = document.createElement('tr');
+    ex.className = 'exp';
+    ex.hidden = true;
+    ex.innerHTML = `<td></td><td colspan="3"><ul>${evs.map(e => `<li><span class="d">${fmt(parse(e.d))}${e.e ? '–' + fmt(parse(e.e)) : ''}</span><span>${esc(e.t)}</span>${chips(e)}</li>`).join('') || '<li>Žádné známé události.</li>'}</ul></td>`;
+    tr.addEventListener('click', () => { ex.hidden = !ex.hidden; tr.classList.toggle('open', !ex.hidden); if (!ex.hidden) showChart(s.sym); });
+    tb.append(tr, ex);
+  });
+  renderCal();
+
+  $('coins').innerHTML = COINS.map(c => {
+    let note = COIN_NOTE[c.sym] || '';
+    if (c.sym === 'BTC') { const ev = ALL.find(e => e.cat === 'btc'); note = ev ? `Další událost: <b>${fmt(parse(ev.d))} ${esc(ev.t)}</b>.` : ''; }
+    return `<button class="card coin" data-s="${c.sym}"><div class="coin-h"><span class="coin-n">${c.name}</span><span class="ab ab-${c.kind}">${c.sym}</span></div><p>${note}</p><span class="go">Otevřít graf →</span></button>`;
+  }).join('');
+}
+$('coins').addEventListener('click', e => { const b = e.target.closest('.coin'); if (b) showChart(b.dataset.s, true); });
+
+function renderCal() {
+  const list = ALL.filter(ev => filter === 'all' || ev.cat === filter);
+  if (!list.length) { $('cal').innerHTML = '<p class="muted" style="padding:16px">Žádné nadcházející události.</p>'; return; }
+  let html = '', lastMon = '';
+  list.forEach(ev => {
+    const d = parse(ev.d), mon = d.toLocaleDateString('cs-CZ',{month:'long',year:'numeric'});
+    if (mon !== lastMon) { html += `<div class="mon">${mon}</div>`; lastMon = mon; }
+    html += `<div class="ev ${span(ev).s <= 7 ? 'soon' : ''}">
+      <div class="ev-d">${fmt(d)}${ev.e ? '<br>–' + fmt(parse(ev.e)) : ''}<small>${dow(d)}</small></div>
+      <div><div class="ev-t">${badge(ev)}<span>${esc(ev.t)}</span></div><div class="ev-n">${esc(ev.n)}</div><div class="ev-m">${chips(ev)}</div></div>
+      <div class="ev-w">${whenText(ev)}</div></div>`;
+  });
+  $('cal').innerHTML = html;
+}
+$('filters').addEventListener('click', e => {
+  const b = e.target.closest('.fb'); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll('.fb').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  renderCal();
+});
+
+// ---------- Briefing & forecasts ----------
+const DIR = {up:'▲ růst', down:'▼ pokles', flat:'● do ±2 %'};
+function renderBrief(latest) {
+  if (!latest) {
+    $('brief').innerHTML = `<div class="eyebrow">01 · Analýza</div><h2 class="brief-h">První analýza dorazí zítra ráno.</h2>
+      <p class="pt-w">Každé ráno v 6:30 projde Claude ceny, zprávy a data o páce. Když se děje něco důležitého, napíše sem, co se stalo, proč a co čekat dál. V pondělí sem vždy přidá týdenní přehled.</p>`;
+    $('ai-when').textContent = 'čeká se na první analýzu';
+    return;
+  }
+  const g = new Date(latest.generated);
+  const when = g.toLocaleString('cs-CZ',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+  $('ai-when').textContent = 'Analýza: ' + when;
+  const pts = latest.points.map(p => `<li><div><div class="pt-t"><span class="imp ${esc(p.impact)}" title="${esc(p.impact)}"></span><span class="ab ab-${BY[p.asset]?.kind || 'mac'}">${esc(p.asset)}</span><span>${esc(p.title)}</span></div>
+    <p class="pt-w">${esc(p.what)}</p><p class="pt-w"><b>Proč:</b> ${esc(p.why)}</p></div></li>`).join('');
+  const watch = (latest.watch_next || []).length ? `<div><div class="eyebrow" style="margin-bottom:6px">Co sledovat dál</div><p class="pt-w">${latest.watch_next.map(esc).join(' · ')}</p></div>` : '';
+  $('brief').innerHTML = `<div class="eyebrow">01 · ${latest.kind === 'weekly' ? 'Týdenní přehled' : 'Upozornění'} · ${esc(when)}</div>
+    <h2 class="brief-h">${esc(latest.headline)}</h2><ol class="pts">${pts}</ol>${watch}`;
+
+  $('fc').innerHTML = latest.forecasts.map(f => `<div class="card fcc">
+    <div class="fcc-h"><span class="fcc-s">${esc(f.asset)}</span><span class="dir ${esc(f.direction)}">${DIR[f.direction] || ''}</span></div>
+    <div class="prob"><span class="num" style="font-weight:700">${Math.round(f.probability * 100)} %</span><span class="bar"><span class="bar-fill" style="width:${Math.round(f.probability * 100)}%"></span></span><span class="small num">${pct(+f.range_low_pct, 0)} až ${pct(+f.range_high_pct, 0)}</span></div>
+    <p>${esc(f.reasoning)}</p><p class="inv">Vyvrátí to: ${esc(f.invalidation)}</p></div>`).join('')
+    || '<p class="muted">V poslední analýze nebyly předpovědi.</p>';
+}
+function renderTrack(track) {
+  const s = track?.stats;
+  if (!s || !s.resolved) {
+    $('track').innerHTML = `<div class="card pc" style="grid-column:1/-1"><span class="small">Zatím nic vyhodnoceného${s?.open ? ' · ' + s.open + ' předpovědí čeká na výsledek' : ''}. Úspěšnost se tu objeví po prvním týdnu.</span></div>`;
+    return;
+  }
+  const pa = Object.entries(s.per_asset || {});
+  if (pa.length) {
+    $('per-asset').hidden = false;
+    $('per-asset').innerHTML = `<div class="tscroll"><table class="pa"><thead><tr><th>Aktivum</th><th>Předpovědí</th><th>Úspěšnost</th><th>Brier</th></tr></thead><tbody>${pa.map(([k, v]) => `<tr>
+      <td><span class="ab ab-${BY[k]?.kind || 'mac'}">${esc(k)}</span></td><td class="num">${v.n}</td>
+      <td class="num">${v.hit_rate} %<span class="bar"><span class="bar-fill" style="width:${v.hit_rate}%;background:${v.hit_rate >= 55 ? 'var(--up)' : v.hit_rate < 45 ? 'var(--dn)' : 'var(--tx3)'}"></span></span></td>
+      <td class="num">${v.brier}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+  const brierNote = s.brier < 0.2 ? 'lepší než náhoda' : s.brier <= 0.25 ? 'zhruba jako hod mincí' : 'horší než náhoda';
+  $('track').innerHTML = `
+    <div class="card pc"><div class="eyebrow">Úspěšnost</div><div class="big">${s.hit_rate}<small>%</small></div></div>
+    <div class="card pc"><div class="eyebrow">Brier skóre</div><div class="big">${s.brier}</div><div class="small">${brierNote} (0,25)</div></div>
+    <div class="card pc"><div class="eyebrow">Vyhodnoceno</div><div class="big">${s.resolved}</div></div>
+    <div class="card pc"><div class="eyebrow">Čeká</div><div class="big">${s.open}</div></div>`;
+}
+
+// ---------- Pulse ----------
+function tick() {
+  const r = Math.max(NEXT_HV - Date.now(), 0);
+  $('hv-d').textContent = Math.floor(r / DAY).toLocaleString('cs-CZ');
+  $('cd-h').textContent = String(Math.floor(r % DAY / 36e5)).padStart(2,'0');
+  $('cd-m').textContent = String(Math.floor(r % 36e5 / 6e4)).padStart(2,'0');
+  $('cd-s').textContent = String(Math.floor(r % 6e4 / 1e3)).padStart(2,'0');
+}
+function renderHalving() {
+  $('hv-date').textContent = 'odhad ' + hvDate.toLocaleDateString('cs-CZ',{day:'numeric',month:'long',year:'numeric'});
+  $('hv-p').style.width = Math.min((Date.now() - LAST_HV) / (NEXT_HV - LAST_HV) * 100, 100).toFixed(1) + '%';
+  const left = Math.round((hvDate - TODAY) / DAY);
+  $('hv-phase').textContent = left <= 0 ? 'Halving je dnes.' : left <= 7 ? 'Poslední týden před halvingem.' : left <= 30 ? 'Poslední měsíc před halvingem.'
+    : `Cyklus je z ${Math.round((Date.now() - LAST_HV) / (NEXT_HV - LAST_HV) * 100)} % za námi.`;
+  if (chain) {
+    const n = x => x.toLocaleString('cs-CZ');
+    $('hv-net').innerHTML = `<span>blok <b>${n(chain.height)}</b></span><span>zbývá <b>${n(chain.left)}</b> bloků</span>`
+      + `<span>průměr <b>${chain.avgMin.toLocaleString('cs-CZ', {maximumFractionDigits: 2})} min</b>/blok</span>`
+      + (chain.hashrate ? `<span>hashrate <b>${n(Math.round(chain.hashrate / 1e18))} EH/s</b></span>` : '')
+      + (chain.adj != null ? `<span>příští obtížnost <b>${pct(chain.adj)}</b></span>` : '');
+  } else $('hv-net').textContent = 'Odhad z 10 min/blok (data z blockchainu nejsou dostupná).';
+  tick(); setInterval(tick, 1000);
+}
+function renderFG(fg) {
+  const f = fg?.data?.[0];
+  if (!f) { $('fg-l').textContent = 'nedostupné'; return; }
+  const v = +f.value;
+  $('fg').textContent = v;
+  $('fg').style.color = v <= 25 ? 'var(--dn)' : v >= 75 ? 'var(--up)' : 'var(--tx)';
+  const cz = {'Extreme Fear':'extrémní strach','Fear':'strach','Neutral':'neutrální','Greed':'chamtivost','Extreme Greed':'extrémní chamtivost'}[f.value_classification] || f.value_classification;
+  $('fg-l').textContent = cz;
+  $('fg-m').hidden = false;
+  $('fg-m').style.left = v + '%';
+}
+
+// ---------- Leverage & liquidations ----------
+const getJSON = (url, opt) => fetch(url, {cache: 'no-cache', ...opt}).then(r => r.ok ? r.json() : null).catch(() => null);
+
+async function okxLiquidations() {
+  const since = Date.now() - DAY;
+  let longs = 0, shorts = 0, biggest = null, after = '';
+  const hourly = new Map();
+  for (let i = 0; i < 40; i++) {
+    const j = await getJSON('https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&uly=BTC-USDT&state=filled&limit=100' + (after ? '&after=' + after : ''));
+    const det = j?.data?.[0]?.details || [];
+    if (!det.length) break;
+    let done = false;
+    for (const d of det) {
+      const ts = +d.ts;
+      if (ts < since) { done = true; break; }
+      const usd = +d.sz * 0.01 * +d.bkPx, h = Math.floor(ts / 36e5);
+      const b = hourly.get(h) || [0, 0];
+      if (d.posSide === 'long') { longs += usd; b[0] += usd; } else { shorts += usd; b[1] += usd; }
+      hourly.set(h, b);
+      if (!biggest || usd > biggest.usd) biggest = {usd, side: d.posSide, price: +d.bkPx};
+    }
+    if (done) break;
+    after = det[det.length - 1].ts;
+  }
+  if (!hourly.size && !longs && !shorts) return null;
+  return {long_usd: longs, short_usd: shorts, biggest, hourly: [...hourly].map(([h, v]) => [h * 3600, v[0], v[1]])};
+}
+
+function renderLiq(liq, live) {
+  if (!liq) { $('liq-chart').innerHTML = '<p class="muted" style="padding:40px 0;text-align:center">Likvidace se nepodařilo načíst.</p>'; $('liq-split').textContent = 'nedostupné'; return; }
+  const tot = liq.long_usd + liq.short_usd;
+  $('liq-tot').textContent = usdM(tot);
+  $('liq-split').innerHTML = `<span style="color:var(--long);font-weight:600">longy ${usdM(liq.long_usd)}</span> · <span style="color:var(--short);font-weight:600">shorty ${usdM(liq.short_usd)}</span>${live ? '' : ' · z rána'}`;
+
+  const nowH = Math.floor(Date.now() / 36e5), map = new Map(liq.hourly.map(r => [r[0] / 3600, r]));
+  const rows = [];
+  for (let h = nowH - 23; h <= nowH; h++) { const r = map.get(h); rows.push({h, long: r ? r[1] : 0, short: r ? r[2] : 0}); }
+  const max = Math.max(1, ...rows.map(r => Math.max(r.long, r.short)));
+  const W = 1000, H = 220, mid = H / 2, pad = 16, bw = (W - 40) / rows.length, gap = 2;
+  const y = v => (v / max) * (mid - pad);
+  let bars = '';
+  rows.forEach((r, i) => {
+    const x = 40 + i * bw + gap / 2, w = Math.max(bw - gap, 1);
+    const hs = Math.max(y(r.short), r.short ? 1.5 : 0), hl = Math.max(y(r.long), r.long ? 1.5 : 0);
+    const bar = (h, dir, color) => {
+      const c = Math.min(3, h, w / 2), y0 = mid + dir;
+      return `<path d="M${x},${y0} v${dir * (h - c)} q0,${dir * c} ${c},${dir * c} h${w - 2 * c} q${c},0 ${c},${-dir * c} v${-dir * (h - c)} z" fill="${color}"/>`;
+    };
+    if (hs) bars += bar(hs, -1, 'var(--short)');
+    if (hl) bars += bar(hl, 1, 'var(--long)');
+    bars += `<rect x="${40 + i * bw}" y="0" width="${bw}" height="${H}" fill="transparent" data-i="${i}"/>`;
+  });
+  let ticks = '';
+  rows.forEach((r, i) => { const d = new Date(r.h * 36e5); if (d.getHours() % 6 === 0) ticks += `<span style="left:${(40 + i * bw + bw / 2) / W * 100}%">${d.getHours()}:00</span>`; });
+  const lab = usdM(max).replace(' M', 'M');
+  $('liq-chart').innerHTML = `<div class="tip" id="tip"></div>
+    <span class="ax" style="top:${pad - 2}px">${lab}</span><span class="ax" style="top:${H - pad - 12}px">${lab}</span>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Likvidace BTC po hodinách za 24 hodin">
+      <line x1="40" x2="${W}" y1="${mid}" y2="${mid}" stroke="var(--bd2)" vector-effect="non-scaling-stroke"/>${bars}</svg>
+    <div class="ticks">${ticks}</div>`;
+  const svg = $('liq-chart').querySelector('svg'), tip = $('tip');
+  svg.addEventListener('mousemove', e => {
+    const i = e.target.dataset?.i; if (i === undefined) { tip.style.opacity = 0; return; }
+    const r = rows[+i], d = new Date(r.h * 36e5), box = $('liq-chart').getBoundingClientRect();
+    tip.innerHTML = `${d.getHours()}:00–${d.getHours() + 1}:00<br><span style="color:var(--short)">■</span> shorty <b>${usdM(r.short)}</b><br><span style="color:var(--long)">■</span> longy <b>${usdM(r.long)}</b>`;
+    tip.style.left = Math.min(Math.max(e.clientX - box.left, 70), box.width - 70) + 'px';
+    tip.style.top = (e.clientY - box.top - 10) + 'px';
+    tip.style.opacity = 1;
+  });
+  svg.addEventListener('mouseleave', () => tip.style.opacity = 0);
+  $('liq-table').innerHTML = `<table><tr><th>Hodina</th><th>Shorty</th><th>Longy</th></tr>${rows.filter(r => r.long || r.short).map(r => `<tr><td>${new Date(r.h * 36e5).getHours()}:00</td><td>${usdM(r.short)}</td><td>${usdM(r.long)}</td></tr>`).join('')}</table>`;
+
+  const ratio = liq.long_usd / Math.max(liq.short_usd, 1);
+  const read = ratio > 2 ? '<b>Čistí se longy.</b> Pokles vyhazuje kupující na páku. Po velké vlně často přijde uklidnění, protože páka je pryč.'
+    : ratio < 0.5 ? '<b>Short squeeze.</b> Růst nutí shorty uzavírat pozice nákupem, a to cenu dál tlačí nahoru.'
+    : '<b>Vyrovnané.</b> Ani jedna strana netrpí výrazně víc. Žádná likvidační kaskáda.';
+  const big = liq.biggest ? ` Největší likvidace: ${liq.biggest.side === 'long' ? 'long' : 'short'} ${usdM(liq.biggest.usd)} při ${Math.round(liq.biggest.price).toLocaleString('cs-CZ')} $.` : '';
+  $('liq-read').innerHTML = `<span class="eyebrow">Co to znamená</span><span>${read}${big}</span>`;
+}
+
+function renderLeverage(stat, saved) {
+  const fr = [];
+  if (stat.okx != null) fr.push(['OKX', stat.okx * 3 * 365 * 100]);
+  if (stat.bybit != null) fr.push(['Bybit', stat.bybit * 3 * 365 * 100]);
+  if (stat.hl != null) fr.push(['Hyperliquid', stat.hl * 24 * 365 * 100]);
+  if (fr.length) {
+    const avg = fr.reduce((s, x) => s + x[1], 0) / fr.length;
+    $('fund').textContent = pct(avg);
+    $('fund').style.color = avg > 30 ? 'var(--dn)' : avg < -5 ? 'var(--up)' : 'var(--tx)';
+    const meaning = avg > 30 ? 'Přehřáté longy, riziko prudkého poklesu.' : avg > 10 ? 'Longy platí shortům, mírný optimismus.' : avg < -5 ? 'Shorti platí longům, trh je pesimistický.' : 'Neutrální, páka není přehřátá.';
+    $('fund-l').textContent = meaning + ' ' + fr.map(f => f[0] + ' ' + pct(f[1], 0)).join(' · ');
+  } else $('fund-l').textContent = 'nedostupné';
+  const oi = [['OKX', stat.okxOi], ['Bybit', stat.bybitOi], ['Hyperliquid', stat.hlOi]].filter(x => x[1]);
+  if (oi.length) {
+    $('oi').textContent = usdB(oi.reduce((s, x) => s + x[1], 0));
+    $('oi-l').textContent = oi.map(x => x[0] + ' ' + usdB(x[1])).join(' · ');
+  } else $('oi-l').textContent = 'nedostupné';
+  const ls = saved?.okx_long_short;
+  if (ls) {
+    $('ls').textContent = ls.now.toLocaleString('cs-CZ', {maximumFractionDigits: 2});
+    const ch = ls.now - ls.day_ago;
+    $('ls-l').textContent = `Na 1 short ${ls.now.toLocaleString('cs-CZ',{maximumFractionDigits:1})} long účtů. Za 24 h ${ch >= 0 ? '+' : ''}${ch.toLocaleString('cs-CZ',{maximumFractionDigits:2})}. Drobní hráči bývají spíš long.`;
+  } else $('ls-l').textContent = 'doplní se po prvním ranním běhu';
+}
+
+async function loadLeverage(saved) {
+  const [okxF, okxOi, bybit, hl] = await Promise.all([
+    getJSON('https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP'),
+    getJSON('https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP'),
+    getJSON('https://api.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT'),
+    getJSON('https://api.hyperliquid.xyz/info', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({type: 'metaAndAssetCtxs'})}),
+  ]);
+  const stat = {};
+  if (okxF?.data?.[0]) stat.okx = +okxF.data[0].fundingRate; else if (saved?.okx_funding != null) stat.okx = saved.okx_funding;
+  if (okxOi?.data?.[0]) stat.okxOi = +okxOi.data[0].oiUsd; else if (saved?.okx_oi_usd) stat.okxOi = saved.okx_oi_usd;
+  const bt = bybit?.result?.list?.[0];
+  if (bt) { stat.bybit = +bt.fundingRate; stat.bybitOi = +bt.openInterestValue; }
+  if (Array.isArray(hl)) {
+    const i = hl[0].universe.findIndex(u => u.name === 'BTC');
+    if (i >= 0) { stat.hl = +hl[1][i].funding; stat.hlOi = +hl[1][i].openInterest * +hl[1][i].markPx; }
+  } else if (saved?.hl_funding_1h != null) { stat.hl = saved.hl_funding_1h; stat.hlOi = saved.hl_oi_usd; }
+  renderLeverage(stat, saved);
+  const live = await okxLiquidations();
+  renderLiq(live || saved?.okx_liq || null, !!live);
+}
+
+// ---------- Static bits ----------
+$('risks').innerHTML = RISKS.map(r => `<div class="card risk">
+  <div class="risk-h"><span class="risk-t">${r.t}</span><span class="lvl ${r.lvl}">${r.lvlT}</span></div>
+  <div class="meter">${[1,2,3,4].map(i => `<span class="${i <= r.bars ? 'on' : ''}"></span>`).join('')}</div>
+  <p>${r.p}</p><p class="trig">${r.trig}</p></div>`).join('');
+$('cze').innerHTML = CZE.map(s => `<a href="https://www.tradingview.com/symbols/PSE-${s.sym}/" target="_blank" rel="noopener"><b>${s.sym}</b>${s.name} ↗</a>`).join('');
+
+// ---------- Load ----------
+const BYBIT = {BTC:'BTCUSDT', ETH:'ETHUSDT', SOL:'SOLUSDT', ADA:'ADAUSDT'};
+async function loadAlerts() {
+  if (location.hostname.endsWith('.github.io')) {
+    const repo = location.pathname.split('/')[1];
+    $('alerts-edit').href = `https://github.com/${location.hostname.split('.')[0]}/${repo}/edit/main/docs/alerts.json`;
+    $('alerts-edit').hidden = false;
+  }
+  const [cfg, saved] = await Promise.all([getJSON('alerts.json'), getJSON('prices.json')]);
+  const alerts = (cfg?.alerts || []).filter(a => BY[a.asset] && typeof a.price === 'number');
+  if (!alerts.length) { $('lvls').innerHTML = '<p class="muted">Žádné hlídané hladiny. Přidáš je v souboru docs/alerts.json.</p>'; return; }
+  const need = [...new Set(alerts.map(a => a.asset).filter(s => BYBIT[s]))];
+  const live = Object.fromEntries(await Promise.all(need.map(async s => {
+    const j = await getJSON(`https://api.bybit.com/v5/market/tickers?category=spot&symbol=${BYBIT[s]}`);
+    return [s, +j?.result?.list?.[0]?.lastPrice || null];
+  })));
+  const priceFmt = x => x.toLocaleString('cs-CZ', {maximumFractionDigits: x < 10 ? 4 : x < 1000 ? 2 : 0});
+  $('lvls').innerHTML = alerts.map(a => {
+    const cur = live[a.asset] || saved?.prices?.[a.asset]?.price;
+    let dist = null, hit = false;
+    if (cur) {
+      dist = a.dir === 'below' ? (cur - a.price) / cur * 100 : (a.price - cur) / cur * 100;
+      hit = dist <= 0;
+    }
+    const near = dist == null ? 0 : hit ? 100 : Math.max(4, 100 - dist * 5);
+    const state = dist == null ? 'cena nedostupná' : hit ? 'PŘEKROČENO' : `chybí ${Math.abs(dist).toLocaleString('cs-CZ', {maximumFractionDigits: 1})} %`;
+    return `<div class="card lv ${hit ? 'hit' : ''}">
+      <div class="lv-h"><span class="ab ab-${BY[a.asset].kind}">${esc(a.asset)}</span><span class="small" style="${hit ? 'color:var(--ac);font-weight:700' : ''}">${state}</span></div>
+      <div class="lv-l"><small>${a.dir === 'below' ? 'pod' : 'nad'}</small>${priceFmt(a.price)} $</div>
+      <div class="bar"><span class="bar-fill" style="width:${near}%"></span></div>
+      <p>${cur ? 'Teď ' + priceFmt(cur) + ' $' + (live[a.asset] ? ' · živě' : ' · ranní uzavření') : ''}${a.note ? ' · ' + esc(a.note) : ''}</p></div>`;
+  }).join('');
+}
+
+const DIR_SHORT = {up:'▲', down:'▼', flat:'●'};
+function renderArchive(history, track) {
+  const hist = (history || []).slice(1);
+  $('hist-n').textContent = hist.length ? hist.length + ' starších' : '';
+  $('hist').innerHTML = hist.map(h => {
+    const g = new Date(h.generated);
+    return `<details class="hi"><summary><span class="hi-d">${fmt(g)}<small>${h.kind === 'weekly' ? 'týdenní' : 'upozornění'}</small></span><span class="hi-t">${esc(h.headline)}</span></summary>
+      <div class="hi-b">${h.points.map(p => `<div><b>${esc(p.asset)} · ${esc(p.title)}</b><br>${esc(p.what)}</div>`).join('')}
+      ${h.forecasts.length ? `<div>Předpovědi: ${h.forecasts.map(f => `${esc(f.asset)} ${DIR_SHORT[f.direction] || ''} ${Math.round(f.probability * 100)} %`).join(' · ')}</div>` : ''}</div></details>`;
+  }).join('') || '<p class="muted" style="padding:16px">Zatím žádné starší analýzy. Archiv se plní s každým ranním během, který něco publikuje.</p>';
+
+  const rec = track?.recent || [];
+  $('fh-n').textContent = rec.length ? rec.length + ' posledních' : '';
+  $('fh').innerHTML = rec.length ? `<table class="fh"><thead><tr><th>Den</th><th>Aktivum</th><th>Předpověď</th><th>Skutečnost</th><th>Výsledek</th></tr></thead><tbody>${rec.map(p => `<tr>
+      <td class="num">${fmt(parse(p.created))}</td><td class="sym">${esc(p.asset)}</td>
+      <td>${DIR[p.direction] || ''} <span class="muted">${Math.round(p.probability * 100)} %</span></td>
+      <td class="num">${p.resolved ? pct(+p.change) : '—'}</td>
+      <td>${p.resolved ? `<span class="res ${p.hit ? 'ok' : 'no'}">${p.hit ? '✓ trefa' : '✗ vedle'}</span>` : `<span class="res wait">čeká do ${fmt(parse(p.due))}</span>`}</td></tr>`).join('')}</tbody></table>`
+    : '<p class="muted" style="padding:16px">Zatím žádné předpovědi.</p>';
+}
+
+(async () => {
+  await loadChain();
+  renderHalving();
+  const [events, latest, track, saved, fg, history] = await Promise.all([
+    getJSON('events.json'), getJSON('latest.json'), getJSON('track.json'), getJSON('derivs.json'),
+    getJSON('https://api.alternative.me/fng/?limit=1'), getJSON('history.json'),
+  ]);
+  renderArchive(history, track);
+  loadAlerts();
+  ALL = [...(events?.events || []), ...computedEvents()].filter(ev => span(ev).e >= 0)
+    .sort((a, b) => parse(a.d) - parse(b.d) || (b.hi ? 1 : 0) - (a.hi ? 1 : 0));
+  if (events?.verified) $('ev-verified').textContent = 'Naposledy ověřeno ' + fmt(parse(events.verified));
+  renderEvents();
+  renderBrief(latest);
+  renderTrack(track);
+  renderFG(fg);
+  loadLeverage(saved);
+})();
+</script>
+</body>
+</html>
