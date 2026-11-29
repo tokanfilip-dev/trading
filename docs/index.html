@@ -83,6 +83,8 @@ a:hover{text-decoration:underline}
 .brief{padding:22px 24px;display:flex;flex-direction:column;gap:16px}
 .brief-h{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
 .brief-reason{font-size:13px;color:var(--tx2)}
+.sum{margin:0;padding:14px 16px 14px 34px;background:var(--sf2);border-radius:10px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.45}
+.sum li::marker{color:var(--ac)}
 .pts{list-style:none;counter-reset:p;display:flex;flex-direction:column}
 .pts li{counter-increment:p;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:14px 0;border-top:1px solid var(--bd)}
 .pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx3);padding-top:3px}
@@ -631,7 +633,9 @@ function renderBrief(latest) {
     <p class="pt-w">${esc(p.what)}</p><p class="pt-w"><b>Proč:</b> ${esc(p.why)}</p></div></li>`).join('');
   const watch = (latest.watch_next || []).length ? `<div><div class="eyebrow" style="margin-bottom:6px">Co sledovat dál</div><p class="pt-w">${latest.watch_next.map(esc).join(' · ')}</p></div>` : '';
   $('brief').innerHTML = `<div class="eyebrow">01 · ${latest.kind === 'weekly' ? 'Týdenní přehled' : 'Upozornění'} · ${esc(when)}</div>
-    <h2 class="brief-h">${esc(latest.headline)}</h2><ol class="pts">${pts}</ol>${watch}`;
+    <h2 class="brief-h">${esc(latest.headline)}</h2>
+    ${(latest.summary || []).length ? `<ul class="sum">${latest.summary.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+    <ol class="pts">${pts}</ol>${watch}`;
 
   $('fc').innerHTML = latest.forecasts.map(f => `<div class="card fcc">
     <div class="fcc-h"><span class="fcc-s">${esc(f.asset)}</span><span class="dir ${esc(f.direction)}">${DIR[f.direction] || ''}</span></div>

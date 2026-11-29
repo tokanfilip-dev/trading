@@ -17,7 +17,8 @@ Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o pác
 {
   "date": "YYYY-MM-DD",
   "reason": "proč se dnes publikuje (jedna věta)",
-  "headline": "výstižný titulek dne",
+  "headline": "výstižný titulek dne (max 80 znaků)",
+  "summary": ["3 odrážky, každá max 15 slov, s čísly", "…", "…"],
   "points": [
     {"asset": "NVDA", "title": "krátký název", "what": "co se stalo, čísla", "why": "proč to hýbe cenou", "impact": "pozitivní | negativní | neutrální"}
   ],
@@ -44,4 +45,9 @@ Nic jiného v repozitáři neměň.
 - Předpovědi jsou na 7 dní a hodnotí se automaticky: `flat` = pohyb do ±2 %, `up`/`down` = víc. Pravděpodobnost musí být kalibrovaná. Hodnoty 0,5–0,65 jsou běžné, nad 0,75 jen se silným důvodem.
 - U kryptoměn využij data o páce. Vysoký kladný funding a rostoucí open interest znamenají přeplněné longy a riziko prudkého poklesu. Velké likvidace longů často znamenají, že se páka vyčistila. Převaha likvidací shortů ukazuje na short squeeze.
 - Nedávej doporučení koupit nebo prodat. Analyzuješ, neradíš.
-- Body piš stručně: 1–3 věty. Upozornění má 2–5 bodů, týdenní přehled víc.
+- **Délka:** Filip to čte ráno na mobilu a musí to přečíst za 30 sekund. Email ukazuje `headline`, `summary`, `title` a `why` bodů a jen jeden řádek u každé předpovědi. Zbytek je na dashboardu.
+  - `headline` max 80 znaků,
+  - `summary` přesně 3 odrážky, každá max 15 slov a ideálně s číslem,
+  - body: upozornění 2–3, týdenní přehled max 4. `title` max 8 slov, `what` max 2 věty, `why` 1 věta,
+  - předpovědi: upozornění 1–2, týdenní přehled 3–4. `reasoning` max 2 věty, `invalidation` 1 věta,
+  - `watch_next` max 3 položky, `sources` max 4.
