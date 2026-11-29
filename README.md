@@ -28,7 +28,7 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA.
 
    | Secret | Hodnota |
    |---|---|
-   | `ANTHROPIC_API_KEY` | klíč z console.anthropic.com → API Keys |
+   | `ANTHROPIC_API_KEY` | volitelné, jen pro režim `standalone` (klíč s kreditem z console.anthropic.com). Analýzu jinak píše routine (viz `ROUTINE.md`). |
    | `SMTP_HOST` | SMTP server tvého emailu (např. `smtp.gmail.com` nebo server hostingu tokan.cz) |
    | `SMTP_PORT` | `587` (nebo `465`) |
    | `SMTP_USER` | přihlašovací email |
@@ -46,7 +46,7 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA.
 
 Celý systém je tenhle jeden repozitář na osobním GitHubu `tokanfilip-dev`. Na firemním účtu Claude ani na firemním počítači nezávisí. Co udělat:
 
-1. **Claude API klíč.** Pokud je v Secrets firemní klíč, založ si osobní na console.anthropic.com a přepiš ho: `gh secret set ANTHROPIC_API_KEY`. Je to jediná věc, kterou musíš vyměnit.
+1. **Ranní analýza (routine).** Teď ji píše Claude na firemním účtu. Na osobním účtu Claude propoj GitHub (claude.ai/connect-github) a vytvoř routine: repo `tokanfilip-dev/trading`, každý den v 5:15 UTC, prompt „Postupuj podle ROUTINE.md v kořeni repozitáře“. Pak firemní routine vypni na claude.ai/code/routines. Jiná možnost: osobní API klíč s kreditem (`gh secret set ANTHROPIC_API_KEY`) a spouštění `briefing.yml` s volbou `standalone`.
 2. **Email.** Když se změní schránka, přepiš `SMTP_*` a `EMAIL_TO` stejným příkazem.
 3. **Nový počítač nebo osobní Claude:** `gh repo clone tokanfilip-dev/trading` a složku otevři v Claude Code. Soubor `CLAUDE.md` mu řekne, jak všechno funguje.
 4. **Starý Claude Artifact** na firemním claude.ai už není potřeba. Nahrazuje ho dashboard na GitHub Pages.

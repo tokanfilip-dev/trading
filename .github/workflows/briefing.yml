@@ -1,18 +1,23 @@
-name: Market briefing
+name: Market briefing — collect
 
 on:
   schedule:
-    # Every day 5:30 UTC = 6:30 CET (7:30 in summer). Emails only go out when something matters; Mondays always.
-    - cron: '30 5 * * *'
+    # 4:45 UTC = 5:45 CET (6:45 in summer). Gathers prices, news and leverage into data/context.json;
+    # a Claude routine reads it at 5:15 UTC and writes data/analysis.json.
+    - cron: '45 4 * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: 'auto = pondělí týdenní, jinak denní kontrola'
+        description: 'auto = pondělí týdenní, jinak denní'
         type: choice
         options: [auto, daily, weekly]
         default: auto
       force:
-        description: 'Poslat email i když se nic neděje'
+        description: 'Analýzu publikovat, i když se nic neděje'
+        type: boolean
+        default: false
+      standalone:
+        description: 'Celý běh přes Claude API klíč (místo routine)'
         type: boolean
         default: false
 
@@ -20,11 +25,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: briefing
+  group: repo-write
   cancel-in-progress: false
 
 jobs:
-  briefing:
+  collect:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -37,7 +42,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Run briefing
+      - name: Run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SMTP_HOST:         ${{ secrets.SMTP_HOST }}
@@ -52,12 +57,14 @@ jobs:
         run: |
           ARGS="--mode ${{ inputs.mode || 'auto' }}"
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ inputs.standalone }}" != "true" ]; then ARGS="$ARGS --collect"; fi
           python scripts/briefing.py $ARGS
 
-      - name: Save forecasts and analysis
+      - name: Save
         run: |
           git config user.name "market-briefing-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs/*.json docs/email-preview.html 2>/dev/null || git add data docs/*.json
-          git diff --cached --quiet || git commit -m "briefing $(date -u +%F)"
+          git add data docs
+          git diff --cached --quiet || git commit -m "collect $(date -u +%F)"
+          git pull --rebase
           git push

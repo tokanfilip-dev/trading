@@ -34,6 +34,8 @@ DERIVS_FILE = ROOT / "docs" / "derivs.json"
 HISTORY_FILE = ROOT / "docs" / "history.json"
 ALERTS_FILE = ROOT / "docs" / "alerts.json"
 PRICES_FILE = ROOT / "docs" / "prices.json"
+CONTEXT_FILE = ROOT / "data" / "context.json"
+ANALYSIS_FILE = ROOT / "data" / "analysis.json"
 EMAIL_PREVIEW_FILE = ROOT / "docs" / "email-preview.html"
 
 MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
@@ -696,17 +698,130 @@ def apply_event_updates(upd: dict, today: date) -> int:
     return n
 
 
+def save_track(preds: list, today: date) -> dict:
+    stats = track_stats(preds)
+    save_json(TRACK_FILE, {
+        "updated": str(today), "stats": stats,
+        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "resolved", "change", "hit", "reasoning")}
+                   for p in preds[-40:]][::-1],
+    })
+    return stats
+
+
+def analysis_task(mode: str, resolved: list) -> str:
+    task = (
+        "Napiš TÝDENNÍ PŘEHLED: hlavní události minulého týdne a proč hýbaly cenou, co přijde tento týden "
+        "a předpovědi na 7 dní pro 4–6 aktiv, kde máš nejvíc co říct. Vždy zahrň BTC."
+        if mode == "weekly" else
+        "Napiš UPOZORNĚNÍ: jen k tomu, co se dnes stalo a proč to je důležité (2–5 bodů). "
+        "Předpovědi na 7 dní dej jen pro aktiva, kterých se zprávy týkají (1–4)."
+    )
+    if resolved:
+        task += "\n\nVYHODNOCENÍ MINULÝCH PŘEDPOVĚDÍ:\n" + "\n".join(
+            f"- {p['asset']}: čekal jsem {p['direction']} ({p['probability']:.0%}), skutečnost {p['change']:+.1f} % → {'trefa' if p['hit'] else 'vedle'}"
+            for p in resolved) + "\nPokud ses spletl, krátce zvaž proč a zohledni to."
+    return task
+
+
+def publish_analysis(mode: str, analysis: dict, reason: str, prices: dict, upcoming: list, today: date,
+                     resolved: list, fg, triggers: list, state: dict) -> None:
+    preds = load_json(PREDICTIONS_FILE, [])
+    for f in analysis["forecasts"]:
+        p = prices.get(f["asset"])
+        if not p or f.get("direction") not in ("up", "down", "flat"):
+            continue
+        preds = [x for x in preds if x["id"] != f"{today}-{f['asset']}"]
+        preds.append({
+            "id": f"{today}-{f['asset']}", "created": str(today), "due": str(today + timedelta(days=HORIZON_DAYS)),
+            "asset": f["asset"], "direction": f["direction"],
+            "probability": max(0.0, min(1.0, float(f["probability"]))), "price_at": p["price"],
+            "range": [f["range_low_pct"], f["range_high_pct"]], "reasoning": f["reasoning"], "resolved": False,
+        })
+    save_json(PREDICTIONS_FILE, preds)
+    stats = save_track(preds, today)
+
+    subject = ("📊 Týden na trzích: " if mode == "weekly" else "⚡ ") + analysis["headline"]
+    body = build_email(mode, analysis, prices, upcoming, today, resolved, stats, fg)
+    EMAIL_PREVIEW_FILE.write_text(body, encoding="utf-8")
+    if EMAIL_ENABLED:
+        send_email(body, subject[:150])
+    else:
+        print("email disabled (EMAIL_ENABLED not set) — analysis published to dashboard only")
+    state["last_sent"] = str(today)
+    state["alerted"] = (state.get("alerted", []) + [t["key"] for t in triggers])[-300:]
+    latest = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": mode, "reason": reason,
+              **{k: analysis[k] for k in ("headline", "points", "forecasts", "watch_next", "sources")}}
+    save_json(LATEST_FILE, latest)
+    history = load_json(HISTORY_FILE, [])
+    history.insert(0, {k: latest[k] for k in ("generated", "kind", "headline", "points", "forecasts")})
+    save_json(HISTORY_FILE, history[:60])
+
+
+def validate_analysis(an: dict) -> list:
+    errs = []
+    for k in ("headline", "points", "forecasts", "watch_next", "sources"):
+        if k not in an:
+            errs.append(f"chybí pole {k}")
+    for p in an.get("points", []):
+        for k in ("asset", "title", "what", "why", "impact"):
+            if k not in p:
+                errs.append(f"bod bez pole {k}")
+    for f in an.get("forecasts", []):
+        for k in ("asset", "direction", "probability", "range_low_pct", "range_high_pct", "reasoning", "invalidation"):
+            if k not in f:
+                errs.append(f"předpověď bez pole {k}")
+        if f.get("asset") not in BY_SYM:
+            errs.append(f"neznámé aktivum {f.get('asset')}")
+    return errs
+
+
+def publish_from_files() -> int:
+    """Publish an analysis written by a Claude routine into data/analysis.json for today's data/context.json."""
+    ctx = load_json(CONTEXT_FILE, None)
+    an = load_json(ANALYSIS_FILE, None)
+    if not ctx or not an:
+        print("no context or analysis, nothing to publish")
+        return 0
+    state = load_json(STATE_FILE, {"alerted": [], "last_sent": None})
+    if an.get("date") != ctx["date"]:
+        print(f"analysis date {an.get('date')} != context date {ctx['date']}, skipping")
+        return 0
+    if state.get("published") == ctx["date"]:
+        print(f"{ctx['date']} already published")
+        return 0
+    state["published"] = ctx["date"]
+    if an.get("skip"):
+        print(f"routine decided not to publish: {an.get('reason', '')}")
+        save_json(STATE_FILE, state)
+        return 0
+    errs = validate_analysis(an)
+    if errs:
+        print("invalid analysis: " + "; ".join(errs))
+        return 1
+    today = date.fromisoformat(ctx["date"])
+    publish_analysis(ctx["mode"], an, an.get("reason") or ctx["reason"], ctx["prices"], ctx["upcoming"], today,
+                     ctx["resolved"], ctx["fg"], ctx["triggers"], state)
+    save_json(STATE_FILE, state)
+    print(f"published {ctx['date']} ({ctx['mode']})")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="auto", choices=["auto", "daily", "weekly"])
-    ap.add_argument("--force", action="store_true", help="send even if nothing important happened")
+    ap.add_argument("--force", action="store_true", help="publish even if nothing important happened")
     ap.add_argument("--dry-run", action="store_true", help="no Claude call, no email; writes preview.html")
+    ap.add_argument("--collect", action="store_true", help="only gather data into data/context.json for a Claude routine")
+    ap.add_argument("--publish", action="store_true", help="publish data/analysis.json written by a Claude routine")
     args = ap.parse_args()
+
+    if args.publish:
+        return publish_from_files()
 
     global NEXT_HALVING
     today = datetime.now(timezone.utc).date()
     mode = args.mode if args.mode != "auto" else ("weekly" if today.weekday() == 0 else "daily")
-    print(f"mode={mode} today={today} model={MODEL}")
+    print(f"mode={mode} today={today}")
     NEXT_HALVING, height = halving_estimate()
     print(f"halving estimate: {NEXT_HALVING} (block {height})")
 
@@ -725,7 +840,6 @@ def main() -> int:
     upcoming = events_window(evs, today, 0, 7)
     recent = events_window(evs, today, -2, -1)
     resolved = resolve_predictions(preds, prices, today)
-    stats = track_stats(preds)
     triggers = hard_triggers(prices, evs, today, state)
 
     weekday = ["po", "út", "st", "čt", "pá", "so", "ne"][today.weekday()]
@@ -739,6 +853,8 @@ def main() -> int:
         f"AUTOMATICKÉ SPOUŠTĚČE: {'; '.join(t['text'] for t in triggers) or 'žádné'}\n\n"
         f"TITULKY ZPRÁV (posledních ~24 h, Google News / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
     )
+    must = mode == "weekly" or args.force or bool(triggers)
+    reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
 
     if args.dry_run:
         print(context[:3000])
@@ -748,12 +864,31 @@ def main() -> int:
                     "forecasts": [{"asset": "BTC", "direction": "flat", "probability": 0.5, "range_low_pct": -3,
                                    "range_high_pct": 3, "reasoning": "ukázka", "invalidation": "ukázka"}],
                     "watch_next": ["ukázka"], "sources": []}
-        (ROOT / "preview.html").write_text(build_email(mode, analysis, prices, upcoming, today, resolved, stats, fg), encoding="utf-8")
+        (ROOT / "preview.html").write_text(build_email(mode, analysis, prices, upcoming, today, resolved, track_stats(preds), fg), encoding="utf-8")
         print("wrote preview.html")
         return 0
 
-    send = mode == "weekly" or args.force or bool(triggers)
-    reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
+    state["alerts_on"] = [al["id"] for al in crossed_alerts(prices)]
+    save_json(PREDICTIONS_FILE, preds)
+    save_json(DERIVS_FILE, derivs)
+    save_json(PRICES_FILE, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                            "prices": {k: {"price": v["price"], "d1": round(v["d1"], 2), "date": v["date"]} for k, v in prices.items()}})
+    save_track(preds, today)
+
+    if args.collect:
+        last = state.get("last_sent")
+        save_json(CONTEXT_FILE, {
+            "date": str(today), "mode": mode, "must_publish": must, "reason": reason,
+            "days_since_last": (today - date.fromisoformat(last)).days if last else None,
+            "context": context, "task": analysis_task(mode, resolved),
+            "triggers": triggers, "resolved": resolved, "upcoming": upcoming, "fg": fg,
+            "prices": prices, "asset_symbols": [a["sym"] for a in ASSETS],
+        })
+        save_json(STATE_FILE, state)
+        print(f"context written ({'must publish' if must else 'routine decides'})")
+        return 0
+
+    send = must
     if not send:
         last = state.get("last_sent")
         days_quiet = (today - date.fromisoformat(last)).days if last else 99
@@ -770,46 +905,9 @@ def main() -> int:
             context += "\n\nPROČ SE DNES POSÍLÁ: " + reason + "\n" + "\n".join(f"- {i}" for i in triage["important"])
 
     if send:
-        task = (
-            "Napiš TÝDENNÍ PŘEHLED: hlavní události minulého týdne a proč hýbaly cenou, co přijde tento týden "
-            "a předpovědi na 7 dní pro 4–6 aktiv, kde máš nejvíc co říct. Vždy zahrň BTC."
-            if mode == "weekly" else
-            "Napiš UPOZORNĚNÍ: jen k tomu, co se dnes stalo a proč to je důležité (2–5 bodů). "
-            "Předpovědi na 7 dní dej jen pro aktiva, kterých se zprávy týkají (1–4)."
-        )
-        if resolved:
-            task += "\n\nVYHODNOCENÍ MINULÝCH PŘEDPOVĚDÍ:\n" + "\n".join(
-                f"- {p['asset']}: čekal jsem {p['direction']} ({p['probability']:.0%}), skutečnost {p['change']:+.1f} % → {'trefa' if p['hit'] else 'vedle'}"
-                for p in resolved) + "\nPokud ses spletl, krátce zvaž proč a zohledni to."
-        analysis = claude_json(ANALYST_SYSTEM, context + "\n\n" + task, ANALYSIS_SCHEMA, effort="high", web_search=True)
-
-        for f in analysis["forecasts"]:
-            p = prices.get(f["asset"])
-            if not p:
-                continue
-            preds.append({
-                "id": f"{today}-{f['asset']}", "created": str(today), "due": str(today + timedelta(days=HORIZON_DAYS)),
-                "asset": f["asset"], "direction": f["direction"],
-                "probability": max(0.0, min(1.0, f["probability"])), "price_at": p["price"],
-                "range": [f["range_low_pct"], f["range_high_pct"]], "reasoning": f["reasoning"], "resolved": False,
-            })
-        stats = track_stats(preds)
-
-        subject = ("📊 Týden na trzích: " if mode == "weekly" else "⚡ ") + analysis["headline"]
-        body = build_email(mode, analysis, prices, upcoming, today, resolved, stats, fg)
-        EMAIL_PREVIEW_FILE.write_text(body, encoding="utf-8")
-        if EMAIL_ENABLED:
-            send_email(body, subject[:150])
-        else:
-            print("email disabled (EMAIL_ENABLED not set) — analysis published to dashboard only")
-        state["last_sent"] = str(today)
-        state["alerted"] = (state["alerted"] + [t["key"] for t in triggers])[-300:]
-        latest = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                  "kind": mode, "reason": reason, **analysis}
-        save_json(LATEST_FILE, latest)
-        history = load_json(HISTORY_FILE, [])
-        history.insert(0, {k: latest[k] for k in ("generated", "kind", "headline", "points", "forecasts")})
-        save_json(HISTORY_FILE, history[:60])
+        analysis = claude_json(ANALYST_SYSTEM, context + "\n\n" + analysis_task(mode, resolved), ANALYSIS_SCHEMA,
+                               effort="high", web_search=True)
+        publish_analysis(mode, analysis, reason, prices, upcoming, today, resolved, fg, triggers, state)
     else:
         print("nothing important, no email")
 
@@ -828,17 +926,7 @@ def main() -> int:
         except Exception as e:
             print(f"event update failed (non-fatal): {e}")
 
-    state["alerts_on"] = [al["id"] for al in crossed_alerts(prices)]
-    save_json(PREDICTIONS_FILE, preds)
     save_json(STATE_FILE, state)
-    save_json(DERIVS_FILE, derivs)
-    save_json(PRICES_FILE, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                            "prices": {k: {"price": v["price"], "d1": round(v["d1"], 2), "date": v["date"]} for k, v in prices.items()}})
-    save_json(TRACK_FILE, {
-        "updated": str(today), "stats": stats,
-        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "resolved", "change", "hit", "reasoning")}
-                   for p in preds[-40:]][::-1],
-    })
     return 0
 
 

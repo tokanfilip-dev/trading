@@ -5,7 +5,12 @@ S Filipem mluv vždy česky, i v krátkých průběžných zprávách.
 ## Co to je
 Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. Má dvě části:
 - `docs/` je statický dashboard na GitHub Pages: TradingView widgety, páka a likvidace BTC (OKX, Bybit, Hyperliquid), hlídané hladiny, kalendář, halving (mempool.space) a archiv.
-- `scripts/briefing.py` spouští každé ráno GitHub Actions (`.github/workflows/briefing.yml`). Stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS) a data o páce. Pak se Claude rozhodne, jestli se něco děje, a případně napíše analýzu s předpověďmi na 7 dní, uloží ji do `docs/*.json` a pošle email. V pondělí vždy posílá týdenní přehled a ověřuje termíny v `docs/events.json`.
+- Ranní běh má tři kroky:
+  1. **4:45 UTC** spustí `.github/workflows/briefing.yml` příkaz `scripts/briefing.py --collect`. Ten stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS), páku a likvidace a zapíše `data/context.json`.
+  2. **5:15 UTC** běží Claude jako routine v cloudu podle `ROUTINE.md`. Rozhodne, jestli se něco děje, a zapíše `data/analysis.json`. V pondělí navíc ověří `docs/events.json`.
+  3. Push souboru `data/analysis.json` spustí `.github/workflows/publish.yml` (`--publish`). Ten aktualizuje data dashboardu, uloží předpovědi a pošle email.
+- Alternativa bez routine: `briefing.yml` s volbou `standalone`, kdy celý běh jde přes Claude API klíč (Secret `ANTHROPIC_API_KEY` s kreditem).
+- Routine teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejnou routine: repo `tokanfilip-dev/trading`, cron `15 5 * * *`, prompt „Postupuj podle ROUTINE.md“.
 
 ## Pravidla od Filipa
 - Všechno musí být zdarma, platí se jen kredity Claude API. Žádný Make.com ani jiné placené služby.
