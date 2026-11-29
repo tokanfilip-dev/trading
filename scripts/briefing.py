@@ -110,12 +110,16 @@ def save_json(path: Path, data) -> None:
 # ── Market data ────────────────────────────────────────────────────────────
 def fetch_prices() -> dict:
     df = yf.download([a["yf"] for a in ASSETS], period="3mo", interval="1d",
-                     progress=False, auto_adjust=False, threads=True)["Close"]
+                     progress=False, auto_adjust=False, threads=False)["Close"]
     out = {}
     for a in ASSETS:
-        if a["yf"] not in df:
-            continue
-        s = df[a["yf"]].dropna()
+        s = df[a["yf"]].dropna() if a["yf"] in df else []
+        if len(s) < 6:
+            try:
+                s = yf.Ticker(a["yf"]).history(period="3mo", interval="1d", auto_adjust=False)["Close"].dropna()
+            except Exception as e:
+                print(f"price retry failed {a['sym']}: {e}")
+                continue
         if len(s) < 6:
             continue
         last, prev = float(s.iloc[-1]), float(s.iloc[-2])
