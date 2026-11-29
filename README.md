@@ -42,9 +42,16 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA.
 5. **Dashboard:** Settings → Pages → *Deploy from a branch* → `main` / `/docs`. Za minutu poběží na `https://TVUJ-UCET.github.io/trading/`.
 6. **Test:** Actions → *Market briefing* → *Run workflow*. Pro zkušební email zaškrtni „Poslat email i když se nic neděje“.
 
-## Přenos na jiný účet
+## Přenos (při odchodu z firmy)
 
-Celý systém je tenhle jeden repozitář. Na novém účtu ho stačí nahrát (nebo přes Settings → *Transfer ownership*) a znovu zadat Secrets. Nic jiného na firemním účtu nezávisí.
+Celý systém je tenhle jeden repozitář na osobním GitHubu `tokanfilip-dev`. Na firemním účtu Claude ani na firemním počítači nezávisí. Co udělat:
+
+1. **Claude API klíč.** Pokud je v Secrets firemní klíč, založ si osobní na console.anthropic.com a přepiš ho: `gh secret set ANTHROPIC_API_KEY`. Je to jediná věc, kterou musíš vyměnit.
+2. **Email.** Když se změní schránka, přepiš `SMTP_*` a `EMAIL_TO` stejným příkazem.
+3. **Nový počítač nebo osobní Claude:** `gh repo clone tokanfilip-dev/trading` a složku otevři v Claude Code. Soubor `CLAUDE.md` mu řekne, jak všechno funguje.
+4. **Starý Claude Artifact** na firemním claude.ai už není potřeba. Nahrazuje ho dashboard na GitHub Pages.
+
+Automatizace mezitím běží dál na GitHubu, i když je počítač vypnutý.
 
 ## Úpravy
 
