@@ -1,5 +1,8 @@
 {
-  "alerted": [],
-  "last_sent": null,
-  "alerts_on": []
+  "alerted": [
+    "TSLA:2026-11-27"
+  ],
+  "last_sent": "2026-11-29",
+  "alerts_on": [],
+  "published": "2026-11-29"
 }

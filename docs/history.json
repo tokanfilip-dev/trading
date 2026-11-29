@@ -1,0 +1,105 @@
+[
+  {
+    "generated": "2026-11-29T17:26+00:00",
+    "kind": "weekly",
+    "headline": "Krypto v extrémním strachu kolem 60 tisíc USD, Nvidia čeká na slyšení v Kongresu, Tesla roste o 5 %",
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Rekordní odliv z ETF, nálada na dně",
+        "what": "BTC je na 59 986 USD (+1,1 % za den, +0,4 % za 5 dní), 18 % pod 50denním průměrem. Fear & Greed je 11 (Extreme Fear). Bitcoinové ETF v listopadu hlásí rekordní odliv kolem 5,5 mld. USD (Decrypt); část zdrojů uvádí nižší průběžná čísla, přesné měsíční číslo jsem neověřil.",
+        "why": "Odliv z ETF odebírá instituční poptávku. Zároveň extrémní strach často bývá kontrariánský signál, ale sám o sobě dno neurčuje.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "BTC",
+        "title": "Páka je vyčištěná, ne přeplněná",
+        "what": "Funding na OKX +0,0048 % za 8 h (ročně ~5 %), na Hyperliquid ~11 % ročně. Likvidace za 24 h na OKX jsou vyrovnané (longy 5,3 M, shorty 5,8 M USD). Open interest BTC perpetuálů ~4,3 mld. USD.",
+        "why": "Nízký funding a malé likvidace znamenají, že trh není přeplněný longy a pohyb dolů by nebyl křečový. Poměr účtů long/short 3,0 ale ukazuje, že retail stále sází na růst.",
+        "impact": "neutrální"
+      },
+      {
+        "asset": "ETH",
+        "title": "Slabší než BTC",
+        "what": "ETH 1 661 USD, 21,6 % pod 50denním průměrem, za 5 dní -1,0 %. SOL (+3,4 % za 5 dní) a ADA (+0,9 %) drží lépe.",
+        "why": "Kryptotitulky řeší pád tokenu WLFI a obavy z rodinných kryptoprojektů Trumpa; nálada na altcoiny je opatrná. Přímou vazbu na cenu ETH jsem neověřil.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "TSLA",
+        "title": "Tesla +5,2 % na 400 USD",
+        "what": "Tesla ve čtvrtek/pátek 27. 11. vzrostla o 5,2 % na 400 USD, za 5 dní +6,8 %, 5,9 % nad 50denním průměrem. Jako jediná z velkých akcií je nad průměrem spolu s AAPL a BRK.B.",
+        "why": "Konkrétní spouštěč se mi přes web search nepodařilo potvrdit; v listopadu Tesla roste i díky očekávání vyšší výroby Cybercab. Nevím jistě, proč se hýbala právě tento den.",
+        "impact": "pozitivní"
+      },
+      {
+        "asset": "NVDA",
+        "title": "Politické riziko kolem Huanga",
+        "what": "NVDA 150,49 USD (+0,8 %), 25,6 % pod 50denním průměrem, titulky zmiňují 'death cross'. Jensen Huang měl podle Axios a dalších zdrojů začátkem prosince vypovídat před Kongresem kvůli vztahům s Megaspeed; Colette Kress je dočasně CEO. Titulky z agregátoru zmiňují i Huangův návrat do čela firmy, to jsem nedokázal ověřit.",
+        "why": "Slyšení o národní bezpečnosti a čipech pro Čínu může přinést regulační riziko pro prodeje čipů i vedení firmy. Výsledek je nejistý.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "AMZN",
+        "title": "AWS re:Invent začíná 30. 11.",
+        "what": "AMZN +4,0 % za den na 254,12 USD, za 5 dní -1,3 %. Od 30. 11. do 4. 12. běží konference AWS re:Invent (termín je odhad).",
+        "why": "Očekávají se nové AI čipy Trainium a cloudové služby; cloud tvoří většinu zisku Amazonu. Zároveň běží Cyber Monday.",
+        "impact": "pozitivní"
+      },
+      {
+        "asset": "TSM",
+        "title": "Čipy se odrazily",
+        "what": "TSM +3,2 % za den na 353,34 USD, ale stále 15 % pod 50denním průměrem. META +3,1 % (5 dní +5,5 %), GOOGL poblíž 52týdenního minima (kolem 263 USD podle TradingKey).",
+        "why": "Sektor AI je po silném listopadovém poklesu (Nasdaq zhruba -5 %) citlivý na každou zprávu; odraz může být technický.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "flat",
+        "probability": 0.5,
+        "range_low_pct": -8,
+        "range_high_pct": 8,
+        "reasoning": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl.",
+        "invalidation": "Denní zavření pod 55 000 USD nebo nad 65 000 USD."
+      },
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.45,
+        "range_low_pct": -10,
+        "range_high_pct": 6,
+        "reasoning": "Relativní slabost vůči BTC a 21 % pod 50denním průměrem; mírný sklon dolů, nízká jistota.",
+        "invalidation": "Návrat nad 1 800 USD."
+      },
+      {
+        "asset": "TSLA",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -7,
+        "range_high_pct": 6,
+        "reasoning": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení.",
+        "invalidation": "Zavření nad 425 USD nebo pod 375 USD."
+      },
+      {
+        "asset": "NVDA",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -9,
+        "range_high_pct": 8,
+        "reasoning": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles.",
+        "invalidation": "Pohyb nad ±2 % po slyšení."
+      },
+      {
+        "asset": "AMZN",
+        "direction": "up",
+        "probability": 0.5,
+        "range_low_pct": -5,
+        "range_high_pct": 7,
+        "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně.",
+        "invalidation": "Zavření pod 240 USD."
+      }
+    ]
+  }
+]

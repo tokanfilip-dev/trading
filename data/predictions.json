@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "id": "2026-11-29-BTC",
+    "created": "2026-11-29",
+    "due": "2026-12-06",
+    "asset": "BTC",
+    "direction": "flat",
+    "probability": 0.5,
+    "price_at": 59985.6015625,
+    "range": [
+      -8,
+      8
+    ],
+    "reasoning": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-29-ETH",
+    "created": "2026-11-29",
+    "due": "2026-12-06",
+    "asset": "ETH",
+    "direction": "down",
+    "probability": 0.45,
+    "price_at": 1660.9300537109375,
+    "range": [
+      -10,
+      6
+    ],
+    "reasoning": "Relativní slabost vůči BTC a 21 % pod 50denním průměrem; mírný sklon dolů, nízká jistota.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-29-TSLA",
+    "created": "2026-11-29",
+    "due": "2026-12-06",
+    "asset": "TSLA",
+    "direction": "flat",
+    "probability": 0.45,
+    "price_at": 400.0,
+    "range": [
+      -7,
+      6
+    ],
+    "reasoning": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-29-NVDA",
+    "created": "2026-11-29",
+    "due": "2026-12-06",
+    "asset": "NVDA",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 150.49000549316406,
+    "range": [
+      -9,
+      8
+    ],
+    "reasoning": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-29-AMZN",
+    "created": "2026-11-29",
+    "due": "2026-12-06",
+    "asset": "AMZN",
+    "direction": "up",
+    "probability": 0.5,
+    "price_at": 254.1199951171875,
+    "range": [
+      -5,
+      7
+    ],
+    "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně.",
+    "resolved": false
+  }
+]
