@@ -1,21 +1,18 @@
 # Ranní úkol pro Clauda (routine)
 
-Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o páce už v 4:45 UTC připravila GitHub Action do `data/context.json`. Tvoje práce je rozhodnout a napsat analýzu. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
+Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o páce připravila GitHub Action do `data/context.json`. Jakmile je nahraje, spustí tebe. Tvoje práce je rozhodnout a napsat analýzu. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
 
 ## Postup
 
-1. Přečti `data/context.json`. Pokud `date` není dnešní datum (UTC, `date -u +%F`), plánovaný sběr dat na GitHubu se nespustil (to se občas stává). **Spusť ho sám:**
-   ```bash
-   pip install -q -r requirements.txt && python scripts/briefing.py --collect
-   ```
-   Pak `data/context.json` načti znovu a pokračuj. Změny ze sběru (`data/`, `docs/prices.json`, `docs/derivs.json`, `docs/track.json`) přidej do stejného commitu jako analýzu. Kdyby sběr selhal (chyba nebo stále staré datum), nic nepublikuj a skonči se zprávou, co přesně selhalo.
-2. Pole v kontextu:
+1. Udělej `git pull origin main`. Pokud `data/analysis.json` už má `date` rovné dnešku (UTC, `date -u +%F`), dnešek je hotový. Nic nedělej a skonči se zprávou „dnes už hotovo“.
+2. Přečti `data/context.json`. Pokud `date` není dnešní, data ještě nedorazila. Nic nepiš a skonči se zprávou „context.json není dnešní“. Sama data nestahuj: síť v cloudu burzy a zpravodajské weby blokuje. Sběr běží na GitHubu a po nahrání dat tě spustí znovu.
+3. Pole v kontextu:
    - `context`: ceny, Fear & Greed, páka a likvidace BTC, události, automatické spouštěče, titulky zpráv,
    - `task`: co přesně napsat (týdenní přehled, nebo upozornění) a vyhodnocení minulých předpovědí,
    - `must_publish`: když je `true`, analýzu napsat **musíš**,
    - `days_since_last`: kolik dní uběhlo od poslední publikace.
-3. Když je `must_publish` `false`, rozhodni sám. Publikuj jen tehdy, když se stalo něco, co může znatelně pohnout cenou některého ze sledovaných aktiv (firemní zpráva, nový produkt, regulace, makro data, velký pohyb, změna nálady na trhu). Běžný šum a opakované články nestačí. Lepší je méně, ale užitečně. Když publikovat nebudeš, zapiš do `data/analysis.json` jen `{"date": "<dnešní datum>", "skip": true, "reason": "<proč>"}`.
-4. Když publikuješ, ověř fakta přes web search (proč se aktivum hýbe, co oznámila firma) a zapiš `data/analysis.json` přesně v tomto tvaru:
+4. Když je `must_publish` `false`, rozhodni sám. Publikuj jen tehdy, když se stalo něco, co může znatelně pohnout cenou některého ze sledovaných aktiv (firemní zpráva, nový produkt, regulace, makro data, velký pohyb, změna nálady na trhu). Běžný šum a opakované články nestačí. Lepší je méně, ale užitečně. Když publikovat nebudeš, zapiš do `data/analysis.json` jen `{"date": "<dnešní datum>", "skip": true, "reason": "<proč>"}`.
+5. Když publikuješ, ověř fakta přes web search (proč se aktivum hýbe, co oznámila firma) a zapiš `data/analysis.json` přesně v tomto tvaru:
 
 ```json
 {
@@ -37,8 +34,8 @@ Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o pác
 
 `asset` je vždy jedno z: AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, BTC, ETH, SOL, ADA (v `points` smí být i FED nebo USA).
 
-5. **V pondělí** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav špatná data, nastav `"ok": true` jen u termínů, které oficiálně oznámil pořadatel, a přidej chybějící důležité události (výsledky hospodaření, produktové akce, Fed, velké krypto upgrady). Formát záznamu zachovej: `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi`. Aktualizuj `verified`.
-6. Commitni (`data/analysis.json`, případně `docs/events.json` a výstupy sběru z kroku 1) se zprávou `analysis YYYY-MM-DD` a pushni na `main`. Když push na `main` nejde, pushni do vlastní větve `claude/…`. Publikace funguje z obou.
+6. **V pondělí** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav špatná data, nastav `"ok": true` jen u termínů, které oficiálně oznámil pořadatel, a přidej chybějící důležité události (výsledky hospodaření, produktové akce, Fed, velké krypto upgrady). Formát záznamu zachovej: `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi`. Aktualizuj `verified`.
+7. Commitni (`data/analysis.json`, případně `docs/events.json`) se zprávou `analysis YYYY-MM-DD` a pushni na `main`. Když push na `main` nejde, pushni do vlastní větve `claude/…`. Publikace funguje z obou.
 
 Nic jiného v repozitáři neměň.
 

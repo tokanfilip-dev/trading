@@ -2,9 +2,11 @@ name: Market briefing — collect
 
 on:
   schedule:
-    # 4:45 UTC = 5:45 CET (6:45 in summer). Gathers prices, news and leverage into data/context.json;
-    # a Claude routine reads it at 5:15 UTC and writes data/analysis.json.
+    # Three attempts because GitHub sometimes drops scheduled runs; later ones skip once today's data exists.
+    # The push of data/context.json fires the Claude routine, which writes data/analysis.json.
     - cron: '45 4 * * *'
+    - cron: '30 5 * * *'
+    - cron: '30 6 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -35,14 +37,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Already collected today?
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"date\": \"$(date -u +%F)\"" data/context.json 2>/dev/null; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Today's data already collected, skipping."
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: '3.12'
           cache: 'pip'
 
       - run: pip install -r requirements.txt
+        if: steps.check.outputs.skip != 'true'
 
       - name: Run
+        if: steps.check.outputs.skip != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SMTP_HOST:         ${{ secrets.SMTP_HOST }}
@@ -61,6 +74,7 @@ jobs:
           python scripts/briefing.py $ARGS
 
       - name: Save
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "market-briefing-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
