@@ -9,6 +9,9 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. M�
   1. **4:45, 5:30 a 6:30 UTC** (GitHub plánované běhy občas vynechá, proto tři pokusy; po úspěchu se další přeskočí) spustí `.github/workflows/briefing.yml` příkaz `scripts/briefing.py --collect`. Ten stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS), páku a likvidace a zapíše `data/context.json`.
   2. **5:15, 6:15 a 7:15 UTC** běží Claude jako routine v cloudu podle `ROUTINE.md` (den zpracuje jednou; v cloudu nemá přístup na burzy, data musí přijít z GitHubu). Rozhodne, jestli se něco děje, a zapíše `data/analysis.json`. V pondělí navíc ověří `docs/events.json`.
   3. Push souboru `data/analysis.json` spustí `.github/workflows/publish.yml` (`--publish`). Ten aktualizuje data dashboardu, uloží předpovědi a pošle email.
+- Během dne: sběr dat v 10:45 a 16:45 UTC, routine v 11:15 a 17:15 UTC posílá jen horké novinky (`slot` midday/evening).
+- Učení: `scripts/learning.py` počítá trend a historický základ (3 roky, kam se aktivum pohnulo za 7 dní v podobné situaci), kalibraci a srovnání AI se statistikou. Ráno vznikají předpovědi pro všech 14 aktiv. Ranní tým (zpravodaj, kvant, kritik) se řídí `docs/strategy.md` a typ emailu (daily/summary/breaking/none) vybírá podle `docs/editorial.md`.
+- Nedělní vylepšovatel (`IMPROVER.md`, routine v neděli 17:00 UTC) podle výsledků a Filipových připomínek (GitHub issues) sám přepisuje `docs/strategy.md` a `docs/editorial.md`. Nápady na kód zapisuje do `docs/improvements.md`, případně je připraví ve větvi `claude/improve-…`.
 - Alternativa bez routine: `briefing.yml` s volbou `standalone`, kdy celý běh jde přes Claude API klíč (Secret `ANTHROPIC_API_KEY` s kreditem).
 - Routine teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejnou routine: repo `tokanfilip-dev/trading`, cron `15 5,6,7 * * *`, bez konektorů, prompt „Postupuj podle ROUTINE.md“.
 

@@ -280,6 +280,17 @@ tr.open .caret{transform:rotate(90deg)}
 .fh td{padding:9px 12px;border-bottom:1px solid var(--bd);white-space:nowrap}
 .res{font-weight:700}
 .res.ok{color:var(--up)} .res.no{color:var(--dn)} .res.wait{color:var(--tx3);font-weight:500}
+.fcc .stat{font-size:12px;color:var(--tx2);background:var(--sf);border-radius:6px;padding:6px 8px}
+.fcc .stat span{color:var(--tx3)}
+.more-fc{grid-column:1/-1}
+.more-fc summary{cursor:pointer;font-size:13px;color:var(--tx2);padding:6px 0}
+.more-fc .fc{margin-top:10px}
+.md{padding:12px 16px 16px;font-size:13px;line-height:1.55;color:var(--tx2);max-height:520px;overflow-y:auto}
+.md h3{font-family:var(--serif);font-size:16px;color:var(--tx);margin:14px 0 4px}
+.md h3:first-child{margin-top:0}
+.md ul{padding-left:18px;margin:4px 0}
+.md p{margin:4px 0}
+.md b{color:var(--tx)}
 .foot{font-size:11.5px;color:var(--tx3);line-height:1.7;border-top:1px solid var(--bd);padding-top:14px}
 </style>
 </head>
@@ -422,6 +433,20 @@ tr.open .caret{transform:rotate(90deg)}
         <div class="cal-h"><span class="ch-t">Historie předpovědí</span><span class="small" id="fh-n"></span></div>
         <div class="cal tscroll" id="fh"></div>
       </div>
+    </div>
+  </section>
+
+  <!-- 09 Learning -->
+  <section class="sec">
+    <div class="sec-h"><span class="sec-n">09</span><h2 class="sec-t">Jak se AI učí</h2><span class="sec-d">Každou neděli AI vyhodnotí výsledky, sama upraví svou strategii i pravidla emailů a zapíše proč. <a id="fb-link" target="_blank" rel="noopener">Napsat připomínku ↗</a></span></div>
+    <div class="track" id="learn-tiles"></div>
+    <div class="g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+      <div class="card"><div class="cal-h"><span class="ch-t">Kalibrace</span><span class="small">říkala → skutečnost</span></div><div class="tscroll" id="calib"></div></div>
+      <div class="card"><div class="cal-h"><span class="ch-t">AI proti statistice</span><span class="small">úspěšnost podle aktiv</span></div><div class="tscroll" id="vsbase"></div></div>
+    </div>
+    <div class="g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+      <div class="card"><div class="cal-h"><span class="ch-t">Strategie předpovědí</span><span class="small">přepisuje ji AI</span></div><div class="md" id="strategy"></div></div>
+      <div class="card"><div class="cal-h"><span class="ch-t">Pravidla emailů</span><span class="small">přepisuje je AI</span></div><div class="md" id="editorial"></div></div>
     </div>
   </section>
 
@@ -637,11 +662,19 @@ function renderBrief(latest) {
     ${(latest.summary || []).length ? `<ul class="sum">${latest.summary.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
     <ol class="pts">${pts}</ol>${watch}`;
 
-  $('fc').innerHTML = latest.forecasts.map(f => `<div class="card fcc">
+  const card = f => {
+    const b = BASE[f.asset];
+    const stat = b ? `<p class="stat">Statistika: ▲ ${Math.round(b.up * 100)} % · ● ${Math.round(b.flat * 100)} % · ▼ ${Math.round(b.down * 100)} % <span>(${esc(b.condition)}, n=${b.n})</span></p>` : '';
+    return `<div class="card fcc">
     <div class="fcc-h"><span class="fcc-s">${esc(f.asset)}</span><span class="dir ${esc(f.direction)}">${DIR[f.direction] || ''}</span></div>
     <div class="prob"><span class="num" style="font-weight:700">${Math.round(f.probability * 100)} %</span><span class="bar"><span class="bar-fill" style="width:${Math.round(f.probability * 100)}%"></span></span><span class="small num">${pct(+f.range_low_pct, 0)} až ${pct(+f.range_high_pct, 0)}</span></div>
-    <p>${esc(f.reasoning)}</p><p class="inv">Vyvrátí to: ${esc(f.invalidation)}</p></div>`).join('')
-    || '<p class="muted">V poslední analýze nebyly předpovědi.</p>';
+    <p>${esc(f.reasoning)}</p>${stat}<p class="inv">Vyvrátí to: ${esc(f.invalidation)}</p></div>`;
+  };
+  const fcs = latest.forecasts || [];
+  const hi = fcs.filter(f => f.highlight), rest = fcs.filter(f => !f.highlight);
+  const main = hi.length ? hi : fcs, more = hi.length ? rest : [];
+  $('fc').innerHTML = (main.map(card).join('') || '<p class="muted">V poslední analýze nebyly předpovědi.</p>')
+    + (more.length ? `<details class="more-fc"><summary>Ostatní předpovědi (${more.length})</summary><div class="fc">${more.map(card).join('')}</div></details>` : '');
 }
 function renderTrack(track) {
   const s = track?.stats;
@@ -868,6 +901,41 @@ async function loadAlerts() {
 }
 
 const DIR_SHORT = {up:'▲', down:'▼', flat:'●'};
+let BASE = {};
+function mdToHtml(src) {
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_(.+?)_/g, '<i>$1</i>').replace(/`(.+?)`/g, '<code>$1</code>');
+  let html = '', list = false;
+  for (const line of String(src || '').split('\n')) {
+    if (/^#\s/.test(line)) continue;
+    if (/^##+\s/.test(line)) { if (list) { html += '</ul>'; list = false; } html += `<h3>${inline(line.replace(/^#+\s/, ''))}</h3>`; continue; }
+    if (/^\s*-\s/.test(line)) { if (!list) { html += '<ul>'; list = true; } html += `<li>${inline(line.replace(/^\s*-\s/, ''))}</li>`; continue; }
+    if (list) { html += '</ul>'; list = false; }
+    if (line.trim()) html += `<p>${inline(line)}</p>`;
+  }
+  return html + (list ? '</ul>' : '');
+}
+function renderLearning(track, strategy, editorial) {
+  const ls = track?.learning || {};
+  const fb = location.hostname.endsWith('.github.io') ? `https://github.com/${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}/issues/new?title=P%C5%99ipom%C3%ADnka` : 'https://github.com/tokanfilip-dev/trading/issues/new';
+  $('fb-link').href = fb;
+  if (!ls.resolved) {
+    $('learn-tiles').innerHTML = '<div class="card pc" style="grid-column:1/-1"><span class="small">Učení začíná: každé ráno vzniká 14 předpovědí a po 7 dnech se vyhodnotí. První čísla tu budou za týden, spolehlivější po pár týdnech.</span></div>';
+    $('calib').innerHTML = $('vsbase').innerHTML = '<p class="muted" style="padding:16px">Zatím bez dat.</p>';
+  } else {
+    const diff = ls.base_hit != null ? (ls.ai_hit - ls.base_hit) : null;
+    $('learn-tiles').innerHTML = `
+      <div class="card pc"><div class="eyebrow">Úspěšnost AI</div><div class="big">${ls.ai_hit}<small>%</small></div></div>
+      <div class="card pc"><div class="eyebrow">Samotná statistika</div><div class="big">${ls.base_hit ?? '–'}<small>%</small></div></div>
+      <div class="card pc"><div class="eyebrow">AI navíc</div><div class="big" style="color:${diff == null ? 'var(--tx)' : diff >= 0 ? 'var(--up)' : 'var(--dn)'}">${diff == null ? '–' : (diff > 0 ? '+' : '') + diff.toFixed(1)}<small>b.</small></div></div>
+      <div class="card pc"><div class="eyebrow">Vyhodnoceno</div><div class="big">${ls.resolved}</div></div>`;
+    $('calib').innerHTML = `<table class="fh"><thead><tr><th>Pravděpodobnost</th><th>Říkala</th><th>Vyšlo</th><th>n</th></tr></thead><tbody>${(ls.calibration || []).map(b =>
+      `<tr><td>${esc(b.range)}</td><td class="num">${b.said} %</td><td class="num" style="color:${Math.abs(b.actual - b.said) <= 8 ? 'var(--up)' : 'var(--dn)'}">${b.actual} %</td><td class="num">${b.n}</td></tr>`).join('')}</tbody></table>`;
+    $('vsbase').innerHTML = `<table class="fh"><thead><tr><th>Aktivum</th><th>AI</th><th>Statistika</th><th>n</th></tr></thead><tbody>${Object.entries(ls.per_asset || {}).map(([k, v]) =>
+      `<tr><td><span class="ab ab-${BY[k]?.kind || 'mac'}">${esc(k)}</span></td><td class="num" style="font-weight:700;color:${v.base == null ? 'var(--tx)' : v.ai >= v.base ? 'var(--up)' : 'var(--dn)'}">${v.ai} %</td><td class="num">${v.base ?? '–'} %</td><td class="num">${v.n}</td></tr>`).join('')}</tbody></table>`;
+  }
+  $('strategy').innerHTML = strategy ? mdToHtml(strategy) : '<p class="muted">Nedostupné.</p>';
+  $('editorial').innerHTML = editorial ? mdToHtml(editorial) : '<p class="muted">Nedostupné.</p>';
+}
 function renderArchive(history, track) {
   const hist = (history || []).slice(1);
   $('hist-n').textContent = hist.length ? hist.length + ' starších' : '';
@@ -895,7 +963,11 @@ function renderArchive(history, track) {
     getJSON('events.json'), getJSON('latest.json'), getJSON('track.json'), getJSON('derivs.json'),
     getJSON('https://api.alternative.me/fng/?limit=1'), getJSON('history.json'),
   ]);
+  BASE = (await getJSON('prices.json'))?.base_rates || {};
   renderArchive(history, track);
+  Promise.all([fetch('strategy.md').then(r => r.ok ? r.text() : null).catch(() => null),
+               fetch('editorial.md').then(r => r.ok ? r.text() : null).catch(() => null)])
+    .then(([st, ed]) => renderLearning(track, st, ed));
   loadAlerts();
   ALL = [...(events?.events || []), ...computedEvents()].filter(ev => span(ev).e >= 0)
     .sort((a, b) => parse(a.d) - parse(b.d) || (b.hi ? 1 : 0) - (a.hi ? 1 : 0));

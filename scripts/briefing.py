@@ -23,6 +23,8 @@ from urllib.parse import quote_plus
 import requests
 import yfinance as yf
 
+from learning import base_rates, features, fmt_learning, learning_stats
+
 ROOT = Path(__file__).resolve().parent.parent
 EVENTS_FILE = ROOT / "docs" / "events.json"
 LATEST_FILE = ROOT / "docs" / "latest.json"
@@ -108,20 +110,24 @@ def save_json(path: Path, data) -> None:
 
 
 # ── Market data ────────────────────────────────────────────────────────────
+SERIES: dict = {}  # sym -> 3 years of daily closes, used for trend features and base rates
+
+
 def fetch_prices() -> dict:
-    df = yf.download([a["yf"] for a in ASSETS], period="3mo", interval="1d",
+    df = yf.download([a["yf"] for a in ASSETS], period="3y", interval="1d",
                      progress=False, auto_adjust=False, threads=False)["Close"]
     out = {}
     for a in ASSETS:
         s = df[a["yf"]].dropna() if a["yf"] in df else []
         if len(s) < 6:
             try:
-                s = yf.Ticker(a["yf"]).history(period="3mo", interval="1d", auto_adjust=False)["Close"].dropna()
+                s = yf.Ticker(a["yf"]).history(period="3y", interval="1d", auto_adjust=False)["Close"].dropna()
             except Exception as e:
                 print(f"price retry failed {a['sym']}: {e}")
                 continue
         if len(s) < 6:
             continue
+        SERIES[a["sym"]] = s
         last, prev = float(s.iloc[-1]), float(s.iloc[-2])
         out[a["sym"]] = {
             "price": last,
@@ -337,6 +343,8 @@ def resolve_predictions(preds: list, prices: dict, today: date) -> list:
         hit = actual == p["direction"]
         p.update(resolved=True, price_end=cur["price"], change=round(change, 2), actual=actual, hit=hit,
                  brier=round((p["probability"] - (1 if hit else 0)) ** 2, 4))
+        if p.get("baseline"):
+            p["baseline_hit"] = actual == p["baseline"]
         resolved_now.append(p)
     return resolved_now
 
@@ -393,17 +401,6 @@ def claude_json(system: str, prompt: str, schema: dict, effort: str, web_search:
     return json.loads(text)
 
 
-TRIAGE_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "send": {"type": "boolean"},
-        "reason": {"type": "string"},
-        "important": {"type": "array", "items": {"type": "string"}},
-    },
-    "required": ["send", "reason", "important"],
-    "additionalProperties": False,
-}
-
 ANALYSIS_SCHEMA = {
     "type": "object",
     "properties": {
@@ -444,35 +441,6 @@ ANALYSIS_SCHEMA = {
         }},
     },
     "required": ["headline", "summary", "points", "forecasts", "watch_next", "sources"],
-    "additionalProperties": False,
-}
-
-EVENTS_UPDATE_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "updates": {"type": "array", "items": {
-            "type": "object",
-            "properties": {
-                "id": {"type": "string"}, "d": {"type": "string"}, "e": {"type": "string"},
-                "ok": {"type": "boolean"}, "n": {"type": "string"},
-            },
-            "required": ["id", "d", "e", "ok", "n"],
-            "additionalProperties": False,
-        }},
-        "new_events": {"type": "array", "items": {
-            "type": "object",
-            "properties": {
-                "d": {"type": "string"}, "e": {"type": "string"},
-                "a": {"type": "string", "enum": [a["sym"] for a in ASSETS] + ["FED", "USA"]},
-                "cat": {"type": "string", "enum": ["btc", "cry", "stk", "mac"]},
-                "t": {"type": "string"}, "n": {"type": "string"},
-                "ok": {"type": "boolean"}, "hi": {"type": "boolean"},
-            },
-            "required": ["d", "e", "a", "cat", "t", "n", "ok", "hi"],
-            "additionalProperties": False,
-        }},
-    },
-    "required": ["updates", "new_events"],
     "additionalProperties": False,
 }
 
@@ -530,58 +498,91 @@ def section(title: str, body: str) -> str:
             f'color:{C["mut"]};margin:22px 0 8px">{esc(title)}</div>{body}')
 
 
-def build_email(kind: str, analysis: dict, prices: dict, upcoming: list, today: date,
-                resolved: list, stats: dict, fg) -> str:
-    """Short email: headline, 3 summary bullets, key events, one-line forecasts, link to the dashboard."""
+def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
+    """kind: daily (short morning email), summary (longer overview) or breaking (one hot news item)."""
+    today = date.fromisoformat(ctx["date"])
+    upcoming, resolved, fg = ctx.get("upcoming", []), ctx.get("resolved", []), ctx.get("fg")
     row = 'padding:9px 0;border-top:1px solid ' + C["bd"]
-    summary = analysis.get("summary") or [p["title"] for p in analysis["points"][:3]]
+    repo = os.environ.get("GITHUB_REPOSITORY", "tokanfilip-dev/trading")
+    feedback = f"https://github.com/{repo}/issues/new?title=P%C5%99ipom%C3%ADnka"
+
+    def forecast_rows(items, with_reason=False):
+        out = ""
+        for f in items:
+            label, col = DIR_CZ[f["direction"]]
+            out += (f'<div style="{row}"><div style="display:flex;justify-content:space-between;gap:8px">'
+                    f'<b style="font-family:monospace">{esc(f["asset"])}</b>'
+                    f'<span><b style="color:{col}">{label}</b> <span style="color:{C["mut"]}">· {f["probability"]*100:.0f} % · '
+                    f'{f["range_low_pct"]:+.0f} až {f["range_high_pct"]:+.0f} %</span></span></div>'
+                    + (f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(f["reasoning"])}</div>' if with_reason else "")
+                    + '</div>')
+        return out
+
+    forecasts = analysis.get("forecasts", [])
+    top = [f for f in forecasts if f.get("highlight")] or forecasts
+    summary = analysis.get("summary") or [p["title"] for p in analysis.get("points", [])[:3]]
     summary_html = "".join(f'<li style="margin:0 0 6px">{esc(s)}</li>' for s in summary[:3])
+    learn = ""
+    ls = load_json(TRACK_FILE, {}).get("learning", {})
+    if ls.get("resolved"):
+        learn = (f'<div style="font-size:12px;color:{C["mut"]};padding-top:8px">Úspěšnost předpovědí {ls["ai_hit"]} %'
+                 + (f' (samotná statistika {ls["base_hit"]} %)' if ls.get("base_hit") is not None else '')
+                 + f' z {ls["resolved"]} vyhodnocených.</div>')
 
-    pts = "".join(
-        f'<div style="{row}"><span style="color:{IMPACT_C.get(p["impact"], C["na"])}">●</span> '
-        f'<b style="font-family:monospace">{esc(p["asset"])}</b> <b>{esc(p["title"])}</b>'
-        f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(p["why"])}</div></div>'
-        for p in analysis["points"][:4])
-
-    fc = ""
-    for f in analysis["forecasts"][:4]:
-        label, col = DIR_CZ[f["direction"]]
-        fc += (f'<div style="{row};display:flex;justify-content:space-between;gap:8px">'
-               f'<b style="font-family:monospace">{esc(f["asset"])}</b>'
-               f'<span><b style="color:{col}">{label}</b> <span style="color:{C["mut"]}">· {f["probability"]*100:.0f} % · '
-               f'{f["range_low_pct"]:+.0f} až {f["range_high_pct"]:+.0f} %</span></span></div>')
-    if fc and stats.get("resolved"):
-        fc += (f'<div style="font-size:12px;color:{C["mut"]};padding-top:6px">Dosavadní úspěšnost {stats["hit_rate"]} % '
-               f'z {stats["resolved"]} předpovědí.</div>')
-
-    if resolved:
-        hits = sum(1 for p in resolved if p["hit"])
-        fc += (f'<div style="font-size:12px;color:{C["mut"]};padding-top:4px">Minulý týden vyšlo {hits} z {len(resolved)}: '
-               + ", ".join(f'{esc(p["asset"])} {"✓" if p["hit"] else "✗"}' for p in resolved) + '</div>')
-
-    hi = [e for e in upcoming if e.get("hi")][:3]
-    ev = "".join(
-        f'<div style="{row};font-size:13px"><b style="font-family:monospace">{date.fromisoformat(e["d"]).strftime("%-d. %-m.")}</b> '
-        f'{esc(e["t"])}</div>' for e in hi)
+    if kind == "breaking":
+        p = analysis["points"][0]
+        body = (f'<div style="font-size:15px;line-height:1.55">{esc(p["what"])}</div>'
+                f'<div style="font-size:14px;line-height:1.55;color:#374151;margin-top:8px"><b>Proč na tom záleží:</b> {esc(p["why"])}</div>'
+                + (section('Co čekám', forecast_rows(forecasts[:2])) if forecasts else ''))
+        tag, tag_c = "Horká novinka", C["dn"]
+    elif kind == "summary":
+        pts = "".join(
+            f'<div style="{row}"><span style="color:{IMPACT_C.get(p["impact"], C["na"])}">●</span> '
+            f'<b style="font-family:monospace">{esc(p["asset"])}</b> <b>{esc(p["title"])}</b>'
+            f'<div style="font-size:13px;color:#374151;margin-top:3px">{esc(p["what"])}</div>'
+            f'<div style="font-size:13px;color:#4B5563;margin-top:2px"><b>Proč:</b> {esc(p["why"])}</div></div>'
+            for p in analysis["points"][:6])
+        res = ""
+        if resolved:
+            hits = sum(1 for p in resolved if p["hit"])
+            res = (f'<div style="font-size:13px;padding-top:6px">Vyhodnoceno {len(resolved)}, vyšlo {hits}: '
+                   + ", ".join(f'{esc(p["asset"])} {"✓" if p["hit"] else "✗"}' for p in resolved) + '</div>')
+        changes = analysis.get("strategy_changes") or []
+        ch = "".join(f'<li style="margin:0 0 4px">{esc(c)}</li>' for c in changes[:4])
+        body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
+                + section('Co se stalo', pts)
+                + section('Předpověď na 7 dní', forecast_rows(top[:6], with_reason=True) + learn + res)
+                + (section('Co se AI naučila', f'<ul style="margin:0;padding-left:18px;font-size:13px">{ch}</ul>') if ch else ''))
+        tag, tag_c = "Souhrn", "#1D4ED8"
+    else:
+        pts = "".join(
+            f'<div style="{row}"><span style="color:{IMPACT_C.get(p["impact"], C["na"])}">●</span> '
+            f'<b style="font-family:monospace">{esc(p["asset"])}</b> <b>{esc(p["title"])}</b>'
+            f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(p["why"])}</div></div>'
+            for p in analysis.get("points", [])[:3])
+        today_ev = [e for e in upcoming if days_until(e, today) == 0 or (e.get("hi") and days_until(e, today) <= 2)][:3]
+        ev = "".join(
+            f'<div style="{row};font-size:13px"><b style="font-family:monospace">{date.fromisoformat(e["d"]).strftime("%-d. %-m.")}</b> '
+            f'{esc(e["t"])}</div>' for e in today_ev)
+        body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
+                + (section('Důležité dnes', pts) if pts else '')
+                + section('Předpověď na 7 dní', forecast_rows(top[:4]) + learn)
+                + (section('Na co se dívat', ev) if ev else ''))
+        tag, tag_c = "Ráno", C["bt"]
 
     button = (f'<a href="{esc(DASHBOARD_URL)}" style="display:inline-block;margin-top:20px;padding:10px 16px;'
               f'background:#0D1117;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">'
               f'Celá analýza a grafy →</a>') if DASHBOARD_URL.startswith("https://") else ""
-    tag = "Týdenní přehled" if kind == "weekly" else "Upozornění"
-    tag_c = "#1D4ED8" if kind == "weekly" else C["bt"]
     fg_txt = f' · Strach a chamtivost {fg["value"]}' if fg else ""
-
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="margin:0;padding:16px;background:#F7F9FC;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0D1117">
 <div style="max-width:560px;margin:0 auto;background:#fff;border:1px solid {C['bd']};border-radius:12px;padding:20px 22px">
 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:{tag_c}">{tag} · {today.strftime('%-d. %-m. %Y')}</div>
 <div style="font-size:20px;font-weight:700;line-height:1.3;margin:6px 0 14px">{esc(analysis['headline'])}</div>
-<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>
-{section('Co se stalo', pts)}
-{section('Předpověď na 7 dní', fc) if fc else ''}
-{section('Příštích 7 dní', ev) if ev else ''}
+{body}
 {button}
-<div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt} · Nejde o investiční doporučení.</div>
+<div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt} · Nejde o investiční doporučení ·
+<a href="{feedback}" style="color:{C['mut']}">Napiš připomínku</a></div>
 </div></body></html>"""
 
 
@@ -634,111 +635,110 @@ def hard_triggers(prices: dict, evs: list, today: date, state: dict) -> list:
     return out
 
 
-def apply_event_updates(upd: dict, today: date) -> int:
-    data = load_json(EVENTS_FILE, {"events": []})
-    by_id = {e["id"]: e for e in data["events"]}
-    n = 0
-    for u in upd["updates"]:
-        e = by_id.get(u["id"])
-        if not e:
-            continue
-        try:
-            date.fromisoformat(u["d"])
-        except ValueError:
-            continue
-        e["d"], e["ok"], e["n"] = u["d"], u["ok"], u["n"] or e["n"]
-        if u["e"]:
-            e["e"] = u["e"]
-        n += 1
-    for ne in upd["new_events"]:
-        try:
-            d = date.fromisoformat(ne["d"])
-        except ValueError:
-            continue
-        if d < today:
-            continue
-        ev = {k: ne[k] for k in ("d", "a", "cat", "t", "n", "ok", "hi")}
-        if ne["e"]:
-            ev["e"] = ne["e"]
-        ev["id"] = f"{ne['a'].lower()}-{ne['d']}-{abs(hash(ne['t'])) % 10000}"
-        if not any(x["a"] == ev["a"] and x["d"] == ev["d"] for x in data["events"]):
-            data["events"].append(ev)
-            n += 1
-    data["events"] = sorted([e for e in data["events"] if date.fromisoformat(e.get("e", e["d"])) >= today - timedelta(days=7)],
-                            key=lambda e: e["d"])
-    data["verified"] = str(today)
-    save_json(EVENTS_FILE, data)
-    return n
-
-
 def save_track(preds: list, today: date) -> dict:
     stats = track_stats(preds)
     save_json(TRACK_FILE, {
-        "updated": str(today), "stats": stats,
-        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "resolved", "change", "hit", "reasoning")}
-                   for p in preds[-40:]][::-1],
+        "updated": str(today), "stats": stats, "learning": learning_stats(preds),
+        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "resolved", "change", "hit",
+                                          "baseline", "baseline_p", "baseline_hit", "reasoning")}
+                   for p in preds[-60:]][::-1],
     })
     return stats
 
 
-def analysis_task(mode: str, resolved: list) -> str:
-    task = (
-        "Napiš TÝDENNÍ PŘEHLED: nejvýš 4 hlavní události minulého týdne a proč hýbaly cenou, "
-        "předpovědi na 7 dní pro 3–4 aktiva, kde máš nejvíc co říct. Vždy zahrň BTC."
-        if mode == "weekly" else
-        "Napiš UPOZORNĚNÍ: jen k tomu, co se dnes stalo a proč to je důležité (2–3 body). "
-        "Předpovědi na 7 dní jen pro aktiva, kterých se zprávy týkají (1–2)."
-    ) + (
-        "\n\nDÉLKA: čte se to ráno na mobilu za 30 sekund. headline max 80 znaků. summary = přesně 3 odrážky, "
-        "každá max 15 slov, s čísly. V bodech: title max 8 slov, what max 2 věty, why 1 věta. "
-        "reasoning u předpovědi max 2 věty. Podrobnosti patří na dashboard, ne do emailu."
-    )
+def current_slot(now: datetime) -> str:
+    return "morning" if now.hour < 9 else ("midday" if now.hour < 14 else "evening")
+
+
+def analysis_task(slot: str, mode: str, resolved: list) -> str:
+    if slot == "morning":
+        task = ("RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 14 aktiv (forecasts) a 3–4 nejzajímavější označ highlight=true. "
+                "Typ emailu (email) vyber podle docs/editorial.md: daily, summary, nebo none."
+                + (" Je pondělí: podle docs/editorial.md zvaž summary." if mode == "weekly" else ""))
+    else:
+        task = ("KONTROLA BĚHEM DNE. Napiš jen tehdy, když je tu horká novinka podle docs/editorial.md (email=breaking, "
+                "1 bod, nejvýš 2 předpovědi k dotčeným aktivům). Jinak nic nezapisuj. Nic, co už bylo dnes nahlášeno, neopakuj.")
+    task += ("\n\nDÉLKA: headline max 80 znaků. summary = 3 odrážky, každá max 15 slov, s čísly. Body: title max 8 slov, "
+             "what max 2 věty, why 1 věta. reasoning max 2 věty, invalidation 1 věta.")
     if resolved:
-        task += "\n\nVYHODNOCENÍ MINULÝCH PŘEDPOVĚDÍ:\n" + "\n".join(
-            f"- {p['asset']}: čekal jsem {p['direction']} ({p['probability']:.0%}), skutečnost {p['change']:+.1f} % → {'trefa' if p['hit'] else 'vedle'}"
-            for p in resolved) + "\nPokud ses spletl, krátce zvaž proč a zohledni to."
+        task += "\n\nPRÁVĚ VYHODNOCENÉ PŘEDPOVĚDI:\n" + "\n".join(
+            f"- {p['asset']}: čekal jsi {p['direction']} ({p['probability']:.0%}), statistika {p.get('baseline', '?')}, "
+            f"skutečnost {p['change']:+.1f} % → {'trefa' if p['hit'] else 'vedle'}" for p in resolved)
     return task
 
 
-def publish_analysis(mode: str, analysis: dict, reason: str, prices: dict, upcoming: list, today: date,
-                     resolved: list, fg, triggers: list, state: dict) -> None:
-    preds = load_json(PREDICTIONS_FILE, [])
-    for f in analysis["forecasts"]:
-        p = prices.get(f["asset"])
-        if not p or f.get("direction") not in ("up", "down", "flat"):
+def fmt_tech_for_prompt(tech: dict, base: dict) -> str:
+    lines = []
+    for a in ASSETS:
+        t, b = tech.get(a["sym"]), base.get(a["sym"])
+        if not t:
             continue
-        preds = [x for x in preds if x["id"] != f"{today}-{f['asset']}"]
-        preds.append({
-            "id": f"{today}-{f['asset']}", "created": str(today), "due": str(today + timedelta(days=HORIZON_DAYS)),
-            "asset": f["asset"], "direction": f["direction"],
-            "probability": max(0.0, min(1.0, float(f["probability"]))), "price_at": p["price"],
-            "range": [f["range_low_pct"], f["range_high_pct"]], "reasoning": f["reasoning"], "resolved": False,
-        })
-    save_json(PREDICTIONS_FILE, preds)
+        line = (f"{a['sym']:6} vs MA20 {t['vs_ma20']:+.1f} %, MA50 {t['vs_ma50']:+.1f} %, "
+                f"MA200 {t['vs_ma200']:+.1f} % | momentum 20d {t['mom20']:+.1f} % | RSI {t['rsi']:.0f} | volatilita {t['vol']} %/den"
+                if t.get("vs_ma200") is not None else f"{a['sym']:6} {t['state']}")
+        if b:
+            line += (f"\n       stav [{b['condition']}]: historicky za 7 dní ▲{b['up']:.0%} ●{b['flat']:.0%} ▼{b['down']:.0%} "
+                     f"(n={b['n']}, medián {b['median_move']:+.1f} %); obecně ▲{b['all']['up']:.0%} ●{b['all']['flat']:.0%} ▼{b['all']['down']:.0%}"
+                     f" → statistika říká {b['baseline']} {b['baseline_p']:.0%}")
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
+    today = date.fromisoformat(ctx["date"])
+    slot = ctx.get("slot", "morning")
+    kind = analysis.get("email") or ("summary" if ctx.get("mode") == "weekly" else "daily")
+    preds = load_json(PREDICTIONS_FILE, [])
+    if slot == "morning":
+        for f in analysis.get("forecasts", []):
+            p = ctx["prices"].get(f["asset"])
+            if not p or f.get("direction") not in ("up", "down", "flat"):
+                continue
+            b = ctx.get("baselines", {}).get(f["asset"], {})
+            preds = [x for x in preds if x["id"] != f"{today}-{f['asset']}"]
+            preds.append({
+                "id": f"{today}-{f['asset']}", "created": str(today), "due": str(today + timedelta(days=HORIZON_DAYS)),
+                "asset": f["asset"], "direction": f["direction"],
+                "probability": max(0.0, min(1.0, float(f["probability"]))), "price_at": p["price"],
+                "range": [f["range_low_pct"], f["range_high_pct"]], "reasoning": f["reasoning"], "resolved": False,
+                "baseline": b.get("baseline"), "baseline_p": b.get("baseline_p"),
+            })
+        save_json(PREDICTIONS_FILE, preds)
     stats = save_track(preds, today)
 
-    subject = ("📊 Týden na trzích: " if mode == "weekly" else "⚡ ") + analysis["headline"]
-    body = build_email(mode, analysis, prices, upcoming, today, resolved, stats, fg)
-    EMAIL_PREVIEW_FILE.write_text(body, encoding="utf-8")
-    if EMAIL_ENABLED:
-        send_email(body, subject[:150])
-    else:
-        print("email disabled (EMAIL_ENABLED not set) — analysis published to dashboard only")
-    state["last_sent"] = str(today)
-    state["alerted"] = (state.get("alerted", []) + [t["key"] for t in triggers])[-300:]
-    latest = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": mode, "reason": reason,
-              **{k: analysis.get(k, []) for k in ("headline", "summary", "points", "forecasts", "watch_next", "sources")}}
-    save_json(LATEST_FILE, latest)
-    history = load_json(HISTORY_FILE, [])
-    history.insert(0, {k: latest[k] for k in ("generated", "kind", "headline", "points", "forecasts")})
-    save_json(HISTORY_FILE, history[:60])
+    if kind != "none":
+        prefix = {"breaking": "🔥 ", "summary": "📊 Souhrn: ", "daily": "☀️ "}.get(kind, "")
+        body = build_email(kind, analysis, ctx, stats)
+        EMAIL_PREVIEW_FILE.write_text(body, encoding="utf-8")
+        if EMAIL_ENABLED:
+            send_email(body, (prefix + analysis["headline"])[:150])
+        else:
+            print("email disabled (EMAIL_ENABLED not set) — analysis published to dashboard only")
+        state["last_sent"] = str(today)
+        state.setdefault("sent_log", []).append({"date": str(today), "slot": slot, "kind": kind, "headline": analysis["headline"]})
+        state["sent_log"] = state["sent_log"][-60:]
+    state["alerted"] = (state.get("alerted", []) + [t["key"] for t in ctx.get("triggers", [])])[-300:]
+
+    entry = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": kind if kind != "none" else "daily",
+             "slot": slot, "reason": analysis.get("reason") or ctx.get("reason", ""),
+             **{k: analysis.get(k, []) for k in ("headline", "summary", "points", "forecasts", "watch_next", "sources", "strategy_changes")}}
+    if slot == "morning" or kind == "breaking":
+        if slot == "morning":
+            save_json(LATEST_FILE, entry)
+        history = load_json(HISTORY_FILE, [])
+        history.insert(0, {k: entry[k] for k in ("generated", "kind", "headline", "summary", "points", "forecasts")})
+        save_json(HISTORY_FILE, history[:90])
 
 
-def validate_analysis(an: dict) -> list:
+def validate_analysis(an: dict, slot: str) -> list:
     errs = []
-    for k in ("headline", "points", "forecasts", "watch_next", "sources"):
+    for k in ("headline", "points"):
         if k not in an:
             errs.append(f"chybí pole {k}")
+    if an.get("email", "daily") not in ("none", "daily", "summary", "breaking"):
+        errs.append(f"neznámý typ emailu {an.get('email')}")
+    if slot == "morning" and not an.get("forecasts"):
+        errs.append("ranní analýza bez předpovědí")
     for p in an.get("points", []):
         for k in ("asset", "title", "what", "why", "impact"):
             if k not in p:
@@ -753,39 +753,40 @@ def validate_analysis(an: dict) -> list:
 
 
 def publish_from_files() -> int:
-    """Publish an analysis written by a Claude routine into data/analysis.json for today's data/context.json."""
+    """Publish what a Claude routine wrote into data/analysis.json for the current data/context.json."""
     ctx = load_json(CONTEXT_FILE, None)
     an = load_json(ANALYSIS_FILE, None)
     if not ctx or not an:
         print("no context or analysis, nothing to publish")
         return 0
+    slot = ctx.get("slot", "morning")
+    key = f"{ctx['date']}-{slot}"
     state = load_json(STATE_FILE, {"alerted": [], "last_sent": None})
-    if an.get("date") != ctx["date"]:
-        print(f"analysis date {an.get('date')} != context date {ctx['date']}, skipping")
+    if an.get("date") != ctx["date"] or an.get("slot", "morning") != slot:
+        print(f"analysis {an.get('date')}/{an.get('slot', 'morning')} != context {ctx['date']}/{slot}, skipping")
         return 0
-    if state.get("published") == ctx["date"]:
-        print(f"{ctx['date']} already published")
+    if key in state.get("published_keys", []):
+        print(f"{key} already published")
         return 0
-    state["published"] = ctx["date"]
+    state["published_keys"] = (state.get("published_keys", []) + [key])[-30:]
     if an.get("skip"):
         print(f"routine decided not to publish: {an.get('reason', '')}")
         save_json(STATE_FILE, state)
         return 0
-    errs = validate_analysis(an)
+    errs = validate_analysis(an, slot)
     if errs:
         print("invalid analysis: " + "; ".join(errs))
         return 1
-    today = date.fromisoformat(ctx["date"])
-    publish_analysis(ctx["mode"], an, an.get("reason") or ctx["reason"], ctx["prices"], ctx["upcoming"], today,
-                     ctx["resolved"], ctx["fg"], ctx["triggers"], state)
+    publish_analysis(ctx, an, state)
     save_json(STATE_FILE, state)
-    print(f"published {ctx['date']} ({ctx['mode']})")
+    print(f"published {key} ({an.get('email', 'daily')})")
     return 0
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="auto", choices=["auto", "daily", "weekly"])
+    ap.add_argument("--slot", default="auto", choices=["auto", "morning", "midday", "evening"])
     ap.add_argument("--force", action="store_true", help="publish even if nothing important happened")
     ap.add_argument("--dry-run", action="store_true", help="no Claude call, no email; writes preview.html")
     ap.add_argument("--collect", action="store_true", help="only gather data into data/context.json for a Claude routine")
@@ -796,9 +797,11 @@ def main() -> int:
         return publish_from_files()
 
     global NEXT_HALVING
-    today = datetime.now(timezone.utc).date()
+    now = datetime.now(timezone.utc)
+    today = now.date()
     mode = args.mode if args.mode != "auto" else ("weekly" if today.weekday() == 0 else "daily")
-    print(f"mode={mode} today={today}")
+    slot = args.slot if args.slot != "auto" else current_slot(now)
+    print(f"mode={mode} slot={slot} today={today}")
     NEXT_HALVING, height = halving_estimate()
     print(f"halving estimate: {NEXT_HALVING} (block {height})")
 
@@ -813,96 +816,84 @@ def main() -> int:
     derivs = fetch_derivs()
     print(f"derivs: {', '.join(k for k in derivs if k != 'updated') or 'none'}")
 
+    tech, base = {}, {}
+    for a in ASSETS:
+        s = SERIES.get(a["sym"])
+        if s is None or len(s) < 60:
+            continue
+        try:
+            tech[a["sym"]] = features(s)
+            base[a["sym"]] = base_rates(s, 7 if a["kind"] == "crypto" else 5)
+        except Exception as e:
+            print(f"features failed {a['sym']}: {e}")
+    print(f"base rates: {sum(1 for b in base.values() if b)}/{len(ASSETS)}")
+
     evs = all_events(today)
     upcoming = events_window(evs, today, 0, 7)
     recent = events_window(evs, today, -2, -1)
-    resolved = resolve_predictions(preds, prices, today)
+    resolved = resolve_predictions(preds, prices, today) if slot == "morning" else []
     triggers = hard_triggers(prices, evs, today, state)
+    ls = learning_stats(preds)
+    reported_today = [h["headline"] for h in load_json(HISTORY_FILE, []) if h.get("generated", "").startswith(str(today))]
 
     weekday = ["po", "út", "st", "čt", "pá", "so", "ne"][today.weekday()]
     context = (
-        f"Dnes je {today} ({weekday}).\n\n"
+        f"Dnes je {today} ({weekday}), běh: {slot}.\n\n"
         f"CENY (zavírací, změny v %):\n{fmt_prices_for_prompt(prices) or 'nepodařilo se stáhnout'}\n\n"
+        f"TREND A HISTORICKÝ ZÁKLAD (3 roky dat; 'statistika říká' = nejčastější výsledek v podobné situaci):\n"
+        f"{fmt_tech_for_prompt(tech, base) or 'nedostupné'}\n\n"
+        f"TVOJE DOSAVADNÍ VÝSLEDKY:\n{fmt_learning(ls)}\n\n"
         f"Fear & Greed (krypto): {(str(fg['value']) + ' ' + fg['label']) if fg else 'nedostupné'}\n\n"
         f"BTC PÁKA A LIKVIDACE:\n{fmt_derivs_for_prompt(derivs)}\n\n"
         f"UDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n{fmt_events_for_prompt(upcoming, today)}\n\n"
         f"UDÁLOSTI POSLEDNÍCH 2 DNÍ:\n{fmt_events_for_prompt(recent, today)}\n\n"
         f"AUTOMATICKÉ SPOUŠTĚČE: {'; '.join(t['text'] for t in triggers) or 'žádné'}\n\n"
-        f"TITULKY ZPRÁV (posledních ~24 h, Google News / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
+        f"UŽ DNES NAHLÁŠENO: {' | '.join(reported_today) or 'nic'}\n\n"
+        f"POSLEDNÍ EMAILY: {'; '.join(e['date'] + ' ' + e['kind'] for e in state.get('sent_log', [])[-10:]) or 'žádné'}\n\n"
+        f"TITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
     )
-    must = mode == "weekly" or args.force or bool(triggers)
+    must = slot == "morning" and (mode == "weekly" or args.force or bool(triggers))
     reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
+    last = state.get("last_sent")
+    ctx = {
+        "date": str(today), "slot": slot, "mode": mode, "must_publish": must, "reason": reason,
+        "days_since_last": (today - date.fromisoformat(last)).days if last else None,
+        "context": context, "task": analysis_task(slot, mode, resolved),
+        "triggers": triggers, "resolved": resolved, "upcoming": upcoming, "fg": fg,
+        "prices": prices, "asset_symbols": [a["sym"] for a in ASSETS],
+        "baselines": {k: {"baseline": v["baseline"], "baseline_p": v["baseline_p"]} for k, v in base.items() if v},
+        "tech": tech, "base_rates": base,
+    }
 
     if args.dry_run:
-        print(context[:3000])
-        analysis = {"headline": "Náhled (dry run, bez Claude)",
-                    "points": [{"asset": t["text"].split()[0], "title": t["text"], "what": "—", "why": "—", "impact": "neutrální"} for t in triggers] or
-                              [{"asset": "-", "title": "Žádný spouštěč", "what": "—", "why": "—", "impact": "neutrální"}],
-                    "forecasts": [{"asset": "BTC", "direction": "flat", "probability": 0.5, "range_low_pct": -3,
-                                   "range_high_pct": 3, "reasoning": "ukázka", "invalidation": "ukázka"}],
-                    "watch_next": ["ukázka"], "sources": []}
-        (ROOT / "preview.html").write_text(build_email(mode, analysis, prices, upcoming, today, resolved, track_stats(preds), fg), encoding="utf-8")
+        print(context[:5000])
+        analysis = {"headline": "Náhled (dry run, bez Claude)", "email": "daily",
+                    "summary": ["ukázka"] * 3,
+                    "points": [{"asset": "BTC", "title": "ukázka", "what": "—", "why": "—", "impact": "neutrální"}],
+                    "forecasts": [{"asset": k, "direction": v["baseline"], "probability": v["baseline_p"], "range_low_pct": -3,
+                                   "range_high_pct": 3, "reasoning": "statistický základ", "invalidation": "—"}
+                                  for k, v in base.items() if v][:4],
+                    "watch_next": [], "sources": []}
+        (ROOT / "preview.html").write_text(build_email("daily", analysis, ctx, track_stats(preds)), encoding="utf-8")
         print("wrote preview.html")
         return 0
 
     state["alerts_on"] = [al["id"] for al in crossed_alerts(prices)]
     save_json(PREDICTIONS_FILE, preds)
     save_json(DERIVS_FILE, derivs)
-    save_json(PRICES_FILE, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                            "prices": {k: {"price": v["price"], "d1": round(v["d1"], 2), "date": v["date"]} for k, v in prices.items()}})
+    save_json(PRICES_FILE, {"updated": now.isoformat(timespec="minutes"),
+                            "prices": {k: {"price": v["price"], "d1": round(v["d1"], 2), "date": v["date"]} for k, v in prices.items()},
+                            "tech": tech, "base_rates": base})
     save_track(preds, today)
 
     if args.collect:
-        last = state.get("last_sent")
-        save_json(CONTEXT_FILE, {
-            "date": str(today), "mode": mode, "must_publish": must, "reason": reason,
-            "days_since_last": (today - date.fromisoformat(last)).days if last else None,
-            "context": context, "task": analysis_task(mode, resolved),
-            "triggers": triggers, "resolved": resolved, "upcoming": upcoming, "fg": fg,
-            "prices": prices, "asset_symbols": [a["sym"] for a in ASSETS],
-        })
+        save_json(CONTEXT_FILE, ctx)
         save_json(STATE_FILE, state)
-        print(f"context written ({'must publish' if must else 'routine decides'})")
+        print(f"context written ({slot}, {'must publish' if must else 'routine decides'})")
         return 0
 
-    send = must
-    if not send:
-        last = state.get("last_sent")
-        days_quiet = (today - date.fromisoformat(last)).days if last else 99
-        triage = claude_json(
-            ANALYST_SYSTEM,
-            context + f"\n\nOd posledního emailu uběhlo {days_quiet} dní. Rozhodni, jestli dnes stojí za to poslat email. "
-            "Poslat ano jen tehdy, když se stalo něco, co může znatelně pohnout cenou některého ze sledovaných aktiv "
-            "(firemní zpráva, nový produkt, regulace, makro data, velký pohyb, změna nálady). Běžný šum a "
-            "opakované články o tomtéž nestačí. Lepší je poslat méně emailů, ale každý užitečný.",
-            TRIAGE_SCHEMA, effort="low")
-        print(f"triage: send={triage['send']} reason={triage['reason']}")
-        send, reason = triage["send"], triage["reason"]
-        if send:
-            context += "\n\nPROČ SE DNES POSÍLÁ: " + reason + "\n" + "\n".join(f"- {i}" for i in triage["important"])
-
-    if send:
-        analysis = claude_json(ANALYST_SYSTEM, context + "\n\n" + analysis_task(mode, resolved), ANALYSIS_SCHEMA,
-                               effort="high", web_search=True)
-        publish_analysis(mode, analysis, reason, prices, upcoming, today, resolved, fg, triggers, state)
-    else:
-        print("nothing important, no email")
-
-    if mode == "weekly":
-        try:
-            upd = claude_json(
-                "Ověřuješ termíny tržních událostí. Používej jen oficiální zdroje (investor relations, Fed, pořadatelé) "
-                "nebo velká média. Datum ve formátu YYYY-MM-DD. ok=true jen pokud termín oficiálně oznámil pořadatel.",
-                f"Dnes je {today}. Zkontroluj termíny těchto událostí v příštích 90 dnech a oprav, co je špatně nebo co už "
-                f"bylo oficiálně potvrzeno. Přidej chybějící důležité události (výsledky hospodaření, produktové akce, "
-                f"Fed, velké krypto upgrady) pro sledovaná aktiva: {', '.join(a['sym'] for a in ASSETS)}. "
-                f"Pole 'e' (konec) nech prázdné, pokud jde o jednodenní akci.\n\n"
-                + json.dumps(events_window(load_json(EVENTS_FILE, {"events": []})["events"], today, 0, 90), ensure_ascii=False),
-                EVENTS_UPDATE_SCHEMA, effort="medium", web_search=True)
-            print(f"events updated: {apply_event_updates(upd, today)}")
-        except Exception as e:
-            print(f"event update failed (non-fatal): {e}")
-
+    analysis = claude_json(ANALYST_SYSTEM, context + "\n\n" + ctx["task"], ANALYSIS_SCHEMA, effort="high", web_search=True)
+    publish_analysis(ctx, analysis, state)
     save_json(STATE_FILE, state)
     return 0
 

@@ -7,6 +7,9 @@ on:
     - cron: '45 4 * * *'
     - cron: '30 5 * * *'
     - cron: '30 6 * * *'
+    # Intraday checks for hot news (routine runs at 11:15 and 17:15 UTC).
+    - cron: '45 10 * * *'
+    - cron: '45 16 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -40,7 +43,9 @@ jobs:
       - name: Already collected today?
         id: check
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"date\": \"$(date -u +%F)\"" data/context.json 2>/dev/null; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 9 ] \
+             && grep -q "\"date\": \"$(date -u +%F)\"" data/context.json 2>/dev/null \
+             && grep -q '"slot": "morning"' data/context.json; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Today's data already collected, skipping."
           fi
