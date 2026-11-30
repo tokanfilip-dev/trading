@@ -4,6 +4,9 @@
     "resolved": 0,
     "open": 8
   },
+  "learning": {
+    "resolved": 0
+  },
   "recent": [
     {
       "created": "2026-11-30",
@@ -14,6 +17,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi."
     },
     {
@@ -25,6 +31,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování."
     },
     {
@@ -36,6 +45,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu."
     },
     {
@@ -47,6 +59,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně."
     },
     {
@@ -58,6 +73,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles."
     },
     {
@@ -69,6 +87,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení."
     },
     {
@@ -80,6 +101,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Relativní slabost vůči BTC a 21 % pod 50denním průměrem; mírný sklon dolů, nízká jistota."
     },
     {
@@ -91,6 +115,9 @@
       "resolved": false,
       "change": null,
       "hit": null,
+      "baseline": null,
+      "baseline_p": null,
+      "baseline_hit": null,
       "reasoning": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl."
     }
   ]
