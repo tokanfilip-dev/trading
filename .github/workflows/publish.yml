@@ -24,9 +24,12 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Take the analysis from the pushed commit
+      - name: Take the analysis (and any data the routine collected) from the pushed commit
         if: github.event_name == 'push'
-        run: git show "${{ github.sha }}:data/analysis.json" > data/analysis.json
+        run: |
+          for f in data docs/events.json docs/prices.json docs/derivs.json docs/track.json; do
+            git checkout "${{ github.sha }}" -- "$f" 2>/dev/null || true
+          done
 
       - uses: actions/setup-python@v5
         with:

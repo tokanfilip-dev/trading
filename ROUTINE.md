@@ -4,7 +4,11 @@ Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o pác
 
 ## Postup
 
-1. Přečti `data/context.json`. Pokud `date` není dnešní datum (UTC, `date -u +%F`), sběr dat neproběhl. Nic nepiš a skonči se zprávou „context.json není dnešní“.
+1. Přečti `data/context.json`. Pokud `date` není dnešní datum (UTC, `date -u +%F`), plánovaný sběr dat na GitHubu se nespustil (to se občas stává). **Spusť ho sám:**
+   ```bash
+   pip install -q -r requirements.txt && python scripts/briefing.py --collect
+   ```
+   Pak `data/context.json` načti znovu a pokračuj. Změny ze sběru (`data/`, `docs/prices.json`, `docs/derivs.json`, `docs/track.json`) přidej do stejného commitu jako analýzu. Kdyby sběr selhal (chyba nebo stále staré datum), nic nepublikuj a skonči se zprávou, co přesně selhalo.
 2. Pole v kontextu:
    - `context`: ceny, Fear & Greed, páka a likvidace BTC, události, automatické spouštěče, titulky zpráv,
    - `task`: co přesně napsat (týdenní přehled, nebo upozornění) a vyhodnocení minulých předpovědí,
@@ -34,7 +38,7 @@ Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o pác
 `asset` je vždy jedno z: AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, BTC, ETH, SOL, ADA (v `points` smí být i FED nebo USA).
 
 5. **V pondělí** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav špatná data, nastav `"ok": true` jen u termínů, které oficiálně oznámil pořadatel, a přidej chybějící důležité události (výsledky hospodaření, produktové akce, Fed, velké krypto upgrady). Formát záznamu zachovej: `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi`. Aktualizuj `verified`.
-6. Commitni (`data/analysis.json`, případně `docs/events.json`) se zprávou `analysis YYYY-MM-DD` a pushni na `main`. Když push na `main` nejde, pushni do vlastní větve `claude/…`. Publikace funguje z obou.
+6. Commitni (`data/analysis.json`, případně `docs/events.json` a výstupy sběru z kroku 1) se zprávou `analysis YYYY-MM-DD` a pushni na `main`. Když push na `main` nejde, pushni do vlastní větve `claude/…`. Publikace funguje z obou.
 
 Nic jiného v repozitáři neměň.
 
