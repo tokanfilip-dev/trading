@@ -1,11 +1,11 @@
 # Ranní úkol pro Clauda (routine)
 
-Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o páce připravila GitHub Action do `data/context.json`. Jakmile je nahraje, spustí tebe. Tvoje práce je rozhodnout a napsat analýzu. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
+Spouští se každé ráno v cloudu z účtu Claude. Ceny, zprávy a data o páce připravuje GitHub Action do `data/context.json` (pokusy ve 4:45, 5:30 a 6:30 UTC). Ty běžíš v 5:15, 6:15 a 7:15 UTC. Den zpracuješ jen jednou. Tvoje práce je rozhodnout a napsat analýzu. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
 
 ## Postup
 
 1. Udělej `git pull origin main`. Pokud `data/analysis.json` už má `date` rovné dnešku (UTC, `date -u +%F`), dnešek je hotový. Nic nedělej a skonči se zprávou „dnes už hotovo“.
-2. Přečti `data/context.json`. Pokud `date` není dnešní, data ještě nedorazila. Nic nepiš a skonči se zprávou „context.json není dnešní“. Sama data nestahuj: síť v cloudu burzy a zpravodajské weby blokuje. Sběr běží na GitHubu a po nahrání dat tě spustí znovu.
+2. Přečti `data/context.json`. Pokud `date` není dnešní, data ještě nedorazila. Nic nepiš a skonči se zprávou „context.json není dnešní“. Sama data nestahuj: síť v cloudu burzy a zpravodajské weby blokuje. Sběr běží na GitHubu a za hodinu se spustíš znovu.
 3. Pole v kontextu:
    - `context`: ceny, Fear & Greed, páka a likvidace BTC, události, automatické spouštěče, titulky zpráv,
    - `task`: co přesně napsat (týdenní přehled, nebo upozornění) a vyhodnocení minulých předpovědí,
