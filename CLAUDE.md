@@ -13,7 +13,7 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. M�
 - Routine teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejnou routine: repo `tokanfilip-dev/trading`, cron `15 5,6,7 * * *`, bez konektorů, prompt „Postupuj podle ROUTINE.md“.
 
 ## Pravidla od Filipa
-- Všechno musí být zdarma, platí se jen kredity Claude API. Žádný Make.com ani jiné placené služby.
+- Všechno musí být zdarma. Platí se jen stávající předplatné Claude, žádné API kredity navíc. Žádný Make.com ani jiné placené služby.
 - Všechno musí jít přenést: jeden repozitář na osobním GitHubu (`tokanfilip-dev/trading`), žádná závislost na firemním účtu (OAKS LAB).
 - Emaily mají chodit jen tehdy, když se něco děje. Denní souhrn cen nechce.
 - Předpovědi se po 7 dnech automaticky vyhodnocují (úspěšnost, Brier skóre), takže je drž kalibrované a měřitelné.
