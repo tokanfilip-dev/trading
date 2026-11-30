@@ -1,44 +1,88 @@
 {
-  "date": "2026-11-29",
-  "reason": "Týdenní přehled; automatický spouštěč: Tesla +5,2 % za den.",
-  "headline": "Krypto v extrémním strachu kolem 60 tisíc USD, Nvidia čeká na slyšení v Kongresu, Tesla roste o 5 %",
+  "date": "2026-11-30",
+  "reason": "Pondělní týdenní přehled: BTC po nejhorším měsíci od 2022, rebound techu a AI čipů.",
+  "headline": "BTC −25 % za listopad, akcie AI čipů a Tesla se odrážejí",
+  "summary": [
+    "BTC 58 897 USD, listopad nejhorší od 2022; Fear & Greed 19",
+    "NVDA +18 % za 5 dní, TSLA +18 % na zprávách o fúzi se SpaceX",
+    "1. 12.: Huang před Kongresem; 9. 12. Fed a výsledky Broadcomu"
+  ],
   "points": [
-    {"asset": "BTC", "title": "Rekordní odliv z ETF, nálada na dně", "what": "BTC je na 59 986 USD (+1,1 % za den, +0,4 % za 5 dní), 18 % pod 50denním průměrem. Fear & Greed je 11 (Extreme Fear). Bitcoinové ETF v listopadu hlásí rekordní odliv kolem 5,5 mld. USD (Decrypt); část zdrojů uvádí nižší průběžná čísla, přesné měsíční číslo jsem neověřil.", "why": "Odliv z ETF odebírá instituční poptávku. Zároveň extrémní strach často bývá kontrariánský signál, ale sám o sobě dno neurčuje.", "impact": "negativní"},
-    {"asset": "BTC", "title": "Páka je vyčištěná, ne přeplněná", "what": "Funding na OKX +0,0048 % za 8 h (ročně ~5 %), na Hyperliquid ~11 % ročně. Likvidace za 24 h na OKX jsou vyrovnané (longy 5,3 M, shorty 5,8 M USD). Open interest BTC perpetuálů ~4,3 mld. USD.", "why": "Nízký funding a malé likvidace znamenají, že trh není přeplněný longy a pohyb dolů by nebyl křečový. Poměr účtů long/short 3,0 ale ukazuje, že retail stále sází na růst.", "impact": "neutrální"},
-    {"asset": "ETH", "title": "Slabší než BTC", "what": "ETH 1 661 USD, 21,6 % pod 50denním průměrem, za 5 dní -1,0 %. SOL (+3,4 % za 5 dní) a ADA (+0,9 %) drží lépe.", "why": "Kryptotitulky řeší pád tokenu WLFI a obavy z rodinných kryptoprojektů Trumpa; nálada na altcoiny je opatrná. Přímou vazbu na cenu ETH jsem neověřil.", "impact": "negativní"},
-    {"asset": "TSLA", "title": "Tesla +5,2 % na 400 USD", "what": "Tesla ve čtvrtek/pátek 27. 11. vzrostla o 5,2 % na 400 USD, za 5 dní +6,8 %, 5,9 % nad 50denním průměrem. Jako jediná z velkých akcií je nad průměrem spolu s AAPL a BRK.B.", "why": "Konkrétní spouštěč se mi přes web search nepodařilo potvrdit; v listopadu Tesla roste i díky očekávání vyšší výroby Cybercab. Nevím jistě, proč se hýbala právě tento den.", "impact": "pozitivní"},
-    {"asset": "NVDA", "title": "Politické riziko kolem Huanga", "what": "NVDA 150,49 USD (+0,8 %), 25,6 % pod 50denním průměrem, titulky zmiňují 'death cross'. Jensen Huang měl podle Axios a dalších zdrojů začátkem prosince vypovídat před Kongresem kvůli vztahům s Megaspeed; Colette Kress je dočasně CEO. Titulky z agregátoru zmiňují i Huangův návrat do čela firmy, to jsem nedokázal ověřit.", "why": "Slyšení o národní bezpečnosti a čipech pro Čínu může přinést regulační riziko pro prodeje čipů i vedení firmy. Výsledek je nejistý.", "impact": "negativní"},
-    {"asset": "AMZN", "title": "AWS re:Invent začíná 30. 11.", "what": "AMZN +4,0 % za den na 254,12 USD, za 5 dní -1,3 %. Od 30. 11. do 4. 12. běží konference AWS re:Invent (termín je odhad).", "why": "Očekávají se nové AI čipy Trainium a cloudové služby; cloud tvoří většinu zisku Amazonu. Zároveň běží Cyber Monday.", "impact": "pozitivní"},
-    {"asset": "TSM", "title": "Čipy se odrazily", "what": "TSM +3,2 % za den na 353,34 USD, ale stále 15 % pod 50denním průměrem. META +3,1 % (5 dní +5,5 %), GOOGL poblíž 52týdenního minima (kolem 263 USD podle TradingKey).", "why": "Sektor AI je po silném listopadovém poklesu (Nasdaq zhruba -5 %) citlivý na každou zprávu; odraz může být technický.", "impact": "neutrální"}
+    {
+      "asset": "BTC",
+      "title": "Nejhorší měsíc od roku 2022",
+      "what": "BTC ztratil za listopad ~25 % (~350 mld. USD tržní kapitalizace), ETF odlivy kolem 5,8–6 mld. USD. Dnes po zavření odchází Strategy z indexů MSCI.",
+      "why": "Nucená prodeje pasivních fondů a odlivy z ETF tlačí cenu; zároveň je páka vyčištěná (funding ~+5 % ročně).",
+      "impact": "negativní"
+    },
+    {
+      "asset": "NVDA",
+      "title": "Odraz o 18 %, ale před slyšením Huanga",
+      "what": "NVDA za 5 dní +18 %, stále 26 % pod 50denním průměrem. Huang má podle médií 1. 12. vystoupit neveřejně před výbory Kongresu.",
+      "why": "Riziko headlinů kolem kauzy může odraz zvrátit; přesné datum a obsah slyšení nejsou oficiálně potvrzené.",
+      "impact": "neutrální"
+    },
+    {
+      "asset": "TSLA",
+      "title": "Zprávy o fúzi Tesly se SpaceX",
+      "what": "WSJ píše, že fúze se blíží; TSLA +2 % dnes, +18 % za týden.",
+      "why": "Trh oceňuje možnou prémii; jde o neoficiální zprávy, bez potvrzení firem.",
+      "impact": "pozitivní"
+    },
+    {
+      "asset": "TSM",
+      "title": "Čipový sektor se odrazil",
+      "what": "TSM +4 % dnes, +15 % za 5 dní; AVGO +3,9 % dnes.",
+      "why": "Obnovená důvěra v AI poptávku před výsledky Broadcomu 9. 12.; konkrétní spouštěč dnes ve zprávách chybí.",
+      "impact": "pozitivní"
+    }
   ],
   "forecasts": [
-    {"asset": "BTC", "direction": "flat", "probability": 0.5, "range_low_pct": -8, "range_high_pct": 8,
-     "reasoning": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl.",
-     "invalidation": "Denní zavření pod 55 000 USD nebo nad 65 000 USD."},
-    {"asset": "ETH", "direction": "down", "probability": 0.45, "range_low_pct": -10, "range_high_pct": 6,
-     "reasoning": "Relativní slabost vůči BTC a 21 % pod 50denním průměrem; mírný sklon dolů, nízká jistota.",
-     "invalidation": "Návrat nad 1 800 USD."},
-    {"asset": "TSLA", "direction": "flat", "probability": 0.45, "range_low_pct": -7, "range_high_pct": 6,
-     "reasoning": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení.",
-     "invalidation": "Zavření nad 425 USD nebo pod 375 USD."},
-    {"asset": "NVDA", "direction": "flat", "probability": 0.4, "range_low_pct": -9, "range_high_pct": 8,
-     "reasoning": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles.",
-     "invalidation": "Pohyb nad ±2 % po slyšení."},
-    {"asset": "AMZN", "direction": "up", "probability": 0.5, "range_low_pct": -5, "range_high_pct": 7,
-     "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně.",
-     "invalidation": "Zavření pod 240 USD."}
+    {
+      "asset": "BTC",
+      "direction": "flat",
+      "probability": 0.5,
+      "range_low_pct": -8,
+      "range_high_pct": 8,
+      "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu.",
+      "invalidation": "Pokles pod 55 000 USD nebo nový prudký nárůst odlivů z ETF."
+    },
+    {
+      "asset": "NVDA",
+      "direction": "down",
+      "probability": 0.52,
+      "range_low_pct": -10,
+      "range_high_pct": 3,
+      "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování.",
+      "invalidation": "Klidné slyšení bez nových obvinění a pokračující růst čipů."
+    },
+    {
+      "asset": "TSLA",
+      "direction": "up",
+      "probability": 0.5,
+      "range_low_pct": -8,
+      "range_high_pct": 8,
+      "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi.",
+      "invalidation": "Oficiální popření rozhovorů nebo zpráva o zrušení."
+    }
   ],
   "watch_next": [
-    "30. 11. – 4. 12.: AWS re:Invent (Trainium, AI služby)",
-    "Začátek prosince: slyšení Jensena Huanga a Nvidia před Kongresem",
-    "Pátek 4. 12.: americká zpráva o zaměstnanosti za listopad, vliv na očekávání kolem Fedu",
-    "Toky bitcoinových ETF po rekordním listopadovém odlivu",
-    "BTC kolem 55 000 a 65 000 USD jako hranice pro změnu nálady"
+    "1. 12.: Huang před výbory Kongresu (datum neoficiální)",
+    "4. 12.: konec AWS re:Invent; 9. 12. Fed a výsledky Broadcomu",
+    "Odlivy z BTC ETF po odchodu Strategy z MSCI"
   ],
   "sources": [
-    {"title": "Axios – Huang agrees to face Congress", "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"},
-    {"title": "Euronews – Huang and Lutnick summoned to testify", "url": "https://www.euronews.com/2026/11/13/ex-nvidia-ceo-huang-and-us-commerce-secretary-howard-lutnick-summoned-to-testify-before-co"},
-    {"title": "Decrypt – Bitcoin ETFs monthly outflow record", "url": "https://decrypt.co"},
-    {"title": "Trefis – What triggered the move in Tesla stock", "url": "https://www.trefis.com/stock/tsla/articles2/624104/what-triggered-the-move-in-tesla-stock/2026-11-10"}
+    {
+      "title": "Bravenewcoin: MSCI odstraní Strategy 30. 11.",
+      "url": "https://bravenewcoin.com/insights/msci-strategy-removal-mstr-bitcoin-november-30"
+    },
+    {
+      "title": "Axios: Huang před Kongresem",
+      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+    },
+    {
+      "title": "Broadcom: výsledky 9. 12. 2026",
+      "url": "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
+    }
   ]
 }

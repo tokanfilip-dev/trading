@@ -1,29 +1,261 @@
 {
-  "verified": "2026-11-29",
+  "verified": "2026-11-30",
   "events": [
-    {"id": "amzn-reinvent-2026", "d": "2026-11-30", "e": "2026-12-04", "a": "AMZN", "cat": "stk", "t": "AWS re:Invent", "n": "Hlavní konference AWS: nové AI čipy (Trainium) a cloudové služby. Cloud tvoří většinu zisku Amazonu.", "ok": false, "hi": false},
-    {"id": "fomc-2026-12", "d": "2026-12-09", "a": "FED", "cat": "mac", "t": "Fed — rozhodnutí o sazbách (FOMC)", "n": "Poslední zasedání roku s novými projekcemi. Hýbe akciemi i Bitcoinem zároveň.", "ok": true, "hi": true},
-    {"id": "avgo-q4fy26", "d": "2026-12-10", "a": "AVGO", "cat": "stk", "t": "Broadcom — výsledky Q4 FY2026", "n": "Klíčové kvůli tržbám z AI čipů na zakázku (Google, Meta).", "ok": false, "hi": false},
-    {"id": "tsla-deliveries-q4-2026", "d": "2027-01-02", "a": "TSLA", "cat": "stk", "t": "Tesla — dodávky aut za Q4 2026", "n": "Čísla dodávek bývají první větší pohyb roku u TSLA.", "ok": false, "hi": true},
-    {"id": "ces-2027", "d": "2027-01-06", "e": "2027-01-09", "a": "NVDA", "cat": "stk", "t": "CES 2027 (Las Vegas)", "n": "NVIDIA tu tradičně ukazuje nové GPU pro hráče a AI PC.", "ok": false, "hi": false},
-    {"id": "tsm-q4-2026", "d": "2027-01-14", "a": "TSM", "cat": "stk", "t": "TSMC — výsledky Q4 2026", "n": "Výhled TSMC se bere jako barometr poptávky po AI čipech pro celý sektor.", "ok": false, "hi": false},
-    {"id": "fomc-2027-01", "d": "2027-01-27", "a": "FED", "cat": "mac", "t": "Fed — první zasedání 2027", "n": "Termíny Fedu na 2027 zatím nejsou zveřejněné.", "ok": false, "hi": true},
-    {"id": "msft-q2fy27", "d": "2027-01-27", "a": "MSFT", "cat": "stk", "t": "Microsoft — výsledky Q2 FY2027", "n": "Růst Azure a výdaje na AI datacentra.", "ok": false, "hi": true},
-    {"id": "meta-q4-2026", "d": "2027-01-27", "a": "META", "cat": "stk", "t": "Meta — výsledky Q4 2026", "n": "Investice do AI a výhled reklamních tržeb.", "ok": false, "hi": false},
-    {"id": "tsla-q4-2026", "d": "2027-01-27", "a": "TSLA", "cat": "stk", "t": "Tesla — výsledky Q4 2026", "n": "Marže, robotaxi a Optimus. Komentáře Muska často pohnou cenou víc než čísla.", "ok": false, "hi": true},
-    {"id": "aapl-q1fy27", "d": "2027-01-28", "a": "AAPL", "cat": "stk", "t": "Apple — výsledky Q1 FY2027", "n": "Vánoční čtvrtletí: prodeje iPhonu 17.", "ok": false, "hi": true},
-    {"id": "googl-q4-2026", "d": "2027-02-03", "a": "GOOGL", "cat": "stk", "t": "Alphabet — výsledky Q4 2026", "n": "Google Cloud, Gemini a vyhledávání.", "ok": false, "hi": false},
-    {"id": "amzn-q4-2026", "d": "2027-02-04", "a": "AMZN", "cat": "stk", "t": "Amazon — výsledky Q4 2026", "n": "Vánoční sezóna a růst AWS.", "ok": false, "hi": false},
-    {"id": "nvda-q4fy27", "d": "2027-02-24", "a": "NVDA", "cat": "stk", "t": "NVIDIA — výsledky Q4 FY2027", "n": "Nejsledovanější výsledky roku. Investing.com uvádí 24. 2., NVIDIA zatím nepotvrdila.", "ok": false, "hi": true},
-    {"id": "brk-letter-2027", "d": "2027-02-27", "a": "BRK.B", "cat": "stk", "t": "Berkshire — výroční dopis a výsledky", "n": "Tradičně poslední sobotu v únoru.", "ok": false, "hi": false},
-    {"id": "aapl-spring-2027", "d": "2027-03-02", "a": "AAPL", "cat": "stk", "t": "Apple — jarní novinky: iPhone 18e, nový iPad", "n": "Podle Bloombergu únor–březen 2027. Apple nic neoznámil.", "ok": false, "hi": false},
-    {"id": "nvda-gtc-2027", "d": "2027-03-15", "e": "2027-03-18", "a": "NVDA", "cat": "stk", "t": "NVIDIA GTC 2027 — nové AI čipy", "n": "Hlavní akce, kde NVIDIA představuje další generaci datacenter GPU. Zdroje uvádí 14.–18. nebo 15.–18. 3.", "ok": false, "hi": true},
-    {"id": "googl-cloudnext-2027", "d": "2027-04-13", "e": "2027-04-15", "a": "GOOGL", "cat": "stk", "t": "Google Cloud Next 2027", "n": "Las Vegas. Termín zveřejnil Google.", "ok": true, "hi": false},
-    {"id": "brk-agm-2027", "d": "2027-05-01", "a": "BRK.B", "cat": "stk", "t": "Berkshire — valná hromada (Omaha)", "n": "První sobota v květnu.", "ok": false, "hi": false},
-    {"id": "googl-io-2027", "d": "2027-05-11", "e": "2027-05-12", "a": "GOOGL", "cat": "stk", "t": "Google I/O 2027", "n": "Nové modely Gemini a Android. Přesný termín Google zatím neoznámil.", "ok": false, "hi": false},
-    {"id": "msft-build-2027", "d": "2027-05-18", "a": "MSFT", "cat": "stk", "t": "Microsoft Build 2027", "n": "Copilot a AI nástroje pro vývojáře. Termín zatím neoznámen.", "ok": false, "hi": false},
-    {"id": "aapl-wwdc-2027", "d": "2027-06-07", "e": "2027-06-11", "a": "AAPL", "cat": "stk", "t": "Apple WWDC 2027", "n": "iOS 21 a podle Bloombergu možná první chytré brýle Apple.", "ok": false, "hi": true},
-    {"id": "aapl-iphone-2027", "d": "2027-09-08", "a": "AAPL", "cat": "stk", "t": "Apple — iPhone k 20. výročí", "n": "Podzimní akce: výroční iPhone a přepracované Apple Watch Series 13.", "ok": false, "hi": true},
-    {"id": "meta-connect-2027", "d": "2027-09-15", "a": "META", "cat": "stk", "t": "Meta Connect 2027", "n": "Brýle Ray-Ban / Orion a AI asistent.", "ok": false, "hi": false}
+    {
+      "id": "amzn-reinvent-2026",
+      "d": "2026-11-30",
+      "e": "2026-12-04",
+      "a": "AMZN",
+      "cat": "stk",
+      "t": "AWS re:Invent",
+      "n": "Hlavní konference AWS (Las Vegas): nové AI čipy (Trainium) a cloudové služby. Cloud tvoří většinu zisku Amazonu.",
+      "ok": true,
+      "hi": false
+    },
+    {
+      "id": "nvda-huang-congress-2026-12",
+      "d": "2026-12-01",
+      "a": "NVDA",
+      "cat": "stk",
+      "t": "Huang před Kongresem (neveřejně)",
+      "n": "Zavřená slyšení ke kauze Nvidie; datum 1. 12. uvádí jen část médií, výbory ho nepotvrdily.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "fomc-2026-12",
+      "d": "2026-12-09",
+      "a": "FED",
+      "cat": "mac",
+      "t": "Fed — rozhodnutí o sazbách (FOMC)",
+      "n": "Poslední zasedání roku s novými projekcemi. Hýbe akciemi i Bitcoinem zároveň.",
+      "ok": true,
+      "hi": true
+    },
+    {
+      "id": "avgo-q4fy26",
+      "d": "2026-12-09",
+      "a": "AVGO",
+      "cat": "stk",
+      "t": "Broadcom — výsledky Q4 FY2026",
+      "n": "Po zavření trhu, hovor 17:00 ET. Klíčové kvůli tržbám z AI čipů; vlastní výhled firmy ~34,8 mld. USD.",
+      "ok": true,
+      "hi": true
+    },
+    {
+      "id": "tsla-deliveries-q4-2026",
+      "d": "2027-01-02",
+      "a": "TSLA",
+      "cat": "stk",
+      "t": "Tesla — dodávky aut za Q4 2026",
+      "n": "Čísla dodávek bývají první větší pohyb roku u TSLA.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "ces-2027",
+      "d": "2027-01-06",
+      "e": "2027-01-09",
+      "a": "NVDA",
+      "cat": "stk",
+      "t": "CES 2027 (Las Vegas)",
+      "n": "NVIDIA tu tradičně ukazuje nové GPU pro hráče a AI PC.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "tsm-q4-2026",
+      "d": "2027-01-14",
+      "a": "TSM",
+      "cat": "stk",
+      "t": "TSMC — výsledky Q4 2026",
+      "n": "Výhled TSMC se bere jako barometr poptávky po AI čipech pro celý sektor.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "fomc-2027-01",
+      "d": "2027-01-27",
+      "a": "FED",
+      "cat": "mac",
+      "t": "Fed — první zasedání 2027",
+      "n": "Termíny Fedu na 2027 zatím nejsou zveřejněné.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "msft-q2fy27",
+      "d": "2027-01-27",
+      "a": "MSFT",
+      "cat": "stk",
+      "t": "Microsoft — výsledky Q2 FY2027",
+      "n": "Růst Azure a výdaje na AI datacentra.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "meta-q4-2026",
+      "d": "2027-01-27",
+      "a": "META",
+      "cat": "stk",
+      "t": "Meta — výsledky Q4 2026",
+      "n": "Investice do AI a výhled reklamních tržeb.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "tsla-q4-2026",
+      "d": "2027-01-27",
+      "a": "TSLA",
+      "cat": "stk",
+      "t": "Tesla — výsledky Q4 2026",
+      "n": "Marže, robotaxi a Optimus. Komentáře Muska často pohnou cenou víc než čísla.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "aapl-q1fy27",
+      "d": "2027-01-28",
+      "a": "AAPL",
+      "cat": "stk",
+      "t": "Apple — výsledky Q1 FY2027",
+      "n": "Vánoční čtvrtletí: prodeje iPhonu 17.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "googl-q4-2026",
+      "d": "2027-02-03",
+      "a": "GOOGL",
+      "cat": "stk",
+      "t": "Alphabet — výsledky Q4 2026",
+      "n": "Google Cloud, Gemini a vyhledávání.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "amzn-q4-2026",
+      "d": "2027-02-04",
+      "a": "AMZN",
+      "cat": "stk",
+      "t": "Amazon — výsledky Q4 2026",
+      "n": "Vánoční sezóna a růst AWS.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "nvda-q4fy27",
+      "d": "2027-02-24",
+      "a": "NVDA",
+      "cat": "stk",
+      "t": "NVIDIA — výsledky Q4 FY2027",
+      "n": "Nejsledovanější výsledky roku. Investing.com uvádí 24. 2., NVIDIA zatím nepotvrdila.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "brk-letter-2027",
+      "d": "2027-02-27",
+      "a": "BRK.B",
+      "cat": "stk",
+      "t": "Berkshire — výroční dopis a výsledky",
+      "n": "Tradičně poslední sobotu v únoru.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "aapl-spring-2027",
+      "d": "2027-03-02",
+      "a": "AAPL",
+      "cat": "stk",
+      "t": "Apple — jarní novinky: iPhone 18e, nový iPad",
+      "n": "Podle Bloombergu únor–březen 2027. Apple nic neoznámil.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "nvda-gtc-2027",
+      "d": "2027-03-15",
+      "e": "2027-03-18",
+      "a": "NVDA",
+      "cat": "stk",
+      "t": "NVIDIA GTC 2027 — nové AI čipy",
+      "n": "Hlavní akce, kde NVIDIA představuje další generaci datacenter GPU. Zdroje uvádí 14.–18. nebo 15.–18. 3.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "googl-cloudnext-2027",
+      "d": "2027-04-13",
+      "e": "2027-04-15",
+      "a": "GOOGL",
+      "cat": "stk",
+      "t": "Google Cloud Next 2027",
+      "n": "Las Vegas. Termín zveřejnil Google.",
+      "ok": true,
+      "hi": false
+    },
+    {
+      "id": "brk-agm-2027",
+      "d": "2027-05-01",
+      "a": "BRK.B",
+      "cat": "stk",
+      "t": "Berkshire — valná hromada (Omaha)",
+      "n": "První sobota v květnu.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "googl-io-2027",
+      "d": "2027-05-11",
+      "e": "2027-05-12",
+      "a": "GOOGL",
+      "cat": "stk",
+      "t": "Google I/O 2027",
+      "n": "Nové modely Gemini a Android. Přesný termín Google zatím neoznámil.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "msft-build-2027",
+      "d": "2027-05-18",
+      "a": "MSFT",
+      "cat": "stk",
+      "t": "Microsoft Build 2027",
+      "n": "Copilot a AI nástroje pro vývojáře. Termín zatím neoznámen.",
+      "ok": false,
+      "hi": false
+    },
+    {
+      "id": "aapl-wwdc-2027",
+      "d": "2027-06-07",
+      "e": "2027-06-11",
+      "a": "AAPL",
+      "cat": "stk",
+      "t": "Apple WWDC 2027",
+      "n": "iOS 21 a podle Bloombergu možná první chytré brýle Apple.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "aapl-iphone-2027",
+      "d": "2027-09-08",
+      "a": "AAPL",
+      "cat": "stk",
+      "t": "Apple — iPhone k 20. výročí",
+      "n": "Podzimní akce: výroční iPhone a přepracované Apple Watch Series 13.",
+      "ok": false,
+      "hi": true
+    },
+    {
+      "id": "meta-connect-2027",
+      "d": "2027-09-15",
+      "a": "META",
+      "cat": "stk",
+      "t": "Meta Connect 2027",
+      "n": "Brýle Ray-Ban / Orion a AI asistent.",
+      "ok": false,
+      "hi": false
+    }
   ]
 }
