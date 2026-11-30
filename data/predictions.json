@@ -73,5 +73,50 @@
     ],
     "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně.",
     "resolved": false
+  },
+  {
+    "id": "2026-11-30-BTC",
+    "created": "2026-11-30",
+    "due": "2026-12-07",
+    "asset": "BTC",
+    "direction": "flat",
+    "probability": 0.5,
+    "price_at": 58896.578125,
+    "range": [
+      -8,
+      8
+    ],
+    "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-30-NVDA",
+    "created": "2026-11-30",
+    "due": "2026-12-07",
+    "asset": "NVDA",
+    "direction": "down",
+    "probability": 0.52,
+    "price_at": 148.46499633789062,
+    "range": [
+      -10,
+      3
+    ],
+    "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování.",
+    "resolved": false
+  },
+  {
+    "id": "2026-11-30-TSLA",
+    "created": "2026-11-30",
+    "due": "2026-12-07",
+    "asset": "TSLA",
+    "direction": "up",
+    "probability": 0.5,
+    "price_at": 407.9800109863281,
+    "range": [
+      -8,
+      8
+    ],
+    "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi.",
+    "resolved": false
   }
 ]

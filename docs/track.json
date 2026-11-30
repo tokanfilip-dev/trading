@@ -2,9 +2,42 @@
   "updated": "2026-11-30",
   "stats": {
     "resolved": 0,
-    "open": 5
+    "open": 8
   },
   "recent": [
+    {
+      "created": "2026-11-30",
+      "due": "2026-12-07",
+      "asset": "TSLA",
+      "direction": "up",
+      "probability": 0.5,
+      "resolved": false,
+      "change": null,
+      "hit": null,
+      "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi."
+    },
+    {
+      "created": "2026-11-30",
+      "due": "2026-12-07",
+      "asset": "NVDA",
+      "direction": "down",
+      "probability": 0.52,
+      "resolved": false,
+      "change": null,
+      "hit": null,
+      "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování."
+    },
+    {
+      "created": "2026-11-30",
+      "due": "2026-12-07",
+      "asset": "BTC",
+      "direction": "flat",
+      "probability": 0.5,
+      "resolved": false,
+      "change": null,
+      "hit": null,
+      "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu."
+    },
     {
       "created": "2026-11-29",
       "due": "2026-12-06",

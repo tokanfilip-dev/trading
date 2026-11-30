@@ -1,5 +1,69 @@
 [
   {
+    "generated": "2026-11-30T15:13+00:00",
+    "kind": "weekly",
+    "headline": "BTC −25 % za listopad, akcie AI čipů a Tesla se odrážejí",
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Nejhorší měsíc od roku 2022",
+        "what": "BTC ztratil za listopad ~25 % (~350 mld. USD tržní kapitalizace), ETF odlivy kolem 5,8–6 mld. USD. Dnes po zavření odchází Strategy z indexů MSCI.",
+        "why": "Nucená prodeje pasivních fondů a odlivy z ETF tlačí cenu; zároveň je páka vyčištěná (funding ~+5 % ročně).",
+        "impact": "negativní"
+      },
+      {
+        "asset": "NVDA",
+        "title": "Odraz o 18 %, ale před slyšením Huanga",
+        "what": "NVDA za 5 dní +18 %, stále 26 % pod 50denním průměrem. Huang má podle médií 1. 12. vystoupit neveřejně před výbory Kongresu.",
+        "why": "Riziko headlinů kolem kauzy může odraz zvrátit; přesné datum a obsah slyšení nejsou oficiálně potvrzené.",
+        "impact": "neutrální"
+      },
+      {
+        "asset": "TSLA",
+        "title": "Zprávy o fúzi Tesly se SpaceX",
+        "what": "WSJ píše, že fúze se blíží; TSLA +2 % dnes, +18 % za týden.",
+        "why": "Trh oceňuje možnou prémii; jde o neoficiální zprávy, bez potvrzení firem.",
+        "impact": "pozitivní"
+      },
+      {
+        "asset": "TSM",
+        "title": "Čipový sektor se odrazil",
+        "what": "TSM +4 % dnes, +15 % za 5 dní; AVGO +3,9 % dnes.",
+        "why": "Obnovená důvěra v AI poptávku před výsledky Broadcomu 9. 12.; konkrétní spouštěč dnes ve zprávách chybí.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "flat",
+        "probability": 0.5,
+        "range_low_pct": -8,
+        "range_high_pct": 8,
+        "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu.",
+        "invalidation": "Pokles pod 55 000 USD nebo nový prudký nárůst odlivů z ETF."
+      },
+      {
+        "asset": "NVDA",
+        "direction": "down",
+        "probability": 0.52,
+        "range_low_pct": -10,
+        "range_high_pct": 3,
+        "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování.",
+        "invalidation": "Klidné slyšení bez nových obvinění a pokračující růst čipů."
+      },
+      {
+        "asset": "TSLA",
+        "direction": "up",
+        "probability": 0.5,
+        "range_low_pct": -8,
+        "range_high_pct": 8,
+        "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi.",
+        "invalidation": "Oficiální popření rozhovorů nebo zpráva o zrušení."
+      }
+    ]
+  },
+  {
     "generated": "2026-11-29T17:26+00:00",
     "kind": "weekly",
     "headline": "Krypto v extrémním strachu kolem 60 tisíc USD, Nvidia čeká na slyšení v Kongresu, Tesla roste o 5 %",
