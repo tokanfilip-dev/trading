@@ -1,8 +1,21 @@
 {
   "alerted": [
-    "TSLA:2026-11-27"
+    "TSLA:2026-11-27",
+    "AVGO:2026-12-01",
+    "ev:nvda-huang-congress-2026-12:-1"
   ],
-  "last_sent": "2026-11-30",
+  "last_sent": "2026-12-02",
   "alerts_on": [],
-  "published": "2026-11-30"
+  "published": "2026-11-30",
+  "published_keys": [
+    "2026-12-02-morning"
+  ],
+  "sent_log": [
+    {
+      "date": "2026-12-02",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "Čipy rostou, Buffettova zpráva nepotvrzena, před Fedem 9.12."
+    }
+  ]
 }
