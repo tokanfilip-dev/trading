@@ -13,7 +13,10 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. M�
 - Učení: `scripts/learning.py` počítá trend a historický základ (3 roky, kam se aktivum pohnulo za 7 dní v podobné situaci), kalibraci a srovnání AI se statistikou. Ráno vznikají předpovědi pro všech 14 aktiv. Ranní tým (zpravodaj, kvant, kritik) se řídí `docs/strategy.md` a typ emailu (daily/summary/breaking/none) vybírá podle `docs/editorial.md`.
 - Nedělní vylepšovatel (`IMPROVER.md`, routine v neděli 17:00 UTC) podle výsledků a Filipových připomínek (GitHub issues) sám přepisuje `docs/strategy.md` a `docs/editorial.md`. Nápady na kód zapisuje do `docs/improvements.md`, případně je připraví ve větvi `claude/improve-…`.
 - Alternativa bez routine: `briefing.yml` s volbou `standalone`, kdy celý běh jde přes Claude API klíč (Secret `ANTHROPIC_API_KEY` s kreditem).
-- Routine teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejnou routine: repo `tokanfilip-dev/trading`, cron `15 5,6,7 * * *`, bez konektorů, prompt „Postupuj podle ROUTINE.md“.
+- Routines teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejné dvě, obě s repem `tokanfilip-dev/trading`, bez konektorů, s nástroji Bash, Read, Write, Edit, Glob, Grep, WebSearch, WebFetch a Agent, model Sonnet:
+  - ranní tým: cron `15 5,6,7,11,17 * * *`, prompt „Postupuj podle ROUTINE.md“,
+  - vylepšovatel: cron `0 17 * * 0`, prompt „Postupuj podle IMPROVER.md“.
+  Firemní routines pak vypni na claude.ai/code/routines.
 
 ## Pravidla od Filipa
 - Všechno musí být zdarma. Platí se jen stávající předplatné Claude, žádné API kredity navíc. Žádný Make.com ani jiné placené služby.
