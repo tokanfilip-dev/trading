@@ -5,9 +5,14 @@ Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a v 
 ## Postup
 
 1. `git pull origin main`. Přečti `data/context.json` (pole `date`, `slot`, `context`, `task`, `must_publish`).
-2. **Je hotovo, nebo data nedorazila?**
-   - Pokud `data/analysis.json` má stejné `date` i `slot` jako kontext, tento běh je hotový. Skonči se zprávou „hotovo“.
-   - Pokud `date` v kontextu není dnešní (UTC, `date -u +%F`), data ještě nedorazila. Skonči se zprávou „context.json není dnešní“. Data sám nestahuj, síť v cloudu burzy a zpravodajské weby blokuje.
+2. **Je hotovo, nebo chybí data?** Nejdřív urči aktuální běh: dnešní datum (UTC, `date -u +%F`) a slot podle hodiny UTC (před 9:00 `morning`, 9–14 `midday`, jinak `evening`).
+   - Pokud `data/analysis.json` má dnešní `date` a stejný `slot` jako aktuální běh, je hotovo. Skonči se zprávou „hotovo“.
+   - Pokud `data/context.json` nemá dnešní `date` a aktuální `slot`, **vyžádej si čerstvá data**. Sám je nestahuj, síť v cloudu burzy a zpravodajské weby blokuje. Postup:
+     ```bash
+     echo "{\"requested\": \"$(date -u +%FT%TZ)\"}" > data/collect-request.json
+     git add data/collect-request.json && git commit -q -m "request collect $(date -u +%F)" && git push -q origin main
+     ```
+     Tím se na GitHubu okamžitě spustí sběr. Pak čekej: každých 60 s `git pull -q origin main` a zkontroluj `data/context.json`, nejvýš 15 minut. Jakmile je kontext z tohoto běhu, pokračuj krokem 3. Když data do 15 minut nedorazí, skonči se zprávou „sběr dat nedoběhl“.
 3. Přečti `docs/strategy.md` (jak předpovídat) a `docs/editorial.md` (jaký email poslat).
 4. **Ranní běh (`slot` = `morning`).** Pracuj jako tým. Pomocí nástroje Agent spusť **paralelně dva subagenty** a každému předej potřebný výřez z kontextu:
    - **Zpravodaj:** přes web search ověří 3–5 nejdůležitějších zpráv z titulků (co se stalo, proč, s čísly) a vrátí body ve formátu `points`.

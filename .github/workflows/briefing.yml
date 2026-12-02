@@ -1,9 +1,13 @@
 name: Market briefing — collect
 
 on:
+  # Reliable path: the Claude routine pushes data/collect-request.json when today's data is missing,
+  # which starts this workflow within seconds. GitHub's scheduler below is only a fallback: it can run hours late.
+  push:
+    branches: [main]
+    paths: ['data/collect-request.json']
   schedule:
-    # Three attempts because GitHub sometimes drops scheduled runs; later ones skip once today's data exists.
-    # The push of data/context.json fires the Claude routine, which writes data/analysis.json.
+    # Later scheduled attempts skip once today's morning data exists.
     - cron: '45 4 * * *'
     - cron: '30 5 * * *'
     - cron: '30 6 * * *'
