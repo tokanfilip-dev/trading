@@ -6,7 +6,7 @@ S Filipem mluv vždy česky, i v krátkých průběžných zprávách.
 Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. Má dvě části:
 - `docs/` je statický dashboard na GitHub Pages: TradingView widgety, páka a likvidace BTC (OKX, Bybit, Hyperliquid), hlídané hladiny, kalendář, halving (mempool.space) a archiv.
 - Ranní běh má tři kroky:
-  1. **4:45, 5:30 a 6:30 UTC** (GitHub plánované běhy občas vynechá, proto tři pokusy; po úspěchu se další přeskočí) spustí `.github/workflows/briefing.yml` příkaz `scripts/briefing.py --collect`. Ten stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS), páku a likvidace a zapíše `data/context.json`.
+  1. Sběr dat spouští hlavně **routine sama**: když data chybí, pushne `data/collect-request.json`, to během vteřin spustí workflow, a počká na něj. GitHub plánovač (4:45, 5:30, 6:30 UTC) je jen záloha, umí se zpozdit o hodiny. Workflow `.github/workflows/briefing.yml` příkaz `scripts/briefing.py --collect`. Ten stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS), páku a likvidace a zapíše `data/context.json`.
   2. **5:15, 6:15 a 7:15 UTC** běží Claude jako routine v cloudu podle `ROUTINE.md` (den zpracuje jednou; v cloudu nemá přístup na burzy, data musí přijít z GitHubu). Rozhodne, jestli se něco děje, a zapíše `data/analysis.json`. V pondělí navíc ověří `docs/events.json`.
   3. Push souboru `data/analysis.json` spustí `.github/workflows/publish.yml` (`--publish`). Ten aktualizuje data dashboardu, uloží předpovědi a pošle email.
 - Během dne: sběr dat v 10:45 a 16:45 UTC, routine v 11:15 a 17:15 UTC posílá jen horké novinky (`slot` midday/evening).
