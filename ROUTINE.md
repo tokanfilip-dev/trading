@@ -16,7 +16,7 @@ Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a v 
 3. Přečti `docs/strategy.md` (jak předpovídat) a `docs/editorial.md` (jaký email poslat).
 4. **Ranní běh (`slot` = `morning`).** Pracuj jako tým. Pomocí nástroje Agent spusť **paralelně dva subagenty** a každému předej potřebný výřez z kontextu:
    - **Zpravodaj:** přes web search ověří 3–5 nejdůležitějších zpráv z titulků (co se stalo, proč, s čísly) a vrátí body ve formátu `points`.
-   - **Kvant:** pro všech 14 aktiv navrhne předpověď na 7 dní. Vychází ze statistického základu, trendu, páky, tvých dosavadních výsledků (kalibrace, kde jsi porážel statistiku) a z `docs/strategy.md`. U každého aktiva uvede, o kolik se odchyluje od statistiky a proč.
+   - **Kvant:** pro všech 16 aktiv navrhne předpověď na 7 dní. Vychází ze statistického základu, trendu, páky, tvých dosavadních výsledků (kalibrace, kde jsi porážel statistiku) a z `docs/strategy.md`. U každého aktiva uvede, o kolik se odchyluje od statistiky a proč.
    - Pak spusť **třetího subagenta, Kritika**. Dostane návrh předpovědí, sekci „TVOJE DOSAVADNÍ VÝSLEDKY“ a `docs/strategy.md`. Hledá přehnanou sebejistotu, ignorování statistiky bez důvodu a rozpor se zprávami, a vrátí konkrétní opravy.
    - Ty jako šéfredaktor vše spojíš, rozhodneš typ emailu podle `docs/editorial.md` a zapíšeš `data/analysis.json`.
 5. **Kontrola během dne (`slot` = `midday` nebo `evening`).** Projdi titulky a spouštěče. Horkou novinku podle `docs/editorial.md` napiš jen tehdy, když opravdu je a ještě nezazněla („UŽ DNES NAHLÁŠENO“). Jinak **nic nezapisuj ani necommituj** a skonči se zprávou „nic horkého“.
@@ -48,7 +48,7 @@ Nic jiného v repozitáři neměň. Strategii a redakční pravidla upravuje ned
 }
 ```
 
-- Ráno jsou `forecasts` **povinné pro všech 14 aktiv**: AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, BTC, ETH, SOL, ADA. U 3–4 nejzajímavějších nastav `highlight: true`, ty půjdou do emailu. Ostatní uvidí dashboard a všechny se po 7 dnech vyhodnotí.
+- Ráno jsou `forecasts` **povinné pro všech 16 aktiv**: BTC, SPX (S&P 500), NDX (Nasdaq 100), AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. U indexů vezmi v úvahu, že pohyb nad ±2 % za týden je u nich vzácnější. Při předpovědích využij i sekci MAKRO (VIX, výnosy dluhopisů, dolar). U 3–4 nejzajímavějších nastav `highlight: true`, ty půjdou do emailu. Ostatní uvidí dashboard a všechny se po 7 dnech vyhodnotí.
 - Horká novinka má 1 bod a nejvýš 2 předpovědi.
 - `email: "none"` znamená, že se email nepošle, ale předpovědi se ráno i tak uloží.
 

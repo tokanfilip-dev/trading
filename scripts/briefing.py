@@ -45,7 +45,10 @@ DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "")
 EMAIL_ENABLED = os.environ.get("EMAIL_ENABLED", "").lower() in ("1", "true", "yes")
 
 ASSETS = [
-    # sym, yfinance ticker, name, kind, alert threshold (% daily move)
+    # sym, yfinance ticker, name, kind, alert threshold (% daily move); order = display order
+    {"sym": "BTC",   "yf": "BTC-USD", "name": "Bitcoin",            "kind": "crypto", "th": 5},
+    {"sym": "SPX",   "yf": "^GSPC",   "name": "S&P 500",            "kind": "index",  "th": 2},
+    {"sym": "NDX",   "yf": "^NDX",    "name": "Nasdaq 100",         "kind": "index",  "th": 2.5},
     {"sym": "AAPL",  "yf": "AAPL",    "name": "Apple",              "kind": "stock",  "th": 4},
     {"sym": "NVDA",  "yf": "NVDA",    "name": "NVIDIA",             "kind": "stock",  "th": 4},
     {"sym": "MSFT",  "yf": "MSFT",    "name": "Microsoft",          "kind": "stock",  "th": 4},
@@ -56,11 +59,17 @@ ASSETS = [
     {"sym": "META",  "yf": "META",    "name": "Meta",               "kind": "stock",  "th": 4},
     {"sym": "TSLA",  "yf": "TSLA",    "name": "Tesla",              "kind": "stock",  "th": 5},
     {"sym": "BRK.B", "yf": "BRK-B",   "name": "Berkshire Hathaway", "kind": "stock",  "th": 3},
-    {"sym": "BTC",   "yf": "BTC-USD", "name": "Bitcoin",            "kind": "crypto", "th": 5},
     {"sym": "ETH",   "yf": "ETH-USD", "name": "Ethereum",           "kind": "crypto", "th": 6},
     {"sym": "SOL",   "yf": "SOL-USD", "name": "Solana",             "kind": "crypto", "th": 8},
     {"sym": "ADA",   "yf": "ADA-USD", "name": "Cardano",            "kind": "crypto", "th": 8},
 ]
+# Watched for context only, no forecasts.
+MACRO = [
+    {"sym": "VIX",   "yf": "^VIX",     "name": "VIX (strach na akciích)"},
+    {"sym": "US10Y", "yf": "^TNX",     "name": "Výnos 10letých US dluhopisů (%)"},
+    {"sym": "DXY",   "yf": "DX-Y.NYB", "name": "Dolarový index"},
+]
+MACRO_NOW: dict = {}
 BY_SYM = {a["sym"]: a for a in ASSETS}
 NEWS_QUERIES = {
     # group label: (Google News query, how many, time window)
@@ -68,7 +77,8 @@ NEWS_QUERIES = {
     "Big tech (AAPL, MSFT, GOOGL, META)": ("Apple OR Microsoft OR Alphabet OR Meta stock", 8, "1d"),
     "AMZN, TSLA, BRK.B": ("Amazon OR Tesla OR \"Berkshire Hathaway\" stock", 8, "1d"),
     "Krypto": ("bitcoin OR ethereum OR solana OR cardano", 8, "1d"),
-    "Makro": ("\"Federal Reserve\" OR inflation OR \"jobs report\" markets", 6, "1d"),
+    "Akciové indexy (SPX, NDX)": ("\"S&P 500\" OR Nasdaq stock market", 8, "1d"),
+    "Makro": ("\"Federal Reserve\" OR inflation OR \"jobs report\" OR \"Treasury yields\" markets", 6, "1d"),
     "Bitcoin a kvantové počítače": ("bitcoin quantum", 4, "3d"),
 }
 YAHOO_RSS = ("https://feeds.finance.yahoo.com/rss/2.0/headline?s="
@@ -114,7 +124,7 @@ SERIES: dict = {}  # sym -> 3 years of daily closes, used for trend features and
 
 
 def fetch_prices() -> dict:
-    df = yf.download([a["yf"] for a in ASSETS], period="3y", interval="1d",
+    df = yf.download([a["yf"] for a in ASSETS + MACRO], period="3y", interval="1d",
                      progress=False, auto_adjust=False, threads=False)["Close"]
     out = {}
     for a in ASSETS:
@@ -136,7 +146,20 @@ def fetch_prices() -> dict:
             "vs50": (last / float(s.tail(50).mean()) - 1) * 100,
             "date": str(s.index[-1].date()),
         }
+    for m in MACRO:
+        s = df[m["yf"]].dropna() if m["yf"] in df else []
+        if len(s) >= 6:
+            last = float(s.iloc[-1])
+            MACRO_NOW[m["sym"]] = {"value": round(last, 2), "d1": round(last - float(s.iloc[-2]), 2),
+                                   "d5": round(last - float(s.iloc[-6]), 2), "y_pct": round(float((s.tail(252) < last).mean()) * 100)}
     return out
+
+
+def fmt_macro_for_prompt() -> str:
+    return "\n".join(
+        f"{m['sym']:6} {m['name']}: {MACRO_NOW[m['sym']]['value']} (za den {MACRO_NOW[m['sym']]['d1']:+}, za 5 dní "
+        f"{MACRO_NOW[m['sym']]['d5']:+}; výš než {MACRO_NOW[m['sym']]['y_pct']} % dní za poslední rok)"
+        for m in MACRO if m["sym"] in MACRO_NOW) or "nedostupné"
 
 
 def fetch_fear_greed():
@@ -652,7 +675,7 @@ def current_slot(now: datetime) -> str:
 
 def analysis_task(slot: str, mode: str, resolved: list) -> str:
     if slot == "morning":
-        task = ("RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 14 aktiv (forecasts) a 3–4 nejzajímavější označ highlight=true. "
+        task = ("RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 16 aktiv (forecasts) a 3–4 nejzajímavější označ highlight=true. "
                 "Typ emailu (email) vyber podle docs/editorial.md: daily, summary, nebo none."
                 + (" Je pondělí: podle docs/editorial.md zvaž summary." if mode == "weekly" else ""))
     else:
@@ -843,6 +866,7 @@ def main() -> int:
         f"TREND A HISTORICKÝ ZÁKLAD (3 roky dat; 'statistika říká' = nejčastější výsledek v podobné situaci):\n"
         f"{fmt_tech_for_prompt(tech, base) or 'nedostupné'}\n\n"
         f"TVOJE DOSAVADNÍ VÝSLEDKY:\n{fmt_learning(ls)}\n\n"
+        f"MAKRO (jen pro kontext, bez předpovědí):\n{fmt_macro_for_prompt()}\n\n"
         f"Fear & Greed (krypto): {(str(fg['value']) + ' ' + fg['label']) if fg else 'nedostupné'}\n\n"
         f"BTC PÁKA A LIKVIDACE:\n{fmt_derivs_for_prompt(derivs)}\n\n"
         f"UDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n{fmt_events_for_prompt(upcoming, today)}\n\n"
@@ -883,7 +907,7 @@ def main() -> int:
     save_json(DERIVS_FILE, derivs)
     save_json(PRICES_FILE, {"updated": now.isoformat(timespec="minutes"),
                             "prices": {k: {"price": v["price"], "d1": round(v["d1"], 2), "date": v["date"]} for k, v in prices.items()},
-                            "tech": tech, "base_rates": base})
+                            "tech": tech, "base_rates": base, "macro": MACRO_NOW})
     save_track(preds, today)
 
     if args.collect:

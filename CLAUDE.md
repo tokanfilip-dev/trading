@@ -3,14 +3,14 @@
 S Filipem mluv vždy česky, i v krátkých průběžných zprávách.
 
 ## Co to je
-Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA. Má dvě části:
+Osobní tržní přehled pro S&P 500, Nasdaq 100, top 10 amerických akcií a BTC, ETH, SOL a ADA. Má dvě části:
 - `docs/` je statický dashboard na GitHub Pages: TradingView widgety, páka a likvidace BTC (OKX, Bybit, Hyperliquid), hlídané hladiny, kalendář, halving (mempool.space) a archiv.
 - Ranní běh má tři kroky:
   1. Sběr dat spouští hlavně **routine sama**: když data chybí, pushne `data/collect-request.json`, to během vteřin spustí workflow, a počká na něj. GitHub plánovač (4:45, 5:30, 6:30 UTC) je jen záloha, umí se zpozdit o hodiny. Workflow `.github/workflows/briefing.yml` příkaz `scripts/briefing.py --collect`. Ten stáhne ceny (yfinance), zprávy (Google News, Yahoo a CoinDesk RSS), páku a likvidace a zapíše `data/context.json`.
   2. **5:15, 6:15 a 7:15 UTC** běží Claude jako routine v cloudu podle `ROUTINE.md` (den zpracuje jednou; v cloudu nemá přístup na burzy, data musí přijít z GitHubu). Rozhodne, jestli se něco děje, a zapíše `data/analysis.json`. V pondělí navíc ověří `docs/events.json`.
   3. Push souboru `data/analysis.json` spustí `.github/workflows/publish.yml` (`--publish`). Ten aktualizuje data dashboardu, uloží předpovědi a pošle email.
 - Během dne: sběr dat v 10:45 a 16:45 UTC, routine v 11:15 a 17:15 UTC posílá jen horké novinky (`slot` midday/evening).
-- Učení: `scripts/learning.py` počítá trend a historický základ (3 roky, kam se aktivum pohnulo za 7 dní v podobné situaci), kalibraci a srovnání AI se statistikou. Ráno vznikají předpovědi pro všech 14 aktiv. Ranní tým (zpravodaj, kvant, kritik) se řídí `docs/strategy.md` a typ emailu (daily/summary/breaking/none) vybírá podle `docs/editorial.md`.
+- Učení: `scripts/learning.py` počítá trend a historický základ (3 roky, kam se aktivum pohnulo za 7 dní v podobné situaci), kalibraci a srovnání AI se statistikou. Ráno vznikají předpovědi pro všech 16 aktiv (BTC, S&P 500, Nasdaq 100, top 10 akcií, ETH, SOL, ADA). VIX, výnos 10letých dluhopisů a dolarový index jsou jen kontext (MACRO ve skriptu). Ranní tým (zpravodaj, kvant, kritik) se řídí `docs/strategy.md` a typ emailu (daily/summary/breaking/none) vybírá podle `docs/editorial.md`.
 - Nedělní vylepšovatel (`IMPROVER.md`, routine v neděli 17:00 UTC) podle výsledků a Filipových připomínek (GitHub issues) sám přepisuje `docs/strategy.md` a `docs/editorial.md`. Nápady na kód zapisuje do `docs/improvements.md`, případně je připraví ve větvi `claude/improve-…`.
 - Alternativa bez routine: `briefing.yml` s volbou `standalone`, kdy celý běh jde přes Claude API klíč (Secret `ANTHROPIC_API_KEY` s kreditem).
 - Routines teď běží na firemním účtu Claude (OAKS LAB). Při přechodu na osobní účet vytvoř stejné dvě, obě s repem `tokanfilip-dev/trading`, bez konektorů, s nástroji Bash, Read, Write, Edit, Glob, Grep, WebSearch, WebFetch a Agent, model Sonnet:

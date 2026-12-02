@@ -120,6 +120,7 @@ a:hover{text-decoration:underline}
 .ab-cry{background:var(--cry-bg);color:var(--cry)}
 .ab-stk{background:var(--stk-bg);color:var(--stk)}
 .ab-mac{background:var(--mac-bg);color:var(--mac)}
+.ab-idx{background:var(--sf3);color:var(--tx)}
 .tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10.5px;font-weight:600;white-space:nowrap}
 .t-ok{background:var(--up-bg);color:var(--up)}
 .t-est{background:var(--sf2);color:var(--tx2)}
@@ -458,6 +459,9 @@ tr.open .caret{transform:rotate(90deg)}
 
 <script>
 const ASSETS = [
+  {sym:'BTC',  name:'Bitcoin',            tv:'BITSTAMP:BTCUSD', kind:'btc'},
+  {sym:'SPX',  name:'S&P 500',            tv:'FOREXCOM:SPXUSD', kind:'idx'},
+  {sym:'NDX',  name:'Nasdaq 100',         tv:'FOREXCOM:NSXUSD', kind:'idx'},
   {sym:'AAPL', name:'Apple',              tv:'NASDAQ:AAPL',   kind:'stk'},
   {sym:'NVDA', name:'NVIDIA',             tv:'NASDAQ:NVDA',   kind:'stk'},
   {sym:'MSFT', name:'Microsoft',          tv:'NASDAQ:MSFT',   kind:'stk'},
@@ -468,14 +472,19 @@ const ASSETS = [
   {sym:'META', name:'Meta',               tv:'NASDAQ:META',   kind:'stk'},
   {sym:'TSLA', name:'Tesla',              tv:'NASDAQ:TSLA',   kind:'stk'},
   {sym:'BRK.B',name:'Berkshire Hathaway', tv:'NYSE:BRK.B',    kind:'stk'},
-  {sym:'BTC',  name:'Bitcoin',            tv:'BITSTAMP:BTCUSD', kind:'btc'},
   {sym:'ETH',  name:'Ethereum',           tv:'BITSTAMP:ETHUSD', kind:'cry'},
   {sym:'SOL',  name:'Solana',             tv:'COINBASE:SOLUSD', kind:'cry'},
   {sym:'ADA',  name:'Cardano',            tv:'COINBASE:ADAUSD', kind:'cry'},
 ];
+const MACRO = [
+  {sym:'VIX',   name:'VIX (strach na akciích)', tv:'CAPITALCOM:VIX'},
+  {sym:'US10Y', name:'Výnos 10letých US dluhopisů', tv:'FRED:DGS10'},
+  {sym:'DXY',   name:'Dolarový index',          tv:'CAPITALCOM:DXY'},
+];
 const BY = Object.fromEntries(ASSETS.map(a => [a.sym, a]));
 const STOCKS = ASSETS.filter(a => a.kind === 'stk');
-const COINS = ASSETS.filter(a => a.kind !== 'stk');
+const COINS = ASSETS.filter(a => a.kind === 'btc' || a.kind === 'cry');
+const INDICES = ASSETS.filter(a => a.kind === 'idx');
 const CZE = [{sym:'CEZ',name:'ČEZ'},{sym:'KOMB',name:'Komerční banka'},{sym:'ERBAG',name:'Erste'},{sym:'MONET',name:'Moneta'}];
 
 const RISKS = [
@@ -518,6 +527,7 @@ function tv(el, type, cfg) {
 }
 tv($('tv-tape'), 'ticker-tape', {symbols: ASSETS.map(a => ({proName: a.tv, title: a.sym})), showSymbolLogo: true, displayMode: 'adaptive'});
 tv($('tv-quotes'), 'market-quotes', {width: '100%', height: 574, showSymbolLogo: true, symbolsGroups: [
+  {name: 'Indexy', symbols: [...INDICES, ...MACRO].map(a => ({name: a.tv, displayName: a.name}))},
   {name: 'Akcie', symbols: STOCKS.map(a => ({name: a.tv, displayName: a.name}))},
   {name: 'Krypto', symbols: COINS.map(a => ({name: a.tv, displayName: a.name}))},
 ]});
@@ -541,7 +551,7 @@ const iso = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') 
 const fmt = d => d.getDate() + '. ' + (d.getMonth()+1) + '.';
 const dow = d => d.toLocaleDateString('cs-CZ',{weekday:'short'});
 const TODAY = dayStart(new Date());
-$('today').textContent = new Date().toLocaleDateString('cs-CZ',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ' · Bitcoin, krypto, top 10 akcií, makro';
+$('today').textContent = new Date().toLocaleDateString('cs-CZ',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ' · Bitcoin, S&P 500, Nasdaq, top 10 akcií, krypto, makro';
 
 const span = ev => { const s = Math.round((parse(ev.d) - TODAY) / DAY); return {s, e: ev.e ? Math.round((parse(ev.e) - TODAY) / DAY) : s}; };
 function whenText(ev) {
@@ -657,7 +667,7 @@ function renderBrief(latest) {
   const pts = latest.points.map(p => `<li><div><div class="pt-t"><span class="imp ${esc(p.impact)}" title="${esc(p.impact)}"></span><span class="ab ab-${BY[p.asset]?.kind || 'mac'}">${esc(p.asset)}</span><span>${esc(p.title)}</span></div>
     <p class="pt-w">${esc(p.what)}</p><p class="pt-w"><b>Proč:</b> ${esc(p.why)}</p></div></li>`).join('');
   const watch = (latest.watch_next || []).length ? `<div><div class="eyebrow" style="margin-bottom:6px">Co sledovat dál</div><p class="pt-w">${latest.watch_next.map(esc).join(' · ')}</p></div>` : '';
-  $('brief').innerHTML = `<div class="eyebrow">01 · ${latest.kind === 'weekly' ? 'Týdenní přehled' : 'Upozornění'} · ${esc(when)}</div>
+  $('brief').innerHTML = `<div class="eyebrow">01 · ${KIND[latest.kind] || 'Přehled'} · ${esc(when)}</div>
     <h2 class="brief-h">${esc(latest.headline)}</h2>
     ${(latest.summary || []).length ? `<ul class="sum">${latest.summary.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
     <ol class="pts">${pts}</ol>${watch}`;
@@ -901,6 +911,7 @@ async function loadAlerts() {
 }
 
 const DIR_SHORT = {up:'▲', down:'▼', flat:'●'};
+const KIND = {daily:'Ranní přehled', summary:'Souhrn', breaking:'Horká novinka', weekly:'Týdenní přehled'};
 let BASE = {};
 function mdToHtml(src) {
   const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_(.+?)_/g, '<i>$1</i>').replace(/`(.+?)`/g, '<code>$1</code>');
@@ -941,7 +952,7 @@ function renderArchive(history, track) {
   $('hist-n').textContent = hist.length ? hist.length + ' starších' : '';
   $('hist').innerHTML = hist.map(h => {
     const g = new Date(h.generated);
-    return `<details class="hi"><summary><span class="hi-d">${fmt(g)}<small>${h.kind === 'weekly' ? 'týdenní' : 'upozornění'}</small></span><span class="hi-t">${esc(h.headline)}</span></summary>
+    return `<details class="hi"><summary><span class="hi-d">${fmt(g)}<small>${(KIND[h.kind] || 'přehled').toLowerCase()}</small></span><span class="hi-t">${esc(h.headline)}</span></summary>
       <div class="hi-b">${h.points.map(p => `<div><b>${esc(p.asset)} · ${esc(p.title)}</b><br>${esc(p.what)}</div>`).join('')}
       ${h.forecasts.length ? `<div>Předpovědi: ${h.forecasts.map(f => `${esc(f.asset)} ${DIR_SHORT[f.direction] || ''} ${Math.round(f.probability * 100)} %`).join(' · ')}</div>` : ''}</div></details>`;
   }).join('') || '<p class="muted" style="padding:16px">Zatím žádné starší analýzy. Archiv se plní s každým ranním během, který něco publikuje.</p>';
