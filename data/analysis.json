@@ -1,88 +1,204 @@
 {
-  "date": "2026-11-30",
-  "reason": "Pondělní týdenní přehled: BTC po nejhorším měsíci od 2022, rebound techu a AI čipů.",
-  "headline": "BTC −25 % za listopad, akcie AI čipů a Tesla se odrážejí",
+  "date": "2026-12-02",
+  "slot": "morning",
+  "email": "daily",
+  "reason": "Středa, všední den: podle editorial.md ráno daily; týden je rušný (Fed a Broadcom 9.12.), ale pondělní souhrn už byl.",
+  "headline": "Čipy rostou, Buffettova zpráva nepotvrzena, před Fedem 9.12.",
   "summary": [
-    "BTC 58 897 USD, listopad nejhorší od 2022; Fear & Greed 19",
-    "NVDA +18 % za 5 dní, TSLA +18 % na zprávách o fúzi se SpaceX",
-    "1. 12.: Huang před Kongresem; 9. 12. Fed a výsledky Broadcomu"
+    "AVGO +5,4 %, TSM +3,5 %, NVDA +2,7 % za den; MSFT -2,4 %.",
+    "BTC 59 730 USD, Fear&Greed 12; likvidace shortů $10,2 M vs longů $7,6 M.",
+    "9.12.: rozhodnutí Fedu a výsledky Broadcomu padají na konec 7denního okna."
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "Nejhorší měsíc od roku 2022",
-      "what": "BTC ztratil za listopad ~25 % (~350 mld. USD tržní kapitalizace), ETF odlivy kolem 5,8–6 mld. USD. Dnes po zavření odchází Strategy z indexů MSCI.",
-      "why": "Nucená prodeje pasivních fondů a odlivy z ETF tlačí cenu; zároveň je páka vyčištěná (funding ~+5 % ročně).",
+      "asset": "NVDA",
+      "title": "Huang před Kongresem kvůli Číně",
+      "what": "Podle Axios souhlasil Huang s vystoupením před Kongresem kvůli vazbám na ženu podezřelou ze špionáže pro Čínu; přesné datum se liší. Zprávy o jeho rezignaci jsou nepotvrzené.",
+      "why": "Regulační a reputační riziko kolem exportu čipů do Číny.",
       "impact": "negativní"
     },
     {
-      "asset": "NVDA",
-      "title": "Odraz o 18 %, ale před slyšením Huanga",
-      "what": "NVDA za 5 dní +18 %, stále 26 % pod 50denním průměrem. Huang má podle médií 1. 12. vystoupit neveřejně před výbory Kongresu.",
-      "why": "Riziko headlinů kolem kauzy může odraz zvrátit; přesné datum a obsah slyšení nejsou oficiálně potvrzené.",
+      "asset": "BRK.B",
+      "title": "Titulky hlásí úmrtí Buffetta (nepotvrzeno)",
+      "what": "Yahoo, NPR a Al Jazeera nesou titulky o Buffettově úmrtí v 96 letech, ale ověřovací vyhledávání je nepotvrdilo. Akcie BRK.B -0,07 %.",
+      "why": "Nejistota ohledně nástupnictví by mohla zvýšit rozptyl; vedení už v listopadu převzal Greg Abel.",
       "impact": "neutrální"
     },
     {
-      "asset": "TSLA",
-      "title": "Zprávy o fúzi Tesly se SpaceX",
-      "what": "WSJ píše, že fúze se blíží; TSLA +2 % dnes, +18 % za týden.",
-      "why": "Trh oceňuje možnou prémii; jde o neoficiální zprávy, bez potvrzení firem.",
+      "asset": "AVGO",
+      "title": "Broadcom +5,4 % před výsledky",
+      "what": "Akcie vyrostla o 5,4 % za den a o 9 % za 5 dní; výsledky Q4 FY2026 jsou 9.12. Morgan Stanley označuje Broadcom za lídra další fáze trhu.",
+      "why": "Vysoká očekávání dělají z výsledků binární událost.",
       "impact": "pozitivní"
     },
     {
-      "asset": "TSM",
-      "title": "Čipový sektor se odrazil",
-      "what": "TSM +4 % dnes, +15 % za 5 dní; AVGO +3,9 % dnes.",
-      "why": "Obnovená důvěra v AI poptávku před výsledky Broadcomu 9. 12.; konkrétní spouštěč dnes ve zprávách chybí.",
-      "impact": "pozitivní"
+      "asset": "BTC",
+      "title": "Bitcoin kolem 60 000 USD, extrémní strach",
+      "what": "BTC je 17,5 % pod MA50, Fear&Greed 12, funding nízký (+9 % ročně). Zdroje k MSCI a Strategy si odporují.",
+      "why": "Extrémní strach a nízká páka dávají prostor pro odraz i další pokles.",
+      "impact": "neutrální"
     }
   ],
   "forecasts": [
     {
-      "asset": "BTC",
+      "asset": "AAPL",
       "direction": "flat",
-      "probability": 0.5,
-      "range_low_pct": -8,
-      "range_high_pct": 8,
-      "reasoning": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu.",
-      "invalidation": "Pokles pod 55 000 USD nebo nový prudký nárůst odlivů z ETF."
+      "probability": 0.44,
+      "range_low_pct": -3,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 44 %, držím se jí; bez vlastní události, nízká volatilita.",
+      "invalidation": "Pohyb nad ±2 % po Fedu 9.12. by flat vyvrátil.",
+      "highlight": false
     },
     {
       "asset": "NVDA",
-      "direction": "down",
-      "probability": 0.52,
+      "direction": "up",
+      "probability": 0.46,
       "range_low_pct": -10,
-      "range_high_pct": 3,
-      "reasoning": "Po +18 % za týden a před slyšením Huanga je riziko korekce vyšší než pokračování.",
-      "invalidation": "Klidné slyšení bez nových obvinění a pokračující růst čipů."
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 48 % (21 % pod MA50), jdu těsně pod ni kvůli nejistotě kolem Huangova slyšení v Kongresu; zprávy o rezignaci jsou nepotvrzené.",
+      "invalidation": "Negativní výstup z jednání v Kongresu nebo nová omezení exportu do Číny by směr obrátily dolů.",
+      "highlight": true
+    },
+    {
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.4,
+      "range_low_pct": -4,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká flat 42 % (up 38 %), držím se jí; RSI 20 je přeprodané, ale chybí katalyzátor.",
+      "invalidation": "Pokles pod -2 % při dalším prodeji technologií by flat vyvrátil.",
+      "highlight": false
+    },
+    {
+      "asset": "GOOGL",
+      "direction": "flat",
+      "probability": 0.38,
+      "range_low_pct": -6,
+      "range_high_pct": 7,
+      "reasoning": "Bez podmínky flat 38 % (up 36 %), bez odchylky; po +6 % za 5 dní není důvod volit směr.",
+      "invalidation": "Pohyb nad ±2 % kvůli Fedu nebo AI zprávám by flat vyvrátil.",
+      "highlight": false
+    },
+    {
+      "asset": "AMZN",
+      "direction": "flat",
+      "probability": 0.44,
+      "range_low_pct": -5,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 46 %, o 2 body níž kvůli rozpačité reakci na AWS re:Invent.",
+      "invalidation": "Pohyb nad ±2 % po Fedu by flat vyvrátil.",
+      "highlight": false
+    },
+    {
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.45,
+      "range_low_pct": -8,
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká up 48 % (pod MA50, medián +1,5 %), mírně níž kvůli Broadcomu 9.12. a +3,5 % za den.",
+      "invalidation": "Slabé výsledky Broadcomu nebo zhoršení kolem Číny by vedly k poklesu.",
+      "highlight": false
+    },
+    {
+      "asset": "AVGO",
+      "direction": "up",
+      "probability": 0.38,
+      "range_low_pct": -12,
+      "range_high_pct": 13,
+      "reasoning": "Statistika říká up 39 %, rozdíl proti flat 27 % je malý; Q4 výsledky 9.12. jsou binární událost po +9 % za 5 dní.",
+      "invalidation": "Výhled pod očekáváním 9.12. by pohyb obrátil výrazně dolů.",
+      "highlight": true
+    },
+    {
+      "asset": "META",
+      "direction": "flat",
+      "probability": 0.5,
+      "range_low_pct": -4,
+      "range_high_pct": 5,
+      "reasoning": "Statistika flat 61 % je z malého vzorku (n=46), obecně jen 34 %, proto stahuji na 50 %.",
+      "invalidation": "Pohyb nad ±2 % kvůli Fedu nebo AI zprávám by flat vyvrátil.",
+      "highlight": false
     },
     {
       "asset": "TSLA",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -10,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká down 42 % (11,8 % nad MA50, +10 % za 5 dní); o 2 body níž kvůli zprávám o fúzi se SpaceX.",
+      "invalidation": "Potvrzení fúze nebo další růst nad +4 % by předpověď vyvrátily.",
+      "highlight": false
+    },
+    {
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.55,
+      "range_low_pct": -3,
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika říká flat 73 %; snižuji, protože titulky hlásí Buffettovo úmrtí a web search to nepotvrdil, takže je to nejistota, ne fakt. Trh zatím reagoval klidně (-0,07 %).",
+      "invalidation": "Pokles nad -2 % kvůli nejistotě o vedení by flat vyvrátil.",
+      "highlight": true
+    },
+    {
+      "asset": "BTC",
       "direction": "up",
-      "probability": 0.5,
+      "probability": 0.37,
       "range_low_pct": -8,
-      "range_high_pct": 8,
-      "reasoning": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi.",
-      "invalidation": "Oficiální popření rozhovorů nebo zpráva o zrušení."
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 35 %; o 2 body výš kvůli Fear&Greed 12, nízkému fundingu (+9 % ročně) a převaze likvidací shortů. Proti stojí -17 % pod MA50 a Fed 9.12.",
+      "invalidation": "Propad pod 57 000 USD nebo likvidace longů při hawkish Fedu by směr zrušily.",
+      "highlight": true
+    },
+    {
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.42,
+      "range_low_pct": -12,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká down 44 % (medián -0,8 %), o 2 body níž kvůli extrémnímu strachu a možnému odrazu; trend je stále dolů.",
+      "invalidation": "Odraz BTC nad 63 000 USD a ETH nad 1 800 USD by předpověď vyvrátil.",
+      "highlight": false
+    },
+    {
+      "asset": "SOL",
+      "direction": "up",
+      "probability": 0.41,
+      "range_low_pct": -12,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 43 % (down 39 %), rozdíl je malý, proto jen o 2 body níž.",
+      "invalidation": "Ztráta 68 USD a BTC pod 57 000 USD by směr obrátily.",
+      "highlight": false
+    },
+    {
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.45,
+      "range_low_pct": -13,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká down 48 % (medián -1,4 %), o 3 body níž kvůli extrémnímu strachu na trhu; vlastní zpráva chybí.",
+      "invalidation": "Společný odraz krypta o víc než 8 % by předpověď vyvrátil.",
+      "highlight": false
     }
   ],
+  "strategy_changes": [],
   "watch_next": [
-    "1. 12.: Huang před výbory Kongresu (datum neoficiální)",
-    "4. 12.: konec AWS re:Invent; 9. 12. Fed a výsledky Broadcomu",
-    "Odlivy z BTC ETF po odchodu Strategy z MSCI"
+    "9.12. rozhodnutí Fedu (FOMC)",
+    "9.12. výsledky Broadcomu Q4 FY2026",
+    "Huangovo jednání v Kongresu"
   ],
   "sources": [
     {
-      "title": "Bravenewcoin: MSCI odstraní Strategy 30. 11.",
-      "url": "https://bravenewcoin.com/insights/msci-strategy-removal-mstr-bitcoin-november-30"
-    },
-    {
-      "title": "Axios: Huang před Kongresem",
+      "title": "Axios: Jensen Huang agrees to face Congress",
       "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
     },
     {
-      "title": "Broadcom: výsledky 9. 12. 2026",
-      "url": "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
+      "title": "SCMP: US Congress widens Nvidia probe",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials"
+    },
+    {
+      "title": "Cointelegraph: MSCI keeps digital asset treasury companies in indexes",
+      "url": "https://cointelegraph.com/news/msci-keeps-digital-asset-treasury-companies-indexes"
     }
   ]
 }
