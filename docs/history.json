@@ -1,5 +1,200 @@
 [
   {
+    "generated": "2026-12-03T05:18+00:00",
+    "kind": "daily",
+    "headline": "Před FOMC: BTC kolem 59 tis., NVDA pod tlakem, AVGO před výsledky",
+    "summary": [
+      "BTC 59 078 USD, -17,8 % pod MA50; Fear & Greed 13",
+      "NVDA -3,2 % včera, 23 % pod MA50; Broadcom hlásí 9.12.",
+      "FOMC 9.12.; výnos 10letých 5,08 %, dolar 105"
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "Huang před Kongresem, akcie klesají",
+        "what": "Titulky: slyšení kvůli pašování čipů, NVDA -3,2 % na 151,72 USD. Detaily jsem neověřil.",
+        "why": "Exportní a regulatorní riziko tlačí na polovodiče.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "BTC",
+        "title": "BTC u 60 tis., kvantové obavy",
+        "what": "BTC 59 078 USD, Extreme Fear 13; titulky mluví o obavách z kvantových počítačů (neověřeno).",
+        "why": "Nejistota kolem bezpečnosti podpisů a vysoké sazby tlačí na riziková aktiva.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "SPX",
+        "title": "Trh čeká FOMC 9.12.",
+        "what": "Futures lehce dolů; výnos 10letých 5,08 %, dolarový index 105,04, trh zvažuje zvýšení sazeb.",
+        "why": "Vyšší výnosy snižují ocenění růstových akcií i krypta.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.37,
+        "range_low_pct": -9,
+        "range_high_pct": 6,
+        "reasoning": "Statistika je nerozhodná (up 36 %, down 35 %); k poklesu mírně sklání cena 17,8 % pod MA50, poměr long/short účtů na OKX 3,09 a převaha longových likvidací, proti stojí Extreme Fear (13).",
+        "invalidation": "Návrat nad MA20 (~61,6 tis. USD) s poklesem poměru long/short.",
+        "highlight": true
+      },
+      {
+        "asset": "SPX",
+        "direction": "flat",
+        "probability": 0.48,
+        "range_low_pct": -2.5,
+        "range_high_pct": 2.5,
+        "reasoning": "Drží se statistiky (flat 47 %); FOMC 9.12. a výnos 10letých 5,08 % přidávají riziko, VIX 18 je klidný.",
+        "invalidation": "Pokles pod MA50 při VIX nad 25 nebo jestřábí FOMC.",
+        "highlight": true
+      },
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -3,
+        "range_high_pct": 3,
+        "reasoning": "Odpovídá statistice (flat 45 %), FOMC a výsledky AVGO se vyrovnávají.",
+        "invalidation": "Výnos US10Y nad 5,3 % nebo silná reakce na AVGO.",
+        "highlight": false
+      },
+      {
+        "asset": "AAPL",
+        "direction": "flat",
+        "probability": 0.44,
+        "range_low_pct": -3,
+        "range_high_pct": 3.5,
+        "reasoning": "Statistika flat 44 %; nad MA50 a MA200, bez vlastního katalyzátoru.",
+        "invalidation": "Pokles pod MA50 (~344 USD) při slabosti trhu.",
+        "highlight": false
+      },
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.44,
+        "range_low_pct": -8,
+        "range_high_pct": 9,
+        "reasoning": "Statistika up 48 %, mírně níž kvůli tlaku z (neověřeného) slyšení v Kongresu a nejistotě kolem AVGO; cena 23 % pod MA50 podporuje odraz, volatilita je extrémní.",
+        "invalidation": "Zpřísnění exportních omezení či další negativní zprávy.",
+        "highlight": true
+      },
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.42,
+        "range_low_pct": -3,
+        "range_high_pct": 4,
+        "reasoning": "Statistika flat 42 % (up 38 %); RSI 24 je přeprodané, ale momentum je záporné.",
+        "invalidation": "Růst nad 3 % během dvou dní by znamenal odraz.",
+        "highlight": false
+      },
+      {
+        "asset": "GOOGL",
+        "direction": "flat",
+        "probability": 0.38,
+        "range_low_pct": -4,
+        "range_high_pct": 5,
+        "reasoning": "Statistika flat 38 %, bez odchylky; směr není jasný.",
+        "invalidation": "Průraz nad 300 USD nebo pod MA20 (~285 USD).",
+        "highlight": false
+      },
+      {
+        "asset": "AMZN",
+        "direction": "flat",
+        "probability": 0.46,
+        "range_low_pct": -3.5,
+        "range_high_pct": 3.5,
+        "reasoning": "Statistika flat 46 %; nad všemi průměry, bez katalyzátoru.",
+        "invalidation": "Pokles pod MA50 (~255 USD).",
+        "highlight": false
+      },
+      {
+        "asset": "TSM",
+        "direction": "up",
+        "probability": 0.45,
+        "range_low_pct": -6,
+        "range_high_pct": 8,
+        "reasoning": "Statistika up 48 %, mírně níž kvůli výsledkům AVGO 9.12., které hýbou celým sektorem.",
+        "invalidation": "Slabý výhled AVGO nebo další tlak na NVDA.",
+        "highlight": false
+      },
+      {
+        "asset": "AVGO",
+        "direction": "up",
+        "probability": 0.37,
+        "range_low_pct": -9,
+        "range_high_pct": 10,
+        "reasoning": "Statistika up 39 %, flat jen 27 %; výsledky Q4 9.12. po zavření (výhled ~34,8 mld. USD) přidávají binární riziko, proto nízká pravděpodobnost. Cena už +13 % za 5 dní.",
+        "invalidation": "Výhled AI tržeb pod očekáváním by obrátil na pokles.",
+        "highlight": true
+      },
+      {
+        "asset": "META",
+        "direction": "flat",
+        "probability": 0.55,
+        "range_low_pct": -3,
+        "range_high_pct": 4,
+        "reasoning": "Statistika flat 61 % při malém vzorku (n=46), proto níž; po +9,6 % za 5 dní bez vlastního katalyzátoru.",
+        "invalidation": "Zpráva o výdajích na AI nebo průraz nad 670 USD.",
+        "highlight": false
+      },
+      {
+        "asset": "TSLA",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -9,
+        "range_high_pct": 6,
+        "reasoning": "Statistika down 42 %; cena 11 % nad MA50 a +10 % za 5 dní, RSI 61, k tomu zprávy o zdržení čipu (neověřeno).",
+        "invalidation": "Udržení nad 420 USD s pozitivní zprávou o SpaceX.",
+        "highlight": false
+      },
+      {
+        "asset": "BRK.B",
+        "direction": "flat",
+        "probability": 0.65,
+        "range_low_pct": -2,
+        "range_high_pct": 2,
+        "reasoning": "Statistika flat 73 % při volatilitě 1,2 %/den; snížil jsem kvůli chybějící kalibraci a pozornosti kolem změny vedení.",
+        "invalidation": "Pohyb nad ±2 %, např. při propadu trhu.",
+        "highlight": false
+      },
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.44,
+        "range_low_pct": -12,
+        "range_high_pct": 6,
+        "reasoning": "Statistika down 44 %; cena 19,8 % pod MA50, slabost BTC a FOMC, Extreme Fear brzdí sázku na pokles.",
+        "invalidation": "Odraz BTC nad 62 tis. USD.",
+        "highlight": false
+      },
+      {
+        "asset": "SOL",
+        "direction": "up",
+        "probability": 0.38,
+        "range_low_pct": -12,
+        "range_high_pct": 9,
+        "reasoning": "Statistika up 43 %, snížil jsem kvůli slabosti BTC a vysoké korelaci; směr je téměř nerozhodný.",
+        "invalidation": "Pokles BTC pod 55 tis. USD.",
+        "highlight": false
+      },
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.45,
+        "range_low_pct": -13,
+        "range_high_pct": 5,
+        "reasoning": "Statistika down 48 %, mírně níž u volatilní alty; 25 % pod MA200, trend klesá.",
+        "invalidation": "Návrat nad MA20 (~0,149 USD) s rostoucím objemem.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-02T05:18+00:00",
     "kind": "daily",
     "headline": "Čipy rostou, Buffettova zpráva nepotvrzena, před Fedem 9.12.",
