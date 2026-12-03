@@ -1,12 +1,13 @@
 # Úkol pro ranní tým (routine)
 
-Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a každé 2 hodiny od 9:15 do 19:15 UTC (kontroly během dne). Data (ceny, trendy a historický základ, tvoje dosavadní výsledky, páku, události a zprávy) připravuje GitHub Action do `data/context.json`. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
+Spouští se v cloudu z účtu Claude v 5:20, 6:20 a 7:20 UTC (ranní běh, email má přijít v 7:30 pražského času) a každé 2 hodiny od 9:20 do 19:20 UTC (kontroly během dne). Data (ceny, trendy a historický základ, tvoje dosavadní výsledky, páku, události a zprávy) připravuje GitHub Action do `data/context.json`. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
 
 ## Postup
 
 1. `git pull origin main`. Přečti `data/context.json` (pole `date`, `slot`, `context`, `task`, `must_publish`).
 2. **Je hotovo? A jsou data čerstvá?** Nejdřív urči aktuální běh: dnešní datum (UTC, `date -u +%F`) a slot podle hodiny UTC (před 9:00 `morning`, jinak `intraday-HH`, například `intraday-11`).
    - Pokud `data/analysis.json` má dnešní `date` a stejný `slot` jako aktuální běh, je hotovo. Skonči se zprávou „hotovo“.
+   - **Ranní běh se píše až v 7:15 pražského času nebo později**, aby email přišel kolem 7:30. Pokud `TZ=Europe/Prague date +%H%M` vrátí méně než `0715`, skonči se zprávou „na ranní email je brzy“ a nic nevyžaduj ani nezapisuj. V zimě se tak ranní email píše v 6:20 UTC, v létě v 5:20 UTC.
    - Jinak si **vždy vyžádej čerstvá data**, pokud `data/context.json` nemá aktuální `slot` nebo je `collected_at` starší než 15 minut. Ceny musí odpovídat okamžiku analýzy: za hodinu se BTC může pohnout o 5 %. Sám je nestahuj, síť v cloudu burzy a zpravodajské weby blokuje. Postup:
      ```bash
      echo "{\"requested\": \"$(date -u +%FT%TZ)\"}" > data/collect-request.json
