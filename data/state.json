@@ -2,14 +2,18 @@
   "alerted": [
     "TSLA:2026-11-27",
     "AVGO:2026-12-01",
-    "ev:nvda-huang-congress-2026-12:-1"
+    "ev:nvda-huang-congress-2026-12:-1",
+    "BTC:2026-12-03",
+    "ETH:2026-12-03",
+    "SOL:2026-12-03"
   ],
   "last_sent": "2026-12-03",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
     "2026-12-02-morning",
-    "2026-12-03-morning"
+    "2026-12-03-morning",
+    "2026-12-03-intraday-09"
   ],
   "sent_log": [
     {
@@ -23,6 +27,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Před FOMC: BTC kolem 59 tis., NVDA pod tlakem, AVGO před výsledky"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "intraday-09",
+      "kind": "breaking",
+      "headline": "Krypto padá: BTC pod 56 tis. kvůli kvantovým obavám"
     }
   ]
 }

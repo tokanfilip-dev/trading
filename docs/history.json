@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-03T09:24+00:00",
+    "kind": "breaking",
+    "headline": "Krypto padá: BTC pod 56 tis. kvůli kvantovým obavám",
+    "summary": [
+      "BTC 55 511 USD (-6,9 % za den), ETH 1 558 (-6,5 %), SOL 66,31 (-8,3 %).",
+      "Spouštěč: NSA vyzvala k přechodu na kvantově odolné zabezpečení, titulky mluví o obavách o kryptografii Bitcoinu.",
+      "OKX likvidace 24 h: longy 37,4 mil. USD, shorty 4,6 mil.; Fear & Greed 13."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Kvantová obava stlačila krypto",
+        "what": "Podle titulků (Reuters, Bloomberg, CoinDesk) BTC klesl pod 56 tis. USD poté, co NSA a velké technologické firmy zdůraznily přechod na post-kvantovou kryptografii. Likvidace longů na OKX dosáhly 37,4 mil. USD.",
+        "why": "Obava z ohrožení kryptografie Bitcoinu v kombinaci s posilujícím dolarem (DXY 105,08) a výnosy 5,08 % tlačí na rizikové aktivum; vlastní web search ranní příčinu nepotvrdil, opírám se o titulky z kontextu.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká up 42 % (n=108), držím se jí mírně níž kvůli čerstvému negativnímu impulsu. Extrémní strach (13) bývá kontrariánský signál, ale zprávy nejsou vyřešené.",
+        "invalidation": "Udržené uzavření pod 52 tis. USD a další vlna likvidací longů by předpověď oslabily.",
+        "highlight": true
+      },
+      {
+        "asset": "SOL",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -14,
+        "range_high_pct": 16,
+        "reasoning": "Statistika říká up 42 % (n=313), po -8,3 % za den je ale riziko dalšího propadu vyšší než u BTC. Sleduje BTC s vyšší volatilitou.",
+        "invalidation": "Pokračující pád BTC pod 52 tis. USD.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-03T05:18+00:00",
     "kind": "daily",
     "headline": "Před FOMC: BTC kolem 59 tis., NVDA pod tlakem, AVGO před výsledky",
