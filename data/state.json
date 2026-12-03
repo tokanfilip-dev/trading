@@ -8,7 +8,9 @@
     "SOL:2026-12-03"
   ],
   "last_sent": "2026-12-03",
-  "alerts_on": [],
+  "alerts_on": [
+    "btc-55k"
+  ],
   "published": "2026-11-30",
   "published_keys": [
     "2026-12-02-morning",
