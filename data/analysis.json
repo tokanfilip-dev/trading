@@ -1,27 +1,27 @@
 {
   "date": "2026-12-03",
-  "slot": "intraday-09",
+  "slot": "intraday-11",
   "email": "breaking",
-  "reason": "Automatický spouštěč: BTC -6,9 %, ETH -6,5 %, SOL -8,3 % od ranního emailu.",
-  "headline": "Krypto padá: BTC pod 56 tis. kvůli kvantovým obavám",
+  "reason": "Automatický spouštěč: BTC pod hlídanou hladinou 55 000 a -12,4 % za den, ADA -9,0 %; od předchozí novinky nový dvouletý propad.",
+  "headline": "BTC padl na 52,5 tis., pod hladinu 55 000; krypto -9 až -12 %",
   "summary": [
-    "BTC 55 511 USD (-6,9 % za den), ETH 1 558 (-6,5 %), SOL 66,31 (-8,3 %).",
-    "Spouštěč: NSA vyzvala k přechodu na kvantově odolné zabezpečení, titulky mluví o obavách o kryptografii Bitcoinu.",
-    "OKX likvidace 24 h: longy 37,4 mil. USD, shorty 4,6 mil.; Fear & Greed 13."
+    "BTC 52 506 USD (-12,4 % za 24 h), ETH 1 518 (-9,6 %), SOL 64,01 (-11,7 %), ADA 0,1352 (-9,0 %).",
+    "Propad pokračuje po kvantovém varování USA; titulky mluví o dvouletém minimu a 1,8 mld. USD likvidací.",
+    "OKX: longy 33,3 mil. USD, shorty 7,6 mil.; Fear & Greed 13, RSI BTC 23."
   ],
   "points": [
-    {"asset": "BTC", "title": "Kvantová obava stlačila krypto", "what": "Podle titulků (Reuters, Bloomberg, CoinDesk) BTC klesl pod 56 tis. USD poté, co NSA a velké technologické firmy zdůraznily přechod na post-kvantovou kryptografii. Likvidace longů na OKX dosáhly 37,4 mil. USD.", "why": "Obava z ohrožení kryptografie Bitcoinu v kombinaci s posilujícím dolarem (DXY 105,08) a výnosy 5,08 % tlačí na rizikové aktivum; vlastní web search ranní příčinu nepotvrdil, opírám se o titulky z kontextu.", "impact": "negativní"}
+    {"asset": "BTC", "title": "BTC pod 55 tis., dvouleté minimum", "what": "Podle titulků (CNBC, Bloomberg, CoinDesk) BTC po kvantovém varování USA a velkých technologických firem klesl na 52 506 USD (stav k 11:39 UTC). Titulky uvádějí 1,8 mld. USD likvidací napříč trhem.", "why": "Obava o odolnost kryptografie Bitcoinu při dolaru DXY 104,9 a výnosech 5,08 % zvyšuje prodejní tlak; web search přesnou cenu nepotvrdil, čísla jsou z kontextu.", "impact": "negativní"}
   ],
   "forecasts": [
-    {"asset": "BTC", "direction": "up", "probability": 0.4, "range_low_pct": -10, "range_high_pct": 12,
-     "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká up 42 % (n=108), držím se jí mírně níž kvůli čerstvému negativnímu impulsu. Extrémní strach (13) bývá kontrariánský signál, ale zprávy nejsou vyřešené.", "invalidation": "Udržené uzavření pod 52 tis. USD a další vlna likvidací longů by předpověď oslabily.", "highlight": true},
-    {"asset": "SOL", "direction": "up", "probability": 0.4, "range_low_pct": -14, "range_high_pct": 16,
-     "reasoning": "Statistika říká up 42 % (n=313), po -8,3 % za den je ale riziko dalšího propadu vyšší než u BTC. Sleduje BTC s vyšší volatilitou.", "invalidation": "Pokračující pád BTC pod 52 tis. USD.", "highlight": false}
+    {"asset": "BTC", "direction": "up", "probability": 0.4, "range_low_pct": -12, "range_high_pct": 14,
+     "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká up 42 % (n=108), držím se mírně pod ní kvůli pokračujícímu propadu. Extrémní strach (13) a RSI 23 bývají kontrariánské, ale zpráva není vyřešená.", "invalidation": "Další uzavření pod 50 tis. USD s novou vlnou likvidací longů by předpověď oslabilo.", "highlight": true},
+    {"asset": "ADA", "direction": "down", "probability": 0.48, "range_low_pct": -16, "range_high_pct": 14,
+     "reasoning": "Statistika říká down 48 % (n=378), momentum -19 % a pád s celým trhem ji podporují.", "invalidation": "Silný odraz BTC nad 58 tis. USD.", "highlight": false}
   ],
   "strategy_changes": [],
-  "watch_next": ["FOMC a Broadcom 9. 12.", "Reakce BTC na hladinu 52 tis. USD"],
+  "watch_next": ["Hladina 50 tis. USD u BTC", "FOMC a Broadcom 9. 12."],
   "sources": [
-    {"title": "Reuters: Crypto prices sink as US tech companies sound quantum-security alarm", "url": "https://www.reuters.com/"},
+    {"title": "CNBC: Bitcoin plunges 11% as quantum security worries grow", "url": "https://www.cnbc.com/"},
     {"title": "CoinDesk: Bitcoin under pressure as U.S. issues AI cryptography warning", "url": "https://www.coindesk.com/"}
   ]
 }
