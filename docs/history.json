@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-03T11:41+00:00",
+    "kind": "breaking",
+    "headline": "BTC padl na 52,5 tis., pod hladinu 55 000; krypto -9 až -12 %",
+    "summary": [
+      "BTC 52 506 USD (-12,4 % za 24 h), ETH 1 518 (-9,6 %), SOL 64,01 (-11,7 %), ADA 0,1352 (-9,0 %).",
+      "Propad pokračuje po kvantovém varování USA; titulky mluví o dvouletém minimu a 1,8 mld. USD likvidací.",
+      "OKX: longy 33,3 mil. USD, shorty 7,6 mil.; Fear & Greed 13, RSI BTC 23."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC pod 55 tis., dvouleté minimum",
+        "what": "Podle titulků (CNBC, Bloomberg, CoinDesk) BTC po kvantovém varování USA a velkých technologických firem klesl na 52 506 USD (stav k 11:39 UTC). Titulky uvádějí 1,8 mld. USD likvidací napříč trhem.",
+        "why": "Obava o odolnost kryptografie Bitcoinu při dolaru DXY 104,9 a výnosech 5,08 % zvyšuje prodejní tlak; web search přesnou cenu nepotvrdil, čísla jsou z kontextu.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -12,
+        "range_high_pct": 14,
+        "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká up 42 % (n=108), držím se mírně pod ní kvůli pokračujícímu propadu. Extrémní strach (13) a RSI 23 bývají kontrariánské, ale zpráva není vyřešená.",
+        "invalidation": "Další uzavření pod 50 tis. USD s novou vlnou likvidací longů by předpověď oslabilo.",
+        "highlight": true
+      },
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.48,
+        "range_low_pct": -16,
+        "range_high_pct": 14,
+        "reasoning": "Statistika říká down 48 % (n=378), momentum -19 % a pád s celým trhem ji podporují.",
+        "invalidation": "Silný odraz BTC nad 58 tis. USD.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-03T09:24+00:00",
     "kind": "breaking",
     "headline": "Krypto padá: BTC pod 56 tis. kvůli kvantovým obavám",
