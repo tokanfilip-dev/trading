@@ -152,7 +152,57 @@ def fetch_prices() -> dict:
             last = float(s.iloc[-1])
             MACRO_NOW[m["sym"]] = {"value": round(last, 2), "d1": round(last - float(s.iloc[-2]), 2),
                                    "d5": round(last - float(s.iloc[-6]), 2), "y_pct": round(float((s.tail(252) < last).mean()) * 100)}
+    apply_live_crypto(out)
     return out
+
+
+COINBASE = {"BTC": "BTC-USD", "ETH": "ETH-USD", "SOL": "SOL-USD", "ADA": "ADA-USD"}
+MOVE_ALERT = {"crypto": 4.0, "index": 1.5, "stock": 3.0}   # % move since the morning email that counts as hot news
+LIVE_WARN = {"crypto": 2.0, "index": 1.0, "stock": 2.0}    # % move between data collection and sending that the email flags
+
+
+def coinbase_stats(product: str) -> dict:
+    d = requests.get(f"https://api.exchange.coinbase.com/products/{product}/stats", headers=UA, timeout=10).json()
+    return {"last": float(d["last"]), "open": float(d["open"]), "high": float(d["high"]), "low": float(d["low"])}
+
+
+def apply_live_crypto(out: dict) -> None:
+    """Yahoo's crypto data lags and has missing days; take the live price and 24 h change from Coinbase."""
+    for sym, product in COINBASE.items():
+        try:
+            st = coinbase_stats(product)
+        except Exception as e:
+            print(f"coinbase failed {sym}: {e}")
+            continue
+        p = out.setdefault(sym, {"d5": 0.0, "vs50": 0.0})
+        if sym in SERIES:
+            s = SERIES[sym]
+            p["d5"] = (st["last"] / float(s.iloc[-6]) - 1) * 100
+            p["vs50"] = (st["last"] / float(s.tail(50).mean()) - 1) * 100
+        p.update(price=st["last"], d1=(st["last"] / st["open"] - 1) * 100, high24=st["high"], low24=st["low"],
+                 date=str(datetime.now(timezone.utc).date()), live=True)
+
+
+def live_snapshot(syms: list) -> dict:
+    """Current prices right before sending: Coinbase for crypto, latest 5-minute bar from Yahoo for the rest."""
+    snap = {}
+    for sym in syms:
+        if sym in COINBASE:
+            try:
+                snap[sym] = coinbase_stats(COINBASE[sym])["last"]
+            except Exception as e:
+                print(f"snapshot failed {sym}: {e}")
+    rest = [BY_SYM[s]["yf"] for s in syms if s not in COINBASE and s in BY_SYM]
+    if rest:
+        try:
+            df = yf.download(rest, period="1d", interval="5m", progress=False, auto_adjust=False, threads=False)["Close"]
+            for sym in syms:
+                t = BY_SYM.get(sym, {}).get("yf")
+                if t in df and df[t].dropna().size:
+                    snap[sym] = float(df[t].dropna().iloc[-1])
+        except Exception as e:
+            print(f"snapshot failed (stocks): {e}")
+    return snap
 
 
 def fmt_macro_for_prompt() -> str:
@@ -480,7 +530,11 @@ Pravidla:
 
 
 def fmt_price(x: float) -> str:
-    return f"{x:,.4f}" if x < 10 else f"{x:,.2f}"
+    if x < 10:
+        return f"{x:.4f}".replace(".", ",")
+    if x < 1000:
+        return f"{x:.2f}".replace(".", ",")
+    return f"{x:,.0f}".replace(",", " ")
 
 
 def fmt_prices_for_prompt(prices: dict) -> str:
@@ -597,14 +651,24 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
               f'background:#0D1117;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">'
               f'Celá analýza a grafy →</a>') if DASHBOARD_URL.startswith("https://") else ""
     fg_txt = f' · Strach a chamtivost {fg["value"]}' if fg else ""
+    lc = ctx.get("live_check") or {}
+    warn = ""
+    if lc.get("moves"):
+        rows = "".join(
+            f'<div style="margin-top:4px"><b>{esc(m["name"])}</b> {m["pct"]:+.1f} %: {fmt_price(m["was"])} → <b>{fmt_price(m["now"])}</b></div>'
+            for m in lc["moves"])
+        warn = (f'<div style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px;color:#7F1D1D">'
+                f'<b>⚠️ Od sběru dat ({lc.get("collected", "")} UTC) se cena výrazně pohnula.</b> Analýza níže to ještě nezahrnuje.{rows}</div>')
+    live_txt = f' · Ceny ověřeny v {lc["asof"]} UTC' if lc.get("asof") else ""
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="margin:0;padding:16px;background:#F7F9FC;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0D1117">
 <div style="max-width:560px;margin:0 auto;background:#fff;border:1px solid {C['bd']};border-radius:12px;padding:20px 22px">
 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:{tag_c}">{tag} · {today.strftime('%-d. %-m. %Y')}</div>
 <div style="font-size:20px;font-weight:700;line-height:1.3;margin:6px 0 14px">{esc(analysis['headline'])}</div>
+{warn}
 {body}
 {button}
-<div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt} · Nejde o investiční doporučení ·
+<div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt}{live_txt} · Nejde o investiční doporučení ·
 <a href="{feedback}" style="color:{C['mut']}">Napiš připomínku</a></div>
 </div></body></html>"""
 
@@ -658,6 +722,21 @@ def hard_triggers(prices: dict, evs: list, today: date, state: dict) -> list:
     return out
 
 
+def intraday_triggers(prices: dict, state: dict, today: date) -> list:
+    """Big move since the morning analysis, e.g. BTC −4 % between 6:00 and noon."""
+    base = state.get("morning_prices", {}) if state.get("morning_date") == str(today) else {}
+    out = []
+    for a in ASSETS:
+        p, b = prices.get(a["sym"]), base.get(a["sym"])
+        if not p or not b:
+            continue
+        move = (p["price"] / b - 1) * 100
+        key = f"move:{a['sym']}:{today}:{'up' if move > 0 else 'down'}"
+        if abs(move) >= MOVE_ALERT[a["kind"]] and key not in state.get("alerted", []):
+            out.append({"key": key, "text": f"{a['name']} {move:+.1f} % od ranního emailu ({fmt_price(b)} → {fmt_price(p['price'])})"})
+    return out
+
+
 def save_track(preds: list, today: date) -> dict:
     stats = track_stats(preds)
     save_json(TRACK_FILE, {
@@ -670,7 +749,7 @@ def save_track(preds: list, today: date) -> dict:
 
 
 def current_slot(now: datetime) -> str:
-    return "morning" if now.hour < 9 else ("midday" if now.hour < 14 else "evening")
+    return "morning" if now.hour < 9 else f"intraday-{now.hour:02d}"
 
 
 def analysis_task(slot: str, mode: str, resolved: list) -> str:
@@ -707,6 +786,23 @@ def fmt_tech_for_prompt(tech: dict, base: dict) -> str:
     return "\n".join(lines)
 
 
+def live_check(ctx: dict, analysis: dict) -> dict:
+    """Compare prices at sending time with the ones the analysis was written from."""
+    syms = list(dict.fromkeys(["BTC", "SPX", "NDX"] + [f["asset"] for f in analysis.get("forecasts", []) if f.get("highlight")]
+                              + [p["asset"] for p in analysis.get("points", []) if p.get("asset") in BY_SYM]))
+    snap = live_snapshot(syms)
+    moves = []
+    for sym, now_p in snap.items():
+        was = ctx["prices"].get(sym, {}).get("price")
+        if was:
+            pct = (now_p / was - 1) * 100
+            if abs(pct) >= LIVE_WARN[BY_SYM[sym]["kind"]]:
+                moves.append({"sym": sym, "name": BY_SYM[sym]["name"], "was": was, "now": now_p, "pct": round(pct, 2)})
+    print(f"live check: {len(snap)} prices, {len(moves)} big moves since collection")
+    return {"asof": datetime.now(timezone.utc).strftime("%H:%M"), "collected": ctx.get("collected_at", "")[11:16],
+            "prices": snap, "moves": moves}
+
+
 def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
     today = date.fromisoformat(ctx["date"])
     slot = ctx.get("slot", "morning")
@@ -731,6 +827,7 @@ def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
 
     if kind != "none":
         prefix = {"breaking": "🔥 ", "summary": "📊 Souhrn: ", "daily": "☀️ "}.get(kind, "")
+        ctx["live_check"] = live_check(ctx, analysis)
         body = build_email(kind, analysis, ctx, stats)
         EMAIL_PREVIEW_FILE.write_text(body, encoding="utf-8")
         if EMAIL_ENABLED:
@@ -809,7 +906,7 @@ def publish_from_files() -> int:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="auto", choices=["auto", "daily", "weekly"])
-    ap.add_argument("--slot", default="auto", choices=["auto", "morning", "midday", "evening"])
+    ap.add_argument("--slot", default="auto", help="morning or intraday-HH (default: from the current UTC hour)")
     ap.add_argument("--force", action="store_true", help="publish even if nothing important happened")
     ap.add_argument("--dry-run", action="store_true", help="no Claude call, no email; writes preview.html")
     ap.add_argument("--collect", action="store_true", help="only gather data into data/context.json for a Claude routine")
@@ -856,13 +953,18 @@ def main() -> int:
     recent = events_window(evs, today, -2, -1)
     resolved = resolve_predictions(preds, prices, today) if slot == "morning" else []
     triggers = hard_triggers(prices, evs, today, state)
+    if slot == "morning":
+        state["morning_prices"] = {k: v["price"] for k, v in prices.items()}
+        state["morning_date"] = str(today)
+    else:
+        triggers += intraday_triggers(prices, state, today)
     ls = learning_stats(preds)
     reported_today = [h["headline"] for h in load_json(HISTORY_FILE, []) if h.get("generated", "").startswith(str(today))]
 
     weekday = ["po", "út", "st", "čt", "pá", "so", "ne"][today.weekday()]
     context = (
         f"Dnes je {today} ({weekday}), běh: {slot}.\n\n"
-        f"CENY (zavírací, změny v %):\n{fmt_prices_for_prompt(prices) or 'nepodařilo se stáhnout'}\n\n"
+        f"CENY (stav k {now.strftime('%H:%M')} UTC; krypto živě z Coinbase, změna za 24 h; akcie poslední uzávěrka):\n{fmt_prices_for_prompt(prices) or 'nepodařilo se stáhnout'}\n\n"
         f"TREND A HISTORICKÝ ZÁKLAD (3 roky dat; 'statistika říká' = nejčastější výsledek v podobné situaci):\n"
         f"{fmt_tech_for_prompt(tech, base) or 'nedostupné'}\n\n"
         f"TVOJE DOSAVADNÍ VÝSLEDKY:\n{fmt_learning(ls)}\n\n"
@@ -876,11 +978,12 @@ def main() -> int:
         f"POSLEDNÍ EMAILY: {'; '.join(e['date'] + ' ' + e['kind'] for e in state.get('sent_log', [])[-10:]) or 'žádné'}\n\n"
         f"TITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
     )
-    must = slot == "morning" and (mode == "weekly" or args.force or bool(triggers))
+    must = (slot == "morning" and (mode == "weekly" or args.force)) or bool(triggers)
     reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
     last = state.get("last_sent")
     ctx = {
         "date": str(today), "slot": slot, "mode": mode, "must_publish": must, "reason": reason,
+        "collected_at": now.isoformat(timespec="minutes"),
         "days_since_last": (today - date.fromisoformat(last)).days if last else None,
         "context": context, "task": analysis_task(slot, mode, resolved),
         "triggers": triggers, "resolved": resolved, "upcoming": upcoming, "fg": fg,

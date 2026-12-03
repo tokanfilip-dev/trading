@@ -1,13 +1,13 @@
 # Úkol pro ranní tým (routine)
 
-Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a v 11:15 a 17:15 UTC (kontroly během dne). Data (ceny, trendy a historický základ, tvoje dosavadní výsledky, páku, události a zprávy) připravuje GitHub Action do `data/context.json`. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
+Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a každé 2 hodiny od 9:15 do 19:15 UTC (kontroly během dne). Data (ceny, trendy a historický základ, tvoje dosavadní výsledky, páku, události a zprávy) připravuje GitHub Action do `data/context.json`. Publikaci a email zařídí GitHub Action `publish.yml`, jakmile nahraješ `data/analysis.json`.
 
 ## Postup
 
 1. `git pull origin main`. Přečti `data/context.json` (pole `date`, `slot`, `context`, `task`, `must_publish`).
-2. **Je hotovo, nebo chybí data?** Nejdřív urči aktuální běh: dnešní datum (UTC, `date -u +%F`) a slot podle hodiny UTC (před 9:00 `morning`, 9–14 `midday`, jinak `evening`).
+2. **Je hotovo? A jsou data čerstvá?** Nejdřív urči aktuální běh: dnešní datum (UTC, `date -u +%F`) a slot podle hodiny UTC (před 9:00 `morning`, jinak `intraday-HH`, například `intraday-11`).
    - Pokud `data/analysis.json` má dnešní `date` a stejný `slot` jako aktuální běh, je hotovo. Skonči se zprávou „hotovo“.
-   - Pokud `data/context.json` nemá dnešní `date` a aktuální `slot`, **vyžádej si čerstvá data**. Sám je nestahuj, síť v cloudu burzy a zpravodajské weby blokuje. Postup:
+   - Jinak si **vždy vyžádej čerstvá data**, pokud `data/context.json` nemá aktuální `slot` nebo je `collected_at` starší než 15 minut. Ceny musí odpovídat okamžiku analýzy: za hodinu se BTC může pohnout o 5 %. Sám je nestahuj, síť v cloudu burzy a zpravodajské weby blokuje. Postup:
      ```bash
      echo "{\"requested\": \"$(date -u +%FT%TZ)\"}" > data/collect-request.json
      git add data/collect-request.json && git commit -q -m "request collect $(date -u +%F)" && git push -q origin main
@@ -19,7 +19,7 @@ Spouští se v cloudu z účtu Claude v 5:15, 6:15 a 7:15 UTC (ranní běh) a v 
    - **Kvant:** pro všech 16 aktiv navrhne předpověď na 7 dní. Vychází ze statistického základu, trendu, páky, tvých dosavadních výsledků (kalibrace, kde jsi porážel statistiku) a z `docs/strategy.md`. U každého aktiva uvede, o kolik se odchyluje od statistiky a proč.
    - Pak spusť **třetího subagenta, Kritika**. Dostane návrh předpovědí, sekci „TVOJE DOSAVADNÍ VÝSLEDKY“ a `docs/strategy.md`. Hledá přehnanou sebejistotu, ignorování statistiky bez důvodu a rozpor se zprávami, a vrátí konkrétní opravy.
    - Ty jako šéfredaktor vše spojíš, rozhodneš typ emailu podle `docs/editorial.md` a zapíšeš `data/analysis.json`.
-5. **Kontrola během dne (`slot` = `midday` nebo `evening`).** Projdi titulky a spouštěče. Horkou novinku podle `docs/editorial.md` napiš jen tehdy, když opravdu je a ještě nezazněla („UŽ DNES NAHLÁŠENO“). Jinak **nic nezapisuj ani necommituj** a skonči se zprávou „nic horkého“.
+5. **Kontrola během dne (`slot` = `intraday-HH`).** Když `must_publish` je `true` (v AUTOMATICKÝCH SPOUŠTĚČÍCH je třeba velký pohyb od ranního emailu nebo překročená hladina), **horkou novinku napiš vždy**: co se stalo, s přesnými cenami z kontextu, a proč (ověř přes web search). Jinak ji napiš jen podle laťky v `docs/editorial.md` a jen pokud ještě nezazněla („UŽ DNES NAHLÁŠENO“). Když nic, **nic nezapisuj ani necommituj** a skonči se zprávou „nic horkého“.
 6. **V pondělí ráno** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav data, `"ok": true` nastav jen u oficiálně oznámených termínů a přidej chybějící důležité události. Formát `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi` zachovej a aktualizuj `verified`.
 7. Commitni (`data/analysis.json`, případně `docs/events.json`) se zprávou `analysis YYYY-MM-DD slot` a pushni na `main`. Když to nejde, pushni do vlastní větve `claude/…`.
 
@@ -30,7 +30,7 @@ Nic jiného v repozitáři neměň. Strategii a redakční pravidla upravuje ned
 ```json
 {
   "date": "YYYY-MM-DD",
-  "slot": "morning | midday | evening",
+  "slot": "morning | intraday-HH (stejný jako v context.json)",
   "email": "daily | summary | breaking | none",
   "reason": "proč tento typ emailu (jedna věta)",
   "headline": "titulek (max 80 znaků)",
@@ -53,6 +53,7 @@ Nic jiného v repozitáři neměň. Strategii a redakční pravidla upravuje ned
 - `email: "none"` znamená, že se email nepošle, ale předpovědi se ráno i tak uloží.
 
 ## Pravidla pro text
+- **Čísla ber jen z `data/context.json`** (ceny, změny, likvidace), nikdy z paměti ani z odhadu. Když web search ukáže jinou cenu než kontext, uveď tu z kontextu a napiš, k jakému času platí.
 - Česky, konkrétně, s čísly. Žádné obecné fráze. Když něco nevíš jistě, napiš to.
 - Předpovědi se hodnotí automaticky po 7 dnech: `flat` znamená pohyb do ±2 %. Přesná pravidla pro pravděpodobnosti jsou v `docs/strategy.md`.
 - Nedávej doporučení koupit nebo prodat. Analyzuješ, neradíš.
