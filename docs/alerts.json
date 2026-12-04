@@ -62,16 +62,14 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 130,
-      "note": "Další hladina po prolomení 140,00 (2026-12-04)",
-      "auto": true
+      "note": "Blízko minima za 30 dní (125,53), další opora po propadu pod 140"
     },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
-      "note": "Návrat nad prolomenou hladinu 140,00",
-      "auto": true
+      "note": "Návrat nad prolomených 140 by znamenal konec dnešního výprodeje"
     },
     {
       "id": "tsla-450",
