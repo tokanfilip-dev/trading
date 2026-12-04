@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-04T15:21+00:00",
+    "kind": "breaking",
+    "headline": "AI čipy se propadají: NVIDIA -8,3 %, Broadcom -8,4 %, Nasdaq 100 -2,4 %",
+    "summary": [
+      "NVIDIA 138,13 USD (-8,3 %), pod hlídanou hladinou 140.",
+      "Broadcom 315,27 (-8,4 %), TSMC 359,69 (-4,4 %); Nasdaq 100 26 942.",
+      "9. 12.: výsledky Broadcomu a FOMC; Nasdaq 100 stojí 3,5 % nad hladinou 26 000."
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "Výprodej AI čipů tlačí NVIDII pod 140",
+        "what": "NVIDIA je na 138,13 USD (-8,3 %), Broadcom na 315,27 (-8,4 %), TSMC na 359,69 (-4,4 %), ceny k 15:13 UTC. Titulky (Barron's, MarketWatch) uvádějí zprávu o možném odkladu 10-Q u NVIDIE a obavy po zprávě, že OpenAI zaostává za tržbovými cíli; detaily se mi nepodařilo nezávisle ověřit.",
+        "why": "Pochybnosti o návratnosti investic do AI a regulatorní nejistota u největšího výrobce čipů zvedají prodejní tlak v celém sektoru.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -4,
+        "range_high_pct": 4,
+        "reasoning": "Statistika říká flat 56 %; po -2,4 % za den a vysoké volatilitě snižuji jistotu o 11 b. b. Riziko tlačí výsledky Broadcomu a FOMC 9. 12.",
+        "invalidation": "Pád pod 26 000 by oslabil scénář klidu.",
+        "highlight": true
+      },
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.42,
+        "range_low_pct": -12,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 48 %; kvůli nevyjasněné zprávě o 10-Q a volatilitě 8,7 % denně jsem opatrnější.",
+        "invalidation": "Zavření pod 130 USD.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-04T06:41+00:00",
     "kind": "daily",
     "headline": "Bitcoin na 51 817 USD (-8,9 %): kvantový strach tlačí krypto dolů",

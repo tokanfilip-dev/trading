@@ -8,7 +8,16 @@
     "SOL:2026-12-03",
     "alert:btc-55k:2026-12-03",
     "ADA:2026-12-03",
-    "BTC:2026-12-04"
+    "BTC:2026-12-04",
+    "alert:nvda-140:2026-12-04",
+    "NVDA:2026-12-04",
+    "TSM:2026-12-04",
+    "AVGO:2026-12-04",
+    "move:NDX:2026-12-04:down",
+    "move:NVDA:2026-12-04:down",
+    "move:TSM:2026-12-04:down",
+    "move:AVGO:2026-12-04:down",
+    "move:TSLA:2026-12-04:down"
   ],
   "last_sent": "2026-12-04",
   "alerts_on": [],
@@ -18,7 +27,8 @@
     "2026-12-03-morning",
     "2026-12-03-intraday-09",
     "2026-12-03-intraday-11",
-    "2026-12-04-morning"
+    "2026-12-04-morning",
+    "2026-12-04-intraday-15"
   ],
   "sent_log": [
     {
@@ -50,6 +60,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Bitcoin na 51 817 USD (-8,9 %): kvantový strach tlačí krypto dolů"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "AI čipy se propadají: NVIDIA -8,3 %, Broadcom -8,4 %, Nasdaq 100 -2,4 %"
     }
   ],
   "morning_prices": {
