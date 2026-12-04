@@ -20,6 +20,7 @@ Osobní tržní přehled pro S&P 500, Nasdaq 100, top 10 amerických akcií a BT
   Firemní routines pak vypni na claude.ai/code/routines.
 
 ## Pravidla od Filipa
+- Priorita je BTC, pak S&P 500 a Nasdaq 100 (`CORE` ve skriptu). V emailu, na dashboardu i v hladinách jsou vždy první.
 - Všechno musí být zdarma. Platí se jen stávající předplatné Claude, žádné API kredity navíc. Žádný Make.com ani jiné placené služby.
 - Všechno musí jít přenést: jeden repozitář na osobním GitHubu (`tokanfilip-dev/trading`), žádná závislost na firemním účtu (OAKS LAB).
 - Emaily mají chodit jen tehdy, když se něco děje. Denní souhrn cen nechce.

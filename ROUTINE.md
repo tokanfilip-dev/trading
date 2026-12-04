@@ -53,7 +53,7 @@ Jiné soubory neměň. Strategii, redakční pravidla a kód upravuje nedělní 
 }
 ```
 
-- Ráno jsou `forecasts` **povinné pro všech 16 aktiv**: BTC, SPX (S&P 500), NDX (Nasdaq 100), AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. U indexů vezmi v úvahu, že pohyb nad ±2 % za týden je u nich vzácnější. Při předpovědích využij i sekci MAKRO (VIX, výnosy dluhopisů, dolar). U 3–4 nejzajímavějších nastav `highlight: true`, ty půjdou do emailu. Ostatní uvidí dashboard a všechny se po 7 dnech vyhodnotí.
+- Ráno jsou `forecasts` **povinné pro všech 16 aktiv**: BTC, SPX (S&P 500), NDX (Nasdaq 100), AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. U indexů vezmi v úvahu, že pohyb nad ±2 % za týden je u nich vzácnější. Při předpovědích využij i sekci MAKRO (VIX, výnosy dluhopisů, dolar). **BTC, S&P 500 a Nasdaq 100 jsou pro Filipa priorita**: v emailu i na dashboardu jsou vždy první, takže jejich předpovědi pečlivě zdůvodni. Kromě nich nastav `highlight: true` u 1–2 dalších nejzajímavějších aktiv, ta půjdou do emailu také. V `summary` měj vždy jednu odrážku o indexech (S&P 500 a Nasdaq: změna, a proč). Ostatní uvidí dashboard a všechny se po 7 dnech vyhodnotí.
 - Horká novinka má 1 bod a nejvýš 2 předpovědi.
 - `email: "none"` znamená, že se email nepošle, ale předpovědi se ráno i tak uloží.
 

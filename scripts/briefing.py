@@ -158,6 +158,7 @@ def fetch_prices() -> dict:
 
 
 COINBASE = {"BTC": "BTC-USD", "ETH": "ETH-USD", "SOL": "SOL-USD", "ADA": "ADA-USD"}
+CORE = ["BTC", "SPX", "NDX"]  # always shown first in emails and on the dashboard
 MOVE_ALERT = {"crypto": 4.0, "index": 1.5, "stock": 3.0}   # % move since the morning email that counts as hot news
 LIVE_WARN = {"crypto": 2.0, "index": 1.0, "stock": 2.0}    # % move between data collection and sending that the email flags
 
@@ -597,7 +598,18 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         return out
 
     forecasts = analysis.get("forecasts", [])
-    top = [f for f in forecasts if f.get("highlight")] or forecasts
+    # BTC, S&P 500 and Nasdaq 100 always come first, then the AI's highlights
+    core = [f for k in CORE for f in forecasts if f["asset"] == k]
+    top = core + [f for f in forecasts if f.get("highlight") and f["asset"] not in CORE]
+    top = top or forecasts
+    cp = ctx.get("prices", {})
+    strip = "".join(
+        f'<td style="padding:8px 6px;text-align:center;width:33%"><div style="font-size:11px;color:{C["mut"]};text-transform:uppercase;letter-spacing:.05em">{esc(BY_SYM[k]["name"])}</div>'
+        f'<div style="font-size:16px;font-weight:700;font-family:monospace">{fmt_price(cp[k]["price"])}</div>'
+        f'<div style="font-size:12px;font-weight:600;color:{C["up"] if cp[k]["d1"] >= 0 else C["dn"]}">{cp[k]["d1"]:+.1f} %</div></td>'
+        for k in CORE if k in cp)
+    strip = (f'<table role="presentation" style="width:100%;border-collapse:collapse;background:#F7F9FC;border-radius:8px;margin:0 0 14px">'
+             f'<tr>{strip}</tr></table>') if strip else ""
     summary = analysis.get("summary") or [p["title"] for p in analysis.get("points", [])[:3]]
     summary_html = "".join(f'<li style="margin:0 0 6px">{esc(s)}</li>' for s in summary[:3])
     learn = ""
@@ -629,7 +641,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         ch = "".join(f'<li style="margin:0 0 4px">{esc(c)}</li>' for c in changes[:4])
         body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
                 + section('Co se stalo', pts)
-                + section('Předpověď na 7 dní', forecast_rows(top[:6], with_reason=True) + learn + res)
+                + section('Předpověď na 7 dní', forecast_rows(top[:7], with_reason=True) + learn + res)
                 + (section('Co se AI naučila', f'<ul style="margin:0;padding-left:18px;font-size:13px">{ch}</ul>') if ch else ''))
         tag, tag_c = "Souhrn", "#1D4ED8"
     else:
@@ -644,7 +656,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
             f'{esc(e["t"])}</div>' for e in today_ev)
         body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
                 + (section('Důležité dnes', pts) if pts else '')
-                + section('Předpověď na 7 dní', forecast_rows(top[:4]) + learn)
+                + section('Předpověď na 7 dní', forecast_rows(top[:5]) + learn)
                 + (section('Na co se dívat', ev) if ev else ''))
         tag, tag_c = "Ráno", C["bt"]
 
@@ -667,6 +679,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:{tag_c}">{tag} · {today.strftime('%-d. %-m. %Y')}</div>
 <div style="font-size:20px;font-weight:700;line-height:1.3;margin:6px 0 14px">{esc(analysis['headline'])}</div>
 {warn}
+{strip}
 {body}
 {button}
 <div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt}{live_txt} · Nejde o investiční doporučení ·

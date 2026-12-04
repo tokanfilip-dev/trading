@@ -64,6 +64,9 @@ a:hover{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.live i{animation:none}}
 
 .tape{border-bottom:1px solid var(--bd);min-height:46px;margin-top:-18px}
+.majors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 4px}
+.majors .card{padding:6px 8px;min-height:96px;min-width:0}
+@media (max-width:700px){.majors{grid-template-columns:1fr}}
 
 /* Sections */
 .sec{display:flex;flex-direction:column;gap:12px}
@@ -314,6 +317,7 @@ tr.open .caret{transform:rotate(90deg)}
   </div>
 
   <div class="tape tradingview-widget-container" id="tv-tape"></div>
+  <div class="majors" id="majors" aria-label="Bitcoin, S&amp;P 500 a Nasdaq 100 živě"></div>
 
   <!-- 01 Briefing -->
   <div class="hero">
@@ -526,8 +530,15 @@ function tv(el, type, cfg) {
   el.appendChild(s);
 }
 tv($('tv-tape'), 'ticker-tape', {symbols: ASSETS.map(a => ({proName: a.tv, title: a.sym})), showSymbolLogo: true, displayMode: 'adaptive'});
+const MAJORS = ['BTC', 'SPX', 'NDX'];
+MAJORS.forEach(sym => {
+  const el = document.createElement('div');
+  el.className = 'card tradingview-widget-container';
+  $('majors').appendChild(el);
+  tv(el, 'single-quote', {symbol: BY[sym].tv, width: '100%'});
+});
 tv($('tv-quotes'), 'market-quotes', {width: '100%', height: 574, showSymbolLogo: true, symbolsGroups: [
-  {name: 'Indexy', symbols: [...INDICES, ...MACRO].map(a => ({name: a.tv, displayName: a.name}))},
+  {name: 'Hlavní', symbols: MAJORS.map(k => BY[k]).concat(MACRO).map(a => ({name: a.tv, displayName: a.name}))},
   {name: 'Akcie', symbols: STOCKS.map(a => ({name: a.tv, displayName: a.name}))},
   {name: 'Krypto', symbols: COINS.map(a => ({name: a.tv, displayName: a.name}))},
 ]});
@@ -681,7 +692,9 @@ function renderBrief(latest) {
     <p>${esc(f.reasoning)}</p>${stat}<p class="inv">Vyvrátí to: ${esc(f.invalidation)}</p></div>`;
   };
   const fcs = latest.forecasts || [];
-  const hi = fcs.filter(f => f.highlight), rest = fcs.filter(f => !f.highlight);
+  const core = f => ['BTC', 'SPX', 'NDX'].includes(f.asset);
+  const hi = [...['BTC', 'SPX', 'NDX'].map(k => fcs.find(f => f.asset === k)).filter(Boolean), ...fcs.filter(f => f.highlight && !core(f))];
+  const rest = fcs.filter(f => !hi.includes(f));
   const main = hi.length ? hi : fcs, more = hi.length ? rest : [];
   $('fc').innerHTML = (main.map(card).join('') || '<p class="muted">V poslední analýze nebyly předpovědi.</p>')
     + (more.length ? `<details class="more-fc"><summary>Ostatní předpovědi (${more.length})</summary><div class="fc">${more.map(card).join('')}</div></details>` : '');

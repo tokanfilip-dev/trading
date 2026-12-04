@@ -23,6 +23,34 @@
       "note": "Návrat nad 70 tisíc, obrat trendu"
     },
     {
+      "id": "spx-below-7000",
+      "asset": "SPX",
+      "dir": "below",
+      "price": 7000,
+      "note": "Kulatých 7 000 těsně nad minimem za 30 dní (6 910)"
+    },
+    {
+      "id": "spx-above-7600",
+      "asset": "SPX",
+      "dir": "above",
+      "price": 7600,
+      "note": "Návrat nad průměr 50 dní (7 569), konec korekce"
+    },
+    {
+      "id": "ndx-below-26000",
+      "asset": "NDX",
+      "dir": "below",
+      "price": 26000,
+      "note": "Cesta k minimu za 30 dní (25 029)"
+    },
+    {
+      "id": "ndx-above-29000",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 29000,
+      "note": "Nad průměrem 50 dní (28 775), technologie zpět v trendu"
+    },
+    {
       "id": "eth-1500",
       "asset": "ETH",
       "dir": "below",
