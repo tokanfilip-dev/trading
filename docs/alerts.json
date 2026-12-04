@@ -58,11 +58,20 @@
       "note": "Psychologická hranice"
     },
     {
-      "id": "nvda-140",
+      "id": "nvda-below-130",
       "asset": "NVDA",
       "dir": "below",
+      "price": 130,
+      "note": "Další hladina po prolomení 140,00 (2026-12-04)",
+      "auto": true
+    },
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
       "price": 140,
-      "note": "Pokračování propadu AI čipů"
+      "note": "Návrat nad prolomenou hladinu 140,00",
+      "auto": true
     },
     {
       "id": "tsla-450",
@@ -73,6 +82,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Pokračování propadu AI čipů",
+      "hit_date": "2026-12-04",
+      "hit_price": 138.13
+    },
     {
       "id": "btc-55k",
       "asset": "BTC",
