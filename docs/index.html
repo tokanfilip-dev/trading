@@ -67,6 +67,11 @@ a:hover{text-decoration:underline}
 .majors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 4px}
 .majors .card{padding:6px 8px;min-height:96px;min-width:0}
 @media (max-width:700px){.majors{grid-template-columns:1fr}}
+.lab{margin:12px 0 4px;border-style:dashed;border-color:var(--ac)}
+.lab-v{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:10px}
+.lab-v>div{min-width:0;flex:1 1 260px}
+.lab a.btn{display:inline-block;padding:6px 11px;border-radius:7px;border:1px solid var(--bd);text-decoration:none;font-weight:600;font-size:13px;margin-right:6px;color:inherit}
+.lab a.btn.pri{background:var(--tx);color:var(--bg);border-color:var(--tx)}
 
 /* Sections */
 .sec{display:flex;flex-direction:column;gap:12px}
@@ -318,6 +323,7 @@ tr.open .caret{transform:rotate(90deg)}
 
   <div class="tape tradingview-widget-container" id="tv-tape"></div>
   <div class="majors" id="majors" aria-label="Bitcoin, S&amp;P 500 a Nasdaq 100 živě"></div>
+  <div class="card pad lab" id="lab" hidden></div>
 
   <!-- 01 Briefing -->
   <div class="hero">
@@ -531,6 +537,19 @@ function tv(el, type, cfg) {
 }
 tv($('tv-tape'), 'ticker-tape', {symbols: ASSETS.map(a => ({proName: a.tv, title: a.sym})), showSymbolLogo: true, displayMode: 'adaptive'});
 const MAJORS = ['BTC', 'SPX', 'NDX'];
+setTimeout(async () => { // after getJSON is defined further down
+  const lab = await getJSON('lab/proposals.json');
+  const now = Date.now();
+  const p = (lab?.proposals || []).find(x => x.status === 'open' && (x.variants || []).length >= 2 && now - new Date(x.date) < 14 * DAY);
+  if (!p) return;
+  const repo = location.hostname.endsWith('.github.io') ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'tokanfilip-dev/trading';
+  const pick = k => `https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Volba ${p.id}: ${k}`)}`;
+  $('lab').innerHTML = `<div class="eyebrow">Vyber vylepšení</div><b>${esc(p.title)}</b><p class="small">${esc(p.what || '')}</p>
+    <div class="lab-v">${p.variants.map(v => `<div><b>${esc(v.key.toUpperCase())}: ${esc(v.label)}</b> <span class="small">${esc(v.desc)}</span><br>
+      <a class="btn" href="${esc(v.preview)}" target="_blank" rel="noopener">Prohlédnout</a><a class="btn pri" href="${pick(v.key)}" target="_blank" rel="noopener">Chci ${esc(v.key.toUpperCase())}</a></div>`).join('')}</div>
+    <p class="small muted" style="margin-top:8px">Otevře se GitHub, stačí dát „Create“. Do textu můžeš napsat, co by se ti líbilo jinak. <a href="${pick('nic')}" target="_blank" rel="noopener">Nechci ani jedno</a></p>`;
+  $('lab').hidden = false;
+}, 0);
 MAJORS.forEach(sym => {
   const el = document.createElement('div');
   el.className = 'card tradingview-widget-container';

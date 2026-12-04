@@ -39,6 +39,25 @@ if ctx and an:
         except Exception as e:
             check(f"email {kind} se vykreslí", False, repr(e))
 
+# Improvement proposal box in the morning email
+if ctx and an:
+    fake = {"id": "2099-01-01-test", "date": ctx["date"], "title": "Test", "what": "x", "status": "open",
+            "variants": [{"key": k, "label": k, "desc": "d", "preview": f"lab/t/{k}.html", "branch": f"claude/variant-t-{k}"} for k in ("a", "b")]}
+    real_open = b.open_proposals
+    b.open_proposals = lambda today: [fake]
+    try:
+        h = b.build_email("daily", an, ctx, b.track_stats([]))
+        check("návrh vylepšení se ukáže v ranním emailu", "Vyber vylepšení" in h and "Volba%202099-01-01-test%3A%20a" in h)
+        check("horká novinka je bez návrhu", "Vyber vylepšení" not in b.build_email("breaking", an, ctx, b.track_stats([])))
+    except Exception as e:
+        check("návrh vylepšení se ukáže v ranním emailu", False, repr(e))
+    b.open_proposals = real_open
+try:
+    lab = json.loads((b.ROOT / "docs" / "lab" / "proposals.json").read_text(encoding="utf-8"))
+    check("docs/lab/proposals.json má platný formát", all({"id", "date", "title", "status", "variants"} <= set(p) for p in lab["proposals"]))
+except Exception as e:
+    check("docs/lab/proposals.json má platný formát", False, repr(e))
+
 # Price levels roll forward after being crossed
 tmp = Path(tempfile.mkdtemp())
 orig = b.ALERTS_FILE

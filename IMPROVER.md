@@ -7,6 +7,7 @@ Spouští se jednou týdně, v neděli v 17:00 UTC. Úkolem je, aby se celá apl
 - `data/predictions.json`: všechny předpovědi včetně zdůvodnění a výsledků,
 - `docs/history.json` a `data/state.json` → `sent_log`: jaké emaily odešly a kdy,
 - `docs/strategy.md`, `docs/editorial.md`, `docs/improvements.md` (včetně poznámek ranního týmu),
+- `docs/preferences.md` (Filipův vkus: co si vybral z dřívějších návrhů a co odmítl) a `docs/lab/proposals.json`,
 - `docs/alerts.json`, `docs/events.json`, `docs/index.html`, `scripts/` a `docs/email-preview.html` (jak vypadá poslední email),
 - **Filipovy připomínky:** otevřené issues na https://github.com/tokanfilip-dev/trading/issues (WebFetch na `https://api.github.com/repos/tokanfilip-dev/trading/issues?state=open`). Připomínky mají přednost před vším ostatním.
 
@@ -24,8 +25,17 @@ Pak sám:
    - `pip install -r requirements.txt` a pak `python scripts/selftest.py` skončí „VŠE V POŘÁDKU“ (test běží bez sítě; když přidáváš funkci, přidej do něj i kontrolu),
    - když test neprojde a nejde to opravit, pushni změnu do větve `claude/improve-YYYY-MM-DD` a na `main` nic neposílej.
    Velké nebo riskantní změny (nový zdroj dat, přestavba emailu) dělej ve větvi `claude/improve-YYYY-MM-DD`. Každou změnu zapiš do `docs/improvements.md` s datem a stavem („hotovo na main“ nebo „ve větvi …“) a smaž z něj splněné body.
-7. Commitni se zprávou `improve YYYY-MM-DD` a pushni na `main`.
-8. Na konci stručně napiš, co ses naučil a co jsi změnil.
+7. **Návrh pro Filipa ve dvou variantách (jednou týdně).** Jádro aplikace (data, předpovědi, typy emailů, pořadí BTC → S&P 500 → Nasdaq) zůstává. Vymysli **jedno** vylepšení vzhledu nebo provedení, které Filipovi nejvíc pomůže, třeba přehlednější ranní email, hezčí karta předpovědí nebo lepší graf. Připrav ho ve dvou opravdu odlišných variantách:
+   - Ověř, že žádný návrh není ve stavu `open`. Pokud je a je mladší než 14 dní, nový nedělej. Starší ukonči: `status` nastav na `expired` a do `docs/preferences.md` zapiš, že na něj Filip nereagoval.
+   - Řiď se `docs/preferences.md`. Co Filip vybral, rozvíjej, co odmítl, už nenabízej.
+   - Id je `YYYY-MM-DD-tema` (třeba `2026-12-06-email`). Každou variantu naprogramuj ve vlastní větvi z `main`: `claude/variant-<id>-a` a `claude/variant-<id>-b`. Měň jen `scripts/` a `docs/`. V každé větvi musí projít `python scripts/selftest.py`.
+   - Na `main` přidej náhledy do `docs/lab/<id>/`:
+     - u emailu: `a.html` a `b.html`, vykreslené přes `build_email` z aktuálních `data/context.json` a `data/analysis.json` (funguje bez sítě),
+     - u dashboardu: kopie `docs/index.html` z větve jako `a.html` a `b.html`, s `<base href="../../">` hned za `<head>`, aby se načetla data.
+   - Do `docs/lab/proposals.json` přidej záznam `{"id", "date", "title", "what": "jedna věta, co a proč", "status": "open", "variants": [{"key": "a", "label": "2–3 slova", "desc": "jedna věta", "preview": "lab/<id>/a.html", "branch": "claude/variant-<id>-a"}, {… "b" …}]}`.
+   - Ranní email i dashboard pak Filipovi návrh samy ukážou s tlačítky „Chci A“, „Chci B“ a „Nechci ani jedno“. Jeho volbu (GitHub issue „Volba <id>: a“) nasadí workflow `choose.yml` (`scripts/choose.py`) a zapíše ji do `docs/preferences.md`. Ty ji nezpracováváš.
+8. Commitni se zprávou `improve YYYY-MM-DD` a pushni na `main`.
+9. Na konci stručně napiš, co ses naučil a co jsi změnil.
 
 ## Hranice (nikdy neměň)
 - Pravidlo „žádná doporučení koupit nebo prodat“, češtinu a délkové limity emailů z `ROUTINE.md`.

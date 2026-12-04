@@ -19,7 +19,7 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import quote_plus
+from urllib.parse import quote, quote_plus
 
 import requests
 import yfinance as yf
@@ -577,6 +577,40 @@ def section(title: str, body: str) -> str:
             f'color:{C["mut"]};margin:22px 0 8px">{esc(title)}</div>{body}')
 
 
+def open_proposals(today: date) -> list:
+    """Improvement proposals waiting for Filip's pick (docs/lab/proposals.json), at most 14 days old."""
+    out = []
+    for p in load_json(ROOT / "docs" / "lab" / "proposals.json", {"proposals": []})["proposals"]:
+        try:
+            fresh = (today - date.fromisoformat(p["date"])).days <= 14
+        except (KeyError, ValueError):
+            fresh = False
+        if p.get("status") == "open" and fresh and len(p.get("variants", [])) >= 2:
+            out.append(p)
+    return out
+
+
+def proposal_box(repo: str, today: date) -> str:
+    props = open_proposals(today)[:1]
+    if not props:
+        return ""
+    p = props[0]
+    base = DASHBOARD_URL.rstrip("/") + "/" if DASHBOARD_URL.startswith("https://") else f"https://{repo.split('/')[0]}.github.io/{repo.split('/')[1]}/"
+    pick = lambda k: f"https://github.com/{repo}/issues/new?title=" + quote(f"Volba {p['id']}: {k}")
+    btn = "display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border-radius:7px;text-decoration:none;font-weight:600;font-size:13px"
+    rows = "".join(
+        f'<div style="margin-top:8px;font-size:13px"><b>{esc(v["key"].upper())}: {esc(v["label"])}</b> · {esc(v["desc"])}<br>'
+        f'<a href="{esc(base + v["preview"])}" style="{btn};background:#fff;border:1px solid {C["bd"]};color:#0D1117">Prohlédnout</a>'
+        f'<a href="{esc(pick(v["key"]))}" style="{btn};background:#0D1117;color:#fff">Chci {esc(v["key"].upper())}</a></div>'
+        for v in p["variants"])
+    return (f'<div style="margin-top:22px;padding:12px 14px;border:1px dashed #93C5FD;border-radius:10px;background:#EFF6FF">'
+            f'<div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#1D4ED8">Vyber vylepšení</div>'
+            f'<div style="font-size:14px;font-weight:600;margin-top:4px">{esc(p["title"])}</div>'
+            f'<div style="font-size:13px;color:#374151;margin-top:2px">{esc(p.get("what", ""))}</div>{rows}'
+            f'<div style="font-size:12px;color:{C["mut"]};margin-top:8px">Kliknutím se otevře GitHub, stačí dát „Create“. Do textu můžeš napsat, co by se ti líbilo jinak. '
+            f'<a href="{esc(pick("nic"))}" style="color:{C["mut"]}">Nechci ani jedno</a></div></div>')
+
+
 def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     """kind: daily (short morning email), summary (longer overview) or breaking (one hot news item)."""
     today = date.fromisoformat(ctx["date"])
@@ -618,6 +652,8 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         learn = (f'<div style="font-size:12px;color:{C["mut"]};padding-top:8px">Úspěšnost předpovědí {ls["ai_hit"]} %'
                  + (f' (samotná statistika {ls["base_hit"]} %)' if ls.get("base_hit") is not None else '')
                  + f' z {ls["resolved"]} vyhodnocených.</div>')
+
+    lab = proposal_box(repo, today) if kind != "breaking" else ""
 
     if kind == "breaking":
         p = analysis["points"][0]
@@ -681,6 +717,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
 {warn}
 {strip}
 {body}
+{lab}
 {button}
 <div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt}{live_txt} · Nejde o investiční doporučení ·
 <a href="{feedback}" style="color:{C['mut']}">Napiš připomínku</a></div>
