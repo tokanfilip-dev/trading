@@ -1,24 +1,54 @@
 {
   "date": "2026-12-04",
-  "slot": "intraday-17",
+  "slot": "intraday-19",
   "email": "breaking",
-  "reason": "Automatický spouštěč: Microsoft -3,2 % od ranního emailu (467,11 → 452,03), dosud nenahlášeno.",
-  "headline": "Microsoft -3,2 % na 452,03 USD, na minimu 30 dní",
+  "reason": "Automatický spouštěč: BTC pod hlídanou hladinou 50 000 a -4,7 % od ranního emailu; pod 50 000 dosud nenahlášeno.",
+  "headline": "Bitcoin pod 50 000 USD: 49 384, nové minimum za 90 dní",
   "summary": [
-    "Microsoft 452,03 USD (-3,2 % za den), RSI 16, 12,5 % pod průměrem 50 dní.",
-    "Tlak: obavy z návratnosti výdajů na AI a z tržeb OpenAI.",
-    "Nasdaq 100 27 033 (-2,1 %); 9. 12. výsledky Broadcomu a FOMC."
+    "BTC 49 384 USD (-4,7 % od ranního emailu 51 817), za 5 dní -17,6 %.",
+    "RSI 23, cena 30 % pod průměrem 50 dní; Solana 62,88 (-6,1 %).",
+    "Likvidace na OKX za 24 h: longy 31,7 M USD, shorty 4,7 M USD."
   ],
   "points": [
-    {"asset": "MSFT", "title": "Microsoft klesá s celým AI sektorem", "what": "Akcie Microsoftu jsou na 452,03 USD (-3,2 % od ranního emailu), cena k 17:21 UTC, na minimu za 30 dní. Zdroje uvádějí obavy z návratnosti AI investic a z tržeb OpenAI, příčinu jednoznačně nepotvrzuje žádný zdroj.", "why": "Microsoft nese velké závazky v datacentrech a OpenAI, takže pochybnosti o AI ho zasahují přímo.", "impact": "negativní"}
+    {
+      "asset": "BTC",
+      "title": "Bitcoin prolomil hranici 50 000 USD",
+      "what": "BTC je na 49 384 USD (cena k 19:21 UTC), na minimu za 90 dní a o 4,7 % níž než v ranním emailu. Na OKX za 24 h padly longy za 31,7 M USD, největší long 6,16 M při 50 976.",
+      "why": "Prolomení kulaté hranice spouští likvidace longů a odpadá blízká opora, protože 49 384 je i minimum za 90 dní. Konkrétní příčinu dnešního pádu jsem přes web search nepotvrdil.",
+      "impact": "negativní"
+    }
   ],
   "forecasts": [
-    {"asset": "MSFT", "direction": "flat", "probability": 0.4, "range_low_pct": -6, "range_high_pct": 7, "reasoning": "Statistika říká flat 41 % (RSI<30, n=80); drží se základu, jistotu nezvyšuji kvůli tlaku na sektor.", "invalidation": "Zavření pod 447 USD (MA200) by oslabilo scénář klidu.", "highlight": true}
+    {
+      "asset": "BTC",
+      "direction": "flat",
+      "probability": 0.33,
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika při RSI<30 pod MA50 říká up 41 %, ale pád je prudký a bez opory; jdu mírně pod základ a držím široké rozpětí.",
+      "invalidation": "Návrat nad 55 000 by znamenal konec výprodeje.",
+      "highlight": true
+    },
+    {
+      "asset": "SOL",
+      "direction": "down",
+      "probability": 0.38,
+      "range_low_pct": -14,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 42 %, ale SOL je na minimu za 90 dní (62,89) a padá rychleji než BTC; drží se blízko základu.",
+      "invalidation": "Návrat nad 70 USD by oslabil medvědí scénář.",
+      "highlight": false
+    }
   ],
   "strategy_changes": [],
-  "watch_next": ["MSFT opora 447 (MA200)", "Broadcom výsledky a FOMC 9. 12."],
+  "watch_next": [
+    "BTC 50 000 (návrat) a 46 000 (další hladina dolů)",
+    "FOMC a výsledky Broadcomu 9. 12."
+  ],
   "sources": [
-    {"title": "TradingKey: MSFT moved down 3.08 % on Dec 4", "url": "https://www.tradingkey.com/news/market-movers/262335472-market-movers-msft-20261204"},
-    {"title": "Invezz: Microsoft stock falls 2%: here's why", "url": "https://invezz.com/news/2026/12/04/microsoft-stock-falls-2-heres-why/"}
+    {
+      "title": "Data z kontextu (Coinbase, OKX, Hyperliquid), 4. 12. 2026 19:21 UTC",
+      "url": "https://github.com/tokanfilip-dev/trading"
+    }
   ]
 }

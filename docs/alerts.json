@@ -6,16 +6,14 @@
       "asset": "BTC",
       "dir": "below",
       "price": 46000,
-      "note": "Další hladina po prolomení 50 000 (2026-12-04)",
-      "auto": true
+      "note": "Pod minimem za 90 dní (49 384) už chybí opora, další kulatá hladina 4. 12. 2026"
     },
     {
       "id": "btc-above-50000",
       "asset": "BTC",
       "dir": "above",
       "price": 50000,
-      "note": "Návrat nad prolomenou hladinu 50 000",
-      "auto": true
+      "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak"
     },
     {
       "id": "btc-above-55000",
