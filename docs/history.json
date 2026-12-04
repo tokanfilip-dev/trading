@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-04T17:23+00:00",
+    "kind": "breaking",
+    "headline": "Microsoft -3,2 % na 452,03 USD, na minimu 30 dní",
+    "summary": [
+      "Microsoft 452,03 USD (-3,2 % za den), RSI 16, 12,5 % pod průměrem 50 dní.",
+      "Tlak: obavy z návratnosti výdajů na AI a z tržeb OpenAI.",
+      "Nasdaq 100 27 033 (-2,1 %); 9. 12. výsledky Broadcomu a FOMC."
+    ],
+    "points": [
+      {
+        "asset": "MSFT",
+        "title": "Microsoft klesá s celým AI sektorem",
+        "what": "Akcie Microsoftu jsou na 452,03 USD (-3,2 % od ranního emailu), cena k 17:21 UTC, na minimu za 30 dní. Zdroje uvádějí obavy z návratnosti AI investic a z tržeb OpenAI, příčinu jednoznačně nepotvrzuje žádný zdroj.",
+        "why": "Microsoft nese velké závazky v datacentrech a OpenAI, takže pochybnosti o AI ho zasahují přímo.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -6,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká flat 41 % (RSI<30, n=80); drží se základu, jistotu nezvyšuji kvůli tlaku na sektor.",
+        "invalidation": "Zavření pod 447 USD (MA200) by oslabilo scénář klidu.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-04T15:21+00:00",
     "kind": "breaking",
     "headline": "AI čipy se propadají: NVIDIA -8,3 %, Broadcom -8,4 %, Nasdaq 100 -2,4 %",

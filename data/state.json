@@ -17,7 +17,8 @@
     "move:NVDA:2026-12-04:down",
     "move:TSM:2026-12-04:down",
     "move:AVGO:2026-12-04:down",
-    "move:TSLA:2026-12-04:down"
+    "move:TSLA:2026-12-04:down",
+    "move:MSFT:2026-12-04:down"
   ],
   "last_sent": "2026-12-04",
   "alerts_on": [],
@@ -28,7 +29,8 @@
     "2026-12-03-intraday-09",
     "2026-12-03-intraday-11",
     "2026-12-04-morning",
-    "2026-12-04-intraday-15"
+    "2026-12-04-intraday-15",
+    "2026-12-04-intraday-17"
   ],
   "sent_log": [
     {
@@ -66,6 +68,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "AI čipy se propadají: NVIDIA -8,3 %, Broadcom -8,4 %, Nasdaq 100 -2,4 %"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Microsoft -3,2 % na 452,03 USD, na minimu 30 dní"
     }
   ],
   "morning_prices": {
