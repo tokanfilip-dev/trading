@@ -2,11 +2,20 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-below-46000",
+      "id": "btc-below-42000",
       "asset": "BTC",
       "dir": "below",
+      "price": 42000,
+      "note": "Další hladina po prolomení 46 000 (2026-12-04)",
+      "auto": true
+    },
+    {
+      "id": "btc-above-46000",
+      "asset": "BTC",
+      "dir": "above",
       "price": 46000,
-      "note": "Pod minimem za 90 dní (49 384) už chybí opora, další kulatá hladina 4. 12. 2026"
+      "note": "Návrat nad prolomenou hladinu 46 000",
+      "auto": true
     },
     {
       "id": "btc-above-50000",
@@ -58,11 +67,20 @@
       "note": "Nad průměrem 50 dní (28 775), technologie zpět v trendu"
     },
     {
-      "id": "eth-1500",
+      "id": "eth-below-1300",
       "asset": "ETH",
       "dir": "below",
+      "price": 1300,
+      "note": "Další hladina po prolomení 1 500 (2026-12-04)",
+      "auto": true
+    },
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
       "price": 1500,
-      "note": "Psychologická hranice"
+      "note": "Návrat nad prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-below-130",
@@ -87,6 +105,24 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Psychologická hranice",
+      "hit_date": "2026-12-04",
+      "hit_price": 1417.99
+    },
+    {
+      "id": "btc-below-46000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 46000,
+      "note": "Pod minimem za 90 dní (49 384) už chybí opora, další kulatá hladina 4. 12. 2026",
+      "hit_date": "2026-12-04",
+      "hit_price": 45035.04
+    },
     {
       "id": "btc-below-50000",
       "asset": "BTC",
