@@ -7,9 +7,10 @@
     "ETH:2026-12-03",
     "SOL:2026-12-03",
     "alert:btc-55k:2026-12-03",
-    "ADA:2026-12-03"
+    "ADA:2026-12-03",
+    "BTC:2026-12-04"
   ],
-  "last_sent": "2026-12-03",
+  "last_sent": "2026-12-04",
   "alerts_on": [
     "btc-55k"
   ],
@@ -18,7 +19,8 @@
     "2026-12-02-morning",
     "2026-12-03-morning",
     "2026-12-03-intraday-09",
-    "2026-12-03-intraday-11"
+    "2026-12-03-intraday-11",
+    "2026-12-04-morning"
   ],
   "sent_log": [
     {
@@ -44,6 +46,12 @@
       "slot": "intraday-11",
       "kind": "breaking",
       "headline": "BTC padl na 52,5 tis., pod hladinu 55 000; krypto -9 až -12 %"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "Bitcoin na 51 817 USD (-8,9 %): kvantový strach tlačí krypto dolů"
     }
   ],
   "morning_prices": {
