@@ -1,27 +1,215 @@
 {
-  "date": "2026-12-03",
-  "slot": "intraday-11",
-  "email": "breaking",
-  "reason": "Automatický spouštěč: BTC pod hlídanou hladinou 55 000 a -12,4 % za den, ADA -9,0 %; od předchozí novinky nový dvouletý propad.",
-  "headline": "BTC padl na 52,5 tis., pod hladinu 55 000; krypto -9 až -12 %",
+  "date": "2026-12-04",
+  "slot": "morning",
+  "email": "daily",
+  "reason": "Pátek ráno a Bitcoin -8,9 % za den na dvouleté minimum, takže stojí za ranní email.",
+  "headline": "Bitcoin na 51 817 USD (-8,9 %): kvantový strach tlačí krypto dolů",
   "summary": [
-    "BTC 52 506 USD (-12,4 % za 24 h), ETH 1 518 (-9,6 %), SOL 64,01 (-11,7 %), ADA 0,1352 (-9,0 %).",
-    "Propad pokračuje po kvantovém varování USA; titulky mluví o dvouletém minimu a 1,8 mld. USD likvidací.",
-    "OKX: longy 33,3 mil. USD, shorty 7,6 mil.; Fear & Greed 13, RSI BTC 23."
+    "BTC 51 817 USD, -8,9 % za den, Fear & Greed 6.",
+    "Akcie klidné: SPX +0,06 %, NDX +0,89 % k uzávěrce.",
+    "9. 12.: FOMC a výsledky Broadcomu; výnos 10letých 5,08 %."
   ],
   "points": [
-    {"asset": "BTC", "title": "BTC pod 55 tis., dvouleté minimum", "what": "Podle titulků (CNBC, Bloomberg, CoinDesk) BTC po kvantovém varování USA a velkých technologických firem klesl na 52 506 USD (stav k 11:39 UTC). Titulky uvádějí 1,8 mld. USD likvidací napříč trhem.", "why": "Obava o odolnost kryptografie Bitcoinu při dolaru DXY 104,9 a výnosech 5,08 % zvyšuje prodejní tlak; web search přesnou cenu nepotvrdil, čísla jsou z kontextu.", "impact": "negativní"}
+    {
+      "asset": "BTC",
+      "title": "Bitcoin na 2letém minimu",
+      "what": "Bitcoin je na 51 817 USD (-8,9 % za 24 h, -12,7 % za 5 dní, RSI 22). Titulky Reuters a WSJ propad spojují s varováním NSA ohledně kvantově odolného šifrování.",
+      "why": "Obavy z kvantových počítačů zvyšují prodejní tlak na trhu s extrémním strachem (Fear & Greed 6).",
+      "impact": "negativní"
+    },
+    {
+      "asset": "NVDA",
+      "title": "NVIDIA pod politickým tlakem",
+      "what": "Titulky uvádějí, že Huang čelí Senátu a Warren útočí na vlastnictví akcií Nvidie; NVDA stojí na 150,57 USD (-23,3 % vůči MA50). Přesné dnešní detaily se nepodařilo plně ověřit.",
+      "why": "Politické riziko kolem vedení zvyšuje nejistotu u největšího titulu AI čipů.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "TSLA",
+      "title": "Tesla a SpaceX jednají o fúzi",
+      "what": "Podle titulků CNBC chtějí firmy fúzi oznámit do Vánoc, Reuters ale píše, že dohoda zatím není. TSLA je na 424,76 USD (+11,7 % za 5 dní).",
+      "why": "Spekulace drží akcii nad průměry, drahé ocenění ale zvyšuje riziko přeplacení.",
+      "impact": "neutrální"
+    }
   ],
   "forecasts": [
-    {"asset": "BTC", "direction": "up", "probability": 0.4, "range_low_pct": -12, "range_high_pct": 14,
-     "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká up 42 % (n=108), držím se mírně pod ní kvůli pokračujícímu propadu. Extrémní strach (13) a RSI 23 bývají kontrariánské, ale zpráva není vyřešená.", "invalidation": "Další uzavření pod 50 tis. USD s novou vlnou likvidací longů by předpověď oslabilo.", "highlight": true},
-    {"asset": "ADA", "direction": "down", "probability": 0.48, "range_low_pct": -16, "range_high_pct": 14,
-     "reasoning": "Statistika říká down 48 % (n=378), momentum -19 % a pád s celým trhem ji podporují.", "invalidation": "Silný odraz BTC nad 58 tis. USD.", "highlight": false}
+    {
+      "asset": "BTC",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká up 42 % (RSI 22, n=108), jdu mírně pod ni. Jde jen o slabý odraz z přeprodanosti při Fear & Greed 6, ne o přesvědčení; kvantový strach a FOMC 9. 12. nechávají pokles otevřený.",
+      "invalidation": "Denní uzávěr pod 50 000 USD nebo další negativní kvantová zpráva odraz zruší.",
+      "highlight": true
+    },
+    {
+      "asset": "SPX",
+      "direction": "flat",
+      "probability": 0.46,
+      "range_low_pct": -3,
+      "range_high_pct": 3,
+      "reasoning": "Statistika říká flat 46 %, držím se jí. FOMC 9. 12. a výnos 5,08 % rozšiřují pásmo.",
+      "invalidation": "Hawkish překvapení Fedu nebo výnos nad 5,3 % by index poslalo pod -2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "NDX",
+      "direction": "flat",
+      "probability": 0.45,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 45 %. Po +6 % za 5 dní a s AI nervozitou a Broadcomem 9. 12. je riziko výkyvu vyšší.",
+      "invalidation": "Výprodej AI titulů nebo silné výsledky Broadcomu s pohybem nad ±2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "AAPL",
+      "direction": "up",
+      "probability": 0.42,
+      "range_low_pct": -4,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká up 46 % (medián +1,3 %), mírně snižuji kvůli slabosti big tech a výnosům 5,08 %.",
+      "invalidation": "Pokles pod MA50 při dalším růstu výnosů.",
+      "highlight": false
+    },
+    {
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká up 48 %, tlumím ji kvůli politickému tlaku (Senát, Warren) a AI nervozitě. Při volatilitě 8,7 %/den je flat málo pravděpodobný.",
+      "invalidation": "Regulační krok proti NVIDII nebo další výprodej AI čipů.",
+      "highlight": false
+    },
+    {
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.42,
+      "range_low_pct": -4,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 41 %; RSI 20 podporuje odraz, momentum -16 % ho brzdí.",
+      "invalidation": "Pokles o víc než 2 % pod 455 USD.",
+      "highlight": false
+    },
+    {
+      "asset": "GOOGL",
+      "direction": "flat",
+      "probability": 0.38,
+      "range_low_pct": -5,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká flat 38 % bez podmínky, tedy slabý základ. Po +6,8 % za 5 dní je korekce i pokračování stejně možné.",
+      "invalidation": "Pohyb nad ±2 % jedním směrem.",
+      "highlight": false
+    },
+    {
+      "asset": "AMZN",
+      "direction": "flat",
+      "probability": 0.46,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 48 % (n=64), držím se jí. Hlavní riziko je makro (FOMC).",
+      "invalidation": "Pohyb nad 2 % po FOMC.",
+      "highlight": false
+    },
+    {
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.45,
+      "range_low_pct": -7,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 49 % (medián +1,6 %), snižuji kvůli rizikům v AI čipech. Broadcom 9. 12. může sektor pohnout.",
+      "invalidation": "Slabý výhled Broadcomu nebo další výprodej AI čipů.",
+      "highlight": false
+    },
+    {
+      "asset": "AVGO",
+      "direction": "up",
+      "probability": 0.39,
+      "range_low_pct": -10,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 39 %, držím se jí. Výsledky 9. 12. po +14,4 % za 5 dní znamenají velký pohyb oběma směry.",
+      "invalidation": "Výhled pod očekáváním (~34,8 mld. USD) nebo slabé AI tržby.",
+      "highlight": true
+    },
+    {
+      "asset": "META",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -6,
+      "range_high_pct": 7,
+      "reasoning": "Statistika říká up 42 % (n=165), držím se jí. Dnešní -2,9 % a slabé titulky bonus neumožňují.",
+      "invalidation": "Pokles pod 600 USD.",
+      "highlight": false
+    },
+    {
+      "asset": "TSLA",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -10,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká down 42 % (medián -0,8 %); po +11,7 % za 5 dní je korekce pravděpodobná. Fúze se SpaceX je riziko do obou stran.",
+      "invalidation": "Oznámení fúze s příznivými podmínkami by cenu vytlačilo nahoru.",
+      "highlight": true
+    },
+    {
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.74,
+      "range_low_pct": -2,
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika říká flat 79 % (n=77) při volatilitě 0,8 %/den. Strop 74 % kvůli riziku tržního šoku kolem FOMC.",
+      "invalidation": "Pohyb nad ±2 % by vyžadoval tržní šok nebo zprávu k vedení firmy.",
+      "highlight": false
+    },
+    {
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.42,
+      "range_low_pct": -14,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká down 40 % (n=132), trend i nálada souhlasí. Přeprodanost (RSI 28) brzdí pokles; rozdíl up/down je šum.",
+      "invalidation": "Odraz BTC nad 56 000 USD.",
+      "highlight": false
+    },
+    {
+      "asset": "SOL",
+      "direction": "up",
+      "probability": 0.37,
+      "range_low_pct": -14,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká up 42 %, snižuji kvůli trendu 22 % pod MA50 a korelaci s BTC. Odraz po extrémním strachu zůstává možný.",
+      "invalidation": "Uzavření pod minimem 24 h (62,24 USD).",
+      "highlight": false
+    },
+    {
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.45,
+      "range_low_pct": -15,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká down 48 % (n=377, medián -1,3 %), trend i zprávy souhlasí. Mírně snižuji kvůli přeprodanosti.",
+      "invalidation": "Odraz BTC o víc než 8 %.",
+      "highlight": false
+    }
   ],
-  "strategy_changes": [],
-  "watch_next": ["Hladina 50 tis. USD u BTC", "FOMC a Broadcom 9. 12."],
+  "strategy_changes": [
+    "2026-11-30: výchozí verze strategie, předpovědi vycházejí ze statistického základu."
+  ],
+  "watch_next": [
+    "9. 12. rozhodnutí Fedu (FOMC)",
+    "9. 12. výsledky Broadcomu Q4 FY2026",
+    "Kvantové zprávy a Bitcoin pod 50 000 USD"
+  ],
   "sources": [
-    {"title": "CNBC: Bitcoin plunges 11% as quantum security worries grow", "url": "https://www.cnbc.com/"},
-    {"title": "CoinDesk: Bitcoin under pressure as U.S. issues AI cryptography warning", "url": "https://www.coindesk.com/"}
+    {
+      "title": "Electrek: Tesla-SpaceX merger year-end deadline",
+      "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/"
+    },
+    {
+      "title": "Yahoo Finance: Oracle, CoreWeave back OpenAI after report",
+      "url": "https://finance.yahoo.com/markets/article/oracle-coreweave-back-openai-after-report-says-chatgpt-developer-missed-sales-user-targets-130600514.html"
+    }
   ]
 }
