@@ -11,9 +11,7 @@
     "BTC:2026-12-04"
   ],
   "last_sent": "2026-12-04",
-  "alerts_on": [
-    "btc-55k"
-  ],
+  "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
     "2026-12-02-morning",
