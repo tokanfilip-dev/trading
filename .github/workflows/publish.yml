@@ -27,7 +27,7 @@ jobs:
       - name: Take the analysis (and any data the routine collected) from the pushed commit
         if: github.event_name == 'push'
         run: |
-          for f in data docs/events.json docs/prices.json docs/derivs.json docs/track.json; do
+          for f in data docs/events.json docs/alerts.json docs/improvements.md docs/prices.json docs/derivs.json docs/track.json; do
             git checkout "${{ github.sha }}" -- "$f" 2>/dev/null || true
           done
 

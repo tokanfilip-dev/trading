@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import math
 import os
 import smtplib
 import sys
@@ -703,6 +704,76 @@ def crossed_alerts(prices: dict) -> list:
     return out
 
 
+def _nice_step(price: float) -> float:
+    """Round-number spacing for levels, about 5 % of the price (BTC 52k -> 2 500, NVDA 150 -> 10)."""
+    raw = price * 0.05
+    mag = 10 ** math.floor(math.log10(raw))
+    for m in (1, 2, 2.5, 5, 10):
+        if m * mag >= raw * 0.8:
+            return m * mag
+    return 10 * mag
+
+
+def roll_alerts(prices: dict, today: date) -> list:
+    """A crossed level is no longer interesting: archive it, add the next round level further in the same
+    direction and a 'back across' level at the broken price. The morning team then refines the notes."""
+    cfg = load_json(ALERTS_FILE, {"alerts": []})
+    crossed = {al["id"] for al in crossed_alerts(prices)}
+    if not crossed:
+        return []
+    keep, changes = [], []
+    hist = cfg.get("hit", [])
+    for al in cfg["alerts"]:
+        if al["id"] not in crossed:
+            keep.append(al)
+            continue
+        cur = prices[al["asset"]]["price"]
+        hist.insert(0, {**al, "hit_date": str(today), "hit_price": round(cur, 4)})
+        step = _nice_step(cur)
+        if al["dir"] == "below":
+            nxt = math.floor(cur * 0.97 / step) * step
+        else:
+            nxt = math.ceil(cur * 1.03 / step) * step
+        nxt = int(nxt) if nxt >= 10 else round(nxt, 4)
+        word, back = ("pod", "nad") if al["dir"] == "below" else ("nad", "pod")
+        lvl = fmt_price(al["price"])
+        new = [
+            {"id": f"{al['asset'].lower()}-{al['dir']}-{nxt}", "asset": al["asset"], "dir": al["dir"], "price": nxt,
+             "note": f"Další hladina po prolomení {lvl} ({today})", "auto": True},
+            {"id": f"{al['asset'].lower()}-{'above' if al['dir'] == 'below' else 'below'}-{al['price']}", "asset": al["asset"],
+             "dir": "above" if al["dir"] == "below" else "below", "price": al["price"],
+             "note": f"Návrat {back} prolomenou hladinu {lvl}", "auto": True},
+        ]
+        ids = {a["id"] for a in cfg["alerts"]} | {a["id"] for a in keep}
+        for n in new:
+            if n["id"] not in ids:
+                keep.append(n)
+                ids.add(n["id"])
+        changes.append(f"{al['asset']} {word} {lvl} překročeno → nově hlídám {word} {fmt_price(nxt)} a návrat {back} {lvl}")
+    cfg["alerts"], cfg["hit"] = keep, hist[:20]
+    save_json(ALERTS_FILE, cfg)
+    return changes
+
+
+def fmt_levels_for_prompt(prices: dict) -> str:
+    """Current watched levels plus recent highs/lows and averages, so the team can choose sensible new levels."""
+    rows = []
+    for al in load_json(ALERTS_FILE, {"alerts": []})["alerts"]:
+        p = prices.get(al["asset"])
+        dist = f"{(al['price'] / p['price'] - 1) * 100:+.1f} % od ceny" if p else "cena chybí"
+        rows.append(f"- {al['id']}: {al['asset']} {'pod' if al['dir'] == 'below' else 'nad'} {fmt_price(al['price'])} ({dist})"
+                    f"{' [automaticky, uprav poznámku nebo úroveň]' if al.get('auto') else ''} · {al.get('note', '')}")
+    rows.append("Opěry a odpory (min/max za 30 a 90 dní, průměr 50 a 200 dní):")
+    for a in ASSETS:
+        s = SERIES.get(a["sym"])
+        if s is None or len(s) < 200:
+            continue
+        rows.append(f"  {a['sym']:6} 30d {fmt_price(s.tail(30).min())}–{fmt_price(s.tail(30).max())} · "
+                    f"90d {fmt_price(s.tail(90).min())}–{fmt_price(s.tail(90).max())} · "
+                    f"MA50 {fmt_price(s.tail(50).mean())} · MA200 {fmt_price(s.tail(200).mean())}")
+    return "\n".join(rows)
+
+
 def hard_triggers(prices: dict, evs: list, today: date, state: dict) -> list:
     out = []
     for al in crossed_alerts(prices):
@@ -953,6 +1024,9 @@ def main() -> int:
     recent = events_window(evs, today, -2, -1)
     resolved = resolve_predictions(preds, prices, today) if slot == "morning" else []
     triggers = hard_triggers(prices, evs, today, state)
+    rolled = roll_alerts(prices, today)
+    if rolled:
+        print("alerts rolled: " + "; ".join(rolled))
     if slot == "morning":
         state["morning_prices"] = {k: v["price"] for k, v in prices.items()}
         state["morning_date"] = str(today)
@@ -973,6 +1047,7 @@ def main() -> int:
         f"BTC PÁKA A LIKVIDACE:\n{fmt_derivs_for_prompt(derivs)}\n\n"
         f"UDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n{fmt_events_for_prompt(upcoming, today)}\n\n"
         f"UDÁLOSTI POSLEDNÍCH 2 DNÍ:\n{fmt_events_for_prompt(recent, today)}\n\n"
+        f"HLÍDANÉ HLADINY{(' (dnes posunuto: ' + '; '.join(rolled) + ')') if rolled else ''}:\n{fmt_levels_for_prompt(prices)}\n\n"
         f"AUTOMATICKÉ SPOUŠTĚČE: {'; '.join(t['text'] for t in triggers) or 'žádné'}\n\n"
         f"UŽ DNES NAHLÁŠENO: {' | '.join(reported_today) or 'nic'}\n\n"
         f"POSLEDNÍ EMAILY: {'; '.join(e['date'] + ' ' + e['kind'] for e in state.get('sent_log', [])[-10:]) or 'žádné'}\n\n"

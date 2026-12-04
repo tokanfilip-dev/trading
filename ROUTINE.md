@@ -21,10 +21,14 @@ Spouští se v cloudu z účtu Claude v 5:20, 6:20 a 7:20 UTC (ranní běh, emai
    - Pak spusť **třetího subagenta, Kritika**. Dostane návrh předpovědí, sekci „TVOJE DOSAVADNÍ VÝSLEDKY“ a `docs/strategy.md`. Hledá přehnanou sebejistotu, ignorování statistiky bez důvodu a rozpor se zprávami, a vrátí konkrétní opravy.
    - Ty jako šéfredaktor vše spojíš, rozhodneš typ emailu podle `docs/editorial.md` a zapíšeš `data/analysis.json`.
 5. **Kontrola během dne (`slot` = `intraday-HH`).** Když `must_publish` je `true` (v AUTOMATICKÝCH SPOUŠTĚČÍCH je třeba velký pohyb od ranního emailu nebo překročená hladina), **horkou novinku napiš vždy**: co se stalo, s přesnými cenami z kontextu, a proč (ověř přes web search). Jinak ji napiš jen podle laťky v `docs/editorial.md` a jen pokud ještě nezazněla („UŽ DNES NAHLÁŠENO“). Když nic, **nic nezapisuj ani necommituj** a skonči se zprávou „nic horkého“.
-6. **V pondělí ráno** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav data, `"ok": true` nastav jen u oficiálně oznámených termínů a přidej chybějící důležité události. Formát `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi` zachovej a aktualizuj `verified`.
-7. Commitni (`data/analysis.json`, případně `docs/events.json`) se zprávou `analysis YYYY-MM-DD slot` a pushni na `main`. Když to nejde, pushni do vlastní větve `claude/…`.
+6. **Údržba aplikace (každé ráno, bez ptaní).** Filip nechce o věcech rozhodovat sám, takže co je zastaralé, oprav:
+   - **Hlídané hladiny (`docs/alerts.json`).** Vycházej ze sekce HLÍDANÉ HLADINY v kontextu. Hladiny označené `"auto": true` (skript je přidal po překročení) uprav. Vyber smysluplnou úroveň podle opor a odporů (minima a maxima za 30 a 90 dní, MA50, MA200, kulatá čísla), napiš konkrétní poznámku a `auto` smaž. U BTC, SPX, NDX a ETH drž vždy jednu hladinu pod cenou a jednu nad ní, u ostatních aktiv jen tam, kde se něco děje. Hladiny dál než 25 % od ceny nahraď bližšími. Celkem nejvýš 14 hladin. Pole `hit` neměň. Formát: `{"id", "asset", "dir": "below|above", "price", "note"}`.
+   - **Události (`docs/events.json`).** Opravuj je jen v pondělí (krok 7), ale když narazíš na zjevně špatný nebo zrušený termín, oprav ho hned.
+   - Co nejde opravit daty (chybějící zdroj, chyba v emailu nebo dashboardu), zapiš jednou větou do `docs/improvements.md` s datem. Vylepšovatel to v neděli naprogramuje.
+7. **V pondělí ráno** navíc zkontroluj přes web search termíny v `docs/events.json` na příštích 90 dní. Oprav data, `"ok": true` nastav jen u oficiálně oznámených termínů a přidej chybějící důležité události. Formát `id, d, e, a, cat (btc|cry|stk|mac), t, n, ok, hi` zachovej a aktualizuj `verified`.
+8. Commitni (`data/analysis.json`, `docs/alerts.json`, případně `docs/events.json` a `docs/improvements.md`) se zprávou `analysis YYYY-MM-DD slot` a pushni na `main`. Když to nejde, pushni do vlastní větve `claude/…`.
 
-Nic jiného v repozitáři neměň. Strategii a redakční pravidla upravuje nedělní vylepšovatel, ne ty.
+Jiné soubory neměň. Strategii, redakční pravidla a kód upravuje nedělní vylepšovatel, ne ty.
 
 ## Formát `data/analysis.json`
 

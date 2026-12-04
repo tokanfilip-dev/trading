@@ -908,6 +908,9 @@ async function loadAlerts() {
       <div class="bar"><span class="bar-fill" style="width:${near}%"></span></div>
       <p>${cur ? 'Teď ' + priceFmt(cur) + ' $' + (live[a.asset] ? ' · živě' : ' · ranní uzavření') : ''}${a.note ? ' · ' + esc(a.note) : ''}</p></div>`;
   }).join('');
+  const hit = (cfg?.hit || []).slice(0, 5);
+  if (hit.length) $('lvls').insertAdjacentHTML('afterend', `<p class="small muted" id="lvls-hit" style="margin-top:10px">Nedávno překročeno: ${hit.map(h =>
+    `${esc(h.asset)} ${h.dir === 'below' ? 'pod' : 'nad'} ${priceFmt(h.price)} $ (${esc(h.hit_date)})`).join(' · ')}. Po překročení se automaticky přidá další hladina.</p>`);
 }
 
 const DIR_SHORT = {up:'▲', down:'▼', flat:'●'};
