@@ -21,9 +21,14 @@
     "move:MSFT:2026-12-04:down",
     "alert:btc-below-50000:2026-12-04",
     "move:BTC:2026-12-04:down",
-    "move:SOL:2026-12-04:down"
+    "move:SOL:2026-12-04:down",
+    "BTC:2026-12-05",
+    "NDX:2026-12-04",
+    "ETH:2026-12-05",
+    "SOL:2026-12-05",
+    "ADA:2026-12-05"
   ],
-  "last_sent": "2026-12-04",
+  "last_sent": "2026-12-05",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
@@ -34,7 +39,8 @@
     "2026-12-04-morning",
     "2026-12-04-intraday-15",
     "2026-12-04-intraday-17",
-    "2026-12-04-intraday-19"
+    "2026-12-04-intraday-19",
+    "2026-12-05-morning"
   ],
   "sent_log": [
     {
@@ -84,6 +90,12 @@
       "slot": "intraday-19",
       "kind": "breaking",
       "headline": "Bitcoin pod 50 000 USD: 49 384, nové minimum za 90 dní"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "Bitcoin -13 % na 44 738 USD, krypto v kapitulaci, tech pod tlakem"
     }
   ],
   "morning_prices": {
