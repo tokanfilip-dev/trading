@@ -73,11 +73,11 @@
       "auto": true
     },
     {
-      "id": "eth-below-1300",
+      "id": "eth-above-1300",
       "asset": "ETH",
-      "dir": "below",
+      "dir": "above",
       "price": 1300,
-      "note": "Návrat pod prolomenou hladinu 1 300",
+      "note": "Návrat nad prolomenou hladinu 1 300",
       "auto": true
     },
     {
@@ -110,6 +110,16 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1300",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1300,
+      "note": "Návrat pod prolomenou hladinu 1 300",
+      "auto": true,
+      "hit_date": "2026-12-05",
+      "hit_price": 1294.36
+    },
     {
       "id": "eth-above-1300",
       "asset": "ETH",
