@@ -1,54 +1,231 @@
 {
-  "date": "2026-12-04",
-  "slot": "intraday-19",
-  "email": "breaking",
-  "reason": "Automatický spouštěč: BTC pod hlídanou hladinou 50 000 a -4,7 % od ranního emailu; pod 50 000 dosud nenahlášeno.",
-  "headline": "Bitcoin pod 50 000 USD: 49 384, nové minimum za 90 dní",
+  "date": "2026-12-05",
+  "slot": "morning",
+  "email": "daily",
+  "reason": "Sobota, ale krypto se za den propadlo o 9–15 % (BTC -12,9 %), což splňuje podmínku pro víkendový daily.",
+  "headline": "Bitcoin -13 % na 44 738 USD, krypto v kapitulaci, tech pod tlakem",
   "summary": [
-    "BTC 49 384 USD (-4,7 % od ranního emailu 51 817), za 5 dní -17,6 %.",
-    "RSI 23, cena 30 % pod průměrem 50 dní; Solana 62,88 (-6,1 %).",
-    "Likvidace na OKX za 24 h: longy 31,7 M USD, shorty 4,7 M USD."
+    "BTC 44 738 USD (-12,9 % za den), ETH -9,4 %, SOL -14,8 %, Fear & Greed 9.",
+    "S&P 500 -1,5 % na 7 297, Nasdaq 100 -2,6 %: NVDA -7,8 %, AVGO -7,8 %.",
+    "V úterý 9.12. FOMC a výsledky Broadcomu; statistika u BTC vyrovnaná."
   ],
   "points": [
     {
       "asset": "BTC",
-      "title": "Bitcoin prolomil hranici 50 000 USD",
-      "what": "BTC je na 49 384 USD (cena k 19:21 UTC), na minimu za 90 dní a o 4,7 % níž než v ranním emailu. Na OKX za 24 h padly longy za 31,7 M USD, největší long 6,16 M při 50 976.",
-      "why": "Prolomení kulaté hranice spouští likvidace longů a odpadá blízká opora, protože 49 384 je i minimum za 90 dní. Konkrétní příčinu dnešního pádu jsem přes web search nepotvrdil.",
+      "title": "Bitcoin se propadl pod 46 000 USD",
+      "what": "BTC je k 06:30 UTC na 44 738 USD (-12,9 % za den, -25,4 % za 5 dní), RSI 18 a Fear & Greed 9. Titulky uvádějí pád pod 42 000 USD, poprvé pod 46 000 po téměř třech letech.",
+      "why": "Rychlý pád s extrémní přeprodaností zvyšuje volatilitu; za 7 dní je historicky výsledek téměř vyrovnaný (nahoru 41 %, dolů 38 %).",
+      "impact": "negativní"
+    },
+    {
+      "asset": "BTC",
+      "title": "Margin cally a obavy z kvantových počítačů",
+      "what": "Podle titulků (Reuters, CoinDesk) Trump Media doplnila margin call 25 mil. USD u půjčky zajištěné BTC a Maple Finance hlásí margin cally napříč odvětvím. Pád doprovází kvantové obavy; vstupy BTC na burzy jsou prý nejvyšší od FTX.",
+      "why": "Nucené likvidace zajištěných půjček mohou pád prohloubit, vidět je to na SOL -14,8 % a ETH -9,4 %.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "NVDA",
+      "title": "Nvidia odložila čtvrtletní hlášení 10-Q",
+      "what": "NVDA zavřela na 138,81 USD (-7,8 % za den, 28,7 % pod 50denním průměrem). Firma odložila 10-Q a vyšetřuje bývalého šéfa prodeje.",
+      "why": "Obavy o řízení firmy se přidaly k pochybnostem o příjmech OpenAI a stlačily AI sektor.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "AVGO",
+      "title": "Broadcom padá, výsledky 9.12.",
+      "what": "AVGO klesla o 7,8 % na 317,18 USD po zprávě, že OpenAI nesplnila prodejní cíl. Výsledky Q4 FY2026 jsou 9.12.",
+      "why": "Ukážou, zda poptávka po AI čipech drží i při obavách o OpenAI.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "SPX",
+      "title": "Slabý trh práce, indexy pod tlakem",
+      "what": "S&P 500 klesl o 1,5 % na 7 297, Nasdaq 100 o 2,6 % na 26 895. Titulky: v listopadu ubylo 6 000 pracovních míst; MSFT -3,7 %.",
+      "why": "Slabá data a tech výprodej před FOMC 9.12. zvyšují nejistotu; směr sazeb z titulků není jasný.",
       "impact": "negativní"
     }
   ],
   "forecasts": [
     {
       "asset": "BTC",
-      "direction": "flat",
-      "probability": 0.33,
-      "range_low_pct": -12,
-      "range_high_pct": 14,
-      "reasoning": "Statistika při RSI<30 pod MA50 říká up 41 %, ale pád je prudký a bez opory; jdu mírně pod základ a držím široké rozpětí.",
-      "invalidation": "Návrat nad 55 000 by znamenal konec výprodeje.",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -14,
+      "range_high_pct": 16,
+      "reasoning": "Statistika říká up 41 % proti down 38 % (medián +0,1 %), držím se jí. RSI 18 a Fear & Greed 9 hrají pro odraz, pokračující margin cally a FOMC 9.12. proti; up a down jsou téměř vyrovnané.",
+      "invalidation": "Denní uzávěr pod 42 000 s rostoucími likvidacemi longů.",
       "highlight": true
+    },
+    {
+      "asset": "SPX",
+      "direction": "flat",
+      "probability": 0.45,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 47 %; mírně snižuji kvůli FOMC 9.12. a slabému tech sektoru.",
+      "invalidation": "Uzavření pod 7 000 nebo nad 7 600.",
+      "highlight": true
+    },
+    {
+      "asset": "NDX",
+      "direction": "flat",
+      "probability": 0.48,
+      "range_low_pct": -6,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 56 %; snižuji o 8 bodů kvůli propadu NVDA/AVGO a událostem 9.12. (FOMC, Broadcom).",
+      "invalidation": "Pád pod 26 000 nebo návrat nad 28 000.",
+      "highlight": true
+    },
+    {
+      "asset": "AAPL",
+      "direction": "flat",
+      "probability": 0.44,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 44 %, bez odchylky; defenzivnější než zbytek technologií.",
+      "invalidation": "Uzavření pod 331,90.",
+      "highlight": false
+    },
+    {
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -14,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká up 48 %; snižuji o 8 bodů kvůli neznámému riziku kolem odloženého 10-Q a vyšetřování. Při rozporu se zprávami jdu blíž statistice.",
+      "invalidation": "Prolomení 130 USD nebo další zhoršení zpráv o 10-Q.",
+      "highlight": true
+    },
+    {
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.4,
+      "range_low_pct": -5,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká flat 41 % (RSI 16, přeprodáno); bez důvodu k odchylce.",
+      "invalidation": "Uzavření pod 447 (MA200).",
+      "highlight": false
+    },
+    {
+      "asset": "GOOGL",
+      "direction": "flat",
+      "probability": 0.38,
+      "range_low_pct": -6,
+      "range_high_pct": 7,
+      "reasoning": "Statistika říká flat 38 %; drží se relativně dobře, bez vlastní události.",
+      "invalidation": "Pád pod 265 nebo nad 311.",
+      "highlight": false
+    },
+    {
+      "asset": "AMZN",
+      "direction": "up",
+      "probability": 0.43,
+      "range_low_pct": -5,
+      "range_high_pct": 7,
+      "reasoning": "Statistika říká up 47 %; snižuji o pár bodů kvůli FOMC a slabé náladě.",
+      "invalidation": "Uzavření pod 240.",
+      "highlight": false
+    },
+    {
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -8,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 43 %; mírně dolů kvůli tlaku na čipy a Broadcomu 9.12.",
+      "invalidation": "Prolomení 318,7.",
+      "highlight": false
+    },
+    {
+      "asset": "AVGO",
+      "direction": "down",
+      "probability": 0.43,
+      "range_low_pct": -12,
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká down 55 % (n=49, malý vzorek); snižuji, protože výsledky 9.12. jsou skoro binární událost.",
+      "invalidation": "Silné výsledky a výhled s uzavřením nad 337 (MA50).",
+      "highlight": true
+    },
+    {
+      "asset": "META",
+      "direction": "flat",
+      "probability": 0.5,
+      "range_low_pct": -5,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 62 % (n=47); snižuji kvůli volatilitě 3 %/den a FOMC.",
+      "invalidation": "Pád pod 560,8 nebo nad 662.",
+      "highlight": false
+    },
+    {
+      "asset": "TSLA",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -9,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká down 42 % (návrat k průměru po +19,5 % za 20 dní).",
+      "invalidation": "Uzavření nad 424,8.",
+      "highlight": false
+    },
+    {
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.65,
+      "range_low_pct": -2.5,
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika říká flat 74 % (n=257, volatilita 0,8 %/den); snižuji kvůli FOMC.",
+      "invalidation": "Prolomení 548,9 nebo nad 593.",
+      "highlight": false
+    },
+    {
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -17,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká down 41 %; kapitulace s BTC, odraz je možný, ale nepotvrzený.",
+      "invalidation": "Návrat nad 1 500 s BTC nad 46 000.",
+      "highlight": false
     },
     {
       "asset": "SOL",
       "direction": "down",
-      "probability": 0.38,
-      "range_low_pct": -14,
-      "range_high_pct": 12,
-      "reasoning": "Statistika říká up 42 %, ale SOL je na minimu za 90 dní (62,89) a padá rychleji než BTC; drží se blízko základu.",
-      "invalidation": "Návrat nad 70 USD by oslabil medvědí scénář.",
+      "probability": 0.42,
+      "range_low_pct": -20,
+      "range_high_pct": 17,
+      "reasoning": "Statistika říká down 46 %; mírně snižuji kvůli přeprodanosti (RSI 28).",
+      "invalidation": "Návrat nad 65 s odrazem BTC.",
+      "highlight": false
+    },
+    {
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -18,
+      "range_high_pct": 16,
+      "reasoning": "Statistika je remíza up/down 44 %, obecně down 49 %; drží se směru ETH a SOL.",
+      "invalidation": "Návrat nad 0,15 s odrazem BTC.",
       "highlight": false
     }
   ],
   "strategy_changes": [],
   "watch_next": [
-    "BTC 50 000 (návrat) a 46 000 (další hladina dolů)",
-    "FOMC a výsledky Broadcomu 9. 12."
+    "FOMC 9.12.",
+    "Broadcom výsledky 9.12.",
+    "BTC 42 000 a 46 000 USD"
   ],
   "sources": [
     {
-      "title": "Data z kontextu (Coinbase, OKX, Hyperliquid), 4. 12. 2026 19:21 UTC",
-      "url": "https://github.com/tokanfilip-dev/trading"
+      "title": "Cryptobriefing: Nvidia delays 10-Q filing, Huang investigation",
+      "url": "https://cryptobriefing.com/nvidia-delays-10-q-filing-huang-investigation/"
+    },
+    {
+      "title": "Reuters (titulky z kontextu)",
+      "url": "https://www.reuters.com/"
+    },
+    {
+      "title": "CoinDesk (titulky z kontextu)",
+      "url": "https://www.coindesk.com/"
     }
   ]
 }
