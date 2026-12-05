@@ -26,7 +26,12 @@
     "NDX:2026-12-04",
     "ETH:2026-12-05",
     "SOL:2026-12-05",
-    "ADA:2026-12-05"
+    "ADA:2026-12-05",
+    "alert:eth-below-1300:2026-12-05",
+    "move:BTC:2026-12-05:down",
+    "move:ETH:2026-12-05:down",
+    "move:SOL:2026-12-05:down",
+    "move:ADA:2026-12-05:down"
   ],
   "last_sent": "2026-12-05",
   "alerts_on": [],
@@ -40,7 +45,8 @@
     "2026-12-04-intraday-15",
     "2026-12-04-intraday-17",
     "2026-12-04-intraday-19",
-    "2026-12-05-morning"
+    "2026-12-05-morning",
+    "2026-12-05-intraday-13"
   ],
   "sent_log": [
     {
@@ -96,6 +102,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Bitcoin -13 % na 44 738 USD, krypto v kapitulaci, tech pod tlakem"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "intraday-13",
+      "kind": "breaking",
+      "headline": "Bitcoin pod 42 000, Ethereum pod 1 300: kapitulace krypta pokračuje"
     }
   ],
   "morning_prices": {

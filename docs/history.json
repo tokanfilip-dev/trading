@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-05T13:41+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin pod 42 000, Ethereum pod 1 300: kapitulace krypta pokračuje",
+    "summary": [
+      "BTC 42 028 USD (-6,1 % od ranního emailu), ETH 1 286 (-8,5 %).",
+      "SOL 54,52 (-5,4 %), ADA 0,1160 (-4,9 %) od ranního emailu.",
+      "Fear & Greed 9, RSI BTC 11; likvidace longů na OKX 31,1 mil. USD."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Krypto padá dál, ETH pod 1 300",
+        "what": "Bitcoin je na 42 028 USD, těsně nad hlídanou hladinou 42 000 a minimem za 90 dní (41 946). Ethereum prolomilo 1 300 a je na 1 286 USD (ceny z 13:39 UTC).",
+        "why": "Titulky (Reuters, CoinDesk) uvádějí margin cally u úvěrů krytých bitcoinem a rekordní přítoky na burzy; web search to samostatně nepotvrdil.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-05T06:41+00:00",
     "kind": "daily",
     "headline": "Bitcoin -13 % na 44 738 USD, krypto v kapitulaci, tech pod tlakem",
