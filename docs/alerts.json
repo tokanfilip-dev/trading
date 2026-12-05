@@ -6,16 +6,14 @@
       "asset": "BTC",
       "dir": "below",
       "price": 42000,
-      "note": "Další hladina po prolomení 46 000 (2026-12-04)",
-      "auto": true
+      "note": "Kulatá opora pod dnešním minimem; prolomení by znamenalo pokračování kapitulace (RSI 18)"
     },
     {
       "id": "btc-above-46000",
       "asset": "BTC",
       "dir": "above",
       "price": 46000,
-      "note": "Návrat nad prolomenou hladinu 46 000",
-      "auto": true
+      "note": "Návrat nad prolomenou hladinu 46 000 (+2,8 %), první znamení odrazu"
     },
     {
       "id": "btc-above-50000",
@@ -32,11 +30,11 @@
       "note": "Návrat nad prolomených 55 000 by znamenal konec výprodeje"
     },
     {
-      "id": "btc-70k",
+      "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
-      "price": 70000,
-      "note": "Návrat nad 70 tisíc, obrat trendu"
+      "price": 48000,
+      "note": "Zpátky nad 48 000 = odražení poloviny dnešního propadu"
     },
     {
       "id": "spx-below-7000",
@@ -71,16 +69,14 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1300,
-      "note": "Další hladina po prolomení 1 500 (2026-12-04)",
-      "auto": true
+      "note": "Kulatá opora pod minimem za 90 dní (1 407)"
     },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
       "dir": "above",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Návrat nad prolomenou hladinu 1 500 (+6,7 %), první znamení odrazu"
     },
     {
       "id": "nvda-below-130",
