@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-05T17:42+00:00",
+    "kind": "breaking",
+    "headline": "Krypto se odrazilo: BTC 44 597, ETH zpět nad 1 300",
+    "summary": [
+      "BTC 44 597 USD (+6 % od 13:39), za 24 h stále -10,95 %.",
+      "ETH 1 360 USD, zpět nad prolomenou hladinou 1 300; za 24 h -12,25 %.",
+      "Fear & Greed 9, RSI BTC 12; likvidace shortů 15,3 mil. USD převyšují longy 8,7 mil."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "ETH zpět nad 1 300, BTC nad 44 000",
+        "what": "Ethereum je na 1 360 USD a vrátilo hlídanou hladinu 1 300; Bitcoin stoupl z 42 028 (13:39 UTC) na 44 597 (17:40 UTC). Minimum za 90 dní BTC 41 946 drželo.",
+        "why": "Pravděpodobně technický odraz z extrémně přeprodaného trhu (RSI BTC 12, ETH 15) a likvidace shortů; web search příčinu k dnešku nepotvrdil.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-05T13:41+00:00",
     "kind": "breaking",
     "headline": "Bitcoin pod 42 000, Ethereum pod 1 300: kapitulace krypta pokračuje",
