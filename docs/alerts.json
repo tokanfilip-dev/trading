@@ -65,11 +65,20 @@
       "note": "Kulatá opora pod prolomenou 1 300 a minimem za 90 dní (1 284); RSI 13, pokračování kapitulace"
     },
     {
-      "id": "eth-above-1300",
+      "id": "eth-above-1400",
       "asset": "ETH",
       "dir": "above",
+      "price": 1400,
+      "note": "Další hladina po prolomení 1 300 (2026-12-05)",
+      "auto": true
+    },
+    {
+      "id": "eth-below-1300",
+      "asset": "ETH",
+      "dir": "below",
       "price": 1300,
-      "note": "Návrat nad prolomenou 1 300 (+1,1 %) by byl první znamení odrazu"
+      "note": "Návrat pod prolomenou hladinu 1 300",
+      "auto": true
     },
     {
       "id": "eth-above-1500",
@@ -101,6 +110,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1300",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1300,
+      "note": "Návrat nad prolomenou 1 300 (+1,1 %) by byl první znamení odrazu",
+      "hit_date": "2026-12-05",
+      "hit_price": 1319.19
+    },
     {
       "id": "eth-below-1300",
       "asset": "ETH",
