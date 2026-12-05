@@ -23,13 +23,6 @@
       "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak"
     },
     {
-      "id": "btc-above-55000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 55000,
-      "note": "Návrat nad prolomených 55 000 by znamenal konec výprodeje"
-    },
-    {
       "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
@@ -69,16 +62,14 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1200,
-      "note": "Další hladina po prolomení 1 300 (2026-12-05)",
-      "auto": true
+      "note": "Kulatá opora pod prolomenou 1 300 a minimem za 90 dní (1 284); RSI 13, pokračování kapitulace"
     },
     {
       "id": "eth-above-1300",
       "asset": "ETH",
       "dir": "above",
       "price": 1300,
-      "note": "Návrat nad prolomenou hladinu 1 300",
-      "auto": true
+      "note": "Návrat nad prolomenou 1 300 (+1,1 %) by byl první znamení odrazu"
     },
     {
       "id": "eth-above-1500",
