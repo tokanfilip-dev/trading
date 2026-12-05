@@ -65,11 +65,20 @@
       "note": "Nad průměrem 50 dní (28 775), technologie zpět v trendu"
     },
     {
-      "id": "eth-below-1300",
+      "id": "eth-below-1200",
       "asset": "ETH",
       "dir": "below",
+      "price": 1200,
+      "note": "Další hladina po prolomení 1 300 (2026-12-05)",
+      "auto": true
+    },
+    {
+      "id": "eth-above-1300",
+      "asset": "ETH",
+      "dir": "above",
       "price": 1300,
-      "note": "Kulatá opora pod minimem za 90 dní (1 407)"
+      "note": "Návrat nad prolomenou hladinu 1 300",
+      "auto": true
     },
     {
       "id": "eth-above-1500",
@@ -101,6 +110,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1300",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1300,
+      "note": "Kulatá opora pod minimem za 90 dní (1 407)",
+      "hit_date": "2026-12-05",
+      "hit_price": 1286.27
+    },
     {
       "id": "eth-1500",
       "asset": "ETH",
