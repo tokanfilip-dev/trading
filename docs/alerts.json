@@ -20,16 +20,14 @@
       "asset": "BTC",
       "dir": "below",
       "price": 44000,
-      "note": "Další hladina po prolomení 46 000 (2026-12-06)",
-      "auto": true
+      "note": "Opora těsně nad dnešním minimem 43 906 a 30denním minimem 43 018; prolomení by znamenalo návrat kapitulace"
     },
     {
       "id": "btc-above-46000",
       "asset": "BTC",
       "dir": "above",
       "price": 46000,
-      "note": "Návrat nad prolomenou hladinu 46 000",
-      "auto": true
+      "note": "Návrat nad prolomenou 46 000 (cena kolem ní osciluje); potvrzení odrazu"
     },
     {
       "id": "btc-above-50000",
@@ -67,20 +65,6 @@
       "note": "Nad průměrem 50 dní (28 775), technologie zpět v trendu"
     },
     {
-      "id": "eth-below-1200",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1200,
-      "note": "Kulatá opora pod prolomenou 1 300 a minimem za 90 dní (1 284); RSI 13, pokračování kapitulace"
-    },
-    {
-      "id": "eth-below-1400",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1400,
-      "note": "Návrat pod prolomenou 1 400 by odraz zpochybnil; blízko minima 1 328"
-    },
-    {
       "id": "eth-below-1300",
       "asset": "ETH",
       "dir": "below",
@@ -107,13 +91,6 @@
       "dir": "above",
       "price": 140,
       "note": "Návrat nad prolomených 140 by znamenal konec dnešního výprodeje"
-    },
-    {
-      "id": "tsla-450",
-      "asset": "TSLA",
-      "dir": "above",
-      "price": 450,
-      "note": "Průraz nahoru"
     }
   ],
   "hit": [
