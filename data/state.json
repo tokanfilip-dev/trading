@@ -33,7 +33,12 @@
     "move:SOL:2026-12-05:down",
     "move:ADA:2026-12-05:down",
     "alert:eth-above-1300:2026-12-05",
-    "alert:eth-above-1400:2026-12-06"
+    "alert:eth-above-1400:2026-12-06",
+    "alert:btc-above-46000:2026-12-06",
+    "BTC:2026-12-06",
+    "ETH:2026-12-06",
+    "SOL:2026-12-06",
+    "move:BTC:2026-12-06:up"
   ],
   "last_sent": "2026-12-06",
   "alerts_on": [],
@@ -51,7 +56,8 @@
     "2026-12-05-intraday-13",
     "2026-12-05-intraday-17",
     "2026-12-06-morning",
-    "2026-12-06-intraday-11"
+    "2026-12-06-intraday-11",
+    "2026-12-06-intraday-13"
   ],
   "sent_log": [
     {
@@ -131,6 +137,12 @@
       "slot": "intraday-11",
       "kind": "breaking",
       "headline": "ETH nad 1 400 po testu dna; krypto zůstává ve strachu"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "intraday-13",
+      "kind": "breaking",
+      "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také"
     }
   ],
   "morning_prices": {

@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-06T13:32+00:00",
+    "kind": "breaking",
+    "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také",
+    "summary": [
+      "BTC 46 461 USD (+10,1 % za 24 h), za 5 dní stále -22,1 %.",
+      "ETH +10,4 % na 1 427, SOL +10,6 % na 60,99, ADA +7,6 %.",
+      "Likvidace shortů na OKX 18,0 mil. USD vs longy 6,5 mil.; Fear & Greed 8."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC přes 46 000 po odrazu od dna",
+        "what": "BTC stoupl na 46 461 USD (stav 13:29 UTC), +5,8 % od ranního emailu a +10,1 % za 24 h, minimum bylo 43 906. Shorty na OKX likvidovány za 18,0 mil. USD, longy za 6,5 mil.",
+        "why": "Odraz podporují likvidace shortů a extrémní strach (Fear & Greed 8), trend je ale stále dolů (-32,8 % pod MA50); příčinu odrazu se přes web nepodařilo ověřit.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 40 % (n=108); RSI 20 a extrémní strach podporují odraz, trend je ale silně dolů. Držím se statistiky.",
+        "invalidation": "Návrat pod 43 906 (dnešní minimum) by znamenal pokračování kapitulace.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-06T11:41+00:00",
     "kind": "breaking",
     "headline": "ETH nad 1 400 po testu dna; krypto zůstává ve strachu",
