@@ -38,7 +38,10 @@
     "BTC:2026-12-06",
     "ETH:2026-12-06",
     "SOL:2026-12-06",
-    "move:BTC:2026-12-06:up"
+    "move:BTC:2026-12-06:up",
+    "ADA:2026-12-06",
+    "move:SOL:2026-12-06:up",
+    "move:ADA:2026-12-06:up"
   ],
   "last_sent": "2026-12-06",
   "alerts_on": [],
@@ -57,7 +60,8 @@
     "2026-12-05-intraday-17",
     "2026-12-06-morning",
     "2026-12-06-intraday-11",
-    "2026-12-06-intraday-13"
+    "2026-12-06-intraday-13",
+    "2026-12-06-intraday-15"
   ],
   "sent_log": [
     {
@@ -143,6 +147,12 @@
       "slot": "intraday-13",
       "kind": "breaking",
       "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "Cardano +12 % a Solana +14 % za den, altcoiny táhnou odraz"
     }
   ],
   "morning_prices": {

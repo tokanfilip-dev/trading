@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-06T15:40+00:00",
+    "kind": "breaking",
+    "headline": "Cardano +12 % a Solana +14 % za den, altcoiny táhnou odraz",
+    "summary": [
+      "ADA 0,1307 USD (+12,3 % za 24 h), SOL 61,79 USD (+14,2 %).",
+      "Za 5 dní jsou stále ADA -11,9 % a SOL -14,7 %, hluboko pod MA50.",
+      "BTC 46 696 (+10,6 %), Fear & Greed 8; ve středu Fed a Broadcom."
+    ],
+    "points": [
+      {
+        "asset": "ADA",
+        "title": "ADA a SOL zesilují odraz po kapitulaci",
+        "what": "ADA stoupla na 0,1307 USD (+6,9 % od ranního emailu, +12,3 % za 24 h), SOL na 61,79 USD (+5,3 % od ranního emailu, +14,2 % za 24 h); stav 15:38 UTC.",
+        "why": "Altcoiny kopírují odraz BTC (+10,6 %) po extrémním strachu (Fear & Greed 8); konkrétní příčinu se přes web nepodařilo ověřit.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "SOL",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -14,
+        "range_high_pct": 16,
+        "reasoning": "Statistika říká up 42 % (n=314); odraz je silný, ale trend je stále dolů (-25,9 % pod MA50). Držím se statistiky, mírně níž.",
+        "invalidation": "Návrat pod dnešní minimum 53,70 by odraz zrušil.",
+        "highlight": false
+      },
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.45,
+        "range_low_pct": -15,
+        "range_high_pct": 14,
+        "reasoning": "Statistika říká down 48 % (n=378, medián -1,6 %); po +12 % za den hrozí zpětný pohyb, trend je dolů.",
+        "invalidation": "Udržení nad 0,13 a průraz nad 0,1432 by statistiku vyvrátil.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-06T13:32+00:00",
     "kind": "breaking",
     "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také",
