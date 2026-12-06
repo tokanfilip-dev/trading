@@ -12,7 +12,12 @@
       8
     ],
     "reasoning": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl.",
-    "resolved": false
+    "resolved": true,
+    "price_end": 43917.37,
+    "change": -26.79,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.25
   },
   {
     "id": "2026-11-29-ETH",
@@ -27,7 +32,12 @@
       6
     ],
     "reasoning": "Relativní slabost vůči BTC a 21 % pod 50denním průměrem; mírný sklon dolů, nízká jistota.",
-    "resolved": false
+    "resolved": true,
+    "price_end": 1391.5,
+    "change": -16.22,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3025
   },
   {
     "id": "2026-11-29-TSLA",
@@ -42,7 +52,12 @@
       6
     ],
     "reasoning": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení.",
-    "resolved": false
+    "resolved": true,
+    "price_end": 410.6499938964844,
+    "change": 2.66,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.2025
   },
   {
     "id": "2026-11-29-NVDA",
@@ -57,7 +72,12 @@
       8
     ],
     "reasoning": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles.",
-    "resolved": false
+    "resolved": true,
+    "price_end": 138.80999755859375,
+    "change": -7.76,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.16
   },
   {
     "id": "2026-11-29-AMZN",
@@ -72,7 +92,12 @@
       7
     ],
     "reasoning": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně.",
-    "resolved": false
+    "resolved": true,
+    "price_end": 254.52000427246094,
+    "change": 0.16,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.25
   },
   {
     "id": "2026-11-30-BTC",

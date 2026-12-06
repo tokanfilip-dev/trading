@@ -1,11 +1,121 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "stats": {
-    "resolved": 0,
-    "open": 70
+    "resolved": 5,
+    "open": 65,
+    "hit_rate": 20.0,
+    "brier": 0.233,
+    "per_asset": {
+      "BTC": {
+        "n": 1,
+        "hit_rate": 0.0,
+        "brier": 0.25
+      },
+      "ETH": {
+        "n": 1,
+        "hit_rate": 100.0,
+        "brier": 0.302
+      },
+      "TSLA": {
+        "n": 1,
+        "hit_rate": 0.0,
+        "brier": 0.203
+      },
+      "NVDA": {
+        "n": 1,
+        "hit_rate": 0.0,
+        "brier": 0.16
+      },
+      "AMZN": {
+        "n": 1,
+        "hit_rate": 0.0,
+        "brier": 0.25
+      }
+    }
   },
   "learning": {
-    "resolved": 0
+    "resolved": 5,
+    "ai_hit": 20.0,
+    "base_hit": null,
+    "calibration": [
+      {
+        "range": "0–45 %",
+        "n": 1,
+        "said": 40,
+        "actual": 0
+      },
+      {
+        "range": "45–55 %",
+        "n": 4,
+        "said": 48,
+        "actual": 25
+      }
+    ],
+    "per_asset": {
+      "BTC": {
+        "n": 1,
+        "ai": 0,
+        "base": null
+      },
+      "ETH": {
+        "n": 1,
+        "ai": 100,
+        "base": null
+      },
+      "TSLA": {
+        "n": 1,
+        "ai": 0,
+        "base": null
+      },
+      "NVDA": {
+        "n": 1,
+        "ai": 0,
+        "base": null
+      },
+      "AMZN": {
+        "n": 1,
+        "ai": 0,
+        "base": null
+      }
+    },
+    "recent_misses": [
+      {
+        "date": "2026-11-29",
+        "asset": "BTC",
+        "said": "flat",
+        "prob": 0.5,
+        "actual": "down",
+        "change": -26.79,
+        "why": "Páka je nízká, strach extrémní, ale odliv z ETF pokračuje. Pohyb do ±2 % za 7 dní je při této volatilitě sotva půl na půl."
+      },
+      {
+        "date": "2026-11-29",
+        "asset": "TSLA",
+        "said": "flat",
+        "prob": 0.45,
+        "actual": "up",
+        "change": 2.66,
+        "why": "Po 5% skoku bývá zisk částečně vrácen; spouštěč neznám, takže bez směrového přesvědčení."
+      },
+      {
+        "date": "2026-11-29",
+        "asset": "NVDA",
+        "said": "flat",
+        "prob": 0.4,
+        "actual": "down",
+        "change": -7.76,
+        "why": "Slyšení v Kongresu přidává riziko v obou směrech; akcie je hluboko pod průměrem, takže odraz je stejně možný jako další pokles."
+      },
+      {
+        "date": "2026-11-29",
+        "asset": "AMZN",
+        "said": "up",
+        "prob": 0.5,
+        "actual": "flat",
+        "change": 0.16,
+        "why": "re:Invent a Cyber Monday jsou pozitivní katalyzátory, ale po +4 % za den je část už v ceně."
+      }
+    ]
   },
   "recent": [
     {
