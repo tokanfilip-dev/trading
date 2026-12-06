@@ -9,11 +9,20 @@
       "note": "Kulatá opora pod dnešním minimem; prolomení by znamenalo pokračování kapitulace (RSI 18)"
     },
     {
-      "id": "btc-above-46000",
+      "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
+      "price": 48000,
+      "note": "Další hladina po prolomení 46 000 (2026-12-06)",
+      "auto": true
+    },
+    {
+      "id": "btc-below-46000",
+      "asset": "BTC",
+      "dir": "below",
       "price": 46000,
-      "note": "Návrat nad 46 000 (prolomena 4. 12.), první znamení odrazu od minima 43 906"
+      "note": "Návrat pod prolomenou hladinu 46 000",
+      "auto": true
     },
     {
       "id": "btc-above-50000",
@@ -102,6 +111,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "btc-above-46000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 46000,
+      "note": "Návrat nad 46 000 (prolomena 4. 12.), první znamení odrazu od minima 43 906",
+      "hit_date": "2026-12-06",
+      "hit_price": 46460.86
+    },
     {
       "id": "eth-above-1400",
       "asset": "ETH",
