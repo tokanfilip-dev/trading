@@ -19,3 +19,4 @@ _(doplňuje vylepšovatel podle výsledků)_
 
 ## Historie změn
 - 2026-11-30: výchozí verze.
+- 2026-12-06: bez změny pravidel. Vyhodnoceno jen 5 předpovědí (trefa 20 %, průměr uváděné jistoty 47 %, 4 ze 5 minuli u 'flat' při pohybu nad 2 %), vzorek je pod 20, takže zatím nic neladím. Sleduji, zda 'flat' podhodnocuje volatilitu (BTC −26,8 %, NVDA −7,8 % za 7 dní).

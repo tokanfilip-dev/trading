@@ -17,3 +17,4 @@ Podle tohoto dokumentu ranní tým rozhoduje, jaký email poslat. Nedělní vyle
 ## Historie změn
 - 2026-11-30: výchozí verze.
 - 2026-12-03: horká novinka se posílá automaticky při velkém pohybu od rána (BTC spadl o 4 % hned po ranním emailu a nic nepřišlo). Kontroly každé 2 hodiny, nejvýš 3 denně.
+- 2026-12-06: bez změny. Zatím žádné připomínky v GitHub issues, vyhodnocených předpovědí je pod 20, tak nic neladím.
