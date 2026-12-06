@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-06T11:41+00:00",
+    "kind": "breaking",
+    "headline": "ETH nad 1 400 po testu dna; krypto zůstává ve strachu",
+    "summary": [
+      "ETH 1 403 USD (+1,9 % za 24 h), ale za 5 dní stále -15,6 %.",
+      "SOL +6,3 %, ADA +3,8 %, BTC 44 908 (+3,5 %); za 5 dní BTC -24,7 %.",
+      "Fear & Greed 8; shorty na OKX likvidovány za 11,8 mil. USD vs longy 8,2 mil."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "ETH zpět nad hladinou 1 400",
+        "what": "ETH ráno testoval minimum za 90 dní (1 328) a stoupl na 1 403 USD (stav 11:39 UTC). Odrazu pomohl krátkodobý nákup po kapitulaci i likvidace shortů na OKX (11,8 mil. USD).",
+        "why": "Překonání 1 400 je první znamení odrazu, trend je ale stále dolů (RSI 20, -29,5 % pod MA50). Příčinu odrazu se přes web nepodařilo ověřit.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -12,
+        "range_high_pct": 10,
+        "reasoning": "Statistika říká down 41 %; trend je slabý, ale RSI 20 dává šanci odrazu. Držím se statistiky.",
+        "invalidation": "Udržení nad 1 500 by oslabilo medvědí scénář.",
+        "highlight": true
+      },
+      {
+        "asset": "BTC",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 40 %, RSI 15 a extrémní strach podporují odraz, ale trend je silně dolů.",
+        "invalidation": "Pád pod 42 000 by znamenal pokračování kapitulace.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-06T06:40+00:00",
     "kind": "daily",
     "headline": "BTC 43 917 po propadu o 26 %; ve středu Fed a Broadcom",

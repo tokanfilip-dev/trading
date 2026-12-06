@@ -32,7 +32,8 @@
     "move:ETH:2026-12-05:down",
     "move:SOL:2026-12-05:down",
     "move:ADA:2026-12-05:down",
-    "alert:eth-above-1300:2026-12-05"
+    "alert:eth-above-1300:2026-12-05",
+    "alert:eth-above-1400:2026-12-06"
   ],
   "last_sent": "2026-12-06",
   "alerts_on": [],
@@ -49,7 +50,8 @@
     "2026-12-05-morning",
     "2026-12-05-intraday-13",
     "2026-12-05-intraday-17",
-    "2026-12-06-morning"
+    "2026-12-06-morning",
+    "2026-12-06-intraday-11"
   ],
   "sent_log": [
     {
@@ -123,6 +125,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "BTC 43 917 po propadu o 26 %; ve středu Fed a Broadcom"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "intraday-11",
+      "kind": "breaking",
+      "headline": "ETH nad 1 400 po testu dna; krypto zůstává ve strachu"
     }
   ],
   "morning_prices": {
