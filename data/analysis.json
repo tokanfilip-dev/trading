@@ -1,50 +1,40 @@
 {
- "date": "2026-12-06",
- "slot": "intraday-11",
- "email": "breaking",
- "reason": "Automatický spouštěč: ETH překročil hlídanou hladinu 1 400.",
- "headline": "ETH nad 1 400 po testu dna; krypto zůstává ve strachu",
- "summary": [
-  "ETH 1 403 USD (+1,9 % za 24 h), ale za 5 dní stále -15,6 %.",
-  "SOL +6,3 %, ADA +3,8 %, BTC 44 908 (+3,5 %); za 5 dní BTC -24,7 %.",
-  "Fear & Greed 8; shorty na OKX likvidovány za 11,8 mil. USD vs longy 8,2 mil."
- ],
- "points": [
-  {
-   "asset": "ETH",
-   "title": "ETH zpět nad hladinou 1 400",
-   "what": "ETH ráno testoval minimum za 90 dní (1 328) a stoupl na 1 403 USD (stav 11:39 UTC). Odrazu pomohl krátkodobý nákup po kapitulaci i likvidace shortů na OKX (11,8 mil. USD).",
-   "why": "Překonání 1 400 je první znamení odrazu, trend je ale stále dolů (RSI 20, -29,5 % pod MA50). Příčinu odrazu se přes web nepodařilo ověřit.",
-   "impact": "neutrální"
-  }
- ],
- "forecasts": [
-  {
-   "asset": "ETH",
-   "direction": "down",
-   "probability": 0.42,
-   "range_low_pct": -12,
-   "range_high_pct": 10,
-   "reasoning": "Statistika říká down 41 %; trend je slabý, ale RSI 20 dává šanci odrazu. Držím se statistiky.",
-   "invalidation": "Udržení nad 1 500 by oslabilo medvědí scénář.",
-   "highlight": true
-  },
-  {
-   "asset": "BTC",
-   "direction": "up",
-   "probability": 0.4,
-   "range_low_pct": -10,
-   "range_high_pct": 12,
-   "reasoning": "Statistika říká up 40 %, RSI 15 a extrémní strach podporují odraz, ale trend je silně dolů.",
-   "invalidation": "Pád pod 42 000 by znamenal pokračování kapitulace.",
-   "highlight": true
-  }
- ],
- "strategy_changes": [],
- "watch_next": [
-  "Středa 9.12.: Fed a výsledky Broadcomu",
-  "ETH nad 1 500 / pod 1 300",
-  "BTC nad 46 000"
- ],
- "sources": []
+  "date": "2026-12-06",
+  "slot": "intraday-13",
+  "email": "breaking",
+  "reason": "Automatický spouštěč: BTC překonal hlídanou hladinu 46 000 a je +5,8 % od ranního emailu.",
+  "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také",
+  "summary": [
+    "BTC 46 461 USD (+10,1 % za 24 h), za 5 dní stále -22,1 %.",
+    "ETH +10,4 % na 1 427, SOL +10,6 % na 60,99, ADA +7,6 %.",
+    "Likvidace shortů na OKX 18,0 mil. USD vs longy 6,5 mil.; Fear & Greed 8."
+  ],
+  "points": [
+    {
+      "asset": "BTC",
+      "title": "BTC přes 46 000 po odrazu od dna",
+      "what": "BTC stoupl na 46 461 USD (stav 13:29 UTC), +5,8 % od ranního emailu a +10,1 % za 24 h, minimum bylo 43 906. Shorty na OKX likvidovány za 18,0 mil. USD, longy za 6,5 mil.",
+      "why": "Odraz podporují likvidace shortů a extrémní strach (Fear & Greed 8), trend je ale stále dolů (-32,8 % pod MA50); příčinu odrazu se přes web nepodařilo ověřit.",
+      "impact": "neutrální"
+    }
+  ],
+  "forecasts": [
+    {
+      "asset": "BTC",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -10,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 40 % (n=108); RSI 20 a extrémní strach podporují odraz, trend je ale silně dolů. Držím se statistiky.",
+      "invalidation": "Návrat pod 43 906 (dnešní minimum) by znamenal pokračování kapitulace.",
+      "highlight": true
+    }
+  ],
+  "strategy_changes": [],
+  "watch_next": [
+    "Středa 9. 12.: rozhodnutí Fedu o sazbách",
+    "Středa 9. 12.: výsledky Broadcomu",
+    "BTC nad 48 000 / pod 46 000"
+  ],
+  "sources": []
 }

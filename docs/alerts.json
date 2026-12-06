@@ -13,16 +13,14 @@
       "asset": "BTC",
       "dir": "above",
       "price": 48000,
-      "note": "Další hladina po prolomení 46 000 (2026-12-06)",
-      "auto": true
+      "note": "Odpor nad prolomenou 46 000; 48 000 je kulatá hladina nad dnešním odrazem od minima 43 906"
     },
     {
       "id": "btc-below-46000",
       "asset": "BTC",
       "dir": "below",
       "price": 46000,
-      "note": "Návrat pod prolomenou hladinu 46 000",
-      "auto": true
+      "note": "Návrat pod prolomenou 46 000 by odraz zpochybnil; opora nad dnešním minimem 43 906"
     },
     {
       "id": "btc-above-50000",
@@ -71,8 +69,7 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1400,
-      "note": "Návrat pod prolomenou hladinu 1 400",
-      "auto": true
+      "note": "Návrat pod prolomenou 1 400 by odraz zpochybnil; blízko minima 1 328"
     },
     {
       "id": "eth-below-1300",
