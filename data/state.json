@@ -52,7 +52,9 @@
     "move:NVDA:2026-12-07:down",
     "move:TSM:2026-12-07:down",
     "move:META:2026-12-07:up",
-    "move:TSLA:2026-12-07:down"
+    "move:TSLA:2026-12-07:down",
+    "TSM:2026-12-07",
+    "move:NDX:2026-12-07:down"
   ],
   "last_sent": "2026-12-07",
   "alerts_on": [],
@@ -74,7 +76,8 @@
     "2026-12-06-intraday-13",
     "2026-12-06-intraday-15",
     "2026-12-07-morning",
-    "2026-12-07-intraday-15"
+    "2026-12-07-intraday-15",
+    "2026-12-07-intraday-17"
   ],
   "sent_log": [
     {
@@ -178,6 +181,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Tesla -10 %: podle Yahoo skončila jednání o spojení se SpaceX"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Čipy tahají Nasdaq dolů: NDX -1,7 % od rána, TSMC -4,6 %, Nvidia -5,9 %"
     }
   ],
   "morning_prices": {

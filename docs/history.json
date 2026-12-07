@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-07T17:31+00:00",
+    "kind": "breaking",
+    "headline": "Čipy tahají Nasdaq dolů: NDX -1,7 % od rána, TSMC -4,6 %, Nvidia -5,9 %",
+    "summary": [
+      "Nasdaq 100 26 427 (z 26 895 ráno, -1,7 %), od 50denního průměru -7,7 %.",
+      "TSMC 341,79 (-4,6 %), Nvidia 130,61 (-5,9 %), Broadcom -2,8 %.",
+      "Fed a Broadcom 9. 12. a CPI 10. 12. drží trh v napětí; VIX 23,5."
+    ],
+    "points": [
+      {
+        "asset": "NDX",
+        "title": "Výprodej čipů stahuje Nasdaq",
+        "what": "Nasdaq 100 klesl na 26 427 (stav 17:26 UTC), TSMC -4,6 % na 341,79 a Nvidia -5,9 % na 130,61. Titulky Yahoo Finance a dalších uvádějí výprodej čipů vedený Nvidií před zasedáním Fedu.",
+        "why": "Technologické indexy jsou silně vážené čipy a před Fedem a výsledky Broadcomu investoři snižují riziko; konkrétní spouštěč dnešního pohybu jsem nepotvrdil.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -4,
+        "range_high_pct": 4,
+        "reasoning": "Statistika po podobné situaci dává flat 45 %, drží se jí; propad od rána je zatím běžný a události týdne (Fed, CPI) jsou oboustranné.",
+        "invalidation": "Uzavření pod 26 000 (minimum za 30 dní 25 029 je další opora).",
+        "highlight": true
+      },
+      {
+        "asset": "TSM",
+        "direction": "up",
+        "probability": 0.45,
+        "range_low_pct": -8,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká up 48 %, mírně snižuji kvůli pokračujícímu tlaku na čipy a vysoké volatilitě 5 %/den.",
+        "invalidation": "Pokles pod 318,71 (minimum za 30 dní).",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-07T15:43+00:00",
     "kind": "breaking",
     "headline": "Tesla -10 %: podle Yahoo skončila jednání o spojení se SpaceX",
