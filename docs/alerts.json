@@ -65,11 +65,20 @@
       "note": "Návrat nad prolomenou hladinu 1 500 (+6,7 %), první znamení odrazu"
     },
     {
-      "id": "nvda-below-130",
+      "id": "nvda-below-120",
       "asset": "NVDA",
       "dir": "below",
+      "price": 120,
+      "note": "Další hladina po prolomení 130,00 (2026-12-07)",
+      "auto": true
+    },
+    {
+      "id": "nvda-above-130",
+      "asset": "NVDA",
+      "dir": "above",
       "price": 130,
-      "note": "Blízko minima za 30 dní (125,53), další opora po propadu pod 140"
+      "note": "Návrat nad prolomenou hladinu 130,00",
+      "auto": true
     },
     {
       "id": "nvda-above-140",
@@ -94,6 +103,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-130",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 130,
+      "note": "Blízko minima za 30 dní (125,53), další opora po propadu pod 140",
+      "hit_date": "2026-12-07",
+      "hit_price": 129.19
+    },
     {
       "id": "btc-above-46000",
       "asset": "BTC",
