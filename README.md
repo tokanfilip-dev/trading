@@ -46,7 +46,11 @@ Osobní tržní přehled pro top 10 amerických akcií a BTC, ETH, SOL a ADA.
 
 Celý systém je tenhle jeden repozitář na osobním GitHubu `tokanfilip-dev`. Na firemním účtu Claude ani na firemním počítači nezávisí. Co udělat:
 
-1. **Ranní analýza (routine).** Teď ji píše Claude na firemním účtu. Na osobním účtu Claude propoj GitHub (claude.ai/connect-github) a vytvoř routine: repo `tokanfilip-dev/trading`, každý den v 5:15 UTC, prompt „Postupuj podle ROUTINE.md v kořeni repozitáře“. Pak firemní routine vypni na claude.ai/code/routines. Jiná možnost: osobní API klíč s kreditem (`gh secret set ANTHROPIC_API_KEY`) a spouštění `briefing.yml` s volbou `standalone`.
+1. **AI (dvě routines).** Teď běží na firemním účtu Claude. Na osobním účtu (claude.ai, tarif s Claude Code) propoj GitHub účet `tokanfilip-dev` (v claude.ai/code nebo claude.ai/connect-github) a vytvoř na claude.ai/code/routines dvě routines. Obě mají repo `tokanfilip-dev/trading`, žádné konektory, nástroje Bash, Read, Write, Edit, Glob, Grep, WebSearch, WebFetch a Agent a model Sonnet:
+   - **ranní tým:** cron `20 5,6,7,9,11,13,15,17,19 * * *` (UTC), prompt „Postupuj podle ROUTINE.md“,
+   - **vylepšovatel:** cron `0 17 * * 0`, prompt „Postupuj podle IMPROVER.md“.
+   Pak firemní routines smaž. Jednodušší cesta: otevři repo v Claude Code na osobním účtu a napiš „přenes routines na tento účet podle README“. Když bude mít osobní tarif nižší denní limit spuštění, sniž počet kontrol během dne v cronu.
+   Jiná možnost bez routines: osobní API klíč s kreditem (`gh secret set ANTHROPIC_API_KEY`) a `briefing.yml` s volbou `standalone`. Ta se ale platí zvlášť.
 2. **Email.** Když se změní schránka, přepiš `SMTP_*` a `EMAIL_TO` stejným příkazem.
 3. **Nový počítač nebo osobní Claude:** `gh repo clone tokanfilip-dev/trading` a složku otevři v Claude Code. Soubor `CLAUDE.md` mu řekne, jak všechno funguje.
 4. **Starý Claude Artifact** na firemním claude.ai už není potřeba. Nahrazuje ho dashboard na GitHub Pages.
