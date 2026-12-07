@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-07T15:43+00:00",
+    "kind": "breaking",
+    "headline": "Tesla -10 %: podle Yahoo skončila jednání o spojení se SpaceX",
+    "summary": [
+      "Tesla 368,68 USD (-10,2 % za den), od rána z 410,65.",
+      "Yahoo Finance: Tesla a SpaceX ukončily jednání o fúzi; oficiální potvrzení jsem nenašel.",
+      "Nvidia -5,4 % (131,36), TSMC -4,0 %: čipy dál klesají."
+    ],
+    "points": [
+      {
+        "asset": "TSLA",
+        "title": "Tesla padá po konci jednání se SpaceX",
+        "what": "Akcie klesla o 10,2 % na 368,68 USD (stav 15:39 UTC), od rána z 410,65. Titulky Yahoo Finance uvádějí, že Tesla a SpaceX jednání o spojení ukončily.",
+        "why": "Část nedávného růstu (Tesla předtím rostla na naděje na fúzi) se vrací; web search ukončení zatím nepotvrdil, jen dřívější slova předsedkyně o tom, že dohoda není uzavřena.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "TSLA",
+        "direction": "up",
+        "probability": 0.42,
+        "range_low_pct": -10,
+        "range_high_pct": 10,
+        "reasoning": "Statistika po podobné situaci říká up 44 %, ale propad -10 % z fúzní zprávy může pokračovat; drží se blízko statistiky.",
+        "invalidation": "Oficiální potvrzení konce jednání s dalším poklesem pod 350 USD.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-07T06:26+00:00",
     "kind": "summary",
     "headline": "BTC se odrazil na 48 000, Fed a Broadcom 9. 12. rozhodnou o týdnu",

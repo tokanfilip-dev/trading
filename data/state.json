@@ -45,7 +45,14 @@
     "alert:btc-above-48000:2026-12-07",
     "alert:btc-above-46000:2026-12-07",
     "BTC:2026-12-07",
-    "ETH:2026-12-07"
+    "ETH:2026-12-07",
+    "NVDA:2026-12-07",
+    "META:2026-12-07",
+    "TSLA:2026-12-07",
+    "move:NVDA:2026-12-07:down",
+    "move:TSM:2026-12-07:down",
+    "move:META:2026-12-07:up",
+    "move:TSLA:2026-12-07:down"
   ],
   "last_sent": "2026-12-07",
   "alerts_on": [],
@@ -66,7 +73,8 @@
     "2026-12-06-intraday-11",
     "2026-12-06-intraday-13",
     "2026-12-06-intraday-15",
-    "2026-12-07-morning"
+    "2026-12-07-morning",
+    "2026-12-07-intraday-15"
   ],
   "sent_log": [
     {
@@ -164,6 +172,12 @@
       "slot": "morning",
       "kind": "summary",
       "headline": "BTC se odrazil na 48 000, Fed a Broadcom 9. 12. rozhodnou o týdnu"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "Tesla -10 %: podle Yahoo skončila jednání o spojení se SpaceX"
     }
   ],
   "morning_prices": {
