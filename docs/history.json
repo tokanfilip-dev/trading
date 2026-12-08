@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-08T17:40+00:00",
+    "kind": "breaking",
+    "headline": "Tesla padá dál: 356,11 USD, -3,3 % od rána",
+    "summary": [
+      "TSLA 356,11 USD, od ranního emailu -3,3 %, za 5 dní -16,1 %",
+      "Pod 30denním minimem 343,69 chybí 3,5 %",
+      "Zítra Fed a v noci výsledky Broadcomu mohou volatilitu zvýšit"
+    ],
+    "points": [
+      {
+        "asset": "TSLA",
+        "title": "Tesla padá po konci fúze se SpaceX",
+        "what": "Akcie je na 356,11 USD (k 17:30 UTC), od ranního emailu -3,3 %, za 5 dní -16,1 %. Titulky uvádějí, že jednání o fúzi se SpaceX skončila kvůli sporu o ocenění.",
+        "why": "Z ceny mizí spekulativní prémie za fúzi; dnešní příčinu pohybu web search nepotvrdil, je to odhad z titulků.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "TSLA",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -8,
+        "range_high_pct": 7,
+        "reasoning": "Statistika dává up 42 %, ale po propadu o 16 % za 5 dní a před Fedem drží mírně flat; odchylka od statistiky je malá.",
+        "invalidation": "Uzavření pod 343,69 USD (30denní minimum) by znamenalo pokračování výprodeje.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-08T06:39+00:00",
     "kind": "daily",
     "headline": "Před Fedem: BTC 47 586, Nvidia a Tesla táhnou trh dolů",

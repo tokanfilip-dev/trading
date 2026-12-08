@@ -56,7 +56,8 @@
     "TSM:2026-12-07",
     "move:NDX:2026-12-07:down",
     "ev:fomc-2026-12:1",
-    "ev:avgo-q4fy26:1"
+    "ev:avgo-q4fy26:1",
+    "move:TSLA:2026-12-08:down"
   ],
   "last_sent": "2026-12-08",
   "alerts_on": [],
@@ -80,7 +81,8 @@
     "2026-12-07-morning",
     "2026-12-07-intraday-15",
     "2026-12-07-intraday-17",
-    "2026-12-08-morning"
+    "2026-12-08-morning",
+    "2026-12-08-intraday-17"
   ],
   "sent_log": [
     {
@@ -196,6 +198,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Před Fedem: BTC 47 586, Nvidia a Tesla táhnou trh dolů"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Tesla padá dál: 356,11 USD, -3,3 % od rána"
     }
   ],
   "morning_prices": {
