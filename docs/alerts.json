@@ -72,11 +72,12 @@
       "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje"
     },
     {
-      "id": "nvda-below-130",
+      "id": "nvda-above-130",
       "asset": "NVDA",
-      "dir": "below",
+      "dir": "above",
       "price": 130,
-      "note": "Cena je těsně nad 130; návrat pod ni by znamenal test minima 125,53 (30 dní)"
+      "note": "Návrat nad prolomenou hladinu 130,00",
+      "auto": true
     },
     {
       "id": "nvda-above-140",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-130",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 130,
+      "note": "Cena je těsně nad 130; návrat pod ni by znamenal test minima 125,53 (30 dní)",
+      "hit_date": "2026-12-08",
+      "hit_price": 129.81
+    },
     {
       "id": "nvda-above-130",
       "asset": "NVDA",
