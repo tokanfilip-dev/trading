@@ -72,12 +72,11 @@
       "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje"
     },
     {
-      "id": "nvda-above-130",
+      "id": "nvda-above-135",
       "asset": "NVDA",
       "dir": "above",
-      "price": 130,
-      "note": "Návrat nad prolomenou hladinu 130,00",
-      "auto": true
+      "price": 135,
+      "note": "Návrat nad 135 (nad 30denním minimem 125,53 a kulatým 130) by zmírnil výprodej"
     },
     {
       "id": "nvda-above-140",
