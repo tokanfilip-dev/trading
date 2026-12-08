@@ -73,11 +73,11 @@
       "auto": true
     },
     {
-      "id": "nvda-above-130",
+      "id": "nvda-below-130",
       "asset": "NVDA",
-      "dir": "above",
+      "dir": "below",
       "price": 130,
-      "note": "Návrat nad prolomenou hladinu 130,00",
+      "note": "Návrat pod prolomenou hladinu 130,00",
       "auto": true
     },
     {
@@ -103,6 +103,16 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-130",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 130,
+      "note": "Návrat nad prolomenou hladinu 130,00",
+      "auto": true,
+      "hit_date": "2026-12-08",
+      "hit_price": 130.87
+    },
     {
       "id": "nvda-below-130",
       "asset": "NVDA",
