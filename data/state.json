@@ -57,7 +57,8 @@
     "move:NDX:2026-12-07:down",
     "ev:fomc-2026-12:1",
     "ev:avgo-q4fy26:1",
-    "move:TSLA:2026-12-08:down"
+    "move:TSLA:2026-12-08:down",
+    "move:MSFT:2026-12-08:up"
   ],
   "last_sent": "2026-12-08",
   "alerts_on": [],
@@ -82,7 +83,8 @@
     "2026-12-07-intraday-15",
     "2026-12-07-intraday-17",
     "2026-12-08-morning",
-    "2026-12-08-intraday-17"
+    "2026-12-08-intraday-17",
+    "2026-12-08-intraday-19"
   ],
   "sent_log": [
     {
@@ -204,6 +206,12 @@
       "slot": "intraday-17",
       "kind": "breaking",
       "headline": "Tesla padá dál: 356,11 USD, -3,3 % od rána"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "intraday-19",
+      "kind": "breaking",
+      "headline": "Microsoft roste o 3,7 % na 475,56 USD"
     }
   ],
   "morning_prices": {

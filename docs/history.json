@@ -1,5 +1,35 @@
 [
   {
+    "generated": "2026-12-08T19:24+00:00",
+    "kind": "breaking",
+    "headline": "Microsoft roste o 3,7 % na 475,56 USD",
+    "summary": [
+      "MSFT 475,56 USD, od ranního emailu +3,7 % (458,57)",
+      "Stále 7,6 % pod 50denním průměrem, momentum 20 dní -12,8 %",
+      "Zítra Fed a výsledky Broadcomu mohou volatilitu zvýšit"
+    ],
+    "points": [
+      {
+        "asset": "MSFT",
+        "title": "Microsoft odráží z propadu, +3,7 %",
+        "what": "Akcie je na 475,56 USD (k 19:20 UTC), od ranního emailu +3,7 %, za 5 dní +0,02 %. Titulky zmiňují, že firma hájí výdaje na AI při růstu tržeb o 18 %.",
+        "why": "Příčinu dnešního skoku web search jednoznačně nepotvrdil; je to odhad z titulků (růst tržeb, obhajoba AI investic).",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -5,
+        "range_high_pct": 6,
+        "reasoning": "Statistika říká flat 42 %; po skoku o 3,7 % při RSI 37 a cenou pod MA50 držím flat s mírně vyšší jistotou kvůli odrazu.",
+        "invalidation": "Návrat pod 458 USD (ranní cena) by znamenal, že dnešní odraz selhal."
+      }
+    ]
+  },
+  {
     "generated": "2026-12-08T17:40+00:00",
     "kind": "breaking",
     "headline": "Tesla padá dál: 356,11 USD, -3,3 % od rána",
