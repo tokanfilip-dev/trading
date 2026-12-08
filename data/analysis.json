@@ -1,45 +1,35 @@
 {
   "date": "2026-12-08",
-  "slot": "intraday-17",
+  "slot": "intraday-19",
   "email": "breaking",
-  "reason": "Automatický spouštěč: Tesla -3,3 % od ranního emailu (368,12 → 356,11), nad prahem 3 %.",
-  "headline": "Tesla padá dál: 356,11 USD, -3,3 % od rána",
+  "reason": "Automatický spouštěč: Microsoft +3,7 % od ranního emailu (458,57 → 475,56), nad prahem 3 %.",
+  "headline": "Microsoft roste o 3,7 % na 475,56 USD",
   "summary": [
-    "TSLA 356,11 USD, od ranního emailu -3,3 %, za 5 dní -16,1 %",
-    "Pod 30denním minimem 343,69 chybí 3,5 %",
-    "Zítra Fed a v noci výsledky Broadcomu mohou volatilitu zvýšit"
+    "MSFT 475,56 USD, od ranního emailu +3,7 % (458,57)",
+    "Stále 7,6 % pod 50denním průměrem, momentum 20 dní -12,8 %",
+    "Zítra Fed a výsledky Broadcomu mohou volatilitu zvýšit"
   ],
   "points": [
     {
-      "asset": "TSLA",
-      "title": "Tesla padá po konci fúze se SpaceX",
-      "what": "Akcie je na 356,11 USD (k 17:30 UTC), od ranního emailu -3,3 %, za 5 dní -16,1 %. Titulky uvádějí, že jednání o fúzi se SpaceX skončila kvůli sporu o ocenění.",
-      "why": "Z ceny mizí spekulativní prémie za fúzi; dnešní příčinu pohybu web search nepotvrdil, je to odhad z titulků.",
-      "impact": "negativní"
+      "asset": "MSFT",
+      "title": "Microsoft odráží z propadu, +3,7 %",
+      "what": "Akcie je na 475,56 USD (k 19:20 UTC), od ranního emailu +3,7 %, za 5 dní +0,02 %. Titulky zmiňují, že firma hájí výdaje na AI při růstu tržeb o 18 %.",
+      "why": "Příčinu dnešního skoku web search jednoznačně nepotvrdil; je to odhad z titulků (růst tržeb, obhajoba AI investic).",
+      "impact": "pozitivní"
     }
   ],
   "forecasts": [
     {
-      "asset": "TSLA",
+      "asset": "MSFT",
       "direction": "flat",
-      "probability": 0.4,
-      "range_low_pct": -8,
-      "range_high_pct": 7,
-      "reasoning": "Statistika dává up 42 %, ale po propadu o 16 % za 5 dní a před Fedem drží mírně flat; odchylka od statistiky je malá.",
-      "invalidation": "Uzavření pod 343,69 USD (30denní minimum) by znamenalo pokračování výprodeje.",
-      "highlight": true
+      "probability": 0.45,
+      "range_low_pct": -5,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká flat 42 %; po skoku o 3,7 % při RSI 37 a cenou pod MA50 držím flat s mírně vyšší jistotou kvůli odrazu.",
+      "invalidation": "Návrat pod 458 USD (ranní cena) by znamenal, že dnešní odraz selhal."
     }
   ],
   "strategy_changes": [],
-  "watch_next": [
-    "Fed (FOMC) 9. 12.",
-    "Broadcom výsledky 9. 12.",
-    "CPI 10. 12."
-  ],
-  "sources": [
-    {
-      "title": "Reuters: Tesla, SpaceX end mega-merger talks",
-      "url": "https://www.reuters.com"
-    }
-  ]
+  "watch_next": ["Fed (FOMC) 9. 12.", "Broadcom výsledky 9. 12.", "CPI 10. 12."],
+  "sources": [{"title": "Why Microsoft Stock Is Up Today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-stock-today-180534098.html"}]
 }
