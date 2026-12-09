@@ -47,6 +47,11 @@ Jiné soubory neměň. Strategii, redakční pravidla a kód upravuje nedělní 
     {"asset": "BTC", "direction": "up | down | flat", "probability": 0.48, "range_low_pct": -5, "range_high_pct": 7,
      "reasoning": "max 2 věty, včetně vztahu ke statistice", "invalidation": "1 věta", "highlight": true}
   ],
+  "event_forecasts": [
+    {"id": "2026-12-10-cpi-m-m (id z kontextu)", "forecast": "-0.1", "p_above": 0.25, "p_inline": 0.45, "p_below": 0.30,
+     "reasoning": "max 2 věty: trh, nowcast, proč se odchyluješ", "impact": "1 věta: co překvapení udělá s BTC a indexy"}
+  ],
+  "event_results": [{"id": "id z ČEKÁ NA SKUTEČNOU HODNOTU", "actual": "0.2"}],
   "strategy_changes": ["u souhrnu: 1–3 poslední změny z historie v docs/strategy.md"],
   "watch_next": ["max 3"],
   "sources": [{"title": "…", "url": "https://…"}]
@@ -55,6 +60,8 @@ Jiné soubory neměň. Strategii, redakční pravidla a kód upravuje nedělní 
 
 - Ráno jsou `forecasts` **povinné pro všech 16 aktiv**: BTC, SPX (S&P 500), NDX (Nasdaq 100), AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. U indexů vezmi v úvahu, že pohyb nad ±2 % za týden je u nich vzácnější. Při předpovědích využij i sekci MAKRO (VIX, výnosy dluhopisů, dolar). **BTC, S&P 500 a Nasdaq 100 jsou pro Filipa priorita**: v emailu i na dashboardu jsou vždy první, takže jejich předpovědi pečlivě zdůvodni. Kromě nich nastav `highlight: true` u 1–2 dalších nejzajímavějších aktiv, ta půjdou do emailu také. V `summary` měj vždy jednu odrážku o indexech (S&P 500 a Nasdaq: změna, a proč). Ostatní uvidí dashboard a všechny se po 7 dnech vyhodnotí.
 - Horká novinka má 1 bod a nejvýš 2 předpovědi.
+- `event_forecasts`: ke každému důležitému americkému údaji z MAKRO DAT PŘÍŠTÍCH 48 H, který ještě nemá tvou předpověď (ráno vždy, během dne když je spouštěč „ještě bez předpovědi“). Postup je v `docs/strategy.md`, část Makro data. Ověř přes web search, co čekají analytici, a nejnovější data. Když spouštěč hlásí údaj do 8 hodin bez předpovědi, pošli horkou novinku s náhledem: bod o události a `event_forecasts`.
+- `event_results`: skutečné hodnoty údajů ze seznamu ČEKÁ NA SKUTEČNOU HODNOTU, ověřené přes web search. U sazby Fedu a inflace se většina vyhodnotí sama z trhu Kalshi.
 - `email: "none"` znamená, že se email nepošle, ale předpovědi se ráno i tak uloží.
 
 ## Pravidla pro text

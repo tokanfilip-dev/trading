@@ -422,6 +422,11 @@ tr.open .caret{transform:rotate(90deg)}
         <div class="cal" id="cal"></div>
       </div>
     </div>
+    <div class="card" style="margin-top:14px">
+      <div class="cal-h"><span class="ch-t">Makro data: odhad AI proti trhu</span><span class="small" id="ev-stats"></span></div>
+      <p class="small muted">Jestli údaj vyjde nad konsenzem, v souladu, nebo pod ním. Trh = sázkový trh Kalshi. Po zveřejnění se odhad sám vyhodnotí.</p>
+      <div class="tscroll"><table class="tbl"><thead><tr><th>Údaj</th><th>Kdy</th><th>Konsenzus</th><th class="r">AI nad / souhlas / pod</th><th class="r">Trh</th><th>Výsledek</th></tr></thead><tbody id="ev-fc"><tr><td colspan="6" class="muted">Načítám…</td></tr></tbody></table></div>
+    </div>
   </section>
 
   <!-- 06 Crypto & risks -->
@@ -537,6 +542,20 @@ function tv(el, type, cfg) {
 }
 tv($('tv-tape'), 'ticker-tape', {symbols: ASSETS.map(a => ({proName: a.tv, title: a.sym})), showSymbolLogo: true, displayMode: 'adaptive'});
 const MAJORS = ['BTC', 'SPX', 'NDX'];
+setTimeout(async () => {
+  const t = await getJSON('events-track.json');
+  const rows = t?.recent || [];
+  const st = t?.stats || {};
+  const p3 = o => o ? `${Math.round(o.above * 100)} / ${Math.round(o.inline * 100)} / ${Math.round(o.below * 100)} %` : '—';
+  const OUT = {above: 'nad konsenzem', inline: 'v souladu', below: 'pod konsenzem'};
+  if (st.resolved) $('ev-stats').textContent = `trefa ${st.hit_rate} % z ${st.resolved} · Brier AI ${st.ai_brier}` + (st.market_brier != null ? `, trh ${st.market_brier}` : '');
+  $('ev-fc').innerHTML = rows.length ? rows.map(r => `<tr><td><b>${esc(r.cz || r.title)}</b><div class="small muted">${esc(r.reasoning || '')}</div></td>
+    <td class="num">${new Date(r.time).toLocaleString('cs-CZ', {day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit'})}</td>
+    <td class="num">${esc(r.consensus_raw || '—')}${r.forecast != null ? `<div class="small">AI: ${esc(r.forecast)}</div>` : ''}</td>
+    <td class="num r">${p3(r.probs)}</td><td class="num r small">${p3(r.market)}</td>
+    <td>${r.outcome ? `${r.hit ? '✓' : '✗'} ${OUT[r.outcome]}${r.actual != null ? ' (' + esc(r.actual) + ')' : ''}` : '<span class="muted">čeká</span>'}</td></tr>`).join('')
+    : '<tr><td colspan="6" class="muted">Zatím žádné předpovědi. Objeví se před nejbližším údajem (Fed, inflace, trh práce).</td></tr>';
+}, 0);
 setTimeout(async () => { // after getJSON is defined further down
   const lab = await getJSON('lab/proposals.json');
   const now = Date.now();

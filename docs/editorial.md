@@ -14,7 +14,10 @@ Podle tohoto dokumentu ranní tým rozhoduje, jaký email poslat. Nedělní vyle
 - **Souhrn:** v pondělí vždy. Ve středu nebo v pátek navíc tehdy, když je týden rušný: aspoň 2 události s vysokým dopadem nebo pohyb nad 5 % u aspoň 2 aktiv.
 - **Horká novinka (kontroly každé 2 hodiny během dne):** vždy, když je v kontextu automatický spouštěč (velký pohyb od ranního emailu: krypto 4 %, index 1,5 %, akcie 3 %, nebo překročená hladina). Jinak vysoká laťka. Zpráva, která může pohnout akcií o víc než 3 % nebo kryptem o víc než 5 %, překročená hlídaná hladina, neplánované rozhodnutí centrální banky nebo regulace. Nejvýš 3 denně. Nic, co už dnes zaznělo. Při pochybnostech neposílat.
 
+- **Makro data:** ranní email ukáže odhad u každého důležitého údaje dne (Fed, inflace, trh práce). Když se blíží údaj bez předpovědi (do 8 hodin), pošle se krátký náhled jako horká novinka.
+
 ## Historie změn
 - 2026-11-30: výchozí verze.
 - 2026-12-03: horká novinka se posílá automaticky při velkém pohybu od rána (BTC spadl o 4 % hned po ranním emailu a nic nepřišlo). Kontroly každé 2 hodiny, nejvýš 3 denně.
 - 2026-12-06: bez změny. Zatím žádné připomínky v GitHub issues, vyhodnocených předpovědí je pod 20, tak nic neladím.
+- 2026-12-09: předpovědi makro dat (Fed, CPI, NFP) a náhled před údajem.

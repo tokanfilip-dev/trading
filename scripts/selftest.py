@@ -58,6 +58,34 @@ try:
 except Exception as e:
     check("docs/lab/proposals.json má platný formát", False, repr(e))
 
+# Macro release forecasts: probabilities from a Kalshi ladder, recording, scoring
+import econ  # noqa: E402
+lad = econ._ladder([{"floor_strike": k, "yes_bid_dollars": p, "yes_ask_dollars": p} for k, p in
+                    [(-0.3, .93), (-0.2, .71), (-0.1, .22), (0.0, .03), (0.1, .01)]])
+check("pravděpodobnost z trhu Kalshi", abs(econ._gt(lad, -0.1) - 0.22) < 1e-6 and abs(econ._gt(lad, -0.2) - 0.71) < 1e-6)
+check("zařazení výsledku vůči konsenzu", econ.classify(-0.2, -0.1, "CPI m/m") == "below" and econ.classify(0.0, -0.1, "CPI m/m") == "above"
+      and econ.classify(-0.1, -0.1, "CPI m/m") == "inline" and econ.classify(4.5, 4.25, "Federal Funds Rate") == "above")
+tmp2 = Path(tempfile.mkdtemp())
+orig_e = econ.EVENT_PREDS_FILE
+econ.EVENT_PREDS_FILE = tmp2 / "ep.json"
+ev = {"id": "2026-01-01-cpi-m-m", "title": "CPI m/m", "cz": "Inflace", "time": "2026-01-01T08:30:00-05:00", "consensus": -0.1,
+      "consensus_raw": "-0.1%", "previous": 0.4, "market": {"above": .22, "inline": .49, "below": .29, "median": None, "ticker": None}, "nowcast": -0.06}
+n = econ.record([{"id": ev["id"], "forecast": "-0.1", "p_above": .3, "p_inline": .45, "p_below": .25, "reasoning": "x"}],
+                {"upcoming": [ev]}, "2026-01-01")
+preds_t = json.loads(econ.EVENT_PREDS_FILE.read_text())
+from datetime import datetime as _dt, timezone as _tz  # noqa: E402
+done = econ.resolve(preds_t, _dt(2026, 1, 2, tzinfo=_tz.utc), {ev["id"]: {"actual": "0.1"}})
+st_e = econ.stats(preds_t)
+check("předpověď makro dat se uloží a vyhodnotí", n == 1 and len(done) == 1 and preds_t[0]["outcome"] == "above"
+      and st_e["resolved"] == 1 and st_e["market_brier"] is not None, str(st_e))
+econ.EVENT_PREDS_FILE = orig_e
+shutil.rmtree(tmp2)
+if ctx and an:
+    an2 = dict(an, event_forecasts=[{"id": ev["id"], "forecast": "-0.1", "p_above": .3, "p_inline": .45, "p_below": .25, "reasoning": "x", "impact": "y"}])
+    ctx2 = dict(ctx, econ={"upcoming": [ev], "stats": st_e})
+    check("makro data v ranním emailu", "Makro data" in b.build_email("daily", an2, ctx2, b.track_stats([])))
+    check("analýza s makro daty je platná", not b.validate_analysis(an2, an2.get("slot", "morning")))
+
 # Price levels roll forward after being crossed
 tmp = Path(tempfile.mkdtemp())
 orig = b.ALERTS_FILE
@@ -82,7 +110,7 @@ rng = np.random.default_rng(1)
 s = pd.Series(100 * np.exp(np.cumsum(rng.normal(0, 0.02, 800))))
 check("trend a statistický základ", "rsi" in features(s) and "baseline" in base_rates(s, 7))
 check("vyhodnocení učení", isinstance(learning_stats(b.load_json(b.PREDICTIONS_FILE, [])), dict))
-for f in ("events.json", "alerts.json", "prices.json", "track.json"):
+for f in ("events.json", "alerts.json", "prices.json", "track.json", "events-track.json"):
     try:
         json.loads((b.ROOT / "docs" / f).read_text(encoding="utf-8"))
         check(f"docs/{f} je platný JSON", True)

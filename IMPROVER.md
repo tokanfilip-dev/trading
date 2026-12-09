@@ -3,6 +3,7 @@
 Spouští se jednou týdně, v neděli v 17:00 UTC. Úkolem je, aby se celá aplikace (předpovědi, emaily, dashboard, data i kód) sama zlepšovala a Filip nemusel o ničem rozhodovat ani nic připomínat. Když na něco přijdeš sám, oprav to. Nečekej, až si toho všimne Filip.
 
 ## Co projdeš
+- `docs/events-track.json` a `data/event_predictions.json`: předpovědi makro dat (Fed, CPI, NFP) a jak dopadly ve srovnání s trhem Kalshi, konsenzem a naivním odhadem. Podle nich uprav část Makro data v `docs/strategy.md` (třeba u kterých údajů se vyplácí odchylovat od trhu a kterým směrem bývají překvapení).
 - `docs/track.json` → `learning`: kalibrace, AI proti statistice, výsledky podle aktiv, poslední chyby,
 - `data/predictions.json`: všechny předpovědi včetně zdůvodnění a výsledků,
 - `docs/history.json` a `data/state.json` → `sent_log`: jaké emaily odešly a kdy,

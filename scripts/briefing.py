@@ -19,12 +19,14 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import quote, quote_plus
 
 import requests
 import yfinance as yf
 
 from learning import base_rates, features, fmt_learning, learning_stats
+import econ as econ_mod
 
 ROOT = Path(__file__).resolve().parent.parent
 EVENTS_FILE = ROOT / "docs" / "events.json"
@@ -590,6 +592,33 @@ def open_proposals(today: date) -> list:
     return out
 
 
+def event_rows(analysis: dict, ctx: dict) -> str:
+    """Macro release forecasts: consensus vs my estimate, probabilities above / in line / below, what it would do."""
+    by_id = {e["id"]: e for e in (ctx.get("econ") or {}).get("upcoming", [])}
+    out = ""
+    for f in analysis.get("event_forecasts", [])[:4]:
+        e = by_id.get(f.get("id"))
+        if not e:
+            continue
+        t = datetime.fromisoformat(e["time"]).astimezone(ZoneInfo("Europe/Prague"))
+        pa, pi, pb = (float(f.get(k, 0)) for k in ("p_above", "p_inline", "p_below"))
+        m = e.get("market")
+        mk = (f' · trh {m["above"]*100:.0f}/{m["inline"]*100:.0f}/{m["below"]*100:.0f}' if m else "")
+        out += (f'<div style="padding:9px 0;border-top:1px solid {C["bd"]}"><div style="display:flex;justify-content:space-between;gap:8px">'
+                f'<b>{esc(e["cz"])}</b><span style="color:{C["mut"]};font-size:13px">{t.strftime("%-d. %-m. %H:%M")}</span></div>'
+                f'<div style="font-size:13px;margin-top:2px">Konsenzus <b>{esc(e["consensus_raw"] or "—")}</b>'
+                + (f' · můj odhad <b>{esc(f.get("forecast"))}</b>' if f.get("forecast") not in (None, "") else "")
+                + f' · nad / v souladu / pod: <b>{pa*100:.0f} / {pi*100:.0f} / {pb*100:.0f} %</b>'
+                f'<span style="color:{C["mut"]}">{mk}</span></div>'
+                f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(f.get("reasoning", ""))}'
+                + (f' <b>Dopad:</b> {esc(f["impact"])}' if f.get("impact") else "") + '</div></div>')
+    st = ctx.get("econ_stats") or (ctx.get("econ") or {}).get("stats") or {}
+    if out and st.get("resolved"):
+        out += (f'<div style="font-size:12px;color:{C["mut"]};padding-top:6px">U makro dat zatím trefa {st["hit_rate"]} % '
+                f'z {st["resolved"]} údajů' + (f', blíž než konsenzus v {st["beat_consensus"]} %' if st.get("beat_consensus") is not None else '') + '.</div>')
+    return out
+
+
 def proposal_box(repo: str, today: date) -> str:
     props = open_proposals(today)[:1]
     if not props:
@@ -654,12 +683,14 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
                  + f' z {ls["resolved"]} vyhodnocených.</div>')
 
     lab = proposal_box(repo, today) if kind != "breaking" else ""
+    econ_rows = event_rows(analysis, ctx)
 
     if kind == "breaking":
         p = analysis["points"][0]
         body = (f'<div style="font-size:15px;line-height:1.55">{esc(p["what"])}</div>'
                 f'<div style="font-size:14px;line-height:1.55;color:#374151;margin-top:8px"><b>Proč na tom záleží:</b> {esc(p["why"])}</div>'
-                + (section('Co čekám', forecast_rows(forecasts[:2])) if forecasts else ''))
+                + (section('Co čekám', forecast_rows(forecasts[:2])) if forecasts else '')
+                + (section('Makro data', econ_rows) if econ_rows else ''))
         tag, tag_c = "Horká novinka", C["dn"]
     elif kind == "summary":
         pts = "".join(
@@ -678,6 +709,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
                 + section('Co se stalo', pts)
                 + section('Předpověď na 7 dní', forecast_rows(top[:7], with_reason=True) + learn + res)
+                + (section('Makro data: můj odhad', econ_rows) if econ_rows else '')
                 + (section('Co se AI naučila', f'<ul style="margin:0;padding-left:18px;font-size:13px">{ch}</ul>') if ch else ''))
         tag, tag_c = "Souhrn", "#1D4ED8"
     else:
@@ -693,6 +725,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
                 + (section('Důležité dnes', pts) if pts else '')
                 + section('Předpověď na 7 dní', forecast_rows(top[:5]) + learn)
+                + (section('Makro data: můj odhad', econ_rows) if econ_rows else '')
                 + (section('Na co se dívat', ev) if ev else ''))
         tag, tag_c = "Ráno", C["bt"]
 
@@ -881,6 +914,9 @@ def analysis_task(slot: str, mode: str, resolved: list) -> str:
     else:
         task = ("KONTROLA BĚHEM DNE. Napiš jen tehdy, když je tu horká novinka podle docs/editorial.md (email=breaking, "
                 "1 bod, nejvýš 2 předpovědi k dotčeným aktivům). Jinak nic nezapisuj. Nic, co už bylo dnes nahlášeno, neopakuj.")
+    task += ("\n\nMAKRO DATA: ke každé události ze sekce MAKRO DATA PŘÍŠTÍCH 48 H, která ještě nemá tvou předpověď, "
+             "přidej do event_forecasts odhad (postup v docs/strategy.md, část Makro data). Skutečné hodnoty minulých "
+             "údajů ze seznamu ČEKÁ NA SKUTEČNOU HODNOTU doplň do event_results.")
     task += ("\n\nDÉLKA: headline max 80 znaků. summary = 3 odrážky, každá max 15 slov, s čísly. Body: title max 8 slov, "
              "what max 2 věty, why 1 věta. reasoning max 2 věty, invalidation 1 věta.")
     if resolved:
@@ -945,6 +981,17 @@ def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
             })
         save_json(PREDICTIONS_FILE, preds)
     stats = save_track(preds, today)
+    try:
+        n = econ_mod.record(analysis.get("event_forecasts", []), ctx.get("econ", {}), ctx.get("collected_at", str(today)))
+        if analysis.get("event_results"):
+            preds_e = json.loads(econ_mod.EVENT_PREDS_FILE.read_text(encoding="utf-8")) if econ_mod.EVENT_PREDS_FILE.exists() else []
+            manual = {r["id"]: r for r in analysis["event_results"] if r.get("id")}
+            econ_mod.resolve(preds_e, datetime.now(timezone.utc), manual)
+            econ_mod.EVENT_PREDS_FILE.write_text(json.dumps(preds_e, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        ctx["econ_stats"] = econ_mod.save_track(datetime.now(timezone.utc))
+        print(f"event forecasts stored: {n}")
+    except Exception as e:
+        print(f"event forecasts failed: {e}")
 
     if kind != "none":
         prefix = {"breaking": "🔥 ", "summary": "📊 Souhrn: ", "daily": "☀️ "}.get(kind, "")
@@ -984,6 +1031,10 @@ def validate_analysis(an: dict, slot: str) -> list:
         for k in ("asset", "title", "what", "why", "impact"):
             if k not in p:
                 errs.append(f"bod bez pole {k}")
+    for f in an.get("event_forecasts", []):
+        for k in ("id", "p_above", "p_inline", "p_below", "reasoning"):
+            if k not in f:
+                errs.append(f"předpověď makro dat bez pole {k}")
     for f in an.get("forecasts", []):
         for k in ("asset", "direction", "probability", "range_low_pct", "range_high_pct", "reasoning", "invalidation"):
             if k not in f:
@@ -1074,6 +1125,17 @@ def main() -> int:
     recent = events_window(evs, today, -2, -1)
     resolved = resolve_predictions(preds, prices, today) if slot == "morning" else []
     triggers = hard_triggers(prices, evs, today, state)
+    try:
+        econ = econ_mod.collect(now)
+    except Exception as e:
+        print(f"econ failed: {e}")
+        econ = {"upcoming": [], "stats": {}, "unforecast_soon": []}
+    print(f"econ: {len(econ['upcoming'])} releases in 48 h, {len(econ['unforecast_soon'])} soon without forecast")
+    for eid in econ.get("unforecast_soon", []):
+        e = next(x for x in econ["upcoming"] if x["id"] == eid)
+        key = f"econ:{eid}"
+        if key not in state.get("alerted", []):
+            triggers.append({"key": key, "text": f"{e['cz']} do 8 hodin ({e['time'][11:16]} ET), ještě bez předpovědi"})
     rolled = roll_alerts(prices, today)
     if rolled:
         print("alerts rolled: " + "; ".join(rolled))
@@ -1095,6 +1157,8 @@ def main() -> int:
         f"MAKRO (jen pro kontext, bez předpovědí):\n{fmt_macro_for_prompt()}\n\n"
         f"Fear & Greed (krypto): {(str(fg['value']) + ' ' + fg['label']) if fg else 'nedostupné'}\n\n"
         f"BTC PÁKA A LIKVIDACE:\n{fmt_derivs_for_prompt(derivs)}\n\n"
+        f"MAKRO DATA PŘÍŠTÍCH 48 H (konsenzus z Forex Factory, pravděpodobnosti ze sázkového trhu Kalshi, nowcast Cleveland Fed):\n{econ_mod.fmt_for_prompt(econ, now)}\n\n"
+        f"TVOJE VÝSLEDKY U MAKRO DAT:\n{econ_mod.fmt_stats(econ.get('stats', {}))}\n\n"
         f"UDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n{fmt_events_for_prompt(upcoming, today)}\n\n"
         f"UDÁLOSTI POSLEDNÍCH 2 DNÍ:\n{fmt_events_for_prompt(recent, today)}\n\n"
         f"HLÍDANÉ HLADINY{(' (dnes posunuto: ' + '; '.join(rolled) + ')') if rolled else ''}:\n{fmt_levels_for_prompt(prices)}\n\n"
@@ -1111,6 +1175,7 @@ def main() -> int:
         "collected_at": now.isoformat(timespec="minutes"),
         "days_since_last": (today - date.fromisoformat(last)).days if last else None,
         "context": context, "task": analysis_task(slot, mode, resolved),
+        "econ": {k: econ.get(k) for k in ("upcoming", "stats")},
         "triggers": triggers, "resolved": resolved, "upcoming": upcoming, "fg": fg,
         "prices": prices, "asset_symbols": [a["sym"] for a in ASSETS],
         "baselines": {k: {"baseline": v["baseline"], "baseline_p": v["baseline_p"]} for k, v in base.items() if v},
