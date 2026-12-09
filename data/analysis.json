@@ -1,41 +1,89 @@
 {
   "date": "2026-12-09",
-  "slot": "intraday-17",
+  "slot": "intraday-19",
   "email": "breaking",
-  "reason": "Automatický spouštěč: Fed rozhoduje za necelé 2 h a nemá předpověď; ETH je u hlídaných 1 500.",
-  "headline": "Fed dnes v 19:00 UTC: čekají 4,25 %, trh 97 % v souladu",
+  "reason": "Automatické spouštěče: BTC a ETH zpět pod hlídanými 50 000 a 1 500, MSFT -4,7 %, META a TSLA -3 % od rána; CPI za 18 h bez předpovědi.",
+  "headline": "BTC zpět pod 50 000 USD, MSFT -4,7 %; zítra CPI",
   "summary": [
-    "Fed: konsenzus 4,25 % (minule 4,00 %), Kalshi 97 % v souladu, 2 % nad, 2 % pod.",
-    "BTC 50 643 USD (+8,0 % za 24 h), ETH 1 499 USD (+5,2 %); stav 17:39 UTC.",
-    "SPX 7 240 (-0,24 %), NDX 26 712 (+0,08 %); zítra 13:30 UTC CPI."
+    "BTC 49 684 USD (+4,3 % za 24 h), ETH 1 482 USD; obě pod hladinou, stav 19:18 UTC.",
+    "MSFT -4,7 %, META -3,1 %, TSLA -3,7 %; SPX 7 182 (-1,0 %), NDX 26 526 (-0,6 %).",
+    "Zítra 13:30 UTC CPI; Broadcom hlásí po zavření trhu. Výsledek Fedu jsem nepotvrdil."
   ],
   "points": [
     {
       "asset": "BTC",
-      "title": "Fed dnes, CPI zítra",
-      "what": "FOMC oznámí sazbu ve 14:00 ET (19:00 UTC); konsenzus 4,25 % a trh Kalshi dává 97 % shodě. Při rozhodnutí a tiskové konferenci se může hýbat VIX (21,52) i výnos 10letých dluhopisů (4,97 %).",
-      "why": "Ne sazba, ale tón (výhled, zmínky o inflaci) rozhoduje o technologiích a kryptu, které se po odrazu drží u 50 000 USD.",
-      "impact": "neutrální"
+      "title": "BTC pod 50 000, akcie na rudé",
+      "what": "BTC spadl na 49 684 USD (stav 19:18 UTC) pod prolomenou hladinu 50 000, ETH na 1 482 pod 1 500. Akcie klesají: MSFT -4,7 %, META -3,1 % (660,62 → 640,21), TSLA -3,7 % (364,70 → 351,18).",
+      "why": "Obchodníci se před zítřejším CPI a Broadcomem po zavření stahují z rizika; konkrétní spouštěč poklesu jsem přes web search nepotvrdil.",
+      "impact": "negativní"
     }
   ],
-  "forecasts": [],
+  "forecasts": [
+    {
+      "asset": "BTC",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -10,
+      "range_high_pct": 9,
+      "reasoning": "Statistika (pod MA50, RSI<30) říká down 41 %; držím se jí, protože návrat pod 50 000 odraz zpochybňuje. Extreme Fear (5) ale dává šanci na další odraz.",
+      "invalidation": "Denní uzavření nad 52 000 USD.",
+      "highlight": true
+    },
+    {
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.4,
+      "range_low_pct": -6,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 42 %; po -4,7 % za den a RSI 31 je odraz stejně možný jako pokračování.",
+      "invalidation": "Uzavření pod 440 USD.",
+      "highlight": false
+    }
+  ],
   "event_forecasts": [
     {
-      "id": "2026-12-09-federal-funds-rate",
-      "forecast": "4.25",
-      "p_above": 0.02,
-      "p_inline": 0.96,
-      "p_below": 0.02,
-      "reasoning": "Vycházím z Kalshi (97 % v souladu), který před rozhodnutími Fedu bývá velmi přesný; odchylku nemám důvod hledat.",
-      "impact": "Sazba v souladu je očekávaná; BTC a indexy se pohnou spíš podle tónu výhledu než podle čísla, překvapení nahoru by tlačilo na technologie a krypto."
+      "id": "2026-12-10-core-cpi-m-m",
+      "forecast": "0.2",
+      "p_above": 0.45,
+      "p_inline": 0.43,
+      "p_below": 0.12,
+      "reasoning": "Kalshi 42 % v souladu, nowcast Cleveland Fed 0,21 sedí na konsenzu; odchylka od trhu minimální.",
+      "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil."
+    },
+    {
+      "id": "2026-12-10-core-cpi-y-y",
+      "forecast": "2.9",
+      "p_above": 0.17,
+      "p_inline": 0.46,
+      "p_below": 0.37,
+      "reasoning": "Kalshi 46 % v souladu, nowcast 2,87 je těsně pod konsenzem, proto o bod víc na stranu pod.",
+      "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil."
+    },
+    {
+      "id": "2026-12-10-cpi-m-m",
+      "forecast": "-0.1",
+      "p_above": 0.26,
+      "p_inline": 0.48,
+      "p_below": 0.26,
+      "reasoning": "Kalshi 49 % v souladu; nowcast -0,06 leží nad konsenzem, takže posouvám 4 body k nad.",
+      "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil."
+    },
+    {
+      "id": "2026-12-10-cpi-y-y",
+      "forecast": "3.7",
+      "p_above": 0.26,
+      "p_inline": 0.42,
+      "p_below": 0.32,
+      "reasoning": "Kalshi 42 % v souladu; nowcast 3,73 je mírně nad konsenzem, posun o 2 body nahoru.",
+      "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil."
     }
   ],
   "event_results": [],
   "strategy_changes": [],
   "watch_next": [
-    "Fed 19:00 UTC a tisková konference",
-    "Broadcom večer",
-    "CPI zítra 13:30 UTC"
+    "CPI 10.12. 13:30 UTC",
+    "Broadcom výsledky po zavření trhu",
+    "BTC 48 000 / 52 000"
   ],
   "sources": []
 }
