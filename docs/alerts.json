@@ -97,8 +97,7 @@
       "asset": "BTC",
       "dir": "below",
       "price": 48000,
-      "note": "Návrat pod prolomenou hladinu 48 000",
-      "auto": true
+      "note": "Návrat pod 48 000 (výchozí cena ranního emailu 47 594) by odraz k 50 000 zpochybnil"
     }
   ],
   "hit": [
