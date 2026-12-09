@@ -172,9 +172,15 @@
       4
     ],
     "reasoning": "Statistika říká flat 44 %, držím se jí; bez vlastní události, nízká volatilita.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 354.04998779296875,
+    "change": 0.81,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-NVDA",
@@ -189,9 +195,15 @@
       12
     ],
     "reasoning": "Statistika říká up 48 % (21 % pod MA50), jdu těsně pod ni kvůli nejistotě kolem Huangova slyšení v Kongresu; zprávy o rezignaci jsou nepotvrzené.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 129.86000061035156,
+    "change": -17.11,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2116,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-MSFT",
@@ -206,9 +218,15 @@
       6
     ],
     "reasoning": "Statistika říká flat 42 % (up 38 %), držím se jí; RSI 20 je přeprodané, ale chybí katalyzátor.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 476.8800048828125,
+    "change": 0.3,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-GOOGL",
@@ -223,9 +241,15 @@
       7
     ],
     "reasoning": "Bez podmínky flat 38 % (up 36 %), bez odchylky; po +6 % za 5 dní není důvod volit směr.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 284.54998779296875,
+    "change": -5.14,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-AMZN",
@@ -240,9 +264,15 @@
       5
     ],
     "reasoning": "Statistika říká flat 46 %, o 2 body níž kvůli rozpačité reakci na AWS re:Invent.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 259.42999267578125,
+    "change": -1.16,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-TSM",
@@ -257,9 +287,15 @@
       10
     ],
     "reasoning": "Statistika říká up 48 % (pod MA50, medián +1,5 %), mírně níž kvůli Broadcomu 9.12. a +3,5 % za den.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 337.6400146484375,
+    "change": -10.75,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-AVGO",
@@ -274,9 +310,15 @@
       13
     ],
     "reasoning": "Statistika říká up 39 %, rozdíl proti flat 27 % je malý; Q4 výsledky 9.12. jsou binární událost po +9 % za 5 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 312.0400085449219,
+    "change": -8.72,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-META",
@@ -291,9 +333,15 @@
       5
     ],
     "reasoning": "Statistika flat 61 % je z malého vzorku (n=46), obecně jen 34 %, proto stahuji na 50 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.61
+    "baseline_p": 0.61,
+    "price_end": 650.5999755859375,
+    "change": 0.41,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.25,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-TSLA",
@@ -308,9 +356,15 @@
       6
     ],
     "reasoning": "Statistika říká down 42 % (11,8 % nad MA50, +10 % za 5 dní); o 2 body níž kvůli zprávám o fúzi se SpaceX.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 364.70001220703125,
+    "change": -14.08,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-BRK.B",
@@ -325,9 +379,15 @@
       2.5
     ],
     "reasoning": "Statistika říká flat 73 %; snižuji, protože titulky hlásí Buffettovo úmrtí a web search to nepotvrdil, takže je to nejistota, ne fakt. Trh zatím reagoval klidně (-0,07 %).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.73
+    "baseline_p": 0.73,
+    "price_end": 577.3699951171875,
+    "change": 0.64,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.2025,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-BTC",
@@ -342,9 +402,15 @@
       9
     ],
     "reasoning": "Statistika říká up 35 %; o 2 body výš kvůli Fear&Greed 12, nízkému fundingu (+9 % ročně) a převaze likvidací shortů. Proti stojí -17 % pod MA50 a Fed 9.12.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.35
+    "baseline_p": 0.35,
+    "price_end": 47540.59,
+    "change": -20.41,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1369,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-ETH",
@@ -359,9 +425,15 @@
       9
     ],
     "reasoning": "Statistika říká down 44 % (medián -0,8 %), o 2 body níž kvůli extrémnímu strachu a možnému odrazu; trend je stále dolů.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 1431.43,
+    "change": -13.84,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3364,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-02-SOL",
@@ -376,9 +448,15 @@
       12
     ],
     "reasoning": "Statistika říká up 43 % (down 39 %), rozdíl je malý, proto jen o 2 body níž.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 59.82,
+    "change": -17.39,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1681,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-02-ADA",
@@ -393,9 +471,15 @@
       9
     ],
     "reasoning": "Statistika říká down 48 % (medián -1,4 %), o 3 body níž kvůli extrémnímu strachu na trhu; vlastní zpráva chybí.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 0.12739,
+    "change": -14.04,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3025,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-BTC",
