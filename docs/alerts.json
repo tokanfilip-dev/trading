@@ -65,11 +65,20 @@
       "note": "Kulatý odpor nad prolomenou 1 500, cesta k 30denním průměrům"
     },
     {
-      "id": "eth-below-1500",
+      "id": "eth-below-1400",
       "asset": "ETH",
       "dir": "below",
+      "price": 1400,
+      "note": "Další hladina po prolomení 1 500 (2026-12-09)",
+      "auto": true
+    },
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
       "price": 1500,
-      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil"
+      "note": "Návrat nad prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-below-120",
@@ -101,6 +110,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil",
+      "hit_date": "2026-12-09",
+      "hit_price": 1499.29
+    },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
@@ -274,15 +292,6 @@
       "note": "Pokračování propadu AI čipů",
       "hit_date": "2026-12-04",
       "hit_price": 138.13
-    },
-    {
-      "id": "btc-55k",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 55000,
-      "note": "Pod listopadovým minimem, další propad",
-      "hit_date": "2026-12-04",
-      "hit_price": 51817.01
     }
   ]
 }
