@@ -64,7 +64,13 @@
     "ev:cpi-2026-11:1",
     "alert:btc-above-48000:2026-12-09",
     "move:BTC:2026-12-09:up",
-    "move:SOL:2026-12-09:up"
+    "move:SOL:2026-12-09:up",
+    "alert:btc-above-50000:2026-12-09",
+    "alert:eth-above-1500:2026-12-09",
+    "BTC:2026-12-09",
+    "ETH:2026-12-09",
+    "move:MSFT:2026-12-09:down",
+    "move:ETH:2026-12-09:up"
   ],
   "last_sent": "2026-12-09",
   "alerts_on": [],
@@ -93,7 +99,8 @@
     "2026-12-08-intraday-19",
     "2026-12-09-morning",
     "2026-12-09-intraday-09",
-    "2026-12-09-intraday-13"
+    "2026-12-09-intraday-13",
+    "2026-12-09-intraday-15"
   ],
   "sent_log": [
     {
@@ -239,6 +246,12 @@
       "slot": "intraday-13",
       "kind": "breaking",
       "headline": "Bitcoin zpět u 50 000 USD: +4,4 % od rána, SOL +4,5 %"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "Bitcoin nad 50 000 USD (+9,4 %), ETH nad 1 500; MSFT -3,4 %"
     }
   ],
   "morning_prices": {
