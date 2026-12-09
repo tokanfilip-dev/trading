@@ -93,14 +93,24 @@
       "note": "Návrat pod 46 000 by odraz od minima 43 906 zpochybnil"
     },
     {
+      "id": "btc-below-48000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 48000,
+      "note": "Návrat pod prolomenou hladinu 48 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
       "price": 48000,
-      "note": "Kulatý odpor těsně nad cenou; včerejší zmar nad 48 000 neudržel, návrat by potvrdil odraz od minima 43 906"
-    }
-  ],
-  "hit": [
+      "note": "Kulatý odpor těsně nad cenou; včerejší zmar nad 48 000 neudržel, návrat by potvrdil odraz od minima 43 906",
+      "hit_date": "2026-12-09",
+      "hit_price": 48205.36
+    },
     {
       "id": "nvda-below-130",
       "asset": "NVDA",
