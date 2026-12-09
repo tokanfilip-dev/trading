@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-09T19:31+00:00",
+    "kind": "breaking",
+    "headline": "BTC zpět pod 50 000 USD, MSFT -4,7 %; zítra CPI",
+    "summary": [
+      "BTC 49 684 USD (+4,3 % za 24 h), ETH 1 482 USD; obě pod hladinou, stav 19:18 UTC.",
+      "MSFT -4,7 %, META -3,1 %, TSLA -3,7 %; SPX 7 182 (-1,0 %), NDX 26 526 (-0,6 %).",
+      "Zítra 13:30 UTC CPI; Broadcom hlásí po zavření trhu. Výsledek Fedu jsem nepotvrdil."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC pod 50 000, akcie na rudé",
+        "what": "BTC spadl na 49 684 USD (stav 19:18 UTC) pod prolomenou hladinu 50 000, ETH na 1 482 pod 1 500. Akcie klesají: MSFT -4,7 %, META -3,1 % (660,62 → 640,21), TSLA -3,7 % (364,70 → 351,18).",
+        "why": "Obchodníci se před zítřejším CPI a Broadcomem po zavření stahují z rizika; konkrétní spouštěč poklesu jsem přes web search nepotvrdil.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 9,
+        "reasoning": "Statistika (pod MA50, RSI<30) říká down 41 %; držím se jí, protože návrat pod 50 000 odraz zpochybňuje. Extreme Fear (5) ale dává šanci na další odraz.",
+        "invalidation": "Denní uzavření nad 52 000 USD.",
+        "highlight": true
+      },
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -6,
+        "range_high_pct": 5,
+        "reasoning": "Statistika říká flat 42 %; po -4,7 % za den a RSI 31 je odraz stejně možný jako pokračování.",
+        "invalidation": "Uzavření pod 440 USD.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-09T17:42+00:00",
     "kind": "breaking",
     "headline": "Fed dnes v 19:00 UTC: čekají 4,25 %, trh 97 % v souladu",
