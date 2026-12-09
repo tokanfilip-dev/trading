@@ -70,7 +70,9 @@
     "BTC:2026-12-09",
     "ETH:2026-12-09",
     "move:MSFT:2026-12-09:down",
-    "move:ETH:2026-12-09:up"
+    "move:ETH:2026-12-09:up",
+    "alert:eth-below-1500:2026-12-09",
+    "econ:2026-12-09-federal-funds-rate"
   ],
   "last_sent": "2026-12-09",
   "alerts_on": [],
@@ -100,7 +102,8 @@
     "2026-12-09-morning",
     "2026-12-09-intraday-09",
     "2026-12-09-intraday-13",
-    "2026-12-09-intraday-15"
+    "2026-12-09-intraday-15",
+    "2026-12-09-intraday-17"
   ],
   "sent_log": [
     {
@@ -252,6 +255,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Bitcoin nad 50 000 USD (+9,4 %), ETH nad 1 500; MSFT -3,4 %"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Fed dnes v 19:00 UTC: čekají 4,25 %, trh 97 % v souladu"
     }
   ],
   "morning_prices": {

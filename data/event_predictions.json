@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "id": "2026-12-09-federal-funds-rate",
+  "title": "Federal Funds Rate",
+  "cz": "Fed: úroková sazba",
+  "time": "2026-12-09T14:00:00-05:00",
+  "created": "2026-12-09T17:39+00:00",
+  "consensus": 4.25,
+  "consensus_raw": "4.25%",
+  "previous": 4.0,
+  "forecast": 4.25,
+  "probs": {
+   "above": 0.02,
+   "inline": 0.96,
+   "below": 0.02
+  },
+  "market": {
+   "above": 0.015,
+   "inline": 0.97,
+   "below": 0.015
+  },
+  "market_median": null,
+  "kalshi_ticker": "KXFED-26DEC",
+  "nowcast": null,
+  "reasoning": "Vycházím z Kalshi (97 % v souladu), který před rozhodnutími Fedu bývá velmi přesný; odchylku nemám důvod hledat.",
+  "impact": "Sazba v souladu je očekávaná; BTC a indexy se pohnou spíš podle tónu výhledu než podle čísla, překvapení nahoru by tlačilo na technologie a krypto.",
+  "resolved": false
+ }
+]

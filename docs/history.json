@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-09T17:42+00:00",
+    "kind": "breaking",
+    "headline": "Fed dnes v 19:00 UTC: čekají 4,25 %, trh 97 % v souladu",
+    "summary": [
+      "Fed: konsenzus 4,25 % (minule 4,00 %), Kalshi 97 % v souladu, 2 % nad, 2 % pod.",
+      "BTC 50 643 USD (+8,0 % za 24 h), ETH 1 499 USD (+5,2 %); stav 17:39 UTC.",
+      "SPX 7 240 (-0,24 %), NDX 26 712 (+0,08 %); zítra 13:30 UTC CPI."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Fed dnes, CPI zítra",
+        "what": "FOMC oznámí sazbu ve 14:00 ET (19:00 UTC); konsenzus 4,25 % a trh Kalshi dává 97 % shodě. Při rozhodnutí a tiskové konferenci se může hýbat VIX (21,52) i výnos 10letých dluhopisů (4,97 %).",
+        "why": "Ne sazba, ale tón (výhled, zmínky o inflaci) rozhoduje o technologiích a kryptu, které se po odrazu drží u 50 000 USD.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-09T15:33+00:00",
     "kind": "breaking",
     "headline": "Bitcoin nad 50 000 USD (+9,4 %), ETH nad 1 500; MSFT -3,4 %",
