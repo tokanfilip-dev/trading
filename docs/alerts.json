@@ -16,11 +16,11 @@
       "note": "Odpor nad prolomenou 50 000; další kulatá hladina před MA50 (67 099)"
     },
     {
-      "id": "btc-above-50000",
+      "id": "btc-below-50000",
       "asset": "BTC",
-      "dir": "above",
+      "dir": "below",
       "price": 50000,
-      "note": "Návrat nad prolomenou hladinu 50 000",
+      "note": "Návrat pod prolomenou hladinu 50 000",
       "auto": true
     },
     {
@@ -73,11 +73,11 @@
       "note": "Opora nad 90denním minimem 1 328; ETH dnes ráno testoval dno, prolomení 1 400 by odraz zpochybnilo"
     },
     {
-      "id": "eth-above-1500",
+      "id": "eth-below-1500",
       "asset": "ETH",
-      "dir": "above",
+      "dir": "below",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
+      "note": "Návrat pod prolomenou hladinu 1 500",
       "auto": true
     },
     {
@@ -110,6 +110,26 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1500,
+      "note": "Návrat nad prolomenou hladinu 1 500",
+      "auto": true,
+      "hit_date": "2026-12-09",
+      "hit_price": 1504.96
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Návrat nad prolomenou hladinu 50 000",
+      "auto": true,
+      "hit_date": "2026-12-09",
+      "hit_price": 50135.06
+    },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
@@ -275,24 +295,6 @@
       "note": "Návrat nad prolomenou 1 300 (+1,1 %) by byl první znamení odrazu",
       "hit_date": "2026-12-05",
       "hit_price": 1319.19
-    },
-    {
-      "id": "eth-below-1300",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1300,
-      "note": "Kulatá opora pod minimem za 90 dní (1 407)",
-      "hit_date": "2026-12-05",
-      "hit_price": 1286.27
-    },
-    {
-      "id": "eth-1500",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1500,
-      "note": "Psychologická hranice",
-      "hit_date": "2026-12-04",
-      "hit_price": 1417.99
     }
   ]
 }
