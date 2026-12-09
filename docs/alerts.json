@@ -72,11 +72,12 @@
       "note": "Opora nad 90denním minimem 1 328; ETH dnes ráno testoval dno, prolomení 1 400 by odraz zpochybnilo"
     },
     {
-      "id": "eth-above-1500",
+      "id": "eth-below-1500",
       "asset": "ETH",
-      "dir": "above",
+      "dir": "below",
       "price": 1500,
-      "note": "Kulatá hladina, kolem které ETH dnes osciluje; návrat pod ni by odraz zpochybnil (hlídá se směr nad)"
+      "note": "Návrat pod prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-below-120",
@@ -108,6 +109,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1500,
+      "note": "Kulatá hladina, kolem které ETH dnes osciluje; návrat pod ni by odraz zpochybnil (hlídá se směr nad)",
+      "hit_date": "2026-12-09",
+      "hit_price": 1509.58
+    },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
@@ -281,15 +291,6 @@
       "note": "Psychologická hranice 50 tisíc, BTC prolomil 55 000 (4. 12.)",
       "hit_date": "2026-12-04",
       "hit_price": 49384.09
-    },
-    {
-      "id": "nvda-140",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 140,
-      "note": "Pokračování propadu AI čipů",
-      "hit_date": "2026-12-04",
-      "hit_price": 138.13
     }
   ]
 }
