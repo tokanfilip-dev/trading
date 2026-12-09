@@ -69,16 +69,14 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1400,
-      "note": "Další hladina po prolomení 1 500 (2026-12-09)",
-      "auto": true
+      "note": "Opora nad 90denním minimem 1 328; ETH dnes ráno testoval dno, prolomení 1 400 by odraz zpochybnilo"
     },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
       "dir": "above",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Kulatá hladina, kolem které ETH dnes osciluje; návrat pod ni by odraz zpochybnil (hlídá se směr nad)"
     },
     {
       "id": "nvda-below-120",
