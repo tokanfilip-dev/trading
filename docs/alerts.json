@@ -16,11 +16,20 @@
       "note": "Opora těsně nad dnešním minimem 43 906 a 30denním minimem 43 018; prolomení by znamenalo návrat kapitulace"
     },
     {
-      "id": "btc-above-50000",
+      "id": "btc-above-52500",
       "asset": "BTC",
       "dir": "above",
+      "price": 52500,
+      "note": "Další hladina po prolomení 50 000 (2026-12-09)",
+      "auto": true
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
       "price": 50000,
-      "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak"
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true
     },
     {
       "id": "spx-below-7000",
@@ -58,11 +67,20 @@
       "note": "Kulatá opora pod minimem za 90 dní (1 392), kde ETH dnes ráno testuje dno; RSI 16"
     },
     {
-      "id": "eth-above-1500",
+      "id": "eth-above-1600",
       "asset": "ETH",
       "dir": "above",
+      "price": 1600,
+      "note": "Další hladina po prolomení 1 500 (2026-12-09)",
+      "auto": true
+    },
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500 (+6,7 %), první znamení odrazu"
+      "note": "Návrat pod prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-below-120",
@@ -101,6 +119,24 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1500,
+      "note": "Návrat nad prolomenou hladinu 1 500 (+6,7 %), první znamení odrazu",
+      "hit_date": "2026-12-09",
+      "hit_price": 1524.15
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak",
+      "hit_date": "2026-12-09",
+      "hit_price": 50681.6
+    },
     {
       "id": "btc-above-48000",
       "asset": "BTC",
