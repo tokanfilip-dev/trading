@@ -2,13 +2,6 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-below-42000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 42000,
-      "note": "Kulatá opora pod dnešním minimem; prolomení by znamenalo pokračování kapitulace (RSI 18)"
-    },
-    {
       "id": "btc-below-44000",
       "asset": "BTC",
       "dir": "below",
@@ -20,16 +13,14 @@
       "asset": "BTC",
       "dir": "above",
       "price": 52500,
-      "note": "Další hladina po prolomení 50 000 (2026-12-09)",
-      "auto": true
+      "note": "Odpor nad prolomenou 50 000; další kulatá hladina před MA50 (67 099)"
     },
     {
       "id": "btc-below-50000",
       "asset": "BTC",
       "dir": "below",
       "price": 50000,
-      "note": "Návrat pod prolomenou hladinu 50 000",
-      "auto": true
+      "note": "Návrat pod prolomenou 50 000 by odraz zpochybnil"
     },
     {
       "id": "spx-below-7000",
@@ -71,16 +62,14 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1600,
-      "note": "Další hladina po prolomení 1 500 (2026-12-09)",
-      "auto": true
+      "note": "Kulatý odpor nad prolomenou 1 500, cesta k 30denním průměrům"
     },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
       "dir": "below",
       "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil"
     },
     {
       "id": "nvda-below-120",
@@ -102,13 +91,6 @@
       "dir": "above",
       "price": 140,
       "note": "Návrat nad prolomených 140 by znamenal konec dnešního výprodeje"
-    },
-    {
-      "id": "btc-below-46000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 46000,
-      "note": "Návrat pod 46 000 by odraz od minima 43 906 zpochybnil"
     },
     {
       "id": "btc-below-48000",

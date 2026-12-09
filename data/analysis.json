@@ -1,20 +1,20 @@
 {
   "date": "2026-12-09",
-  "slot": "intraday-13",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Automatický spouštěč: BTC +4,4 % a SOL +4,5 % od ranního emailu.",
-  "headline": "Bitcoin zpět u 50 000 USD: +4,4 % od rána, SOL +4,5 %",
+  "reason": "Automatický spouštěč: BTC překročil hlídaných 50 000 USD, ETH hlídaných 1 500 USD, MSFT -3,4 % od rána.",
+  "headline": "Bitcoin nad 50 000 USD (+9,4 %), ETH nad 1 500; MSFT -3,4 %",
   "summary": [
-    "BTC 49 676 USD (+4,4 % od ranního emailu 47 594), 50 000 USD je 0,7 % nad cenou.",
-    "SOL 62,27 USD (+4,5 % od rána), ETH 1 475 (+2,0 % za 24 h).",
-    "Trh čeká CPI zítra; BTC je stále 25,9 % pod MA50, RSI 29."
+    "BTC 50 682 USD (+9,4 % za 24 h, +6,5 % od ranního emailu 47 594), poprvé nad 50 000.",
+    "ETH 1 524 USD (+8,0 % za 24 h); od rána +7,4 %. SOL 62,59 USD (+6,6 %).",
+    "MSFT 460,62 USD (-3,4 % od rána); SPX 7 255 (-0,03 %), NDX 26 764 (+0,3 %)."
   ],
   "points": [
     {
       "asset": "BTC",
-      "title": "BTC se vrací k hranici 50 000 USD",
-      "what": "Bitcoin stoupl na 49 676 USD (stav 13:23 UTC), od rána o 4,4 %; za 5 dní +9,5 %. Likvidace na OKX za 24 h: shorty 18,8 M USD proti longům 8,7 M USD.",
-      "why": "Zavírání shortů pomáhá odrazu, ale ten zůstává hluboko pod MA50 (67 079) a zítřejší CPI může směr obrátit; jednoznačnou příčinu dnešního růstu se mi ověřit nepodařilo.",
+      "title": "BTC prolomil 50 000, ETH 1 500",
+      "what": "Bitcoin stoupl na 50 682 USD a Ethereum na 1 524 USD (stav 15:30 UTC). Likvidace na OKX za 24 h: shorty 27,0 M USD proti longům 5,0 M USD, funding mírně záporný.",
+      "why": "Zavírání shortů pohání odraz, ale BTC je stále 24,5 % pod MA50 a Fear & Greed je 5; konkrétní příčinu jsem přes web search neověřil, večer navíc Broadcom a zítra CPI.",
       "impact": "pozitivní"
     }
   ],
@@ -22,34 +22,34 @@
     {
       "asset": "BTC",
       "direction": "down",
-      "probability": 0.4,
+      "probability": 0.38,
       "range_low_pct": -9,
-      "range_high_pct": 9,
-      "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká down 41 % (n=108), odraz sám ji neruší. Před CPI a u 50 000 hrozí návrat dolů.",
-      "invalidation": "Uzavření nad 50 000 USD s rostoucím objemem.",
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká down 36 % (n=312); po +9 % za den a před CPI nevidím důvod jít proti ní, rozptyl je ale široký.",
+      "invalidation": "Udržení nad 50 000 USD po CPI.",
       "highlight": true
     },
     {
-      "asset": "SOL",
-      "direction": "up",
-      "probability": 0.4,
-      "range_low_pct": -10,
-      "range_high_pct": 12,
-      "reasoning": "Statistika říká up 41 %, odraz zatím sleduje BTC. Beze změny oproti statistice.",
-      "invalidation": "Návrat BTC pod 48 000 USD.",
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.43,
+      "range_low_pct": -11,
+      "range_high_pct": 11,
+      "reasoning": "Statistika říká down 45 % (n=348); odraz nad 1 500 je krátký, MA50 je 21 % nad cenou.",
+      "invalidation": "Uzavření nad 1 600 USD.",
       "highlight": false
     }
   ],
   "strategy_changes": [],
   "watch_next": [
-    "CPI za listopad zítra",
-    "Hladina BTC 50 000 USD",
-    "Návrat BTC pod 48 000 USD"
+    "Broadcom výsledky dnes večer",
+    "CPI za listopad zítra 8:30 ET",
+    "BTC návrat pod 50 000 USD"
   ],
   "sources": [
     {
-      "title": "StoneX: Bitcoin forecast, quantum fears (CoinDesk/StoneX přehled titulků v kontextu)",
-      "url": "https://www.coindesk.com/"
+      "title": "Kontext sběru dat 2026-12-09 15:30 UTC (Coinbase, yfinance, OKX)",
+      "url": "https://github.com/tokanfilip-dev/trading"
     }
   ]
 }
