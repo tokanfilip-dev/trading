@@ -16,11 +16,12 @@
       "note": "Odpor nad prolomenou 50 000; další kulatá hladina před MA50 (67 099)"
     },
     {
-      "id": "btc-below-50000",
+      "id": "btc-above-50000",
       "asset": "BTC",
-      "dir": "below",
+      "dir": "above",
       "price": 50000,
-      "note": "Návrat pod prolomenou 50 000 by odraz zpochybnil"
+      "note": "Návrat nad prolomenou hladinu 50 000",
+      "auto": true
     },
     {
       "id": "spx-below-7000",
@@ -72,11 +73,11 @@
       "note": "Opora nad 90denním minimem 1 328; ETH dnes ráno testoval dno, prolomení 1 400 by odraz zpochybnilo"
     },
     {
-      "id": "eth-below-1500",
+      "id": "eth-above-1500",
       "asset": "ETH",
-      "dir": "below",
+      "dir": "above",
       "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
+      "note": "Návrat nad prolomenou hladinu 1 500",
       "auto": true
     },
     {
@@ -109,6 +110,25 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod prolomenou hladinu 1 500",
+      "auto": true,
+      "hit_date": "2026-12-09",
+      "hit_price": 1482.07
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod prolomenou 50 000 by odraz zpochybnil",
+      "hit_date": "2026-12-09",
+      "hit_price": 49684.15
+    },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
@@ -273,24 +293,6 @@
       "note": "Psychologická hranice",
       "hit_date": "2026-12-04",
       "hit_price": 1417.99
-    },
-    {
-      "id": "btc-below-46000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 46000,
-      "note": "Pod minimem za 90 dní (49 384) už chybí opora, další kulatá hladina 4. 12. 2026",
-      "hit_date": "2026-12-04",
-      "hit_price": 45035.04
-    },
-    {
-      "id": "btc-below-50000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 50000,
-      "note": "Psychologická hranice 50 tisíc, BTC prolomil 55 000 (4. 12.)",
-      "hit_date": "2026-12-04",
-      "hit_price": 49384.09
     }
   ]
 }
