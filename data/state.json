@@ -62,7 +62,9 @@
     "ev:fomc-2026-12:0",
     "ev:avgo-q4fy26:0",
     "ev:cpi-2026-11:1",
-    "alert:btc-above-48000:2026-12-09"
+    "alert:btc-above-48000:2026-12-09",
+    "move:BTC:2026-12-09:up",
+    "move:SOL:2026-12-09:up"
   ],
   "last_sent": "2026-12-09",
   "alerts_on": [],
@@ -90,7 +92,8 @@
     "2026-12-08-intraday-17",
     "2026-12-08-intraday-19",
     "2026-12-09-morning",
-    "2026-12-09-intraday-09"
+    "2026-12-09-intraday-09",
+    "2026-12-09-intraday-13"
   ],
   "sent_log": [
     {
@@ -230,6 +233,12 @@
       "slot": "intraday-09",
       "kind": "breaking",
       "headline": "Bitcoin překročil 48 000 USD, den před CPI a po Fedu"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "intraday-13",
+      "kind": "breaking",
+      "headline": "Bitcoin zpět u 50 000 USD: +4,4 % od rána, SOL +4,5 %"
     }
   ],
   "morning_prices": {

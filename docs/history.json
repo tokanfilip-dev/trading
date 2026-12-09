@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-09T13:27+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin zpět u 50 000 USD: +4,4 % od rána, SOL +4,5 %",
+    "summary": [
+      "BTC 49 676 USD (+4,4 % od ranního emailu 47 594), 50 000 USD je 0,7 % nad cenou.",
+      "SOL 62,27 USD (+4,5 % od rána), ETH 1 475 (+2,0 % za 24 h).",
+      "Trh čeká CPI zítra; BTC je stále 25,9 % pod MA50, RSI 29."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC se vrací k hranici 50 000 USD",
+        "what": "Bitcoin stoupl na 49 676 USD (stav 13:23 UTC), od rána o 4,4 %; za 5 dní +9,5 %. Likvidace na OKX za 24 h: shorty 18,8 M USD proti longům 8,7 M USD.",
+        "why": "Zavírání shortů pomáhá odrazu, ale ten zůstává hluboko pod MA50 (67 079) a zítřejší CPI může směr obrátit; jednoznačnou příčinu dnešního růstu se mi ověřit nepodařilo.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -9,
+        "range_high_pct": 9,
+        "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká down 41 % (n=108), odraz sám ji neruší. Před CPI a u 50 000 hrozí návrat dolů.",
+        "invalidation": "Uzavření nad 50 000 USD s rostoucím objemem.",
+        "highlight": true
+      },
+      {
+        "asset": "SOL",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 41 %, odraz zatím sleduje BTC. Beze změny oproti statistice.",
+        "invalidation": "Návrat BTC pod 48 000 USD.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-09T09:41+00:00",
     "kind": "breaking",
     "headline": "Bitcoin překročil 48 000 USD, den před CPI a po Fedu",
