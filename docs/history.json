@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-09T09:41+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin překročil 48 000 USD, den před CPI a po Fedu",
+    "summary": [
+      "BTC 48 205 USD (+1,47 % za 24 h), stále 28,1 % pod MA50.",
+      "Včerejší pokus nad 48 000 neudržel; strach na trhu 5/100.",
+      "Dnes Fed, zítra CPI: pohyb může být rychle zrušen."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC nad hlídanou hladinou 48 000",
+        "what": "Bitcoin stoupl na 48 205 USD (Coinbase, 09:38 UTC), o 1,47 % za 24 h. Podle CryptoSlate z 7. 12. už jednou nad 48 000 vyskočil a spadl zpět.",
+        "why": "Odraz od 3letého minima je pod tlakem kvantových obav a čeká se na FOMC a CPI, takže bez udržení nad 48 000 hrozí návrat.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -9,
+        "range_high_pct": 8,
+        "reasoning": "Statistika pro stav pod MA50 s RSI<30 říká down 41 %, držím se jí; odraz je zatím krátký a před Fedem a CPI nepotvrzený.",
+        "invalidation": "Denní uzavření nad 50 000 USD by zmírnilo tlak a zpochybnilo pokles.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-09T06:39+00:00",
     "kind": "summary",
     "headline": "Fed dnes, Broadcom večer, CPI zítra; BTC drží u 47,6 tis.",
