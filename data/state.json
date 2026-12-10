@@ -80,7 +80,12 @@
     "move:TSLA:2026-12-09:down",
     "ev:fomc-2026-12:-1",
     "ev:avgo-q4fy26:-1",
-    "ev:cpi-2026-11:0"
+    "ev:cpi-2026-11:0",
+    "alert:btc-below-48000:2026-12-10",
+    "BTC:2026-12-10",
+    "AVGO:2026-12-10",
+    "move:NVDA:2026-12-10:down",
+    "move:AVGO:2026-12-10:up"
   ],
   "last_sent": "2026-12-10",
   "alerts_on": [],
@@ -113,7 +118,8 @@
     "2026-12-09-intraday-15",
     "2026-12-09-intraday-17",
     "2026-12-09-intraday-19",
-    "2026-12-10-morning"
+    "2026-12-10-morning",
+    "2026-12-10-intraday-15"
   ],
   "sent_log": [
     {
@@ -283,6 +289,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "CPI dnes ve 14:30: BTC 48 689 pod 50 000 po zvýšení sazeb Fedem"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "BTC pod 48 000 (47 763), NVDA -3,4 % od rána, AVGO +4,6 %"
     }
   ],
   "morning_prices": {

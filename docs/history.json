@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-10T15:24+00:00",
+    "kind": "breaking",
+    "headline": "BTC pod 48 000 (47 763), NVDA -3,4 % od rána, AVGO +4,6 %",
+    "summary": [
+      "BTC 47 763 USD, -5,5 % za 24 h, prolomil hlídanou hladinu 48 000.",
+      "S&P 500 7 175 (-1,1 %) a Nasdaq 100 26 558 (-1,1 %), VIX 21,75.",
+      "NVDA 128,36 (-3,4 % od rána), AVGO 330,85 (+4,6 %); krypto Fear & Greed 5."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC pod 48 000 po CPI a jestřábím Fedu",
+        "what": "BTC je na 47 763 USD (-5,5 % za 24 h), ranní odraz k 50 000 selhal. Likvidace longů na OKX za 24 h jsou 27,2 mil. USD proti 7,0 mil. u shortů.",
+        "why": "Jestřábí Fed (další zvyšování sazeb) a výnos 10letých 4,96 % tlačí na rizikové aktivum; Fear & Greed je na 5 (extrémní strach).",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -10,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká down 41 % (pod MA50, RSI 28); drží se jí, protože cena je pod MA20, MA50 i MA200, ale přeprodanost dává odrazu šanci.",
+        "invalidation": "Návrat nad 50 000 by oslabil medvědí scénář.",
+        "highlight": true
+      },
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.42,
+        "range_low_pct": -12,
+        "range_high_pct": 13,
+        "reasoning": "Statistika říká up 46 %, ale volatilita je 8,6 %/den a zprávy o pozastavení kampusů neoclouds tlačí dolů, proto o něco níž.",
+        "invalidation": "Pokles pod 120 USD by znamenal další vlnu výprodeje.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-10T06:39+00:00",
     "kind": "daily",
     "headline": "CPI dnes ve 14:30: BTC 48 689 pod 50 000 po zvýšení sazeb Fedem",
