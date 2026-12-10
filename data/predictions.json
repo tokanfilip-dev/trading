@@ -494,9 +494,15 @@
       6
     ],
     "reasoning": "Statistika je nerozhodná (up 36 %, down 35 %); k poklesu mírně sklání cena 17,8 % pod MA50, poměr long/short účtů na OKX 3,09 a převaha longových likvidací, proti stojí Extreme Fear (13).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.36
+    "baseline_p": 0.36,
+    "price_end": 49759.35,
+    "change": -15.77,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3969,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-SPX",
@@ -511,9 +517,15 @@
       2.5
     ],
     "reasoning": "Drží se statistiky (flat 47 %); FOMC 9.12. a výnos 10letých 5,08 % přidávají riziko, VIX 18 je klidný.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 7258.06982421875,
+    "change": -1.93,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.2704,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-NDX",
@@ -528,9 +540,15 @@
       3
     ],
     "reasoning": "Odpovídá statistice (flat 45 %), FOMC a výsledky AVGO se vyrovnávají.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.45
+    "baseline_p": 0.45,
+    "price_end": 26852.439453125,
+    "change": -1.88,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3025,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-AAPL",
@@ -545,9 +563,15 @@
       3.5
     ],
     "reasoning": "Statistika flat 44 %; nad MA50 a MA200, bez vlastního katalyzátoru.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 354.04998779296875,
+    "change": 0.88,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-NVDA",
@@ -562,9 +586,15 @@
       9
     ],
     "reasoning": "Statistika up 48 %, mírně níž kvůli tlaku z (neověřeného) slyšení v Kongresu a nejistotě kolem AVGO; cena 23 % pod MA50 podporuje odraz, volatilita je extrémní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 129.86000061035156,
+    "change": -14.41,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1936,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-MSFT",
@@ -579,9 +609,15 @@
       4
     ],
     "reasoning": "Statistika flat 42 % (up 38 %); RSI 24 je přeprodané, ale momentum je záporné.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 476.8800048828125,
+    "change": 0.07,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3364,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-GOOGL",
@@ -596,9 +632,15 @@
       5
     ],
     "reasoning": "Statistika flat 38 %, bez odchylky; směr není jasný.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 284.54998779296875,
+    "change": -2.43,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-AMZN",
@@ -613,9 +655,15 @@
       3.5
     ],
     "reasoning": "Statistika flat 46 %; nad všemi průměry, bez katalyzátoru.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 259.42999267578125,
+    "change": -1.16,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.2916,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-TSM",
@@ -630,9 +678,15 @@
       8
     ],
     "reasoning": "Statistika up 48 %, mírně níž kvůli výsledkům AVGO 9.12., které hýbou celým sektorem.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 337.6400146484375,
+    "change": -8.9,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-AVGO",
@@ -647,9 +701,15 @@
       10
     ],
     "reasoning": "Statistika up 39 %, flat jen 27 %; výsledky Q4 9.12. po zavření (výhled ~34,8 mld. USD) přidávají binární riziko, proto nízká pravděpodobnost. Cena už +13 % za 5 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 312.0400085449219,
+    "change": -8.32,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1369,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-META",
@@ -664,9 +724,15 @@
       4
     ],
     "reasoning": "Statistika flat 61 % při malém vzorku (n=46), proto níž; po +9,6 % za 5 dní bez vlastního katalyzátoru.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.61
+    "baseline_p": 0.61,
+    "price_end": 660.6199951171875,
+    "change": 2.22,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.3025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-TSLA",
@@ -681,9 +747,15 @@
       6
     ],
     "reasoning": "Statistika down 42 %; cena 11 % nad MA50 a +10 % za 5 dní, RSI 61, k tomu zprávy o zdržení čipu (neověřeno).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 364.70001220703125,
+    "change": -14.11,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3364,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-BRK.B",
@@ -698,9 +770,15 @@
       2
     ],
     "reasoning": "Statistika flat 73 % při volatilitě 1,2 %/den; snížil jsem kvůli chybějící kalibraci a pozornosti kolem změny vedení.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.73
+    "baseline_p": 0.73,
+    "price_end": 577.3699951171875,
+    "change": 0.24,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.1225,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-ETH",
@@ -715,9 +793,15 @@
       6
     ],
     "reasoning": "Statistika down 44 %; cena 19,8 % pod MA50, slabost BTC a FOMC, Extreme Fear brzdí sázku na pokles.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 1496.4,
+    "change": -9.74,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-03-SOL",
@@ -732,9 +816,15 @@
       9
     ],
     "reasoning": "Statistika up 43 %, snížil jsem kvůli slabosti BTC a vysoké korelaci; směr je téměř nerozhodný.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 61.31,
+    "change": -13.7,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-03-ADA",
@@ -749,9 +839,15 @@
       5
     ],
     "reasoning": "Statistika down 48 %, mírně níž u volatilní alty; 25 % pod MA200, trend klesá.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 0.12923,
+    "change": -10.89,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3025,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-04-BTC",

@@ -1,77 +1,87 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stats": {
-    "resolved": 22,
-    "open": 112,
-    "hit_rate": 45.5,
-    "brier": 0.243,
+    "resolved": 38,
+    "open": 96,
+    "hit_rate": 52.6,
+    "brier": 0.249,
     "per_asset": {
       "BTC": {
-        "n": 3,
-        "hit_rate": 0.0,
-        "brier": 0.212
+        "n": 4,
+        "hit_rate": 25.0,
+        "brier": 0.258
       },
       "TSLA": {
-        "n": 3,
-        "hit_rate": 33.3,
-        "brier": 0.271
+        "n": 4,
+        "hit_rate": 50.0,
+        "brier": 0.287
       },
       "NVDA": {
-        "n": 3,
-        "hit_rate": 33.3,
-        "brier": 0.201
+        "n": 4,
+        "hit_rate": 25.0,
+        "brier": 0.199
       },
       "ETH": {
-        "n": 2,
+        "n": 3,
         "hit_rate": 100.0,
-        "brier": 0.319
+        "brier": 0.318
       },
       "AMZN": {
-        "n": 2,
-        "hit_rate": 50.0,
-        "brier": 0.282
+        "n": 3,
+        "hit_rate": 66.7,
+        "brier": 0.285
       },
       "AAPL": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 100.0,
         "brier": 0.314
       },
       "MSFT": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 100.0,
-        "brier": 0.36
+        "brier": 0.348
       },
       "GOOGL": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 0.0,
         "brier": 0.144
       },
       "TSM": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 0.0,
         "brier": 0.203
       },
       "AVGO": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 0.0,
-        "brier": 0.144
+        "brier": 0.141
       },
       "META": {
-        "n": 1,
-        "hit_rate": 100.0,
-        "brier": 0.25
+        "n": 2,
+        "hit_rate": 50.0,
+        "brier": 0.276
       },
       "BRK.B": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 100.0,
-        "brier": 0.203
+        "brier": 0.163
       },
       "SOL": {
-        "n": 1,
+        "n": 2,
         "hit_rate": 0.0,
-        "brier": 0.168
+        "brier": 0.156
       },
       "ADA": {
+        "n": 2,
+        "hit_rate": 100.0,
+        "brier": 0.302
+      },
+      "SPX": {
+        "n": 1,
+        "hit_rate": 100.0,
+        "brier": 0.27
+      },
+      "NDX": {
         "n": 1,
         "hit_rate": 100.0,
         "brier": 0.302
@@ -79,156 +89,118 @@
     }
   },
   "learning": {
-    "resolved": 22,
-    "ai_hit": 45.5,
-    "base_hit": 57.1,
+    "resolved": 38,
+    "ai_hit": 52.6,
+    "base_hit": 56.7,
     "calibration": [
       {
         "range": "0–45 %",
-        "n": 10,
-        "said": 40,
-        "actual": 50
+        "n": 19,
+        "said": 41,
+        "actual": 53
       },
       {
         "range": "45–55 %",
-        "n": 11,
-        "said": 48,
-        "actual": 36
+        "n": 16,
+        "said": 47,
+        "actual": 50
       },
       {
         "range": "55–65 %",
-        "n": 1,
+        "n": 2,
         "said": 55,
+        "actual": 50
+      },
+      {
+        "range": "65–75 %",
+        "n": 1,
+        "said": 65,
         "actual": 100
       }
     ],
     "per_asset": {
       "BTC": {
-        "n": 3,
-        "ai": 0,
+        "n": 4,
+        "ai": 25,
         "base": 0
       },
       "TSLA": {
-        "n": 3,
-        "ai": 33,
+        "n": 4,
+        "ai": 50,
         "base": 100
       },
       "NVDA": {
-        "n": 3,
-        "ai": 33,
+        "n": 4,
+        "ai": 25,
         "base": 0
       },
       "ETH": {
-        "n": 2,
+        "n": 3,
         "ai": 100,
         "base": 100
       },
       "AMZN": {
-        "n": 2,
-        "ai": 50,
+        "n": 3,
+        "ai": 67,
         "base": 100
       },
       "AAPL": {
-        "n": 1,
+        "n": 2,
         "ai": 100,
         "base": 100
       },
       "MSFT": {
-        "n": 1,
+        "n": 2,
         "ai": 100,
         "base": 100
       },
       "GOOGL": {
-        "n": 1,
+        "n": 2,
         "ai": 0,
         "base": 0
       },
       "TSM": {
-        "n": 1,
+        "n": 2,
         "ai": 0,
         "base": 0
       },
       "AVGO": {
-        "n": 1,
+        "n": 2,
         "ai": 0,
         "base": 0
       },
       "META": {
-        "n": 1,
-        "ai": 100,
-        "base": 100
+        "n": 2,
+        "ai": 50,
+        "base": 50
       },
       "BRK.B": {
-        "n": 1,
+        "n": 2,
         "ai": 100,
         "base": 100
       },
       "SOL": {
-        "n": 1,
+        "n": 2,
         "ai": 0,
         "base": 0
       },
       "ADA": {
+        "n": 2,
+        "ai": 100,
+        "base": 100
+      },
+      "SPX": {
+        "n": 1,
+        "ai": 100,
+        "base": 100
+      },
+      "NDX": {
         "n": 1,
         "ai": 100,
         "base": 100
       }
     },
     "recent_misses": [
-      {
-        "date": "2026-11-30",
-        "asset": "BTC",
-        "said": "flat",
-        "prob": 0.5,
-        "actual": "down",
-        "change": -18.44,
-        "why": "Strach na extrému a nízký funding brání dalšímu panickému výprodeji, ale odlivy z ETF pokračují. Fed 9. 12. přidává volatilitu."
-      },
-      {
-        "date": "2026-11-30",
-        "asset": "TSLA",
-        "said": "up",
-        "prob": 0.5,
-        "actual": "flat",
-        "change": 0.65,
-        "why": "Zprávy o fúzi nesou cenu, ale po +18 % hrozí vybrání zisků při jakémkoli dementi."
-      },
-      {
-        "date": "2026-12-02",
-        "asset": "NVDA",
-        "said": "up",
-        "prob": 0.46,
-        "actual": "down",
-        "change": -17.11,
-        "why": "Statistika říká up 48 % (21 % pod MA50), jdu těsně pod ni kvůli nejistotě kolem Huangova slyšení v Kongresu; zprávy o rezignaci jsou nepotvrzené."
-      },
-      {
-        "date": "2026-12-02",
-        "asset": "GOOGL",
-        "said": "flat",
-        "prob": 0.38,
-        "actual": "down",
-        "change": -5.14,
-        "why": "Bez podmínky flat 38 % (up 36 %), bez odchylky; po +6 % za 5 dní není důvod volit směr."
-      },
-      {
-        "date": "2026-12-02",
-        "asset": "TSM",
-        "said": "up",
-        "prob": 0.45,
-        "actual": "down",
-        "change": -10.75,
-        "why": "Statistika říká up 48 % (pod MA50, medián +1,5 %), mírně níž kvůli Broadcomu 9.12. a +3,5 % za den."
-      },
-      {
-        "date": "2026-12-02",
-        "asset": "AVGO",
-        "said": "up",
-        "prob": 0.38,
-        "actual": "down",
-        "change": -8.72,
-        "why": "Statistika říká up 39 %, rozdíl proti flat 27 % je malý; Q4 výsledky 9.12. jsou binární událost po +9 % za 5 dní."
-      },
       {
         "date": "2026-12-02",
         "asset": "BTC",
@@ -246,6 +218,60 @@
         "actual": "down",
         "change": -17.39,
         "why": "Statistika říká up 43 % (down 39 %), rozdíl je malý, proto jen o 2 body níž."
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "NVDA",
+        "said": "up",
+        "prob": 0.44,
+        "actual": "down",
+        "change": -14.41,
+        "why": "Statistika up 48 %, mírně níž kvůli tlaku z (neověřeného) slyšení v Kongresu a nejistotě kolem AVGO; cena 23 % pod MA50 podporuje odraz, volatilita je extrémní."
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "GOOGL",
+        "said": "flat",
+        "prob": 0.38,
+        "actual": "down",
+        "change": -2.43,
+        "why": "Statistika flat 38 %, bez odchylky; směr není jasný."
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "TSM",
+        "said": "up",
+        "prob": 0.45,
+        "actual": "down",
+        "change": -8.9,
+        "why": "Statistika up 48 %, mírně níž kvůli výsledkům AVGO 9.12., které hýbou celým sektorem."
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "AVGO",
+        "said": "up",
+        "prob": 0.37,
+        "actual": "down",
+        "change": -8.32,
+        "why": "Statistika up 39 %, flat jen 27 %; výsledky Q4 9.12. po zavření (výhled ~34,8 mld. USD) přidávají binární riziko, proto nízká pravděpodobnost. Cena už +13 % za "
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "META",
+        "said": "flat",
+        "prob": 0.55,
+        "actual": "up",
+        "change": 2.22,
+        "why": "Statistika flat 61 % při malém vzorku (n=46), proto níž; po +9,6 % za 5 dní bez vlastního katalyzátoru."
+      },
+      {
+        "date": "2026-12-03",
+        "asset": "SOL",
+        "said": "up",
+        "prob": 0.38,
+        "actual": "down",
+        "change": -13.7,
+        "why": "Statistika up 43 %, snížil jsem kvůli slabosti BTC a vysoké korelaci; směr je téměř nerozhodný."
       }
     ]
   },
