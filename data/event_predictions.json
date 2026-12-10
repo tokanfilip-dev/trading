@@ -86,7 +86,15 @@
   "nowcast": 3.73,
   "reasoning": "Kalshi 26/44/30 %, nowcast 3,73 těsně nad konsenzem.",
   "impact": "Nad 3,7 % by zvýšilo tlak na výnosy a krypto, pod by uvolnilo.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 3.7,
+  "ai_brier": 0.4874,
+  "naive_brier": 0.375,
+  "market_brier": 0.463,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-10-core-cpi-m-m",

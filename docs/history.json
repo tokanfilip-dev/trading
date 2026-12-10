@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-10T19:24+00:00",
+    "kind": "breaking",
+    "headline": "Výprodej se rozšířil: Microsoft -3,2 %, Amazon -3,0 %, Nasdaq 100 -2,9 %",
+    "summary": [
+      "Microsoft 443,18 (-3,2 % od rána) padl na 30denní minimum a pod MA200 (448).",
+      "Amazon 249,72 (-3,0 % od rána); Nasdaq 100 26 060 (-2,95 %), S&P 500 7 066 (-2,65 %).",
+      "VIX 26,11, BTC 47 406 (-5,0 % za 24 h), krypto Fear & Greed 5."
+    ],
+    "points": [
+      {
+        "asset": "MSFT",
+        "title": "Výprodej technologií dolehl na Microsoft a Amazon",
+        "what": "Microsoft klesl na 443,18 (-3,2 % od rána) a Amazon na 249,72 (-3,0 %), Nasdaq 100 je na 26 060 (-2,95 %) těsně nad hladinou 26 000. Zprávy píší o obavách z financování AI a o sázkách na další zvyšování sazeb po Fedu; konkrétní zprávu k oběma firmám jsem neověřil.",
+        "why": "Vyšší sazby a pochybnosti o návratnosti AI tlačí na velké technologické akcie, které mají největší váhu v indexech.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -7,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká flat 42 % (RSI 30, na 30denním minimu); drží se jí, jen o něco níž kvůli vyšší volatilitě.",
+        "invalidation": "Uzavření pod 440 by znamenalo pokračování výprodeje pod 30denní minimum.",
+        "highlight": false
+      },
+      {
+        "asset": "AMZN",
+        "direction": "up",
+        "probability": 0.43,
+        "range_low_pct": -6,
+        "range_high_pct": 8,
+        "reasoning": "Statistika říká up 47 % (medián +1,7 %); cena je těsně nad 30denním minimem 240,35, ale při VIX 26 snižuji jistotu.",
+        "invalidation": "Prolomení 240 (30denní minimum) by předpověď zrušilo.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-10T17:34+00:00",
     "kind": "breaking",
     "headline": "Akcie klesají: S&P 500 -2,1 %, Nasdaq 100 -2,2 % od rána, TSMC -4,2 %",

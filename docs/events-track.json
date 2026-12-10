@@ -1,22 +1,28 @@
 {
- "updated": "2026-12-10T17:34+00:00",
+ "updated": "2026-12-10T19:24+00:00",
  "stats": {
-  "resolved": 1,
-  "open": 4,
+  "resolved": 2,
+  "open": 3,
   "hit_rate": 100,
-  "ai_brier": 0.002,
+  "ai_brier": 0.245,
   "naive_brier": 0.375,
-  "market_brier": 0.001,
-  "ai_brier_vs_market": 0.002,
-  "n_market": 1,
+  "market_brier": 0.232,
+  "ai_brier_vs_market": 0.245,
+  "n_market": 2,
   "beat_consensus": 0,
   "tie_consensus": 100,
   "outcomes": {
    "above": 0,
-   "inline": 1,
+   "inline": 2,
    "below": 0
   },
   "per_event": {
+   "CPI y/y": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
    "Federal Funds Rate": {
     "n": 1,
     "hit": 100,
@@ -71,10 +77,10 @@
    "nowcast": 3.73,
    "reasoning": "Kalshi 26/44/30 %, nowcast 3,73 těsně nad konsenzem.",
    "impact": "Nad 3,7 % by zvýšilo tlak na výnosy a krypto, pod by uvolnilo.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 3.7,
+   "hit": true
   },
   {
    "id": "2026-12-10-core-cpi-m-m",
