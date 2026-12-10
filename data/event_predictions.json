@@ -24,87 +24,41 @@
   "nowcast": null,
   "reasoning": "Vycházím z Kalshi (97 % v souladu), který před rozhodnutími Fedu bývá velmi přesný; odchylku nemám důvod hledat.",
   "impact": "Sazba v souladu je očekávaná; BTC a indexy se pohnou spíš podle tónu výhledu než podle čísla, překvapení nahoru by tlačilo na technologie a krypto.",
-  "resolved": false
- },
- {
-  "id": "2026-12-10-core-cpi-m-m",
-  "title": "Core CPI m/m",
-  "cz": "Jádrová inflace m/m",
-  "time": "2026-12-10T08:30:00-05:00",
-  "created": "2026-12-09T19:18+00:00",
-  "consensus": 0.2,
-  "consensus_raw": "0.2%",
-  "previous": 0.3,
-  "forecast": 0.2,
-  "probs": {
-   "above": 0.45,
-   "inline": 0.43,
-   "below": 0.12
-  },
-  "market": {
-   "above": 0.455,
-   "inline": 0.42,
-   "below": 0.125
-  },
-  "market_median": null,
-  "kalshi_ticker": "KXCPICORE-26NOV",
-  "nowcast": 0.21,
-  "reasoning": "Kalshi 42 % v souladu, nowcast Cleveland Fed 0,21 sedí na konsenzu; odchylka od trhu minimální.",
-  "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil.",
-  "resolved": false
- },
- {
-  "id": "2026-12-10-core-cpi-y-y",
-  "title": "Core CPI y/y",
-  "cz": "Jádrová inflace y/y",
-  "time": "2026-12-10T08:30:00-05:00",
-  "created": "2026-12-09T19:18+00:00",
-  "consensus": 2.9,
-  "consensus_raw": "2.9%",
-  "previous": 2.6,
-  "forecast": 2.9,
-  "probs": {
-   "above": 0.17,
-   "inline": 0.46,
-   "below": 0.37
-  },
-  "market": {
-   "above": 0.185,
-   "inline": 0.46,
-   "below": 0.355
-  },
-  "market_median": null,
-  "kalshi_ticker": "KXCPICOREYOY-26NOV",
-  "nowcast": 2.87,
-  "reasoning": "Kalshi 46 % v souladu, nowcast 2,87 je těsně pod konsenzem, proto o bod víc na stranu pod.",
-  "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 4.25,
+  "ai_brier": 0.0024,
+  "naive_brier": 0.375,
+  "market_brier": 0.0014,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-10-cpi-m-m",
   "title": "CPI m/m",
   "cz": "Inflace CPI m/m",
   "time": "2026-12-10T08:30:00-05:00",
-  "created": "2026-12-09T19:18+00:00",
+  "created": "2026-12-10T06:29+00:00",
   "consensus": -0.1,
   "consensus_raw": "-0.1%",
   "previous": 0.4,
   "forecast": -0.1,
   "probs": {
-   "above": 0.26,
+   "above": 0.27,
    "inline": 0.48,
-   "below": 0.26
+   "below": 0.25
   },
   "market": {
-   "above": 0.225,
-   "inline": 0.49,
-   "below": 0.285
+   "above": 0.245,
+   "inline": 0.485,
+   "below": 0.27
   },
   "market_median": null,
   "kalshi_ticker": "KXCPI-26NOV",
   "nowcast": -0.06,
-  "reasoning": "Kalshi 49 % v souladu; nowcast -0,06 leží nad konsenzem, takže posouvám 4 body k nad.",
-  "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil.",
+  "reasoning": "Kalshi 24/48/27 %, nowcast -0,06 mírně nad konsenzem; konsenzus -0,1 je daleko od minulých 0,4, takže riziko ukotvení nahoru.",
+  "impact": "Vyšší inflace tlačí výnosy a Fed k dalšímu zvyšování, což by zasáhlo technologie a BTC; nižší by pomohlo.",
   "resolved": false
  },
  {
@@ -112,26 +66,80 @@
   "title": "CPI y/y",
   "cz": "Inflace CPI y/y",
   "time": "2026-12-10T08:30:00-05:00",
-  "created": "2026-12-09T19:18+00:00",
+  "created": "2026-12-10T06:29+00:00",
   "consensus": 3.7,
   "consensus_raw": "3.7%",
   "previous": 3.7,
   "forecast": 3.7,
   "probs": {
-   "above": 0.26,
-   "inline": 0.42,
-   "below": 0.32
+   "above": 0.28,
+   "inline": 0.43,
+   "below": 0.29
   },
   "market": {
-   "above": 0.245,
-   "inline": 0.42,
-   "below": 0.335
+   "above": 0.255,
+   "inline": 0.445,
+   "below": 0.3
   },
   "market_median": null,
   "kalshi_ticker": "KXCPIYOY-26NOV",
   "nowcast": 3.73,
-  "reasoning": "Kalshi 42 % v souladu; nowcast 3,73 je mírně nad konsenzem, posun o 2 body nahoru.",
-  "impact": "Nad konsenzem by zvedl výnosy (US10Y 4,99 %) a zatlačil na BTC i Nasdaq, pod ním by je podpořil.",
+  "reasoning": "Kalshi 26/44/30 %, nowcast 3,73 těsně nad konsenzem.",
+  "impact": "Nad 3,7 % by zvýšilo tlak na výnosy a krypto, pod by uvolnilo.",
+  "resolved": false
+ },
+ {
+  "id": "2026-12-10-core-cpi-m-m",
+  "title": "Core CPI m/m",
+  "cz": "Jádrová inflace m/m",
+  "time": "2026-12-10T08:30:00-05:00",
+  "created": "2026-12-10T06:29+00:00",
+  "consensus": 0.2,
+  "consensus_raw": "0.2%",
+  "previous": 0.3,
+  "forecast": 0.2,
+  "probs": {
+   "above": 0.42,
+   "inline": 0.38,
+   "below": 0.2
+  },
+  "market": {
+   "above": 0.44,
+   "inline": 0.355,
+   "below": 0.205
+  },
+  "market_median": null,
+  "kalshi_ticker": "KXCPICORE-26NOV",
+  "nowcast": 0.21,
+  "reasoning": "Kalshi 44/36/20 %, nowcast 0,21; ukotvení u minulých 0,3 mírně posouvá nahoru.",
+  "impact": "Jádro nad 0,2 % je pro akcie a BTC hawkish překvapení.",
+  "resolved": false
+ },
+ {
+  "id": "2026-12-10-core-cpi-y-y",
+  "title": "Core CPI y/y",
+  "cz": "Jádrová inflace y/y",
+  "time": "2026-12-10T08:30:00-05:00",
+  "created": "2026-12-10T06:29+00:00",
+  "consensus": 2.9,
+  "consensus_raw": "2.9%",
+  "previous": 2.6,
+  "forecast": 2.9,
+  "probs": {
+   "above": 0.22,
+   "inline": 0.47,
+   "below": 0.31
+  },
+  "market": {
+   "above": 0.225,
+   "inline": 0.47,
+   "below": 0.305
+  },
+  "market_median": null,
+  "kalshi_ticker": "KXCPICOREYOY-26NOV",
+  "nowcast": 2.87,
+  "reasoning": "Kalshi 22/47/30 %, nowcast 2,87 mírně pod konsenzem.",
+  "impact": "Pod 2,9 % by mírně pomohlo indexům, nad by posílilo sázky na další zvýšení sazeb.",
   "resolved": false
  }
 ]
