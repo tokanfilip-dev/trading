@@ -58,6 +58,13 @@
    "note": "Kulatá opora pod minimem za 90 dní (1 392), kde ETH dnes ráno testuje dno; RSI 16"
   },
   {
+   "id": "eth-above-1600",
+   "asset": "ETH",
+   "dir": "above",
+   "price": 1600,
+   "note": "Kulatý odpor nad prolomenou 1 500, cesta k 30denním průměrům"
+  },
+  {
    "id": "eth-below-1400",
    "asset": "ETH",
    "dir": "below",
@@ -84,6 +91,13 @@
    "dir": "above",
    "price": 135,
    "note": "Návrat nad 135 (nad 30denním minimem 125,53 a kulatým 130) by zmírnil výprodej"
+  },
+  {
+   "id": "nvda-above-140",
+   "asset": "NVDA",
+   "dir": "above",
+   "price": 140,
+   "note": "Návrat nad prolomených 140 by znamenal konec dnešního výprodeje"
   },
   {
    "id": "btc-below-46000",

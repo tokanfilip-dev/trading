@@ -85,7 +85,14 @@
     "BTC:2026-12-10",
     "AVGO:2026-12-10",
     "move:NVDA:2026-12-10:down",
-    "move:AVGO:2026-12-10:up"
+    "move:AVGO:2026-12-10:up",
+    "SPX:2026-12-10",
+    "NVDA:2026-12-10",
+    "TSM:2026-12-10",
+    "move:SPX:2026-12-10:down",
+    "move:NDX:2026-12-10:down",
+    "move:GOOGL:2026-12-10:down",
+    "move:TSM:2026-12-10:down"
   ],
   "last_sent": "2026-12-10",
   "alerts_on": [],
@@ -119,7 +126,8 @@
     "2026-12-09-intraday-17",
     "2026-12-09-intraday-19",
     "2026-12-10-morning",
-    "2026-12-10-intraday-15"
+    "2026-12-10-intraday-15",
+    "2026-12-10-intraday-17"
   ],
   "sent_log": [
     {
@@ -295,6 +303,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "BTC pod 48 000 (47 763), NVDA -3,4 % od rána, AVGO +4,6 %"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Akcie klesají: S&P 500 -2,1 %, Nasdaq 100 -2,2 % od rána, TSMC -4,2 %"
     }
   ],
   "morning_prices": {
