@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-11T17:33+00:00",
+    "kind": "breaking",
+    "headline": "Nasdaq 100 se odrazil o 1,5 % po čtvrtečním výprodeji",
+    "summary": [
+      "Nasdaq 100 26 382 (+1,5 % od ranního emailu, 25 980), S&P 500 7 099 (+0,7 % za den).",
+      "Broadcom +7,1 % a Meta +5,5 % táhnou odraz, NVDA jen +0,8 %.",
+      "BTC 46 670 (-1,7 % za 24 h) se neodrazil, Fear & Greed 5."
+    ],
+    "points": [
+      {
+        "asset": "NDX",
+        "title": "Nasdaq 100 se odrazil po výprodeji",
+        "what": "Nasdaq 100 stoupl na 26 382 (+1,5 % od ranního emailu, 5denní změna stále -1,9 %). Odraz táhnou Broadcom (+7,1 %) a Meta (+5,5 %), zatímco NVDA a GOOGL zaostávají.",
+        "why": "Po čtvrtečním propadu (S&P -2,9 %, Nasdaq -3 %) přišly nákupy, ale obavy z financování AI a výhledu sazeb Fedu trvají.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -5,
+        "range_high_pct": 5,
+        "reasoning": "Statistika říká flat 45 %; odraz po výprodeji je křehký, cena zůstává 6,8 % pod MA50.",
+        "invalidation": "Návrat pod 25 029 (30denní minimum).",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-11T15:33+00:00",
     "kind": "breaking",
     "headline": "Broadcom +4,3 % a Meta +4,1 % proti padajícímu trhu",

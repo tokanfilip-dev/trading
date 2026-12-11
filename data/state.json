@@ -100,13 +100,13 @@
     "AVGO:2026-12-11",
     "META:2026-12-11",
     "move:AVGO:2026-12-11:up",
-    "move:META:2026-12-11:up"
+    "move:META:2026-12-11:up",
+    "move:NDX:2026-12-11:up"
   ],
   "last_sent": "2026-12-11",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-03-intraday-11",
     "2026-12-04-morning",
     "2026-12-04-intraday-15",
     "2026-12-04-intraday-17",
@@ -135,7 +135,8 @@
     "2026-12-10-intraday-17",
     "2026-12-10-intraday-19",
     "2026-12-11-morning",
-    "2026-12-11-intraday-15"
+    "2026-12-11-intraday-15",
+    "2026-12-11-intraday-17"
   ],
   "sent_log": [
     {
@@ -335,6 +336,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Broadcom +4,3 % a Meta +4,1 % proti padajícímu trhu"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Nasdaq 100 se odrazil o 1,5 % po čtvrtečním výprodeji"
     }
   ],
   "morning_prices": {
