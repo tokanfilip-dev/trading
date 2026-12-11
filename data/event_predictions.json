@@ -59,7 +59,15 @@
   "nowcast": -0.06,
   "reasoning": "Kalshi 24/48/27 %, nowcast -0,06 mírně nad konsenzem; konsenzus -0,1 je daleko od minulých 0,4, takže riziko ukotvení nahoru.",
   "impact": "Vyšší inflace tlačí výnosy a Fed k dalšímu zvyšování, což by zasáhlo technologie a BTC; nižší by pomohlo.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": -0.1,
+  "ai_brier": 0.4058,
+  "naive_brier": 0.375,
+  "market_brier": 0.3982,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-10-cpi-y-y",
@@ -121,7 +129,15 @@
   "nowcast": 0.21,
   "reasoning": "Kalshi 44/36/20 %, nowcast 0,21; ukotvení u minulých 0,3 mírně posouvá nahoru.",
   "impact": "Jádro nad 0,2 % je pro akcie a BTC hawkish překvapení.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 0.2,
+  "ai_brier": 0.6008,
+  "naive_brier": 0.375,
+  "market_brier": 0.6517,
+  "hit": false,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-10-core-cpi-y-y",
@@ -148,6 +164,14 @@
   "nowcast": 2.87,
   "reasoning": "Kalshi 22/47/30 %, nowcast 2,87 mírně pod konsenzem.",
   "impact": "Pod 2,9 % by mírně pomohlo indexům, nad by posílilo sázky na další zvýšení sazeb.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 2.9,
+  "ai_brier": 0.4254,
+  "naive_brier": 0.375,
+  "market_brier": 0.4246,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  }
 ]

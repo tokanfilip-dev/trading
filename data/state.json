@@ -95,13 +95,13 @@
     "move:TSM:2026-12-10:down",
     "NDX:2026-12-10",
     "move:MSFT:2026-12-10:down",
-    "move:AMZN:2026-12-10:down"
+    "move:AMZN:2026-12-10:down",
+    "ev:cpi-2026-11:-1"
   ],
-  "last_sent": "2026-12-10",
+  "last_sent": "2026-12-11",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-03-morning",
     "2026-12-03-intraday-09",
     "2026-12-03-intraday-11",
     "2026-12-04-morning",
@@ -130,7 +130,8 @@
     "2026-12-10-morning",
     "2026-12-10-intraday-15",
     "2026-12-10-intraday-17",
-    "2026-12-10-intraday-19"
+    "2026-12-10-intraday-19",
+    "2026-12-11-morning"
   ],
   "sent_log": [
     {
@@ -318,6 +319,12 @@
       "slot": "intraday-19",
       "kind": "breaking",
       "headline": "Výprodej se rozšířil: Microsoft -3,2 %, Amazon -3,0 %, Nasdaq 100 -2,9 %"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "morning",
+      "kind": "summary",
+      "headline": "Výprodej po sazbách Fedu: S&P -2,9 %, Nasdaq -3,2 %, BTC 46 770"
     }
   ],
   "morning_prices": {

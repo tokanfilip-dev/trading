@@ -1,35 +1,49 @@
 {
-  "generated": "2026-12-10T06:39+00:00",
-  "kind": "daily",
+  "generated": "2026-12-11T06:44+00:00",
+  "kind": "summary",
   "slot": "morning",
-  "reason": "Čtvrtek, všední den: ranní daily; BTC a ETH se vrátily pod hlídané hladiny a dnes v 14:30 SEČ vychází CPI.",
-  "headline": "CPI dnes ve 14:30: BTC 48 689 pod 50 000 po zvýšení sazeb Fedem",
+  "reason": "Pátek s rušným týmem: FOMC, Broadcom a CPI za poslední 3 dny a pohyb nad 5 % u většiny aktiv.",
+  "headline": "Výprodej po sazbách Fedu: S&P -2,9 %, Nasdaq -3,2 %, BTC 46 770",
   "summary": [
-    "BTC 48 689 USD (+2,3 % za 24 h), po návratu pod hladinu 50 000 a Extreme Fear 5.",
-    "S&P 500 7 258 (+0,0 %) a Nasdaq 100 26 852 (+0,6 %) po zvýšení sazeb Fedem, CPI dnes.",
-    "Fed zvýšil sazby o 0,25 p. b. a hlásí další zvýšení v 2027; Broadcom silný výhled."
+    "Indexy: S&P 500 7 047 (-2,9 %), Nasdaq 100 25 980 (-3,2 %) po sazbách Fedu a AI obavách.",
+    "BTC 46 770 (-4,2 % za 24 h), Fear & Greed 5; NVDA 125,57 (-16,6 % za týden).",
+    "Minulý týden flat selhal u většiny aktiv; pásma jsou širší, jistota nižší."
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "BTC pod 50 000 před CPI",
-      "what": "BTC se po odrazu z 47 570 drží na 48 689 USD, likvidace longů za 24 h 25,8 mil. vs. shorty 13,7 mil. Poměr long/short účtů na OKX 1,66.",
-      "why": "Dnešní CPI rozhodne o očekávání dalších zvýšení sazeb, na kterých závisí rizikové aktivum.",
-      "impact": "neutrální"
-    },
-    {
-      "asset": "FED",
-      "title": "Fed zvýšil sazby, další zvýšení v 2027",
-      "what": "Fed zvýšil sazby o 25 bazických bodů a projektuje další zvýšení; Warsh říká, že inflace je příliš vysoká. Výnos 10letých je 4,94 %.",
-      "why": "Vyšší sazby tlačí na ocenění technologií a kryptoměn.",
+      "asset": "SPX",
+      "title": "Wall Street padá po sazbách a AI obavách",
+      "what": "Po zvýšení sazeb Fedem 9. 12. a signálu dalších ztratil S&P 500 včera 2,9 % a Nasdaq 100 3,2 %. Zdroje uvádějí různé velikosti propadu.",
+      "why": "Trh se bojí, že Fed zbrzdí býčí trh.",
       "impact": "negativní"
     },
     {
-      "asset": "AVGO",
-      "title": "Broadcom: silný výhled, tržby se zdvojnásobí",
-      "what": "Broadcom podle MarketWatch čeká zdvojnásobení tržeb a akcie po zavření rostly. Cena v kontextu 316,37 USD (uzávěrka 9. 12.).",
-      "why": "Podporuje sentiment u AI čipů, NVDA ale tlačí varování o financování neoclouds.",
-      "impact": "pozitivní"
+      "asset": "SPX",
+      "title": "CPI za listopad v souladu s konsenzem",
+      "what": "Celková inflace m/m -0,1 % kvůli levnějšímu benzínu, jádro m/m 0,2 % a y/y 2,9 %, tedy přesně podle konsenzu.",
+      "why": "Jádrová inflace je lepkavá a živí obavy z dalších sazeb.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "NVDA",
+      "title": "NVIDIA maže zisk z návratu Huanga",
+      "what": "Akcie smazaly veškeré zisky po návratu Jensena Huanga jako CEO a klesly o 5,5 % na 125,57. Tlačí na ně obavy z financování AI.",
+      "why": "AI obavy zasáhly celý čipový sektor včetně TSMC.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "TSLA",
+      "title": "Tesla a SpaceX ukončily jednání o fúzi",
+      "what": "Podle podání SEC se zvláštní výbory neshodly na ocenění a fúze padla; do budoucna není vyloučena. Tesla za týden ztratila 18,1 %.",
+      "why": "Cena částečně zahrnovala očekávanou fúzi.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "BTC",
+      "title": "Bitcoin pod 50 000: kvantové riziko a Fed",
+      "what": "BTC padl pod 50 000 kvůli obavám z kvantových počítačů a sazbám; Coinbase žádá kvantové zabezpečení do ledna. Likvidace longů na OKX za 24 h: 20,0 M USD.",
+      "why": "Přísnější měnová politika a kvantový strach vyprodaly spekulativní aktiva.",
+      "impact": "negativní"
     }
   ],
   "forecasts": [
@@ -37,177 +51,188 @@
       "asset": "BTC",
       "direction": "down",
       "probability": 0.4,
-      "range_low_pct": -10,
-      "range_high_pct": 9,
-      "reasoning": "Statistika říká down 41 % (RSI 27, cena 27 % pod MA50), držím se jí; Extreme Fear (5) a odraz nad 48 000 ale brání vyšší jistotě. CPI dnes může směr rychle otočit.",
-      "invalidation": "Denní uzávěr nad 52 500 by pokles zpochybnil.",
+      "range_low_pct": -15,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká down 41 % (medián -0,4 %), jdu těsně pod ni: RSI 27 a Fear & Greed 5 zvyšují šanci na prudký odraz. Pásmo je široké kvůli volatilitě 5,1 %/den.",
+      "invalidation": "Denní uzavření nad 50 000 by scénář poklesu oslabilo.",
       "highlight": true
     },
     {
       "asset": "SPX",
       "direction": "flat",
-      "probability": 0.48,
-      "range_low_pct": -2.5,
-      "range_high_pct": 3,
-      "reasoning": "Odpovídá statistice (flat 48 %); Fed zvýšil sazby a signalizuje další zvýšení, CPI dnes přidává riziko, VIX 20,7.",
-      "invalidation": "Uzávěr pod 7 000 by znamenal pokračování korekce.",
+      "probability": 0.4,
+      "range_low_pct": -6,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká flat 47 %, snižuji na 40 %: VIX 26,2 a další sazby dělají pohyb nad 2 % reálným a minulý týden flat nevyšel.",
+      "invalidation": "Uzavření pod 6 910 (30denní minimum) by znamenalo pokračování výprodeje.",
       "highlight": true
     },
     {
       "asset": "NDX",
       "direction": "flat",
-      "probability": 0.45,
-      "range_low_pct": -3.5,
-      "range_high_pct": 3.5,
-      "reasoning": "Odpovídá statistice (flat 45 %); cena 5,7 % pod MA50, tlak z výnosů 4,94 % a slabost čipů proti rebound po Broadcomu.",
-      "invalidation": "Uzávěr pod 26 000 nebo nad 28 000 by flat vyloučil.",
+      "probability": 0.38,
+      "range_low_pct": -8,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká flat 45 %, snižuji na 38 % kvůli AI obavám a volatilitě 2,6 %/den; směr nemám důvod určit.",
+      "invalidation": "Uzavření pod 25 029 (30denní minimum) by flat vyvrátilo směrem dolů.",
       "highlight": true
     },
     {
       "asset": "AAPL",
       "direction": "flat",
-      "probability": 0.44,
-      "range_low_pct": -3,
-      "range_high_pct": 3.5,
-      "reasoning": "Statistika flat 44 %, nad MA50 i MA200, bez vlastního katalyzátoru.",
-      "invalidation": "Pokles pod MA50 (345,6).",
+      "probability": 0.42,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 46 %, mírně snižuji pro vysokou volatilitu trhu. Apple drží nad MA200 (+10,6 %).",
+      "invalidation": "Uzavření pod 331,9 by znamenalo pokles nad 2 %.",
       "highlight": false
     },
     {
       "asset": "NVDA",
       "direction": "up",
       "probability": 0.4,
-      "range_low_pct": -10,
-      "range_high_pct": 12,
-      "reasoning": "Statistika up 47 %, snížil jsem kvůli extrémní volatilitě (8,6 %/den), právním potížím a varování o financování neoclouds; cena 30 % pod MA50 dává prostor k odrazu.",
-      "invalidation": "Prolomení 125 USD by odraz zrušilo.",
+      "range_low_pct": -18,
+      "range_high_pct": 20,
+      "reasoning": "Statistika říká up 46 %, jdu pod ni: Huangův rally je smazaný, cena je 33 % pod MA50 a makro tlačí. Pásmo je extrémní kvůli volatilitě 8,6 %/den.",
+      "invalidation": "Prolomení 120 by odraz zneplatnilo.",
       "highlight": true
     },
     {
       "asset": "MSFT",
       "direction": "flat",
-      "probability": 0.4,
-      "range_low_pct": -4,
-      "range_high_pct": 4,
-      "reasoning": "Statistika flat 42 %; pokles o 4 % po kritice Copilotu (Cleveland Research), RSI 31 je přeprodané.",
-      "invalidation": "Další propad pod 450 USD.",
+      "probability": 0.38,
+      "range_low_pct": -7,
+      "range_high_pct": 7,
+      "reasoning": "Statistika říká flat 40 %, držím se jí. RSI 30 a cena u MA200 (448) dávají oporu, ale flat minule selhal.",
+      "invalidation": "Uzavření pod MA200 a minimem 441,6 by znamenalo pokles.",
       "highlight": false
     },
     {
       "asset": "GOOGL",
       "direction": "flat",
       "probability": 0.38,
-      "range_low_pct": -4.5,
-      "range_high_pct": 5,
-      "reasoning": "Statistika flat 38 %, bez odchylky; směr není jasný.",
-      "invalidation": "Pohyb nad ±2 % změní flat.",
+      "range_low_pct": -8,
+      "range_high_pct": 7,
+      "reasoning": "Statistika říká flat 38 %, bez odchylky; žádná zpráva nedává směr. Cena je 11 % pod MA50.",
+      "invalidation": "Uzavření pod 265,3 (30denní minimum) by potvrdilo pokles.",
       "highlight": false
     },
     {
       "asset": "AMZN",
-      "direction": "flat",
-      "probability": 0.46,
-      "range_low_pct": -3.5,
-      "range_high_pct": 3.5,
-      "reasoning": "Statistika flat 48 %; kolem MA50, bez katalyzátoru.",
-      "invalidation": "Prolomení minima 240 USD.",
+      "direction": "up",
+      "probability": 0.45,
+      "range_low_pct": -8,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 47 % (medián +1,7 %), mírně snižuji kvůli slabému trhu. Cena je u MA50 i MA200.",
+      "invalidation": "Uzavření pod 240,35 by odraz zrušilo.",
       "highlight": false
     },
     {
       "asset": "TSM",
       "direction": "up",
       "probability": 0.42,
-      "range_low_pct": -7,
-      "range_high_pct": 8,
-      "reasoning": "Statistika up 47 %, mírně níž kvůli sektorovému tlaku a minulému selhání up u čipů; Broadcom výsledky a rebound v Asii ale podporují.",
-      "invalidation": "Pokles pod 320 USD.",
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká up 47 %, snižuji na 42 %: asijské čipy padají kvůli obavám z financování AI.",
+      "invalidation": "Prolomení 318,7 by znamenalo další pokles.",
       "highlight": false
     },
     {
       "asset": "AVGO",
       "direction": "up",
       "probability": 0.42,
-      "range_low_pct": -7,
-      "range_high_pct": 9,
-      "reasoning": "Statistika up 44 %; výsledky Q4 byly silné a očekává se zdvojnásobení tržeb, ale po poklesu o 7 % za 5 dní držím blíž statistice.",
-      "invalidation": "Návrat pod 300 USD.",
+      "range_low_pct": -10,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká up 44 %, jdu mírně pod ni kvůli slabému sektoru, i když AVGO včera rostl o 2 % po výsledcích.",
+      "invalidation": "Uzavření pod 291,5 by ukončilo odolnost po výsledcích.",
       "highlight": false
     },
     {
       "asset": "META",
       "direction": "flat",
-      "probability": 0.45,
-      "range_low_pct": -4,
-      "range_high_pct": 4,
-      "reasoning": "Statistika flat 57 % při malém vzorku (n=40), proto níž; předchozí flat tu minul.",
-      "invalidation": "Pohyb nad ±2 %.",
+      "probability": 0.42,
+      "range_low_pct": -8,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká flat 57 %, ale vzorek je malý (n=40) a volatilita 2,9 %/den to nepodporuje, proto 42 %.",
+      "invalidation": "Uzavření pod 560,8 by flat zneplatnilo.",
       "highlight": false
     },
     {
       "asset": "TSLA",
       "direction": "up",
-      "probability": 0.38,
-      "range_low_pct": -9,
-      "range_high_pct": 9,
-      "reasoning": "Statistika up 42 %, ale selhání fúze se SpaceX tlačí cenu dolů (-17,8 % za 5 dní); držím nízkou jistotu.",
-      "invalidation": "Pokles pod 343 USD (30denní minimum).",
+      "probability": 0.4,
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika je vyrovnaná (up 42 %, down 38 %). Po -18 % za týden a zrušené fúzi se SpaceX je možný odraz i pokračování.",
+      "invalidation": "Uzavření pod 319,5 (90denní minimum) by odraz zneplatnilo.",
       "highlight": false
     },
     {
       "asset": "BRK.B",
       "direction": "flat",
-      "probability": 0.65,
-      "range_low_pct": -2,
-      "range_high_pct": 2.5,
-      "reasoning": "Statistika flat 79 %, snížil jsem kvůli kalibraci a nízké vzorkové jistotě; volatilita 0,8 %/den.",
-      "invalidation": "Pokles pod MA50 (553).",
+      "probability": 0.55,
+      "range_low_pct": -3,
+      "range_high_pct": 3,
+      "reasoning": "Statistika říká flat 79 %, snižuji na 55 % kvůli tržnímu stresu (VIX 26) a malému vzorku. Volatilita jen 0,8 %/den.",
+      "invalidation": "Uzavření pod 542 by znamenalo pokles nad 2 %.",
       "highlight": false
     },
     {
       "asset": "ETH",
       "direction": "down",
-      "probability": 0.43,
-      "range_low_pct": -12,
-      "range_high_pct": 10,
-      "reasoning": "Statistika down 45 %, cena 23 % pod MA50; odraz z dna u 1 400 a Extreme Fear brzdí sázku na pokles.",
-      "invalidation": "Návrat nad 1 600.",
-      "highlight": false
+      "probability": 0.42,
+      "range_low_pct": -14,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká down 45 %, snižuji o 3 body: RSI 32 a extrémní strach naznačují možný odraz. ETH je u 90denního minima 1 328.",
+      "invalidation": "Návrat nad 1 500 by potvrdil odraz.",
+      "highlight": true
     },
     {
       "asset": "SOL",
       "direction": "down",
-      "probability": 0.38,
-      "range_low_pct": -14,
-      "range_high_pct": 11,
-      "reasoning": "Statistika je nerozhodná (up 41 %, down 41 %); ve prospěch downu mluví slabost BTC a poslední tři chyby u up, proto dávám down s nízkou jistotou.",
-      "invalidation": "Návrat nad 66 USD.",
+      "probability": 0.4,
+      "range_low_pct": -16,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká down 41 % (up také 41 %), držím se jí. SOL je u 90denního minima 56,5.",
+      "invalidation": "Odraz nad zhruba 66 by pokles zrušil.",
       "highlight": false
     },
     {
       "asset": "ADA",
       "direction": "down",
-      "probability": 0.45,
-      "range_low_pct": -13,
-      "range_high_pct": 9,
-      "reasoning": "Statistika down 49 %, mírně níž u volatilní alty; 31 % pod MA200.",
-      "invalidation": "Návrat nad 0,145.",
+      "probability": 0.42,
+      "range_low_pct": -15,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká down 45 %, snižuji na 42 % kvůli RSI 29 a extrémnímu strachu. Cena je těsně nad minimem 0,121.",
+      "invalidation": "Uzavření nad 0,145 by pokles zneplatnilo.",
       "highlight": false
     }
   ],
   "watch_next": [
-    "CPI za listopad dnes 14:30 SEČ",
-    "BTC nad 50 000 / pod 48 000",
-    "NVDA a financování neoclouds"
+    "Pásmo 6 910 u S&P 500 a 25 029 u Nasdaqu 100",
+    "BTC: 50 000 nahoře, 43 018 dole",
+    "Reakce čipů (NVDA 120) na AI obavy"
   ],
   "sources": [
     {
-      "title": "Reuters: Fed raises rates, sees more hikes",
-      "url": "https://www.reuters.com"
+      "title": "CPI fell 0.1% in November (HousingWire)",
+      "url": "https://www.housingwire.com/articles/november-cpi-gasoline-shelter/"
     },
     {
-      "title": "MarketWatch: Broadcom expects revenue to double",
-      "url": "https://www.marketwatch.com"
+      "title": "Dow Jones opens lower as inflation data fuels Fed rate hike bets (Invezz)",
+      "url": "https://invezz.com/nz/news/2026/12/10/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat/"
+    },
+    {
+      "title": "Tesla and SpaceX call off a merger (OPB/NPR)",
+      "url": "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/"
+    },
+    {
+      "title": "Bitcoin breaks below 50,000 (FXStreet)",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-breaks-below-50-000-for-the-first-time-since-august-2024-202612041832"
     }
   ],
-  "strategy_changes": []
+  "strategy_changes": [
+    "2026-12-09: nová část Makro data (Kalshi, nowcast, ukotvení konsenzu).",
+    "2026-12-06: bez změny pravidel, sleduji, zda 'flat' podhodnocuje volatilitu."
+  ]
 }

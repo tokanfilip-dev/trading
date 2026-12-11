@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-10T19:24+00:00",
+ "updated": "2026-12-11T06:44+00:00",
  "stats": {
-  "resolved": 2,
-  "open": 3,
-  "hit_rate": 100,
-  "ai_brier": 0.245,
+  "resolved": 5,
+  "open": 0,
+  "hit_rate": 80,
+  "ai_brier": 0.384,
   "naive_brier": 0.375,
-  "market_brier": 0.232,
-  "ai_brier_vs_market": 0.245,
-  "n_market": 2,
+  "market_brier": 0.388,
+  "ai_brier_vs_market": 0.384,
+  "n_market": 5,
   "beat_consensus": 0,
   "tie_consensus": 100,
   "outcomes": {
    "above": 0,
-   "inline": 2,
+   "inline": 5,
    "below": 0
   },
   "per_event": {
+   "CPI m/m": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
    "CPI y/y": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
+   "Core CPI m/m": {
+    "n": 1,
+    "hit": 0,
+    "above": 0,
+    "below": 0
+   },
+   "Core CPI y/y": {
     "n": 1,
     "hit": 100,
     "above": 0,
@@ -52,10 +70,10 @@
    "nowcast": -0.06,
    "reasoning": "Kalshi 24/48/27 %, nowcast -0,06 mírně nad konsenzem; konsenzus -0,1 je daleko od minulých 0,4, takže riziko ukotvení nahoru.",
    "impact": "Vyšší inflace tlačí výnosy a Fed k dalšímu zvyšování, což by zasáhlo technologie a BTC; nižší by pomohlo.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": -0.1,
+   "hit": true
   },
   {
    "id": "2026-12-10-cpi-y-y",
@@ -102,10 +120,10 @@
    "nowcast": 0.21,
    "reasoning": "Kalshi 44/36/20 %, nowcast 0,21; ukotvení u minulých 0,3 mírně posouvá nahoru.",
    "impact": "Jádro nad 0,2 % je pro akcie a BTC hawkish překvapení.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 0.2,
+   "hit": false
   },
   {
    "id": "2026-12-10-core-cpi-y-y",
@@ -127,10 +145,10 @@
    "nowcast": 2.87,
    "reasoning": "Kalshi 22/47/30 %, nowcast 2,87 mírně pod konsenzem.",
    "impact": "Pod 2,9 % by mírně pomohlo indexům, nad by posílilo sázky na další zvýšení sazeb.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 2.9,
+   "hit": true
   },
   {
    "id": "2026-12-09-federal-funds-rate",
