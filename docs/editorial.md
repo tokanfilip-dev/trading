@@ -21,3 +21,4 @@ Podle tohoto dokumentu ranní tým rozhoduje, jaký email poslat. Nedělní vyle
 - 2026-12-03: horká novinka se posílá automaticky při velkém pohybu od rána (BTC spadl o 4 % hned po ranním emailu a nic nepřišlo). Kontroly každé 2 hodiny, nejvýš 3 denně.
 - 2026-12-06: bez změny. Zatím žádné připomínky v GitHub issues, vyhodnocených předpovědí je pod 20, tak nic neladím.
 - 2026-12-09: předpovědi makro dat (Fed, CPI, NFP) a náhled před údajem.
+- 2026-12-13: bez změny pravidel. Žádné otevřené připomínky v issues, vzorek emailů malý. Sleduji, zda víkendové krypto emaily dávají smysl při tak volatilním trhu.

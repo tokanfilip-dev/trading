@@ -15,7 +15,11 @@
 - Měřítkem kvality je **kalibrace**: když říkáš 60 %, má to vyjít zhruba v 6 z 10 případů. Vyšší čísla bez důkazu kalibraci zhorší.
 
 ## Poznatky podle aktiv
-_(doplňuje vylepšovatel podle výsledků)_
+- Vzorek (86 vyhodnocení) pochází hlavně z jednoho týdne tržního propadu (BTC −27 %), takže je silně korelovaný. Berte jako signál volatility, ne jako trvalé pravidlo.
+- **Zvolená „flat“ (do ±2 %) trefila jen 12 z 38 (32 %)**, přitom uváděla průměrně ~50 %. U volatilních aktiv (krypto, NVDA, TSM, AVGO, META, TSLA) dávej „flat“ jen když statistika sama dává flat nad 60 % a není blízko událost (výsledky, makro); jinak max. 45 %.
+- „up“ trefilo jen 3 z 26, „down“ 14 z 22. Po prudkém propadu a v pásmu extrémního strachu nepředpokládej odraz „up“ nad 45 %, dokud trend vůči MA50 nepotvrdí obrat.
+- Kalibrace: pásmo 45–55 % uvádělo ~47 %, vyšlo 33 %; pásmo 55–65 % (n=3) vyšlo 33 %. Do doložení lepšího výsledku drž běžné předpovědi do 50 % a 55 %+ jen při shodě trendu, statistiky i zpráv.
+- AI 33,7 % vs. statistický základ 34,6 %: AI statistiku zatím neporazila, od statistiky se odchyluj míň.
 
 ## Makro data (Fed, inflace, trh práce)
 Předpovídáš, jestli údaj vyjde **nad konsenzem, v souladu s ním, nebo pod ním** (pravděpodobnosti `p_above`, `p_inline`, `p_below`, součet 1), a k tomu bodový odhad. „V souladu“ znamená u CPI a nezaměstnanosti stejné číslo na jedno desetinné místo, u sazby Fedu stejnou sazbu, u NFP ±25 tisíc a u HDP ±0,2 bodu.
@@ -31,3 +35,4 @@ Postup podle výzkumu:
 - 2026-11-30: výchozí verze.
 - 2026-12-06: bez změny pravidel. Vyhodnoceno jen 5 předpovědí (trefa 20 %, průměr uváděné jistoty 47 %, 4 ze 5 minuli u 'flat' při pohybu nad 2 %), vzorek je pod 20, takže zatím nic neladím. Sleduji, zda 'flat' podhodnocuje volatilitu (BTC −26,8 %, NVDA −7,8 % za 7 dní).
 - 2026-12-09: nová část Makro data (předpovědi vůči konsenzu, start od trhu Kalshi, nowcast Cleveland Fed, ukotvení konsenzu).
+- 2026-12-13: nová pravidla v „Poznatky podle aktiv“ (n=86): AI 33,7 % vs. statistika 34,6 %, kalibrace 45–55 % vyšla 33 % místo 47 %, „flat“ 12/38. Vzorek je z jednoho propadového týdne, takže jen přísnější stropy (50 %) a opatrnost u „flat“, ne zásadní změna. Makro data: 5 vyhodnocených (Brier AI 0,384 vs. trh 0,388 vs. naivní 0,375), vše vyšlo „v souladu“, pod 20, nic neladím.
