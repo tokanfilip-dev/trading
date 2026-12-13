@@ -1598,9 +1598,15 @@
       15
     ],
     "reasoning": "Statistika: up 40 % vs down 38 % je remíza (n=107), jde o možný odraz po kapitulaci (RSI 12, strach 8), ne o jistotu. Tlak kvantových zpráv a Fed 9.12. drží pravděpodobnost nízko.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.4
+    "baseline_p": 0.4,
+    "price_end": 47898.13,
+    "change": 9.06,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3844,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-06-SPX",
@@ -1615,9 +1621,15 @@
       3.5
     ],
     "reasoning": "Statistika flat 47 %, držím se jí a snižuji o nejistotu kolem Fedu 9.12. Index je pod MA50 a VIX 21,7, pokles je pravděpodobnější než růst.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 7066.169921875,
+    "change": -3.16,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-NDX",
@@ -1632,9 +1644,15 @@
       4.5
     ],
     "reasoning": "Statistika flat 56 %; výprodej NVDA, MSFT, AVGO a Fed zvyšují rozptyl, proto jdu pod statistiku.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.56
+    "baseline_p": 0.56,
+    "price_end": 26312.849609375,
+    "change": -2.17,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-AAPL",
@@ -1649,9 +1667,15 @@
       4
     ],
     "reasoning": "Statistika flat 44 %, cena drží MA50, volatilita 1,2 %/den flat podporuje.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 338.6499938964844,
+    "change": -2.09,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2116,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-NVDA",
@@ -1666,9 +1690,15 @@
       18
     ],
     "reasoning": "Statistika up 48 %, ale vyšetřování CEO a výprodej -7,8 % statistiku oslabují. Volatilita 8,6 %/den znamená široké rozpětí.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 127.52999877929688,
+    "change": -8.13,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-MSFT",
@@ -1683,9 +1713,15 @@
       7
     ],
     "reasoning": "Statistika flat 41 %, up 38 %. RSI 16 naznačuje odskok, ale momentum je silně dolů.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 439.9100036621094,
+    "change": -2.24,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-GOOGL",
@@ -1700,9 +1736,15 @@
       7
     ],
     "reasoning": "Statistika flat 38 % bez podmínky, 5denní trend kladný, drží se lépe než tech.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 268.8500061035156,
+    "change": -5.8,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-AMZN",
@@ -1717,9 +1759,15 @@
       7
     ],
     "reasoning": "Statistika up 47 %; snižuji kvůli plánovanému prodeji konvertibilních dluhopisů za 13 mld. USD a Fedu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 252.38999938964844,
+    "change": -0.84,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-TSM",
@@ -1734,9 +1782,15 @@
       11
     ],
     "reasoning": "Statistika up 43 % (medián +1 %), cena 12 % pod MA50; výsledky AVGO 9.12. mohou táhnout oběma směry.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 330.9700012207031,
+    "change": -7.66,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-AVGO",
@@ -1751,9 +1805,15 @@
       11
     ],
     "reasoning": "Statistika down 55 % (n=49, málo); část poklesu -7,8 % je už v ceně a 9.12. jsou výsledky, binární událost.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.55
+    "baseline_p": 0.55,
+    "price_end": 350.79998779296875,
+    "change": 10.6,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-META",
@@ -1768,9 +1828,15 @@
       6
     ],
     "reasoning": "Statistika flat 62 % (n=47), bez specifické události.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.62
+    "baseline_p": 0.62,
+    "price_end": 687.3400268554688,
+    "change": 9.85,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.25,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-TSLA",
@@ -1785,9 +1851,15 @@
       9
     ],
     "reasoning": "Statistika down 42 % po růstu o 23 %; spekulace o sloučení se SpaceX zvyšují riziko růstu, proto jen 0,40.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 349.1700134277344,
+    "change": -14.97,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-06-BRK.B",
@@ -1802,9 +1874,15 @@
       3
     ],
     "reasoning": "Statistika flat 74 % při volatilitě 0,8 %/den; snižuji jen o výprodej trhu a Fed.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.74
+    "baseline_p": 0.74,
+    "price_end": 560.719970703125,
+    "change": -3.65,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.36,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-ETH",
@@ -1819,9 +1897,15 @@
       13
     ],
     "reasoning": "Statistika down 41 % vs up 39 %, skoro remíza; cena na minimu 90 dní, margin calls v krypto sektoru drží směr dolů.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 1466.9,
+    "change": 5.42,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-SOL",
@@ -1836,9 +1920,15 @@
       15
     ],
     "reasoning": "Statistika down 46 %, BTC -26 % za 5 dní; extrémní strach zvyšuje šanci na odraz, proto jen 0,42.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 57.52,
+    "change": -1.96,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-06-ADA",
@@ -1853,9 +1943,15 @@
       16
     ],
     "reasoning": "Statistika 44 % up i down (remíza); držím směr s ETH a SOL pod tlakem krypta, je to téměř hod mincí.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 0.12427,
+    "change": 1.65,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-07-BTC",
