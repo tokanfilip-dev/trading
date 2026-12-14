@@ -23,11 +23,20 @@
       "note": "Psychologická hladina, kterou BTC dnes ráno ztratil po testu 47 570; návrat nad ni by potvrdil odraz před CPI"
     },
     {
-      "id": "spx-below-7000",
+      "id": "spx-below-6500",
       "asset": "SPX",
       "dir": "below",
+      "price": 6500,
+      "note": "Další hladina po prolomení 7 000 (2026-12-14)",
+      "auto": true
+    },
+    {
+      "id": "spx-above-7000",
+      "asset": "SPX",
+      "dir": "above",
       "price": 7000,
-      "note": "Kulatých 7 000 těsně nad minimem za 30 dní (6 910)"
+      "note": "Návrat nad prolomenou hladinu 7 000",
+      "auto": true
     },
     {
       "id": "spx-above-7600",
@@ -101,6 +110,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "spx-below-7000",
+      "asset": "SPX",
+      "dir": "below",
+      "price": 7000,
+      "note": "Kulatých 7 000 těsně nad minimem za 30 dní (6 910)",
+      "hit_date": "2026-12-14",
+      "hit_price": 6984.5801
+    },
     {
       "id": "ndx-below-26000",
       "asset": "NDX",
@@ -277,15 +295,6 @@
       "note": "Návrat pod prolomenou 46 000 by odraz zpochybnil; opora nad dnešním minimem 43 906",
       "hit_date": "2026-12-06",
       "hit_price": 45956.27
-    },
-    {
-      "id": "btc-above-46000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 46000,
-      "note": "Návrat nad 46 000 (prolomena 4. 12.), první znamení odrazu od minima 43 906",
-      "hit_date": "2026-12-06",
-      "hit_price": 46460.86
     }
   ]
 }
