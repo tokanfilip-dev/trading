@@ -1,34 +1,47 @@
 {
-  "date": "2026-12-14",
-  "slot": "intraday-15",
-  "email": "breaking",
-  "reason": "Automatický spouštěč: Tesla +4,6 % a Broadcom +3,0 % od ranního emailu (nad prahem 3 %).",
-  "headline": "Tesla +4,6 % na 365,25, Broadcom +3,0 % na 361,46",
-  "summary": [
-    "Tesla 365,25 USD (+4,6 % od ranního emailu, 349,17), stále 4,4 % pod MA50.",
-    "Broadcom 361,46 USD (+3,0 %, předtím 350,80), 5 dní +16,5 %, RSI 67.",
-    "Příčinu dnešního pohybu se přes web search nepodařilo potvrdit; ceny platí k 15:21 UTC."
-  ],
-  "points": [
-    {
-      "asset": "TSLA",
-      "title": "Tesla odskočila, příčina nepotvrzena",
-      "what": "Tesla stoupla z 349,17 na 365,25 USD (+4,6 %) a Broadcom z 350,80 na 361,46 USD (+3,0 %). Zpravodajský přehled zmiňuje konec jednání o fúzi se SpaceX a cílovou cenu Citi 400 USD; dnešní spouštěč to ale nepotvrdil.",
-      "why": "Odraz po poklesu pod 350 USD a pokračující nákupy čipařů táhnou technologický sektor; Nasdaq 100 je dnes +1,2 %.",
-      "impact": "pozitivní"
-    }
-  ],
-  "forecasts": [
-    {"asset": "TSLA", "direction": "up", "probability": 0.4, "range_low_pct": -9, "range_high_pct": 10,
-     "reasoning": "Statistika říká up 42 %; po skoku o 4,6 % bez ověřeného důvodu zůstávám lehce pod ní. Volatilita 4,6 %/den dělá rozptyl velký.",
-     "invalidation": "Návrat pod 350 USD (dnešní ranní úroveň).", "highlight": true},
-    {"asset": "AVGO", "direction": "up", "probability": 0.36, "range_low_pct": -9, "range_high_pct": 9,
-     "reasoning": "Statistika říká up 37 %; po +16,5 % za 5 dní a RSI 67 hrozí odpočinek, proto neodchyluji nahoru.",
-     "invalidation": "Pokles pod 335 USD (MA50 334,73).", "highlight": true}
-  ],
-  "event_forecasts": [],
-  "event_results": [],
-  "strategy_changes": [],
-  "watch_next": ["PPI zítra 13:30 UTC (očekávání -0,2 %)", "Oracle a Micron tento týden"],
-  "sources": []
+ "date": "2026-12-14",
+ "slot": "intraday-17",
+ "email": "breaking",
+ "reason": "Automatický spouštěč: Meta -4,3 % od ranního emailu (687,34 → 657,74), nad prahem 3 %.",
+ "headline": "Meta -4,3 % na 657,74, nejhůř z velkých technologií",
+ "summary": [
+  "Meta 657,74 USD, -4,3 % od ranního emailu (687,34), 5 dní +1,1 %.",
+  "Nasdaq 100 -0,9 % na 26 085, S&P 500 -0,8 % na 7 007.",
+  "Příčinu propadu se přes web search nepodařilo ověřit; ceny platí k 17:30 UTC."
+ ],
+ "points": [
+  {
+   "asset": "META",
+   "title": "Meta klesla o 4,3 %, příčina nepotvrzena",
+   "what": "Meta spadla z 687,34 na 657,74 USD (-4,3 %), zatímco celý trh je v mínusu (SPX -0,8 %). Titulky zmiňují výpadek Instagramu a WhatsAppu, ale nikdo jej s poklesem nespojil.",
+   "why": "Pravděpodobně se mísí slabý trh před PPI s realizací zisku po předchozím růstu (RSI 65); jistě to nevíme.",
+   "impact": "negativní"
+  }
+ ],
+ "forecasts": [
+  {
+   "asset": "META",
+   "direction": "flat",
+   "probability": 0.37,
+   "range_low_pct": -8,
+   "range_high_pct": 8,
+   "reasoning": "Statistika říká flat 37 %; po propadu bez ověřeného důvodu se od ní neodchyluji. Cena je stále nad MA50 (653,09).",
+   "invalidation": "Uzavření pod MA50 653 a pod 30denním minimem 560,84 by změnilo obraz.",
+   "highlight": false
+  }
+ ],
+ "event_forecasts": [],
+ "event_results": [],
+ "strategy_changes": [],
+ "watch_next": [
+  "PPI zítra 13:30 UTC",
+  "Maloobchodní tržby ve středu 13:30 UTC",
+  "SPX držení 7 000"
+ ],
+ "sources": [
+  {
+   "title": "Benzinga: Meta Stock Moves Lower",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63852089/meta-stock-moves-lower-whats-going-on"
+  }
+ ]
 }
