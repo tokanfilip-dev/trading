@@ -1,32 +1,42 @@
 {
  "date": "2026-12-14",
- "slot": "intraday-17",
+ "slot": "intraday-19",
  "email": "breaking",
- "reason": "Automatický spouštěč: Meta -4,3 % od ranního emailu (687,34 → 657,74), nad prahem 3 %.",
- "headline": "Meta -4,3 % na 657,74, nejhůř z velkých technologií",
+ "reason": "Automatický spouštěč: Cardano -4,4 % od ranního emailu (0,1258 → 0,1202), nad prahem 4 % pro krypto.",
+ "headline": "Cardano -4,4 % na 0,1202, nejníž za 90 dní",
  "summary": [
-  "Meta 657,74 USD, -4,3 % od ranního emailu (687,34), 5 dní +1,1 %.",
-  "Nasdaq 100 -0,9 % na 26 085, S&P 500 -0,8 % na 7 007.",
-  "Příčinu propadu se přes web search nepodařilo ověřit; ceny platí k 17:30 UTC."
+  "ADA 0,1202 USD, -4,4 % od ranního emailu (0,1258), 5 dní -8,0 %.",
+  "BTC 46 689 (-2,6 % za 24 h), ETH 1 445, SOL 57,03; Fear & Greed 6.",
+  "Příčinu pádu ADA se přes web search nepodařilo ověřit; ceny platí k 19:30 UTC."
  ],
  "points": [
   {
-   "asset": "META",
-   "title": "Meta klesla o 4,3 %, příčina nepotvrzena",
-   "what": "Meta spadla z 687,34 na 657,74 USD (-4,3 %), zatímco celý trh je v mínusu (SPX -0,8 %). Titulky zmiňují výpadek Instagramu a WhatsAppu, ale nikdo jej s poklesem nespojil.",
-   "why": "Pravděpodobně se mísí slabý trh před PPI s realizací zisku po předchozím růstu (RSI 65); jistě to nevíme.",
+   "asset": "ADA",
+   "title": "Cardano na 90denním minimu 0,1202",
+   "what": "ADA spadla z 0,1258 na 0,1202 USD (-4,4 %) a dotkla se minima za 30 i 90 dní. Specifická zpráva k Cardanu ověřena nebyla, celý krypto trh je v mínusu (BTC -2,6 %, extrémní strach 6).",
+   "why": "Pravděpodobně jde o plošný tlak na altcoiny před zítřejším PPI, ne o událost kolem Cardana; jistě to nevíme.",
    "impact": "negativní"
   }
  ],
  "forecasts": [
   {
-   "asset": "META",
-   "direction": "flat",
-   "probability": 0.37,
-   "range_low_pct": -8,
-   "range_high_pct": 8,
-   "reasoning": "Statistika říká flat 37 %; po propadu bez ověřeného důvodu se od ní neodchyluji. Cena je stále nad MA50 (653,09).",
-   "invalidation": "Uzavření pod MA50 653 a pod 30denním minimem 560,84 by změnilo obraz.",
+   "asset": "ADA",
+   "direction": "down",
+   "probability": 0.42,
+   "range_low_pct": -14,
+   "range_high_pct": 12,
+   "reasoning": "Statistika říká down 44 % (RSI 25, pod všemi průměry); drží se jí, jen mírně snižuji kvůli přeprodanosti a mé historické přesebejistotě. Cena je na minimu 90 dní, odraz i prolomení jsou stejně možné.",
+   "invalidation": "Návrat nad MA20 (přibližně 0,134) by zpochybnil pokračování poklesu.",
+   "highlight": false
+  },
+  {
+   "asset": "BTC",
+   "direction": "down",
+   "probability": 0.4,
+   "range_low_pct": -10,
+   "range_high_pct": 9,
+   "reasoning": "Statistika říká down 40 % (n=113, medián -0,3 %); neodchyluji se, protože nemám nový důvod. Likvidace longů 15,1 M proti 3,0 M shortů ukazuje pokračující tlak.",
+   "invalidation": "Návrat nad 50 000 by oslabil medvědí scénář.",
    "highlight": false
   }
  ],
@@ -36,12 +46,7 @@
  "watch_next": [
   "PPI zítra 13:30 UTC",
   "Maloobchodní tržby ve středu 13:30 UTC",
-  "SPX držení 7 000"
+  "BTC pod 46 000"
  ],
- "sources": [
-  {
-   "title": "Benzinga: Meta Stock Moves Lower",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63852089/meta-stock-moves-lower-whats-going-on"
-  }
- ]
+ "sources": []
 }
