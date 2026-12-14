@@ -103,13 +103,14 @@
     "move:META:2026-12-11:up",
     "move:NDX:2026-12-11:up",
     "move:AVGO:2026-12-14:up",
-    "move:TSLA:2026-12-14:up"
+    "move:TSLA:2026-12-14:up",
+    "META:2026-12-14",
+    "move:META:2026-12-14:down"
   ],
   "last_sent": "2026-12-14",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-04-intraday-19",
     "2026-12-05-morning",
     "2026-12-05-intraday-13",
     "2026-12-05-intraday-17",
@@ -138,7 +139,8 @@
     "2026-12-11-intraday-17",
     "2026-12-12-morning",
     "2026-12-14-morning",
-    "2026-12-14-intraday-15"
+    "2026-12-14-intraday-15",
+    "2026-12-14-intraday-17"
   ],
   "sent_log": [
     {
@@ -356,6 +358,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Tesla +4,6 % na 365,25, Broadcom +3,0 % na 361,46"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Meta -4,3 % na 657,74, nejhůř z velkých technologií"
     }
   ],
   "morning_prices": {

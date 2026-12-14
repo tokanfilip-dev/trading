@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-14T17:33+00:00",
+    "kind": "breaking",
+    "headline": "Meta -4,3 % na 657,74, nejhůř z velkých technologií",
+    "summary": [
+      "Meta 657,74 USD, -4,3 % od ranního emailu (687,34), 5 dní +1,1 %.",
+      "Nasdaq 100 -0,9 % na 26 085, S&P 500 -0,8 % na 7 007.",
+      "Příčinu propadu se přes web search nepodařilo ověřit; ceny platí k 17:30 UTC."
+    ],
+    "points": [
+      {
+        "asset": "META",
+        "title": "Meta klesla o 4,3 %, příčina nepotvrzena",
+        "what": "Meta spadla z 687,34 na 657,74 USD (-4,3 %), zatímco celý trh je v mínusu (SPX -0,8 %). Titulky zmiňují výpadek Instagramu a WhatsAppu, ale nikdo jej s poklesem nespojil.",
+        "why": "Pravděpodobně se mísí slabý trh před PPI s realizací zisku po předchozím růstu (RSI 65); jistě to nevíme.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "META",
+        "direction": "flat",
+        "probability": 0.37,
+        "range_low_pct": -8,
+        "range_high_pct": 8,
+        "reasoning": "Statistika říká flat 37 %; po propadu bez ověřeného důvodu se od ní neodchyluji. Cena je stále nad MA50 (653,09).",
+        "invalidation": "Uzavření pod MA50 653 a pod 30denním minimem 560,84 by změnilo obraz.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-14T15:26+00:00",
     "kind": "breaking",
     "headline": "Tesla +4,6 % na 365,25, Broadcom +3,0 % na 361,46",
