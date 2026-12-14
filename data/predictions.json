@@ -3680,5 +3680,277 @@
     "resolved": false,
     "baseline": "down",
     "baseline_p": 0.49
+  },
+  {
+    "id": "2026-12-14-BTC",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "BTC",
+    "direction": "down",
+    "probability": 0.4,
+    "price_at": 47454.49,
+    "range": [
+      -12,
+      10
+    ],
+    "reasoning": "Statistika říká down 40 % (up 39 %), skoro remíza; cena je 26 % pod MA50, RSI 29 a Fear & Greed 6, proto nejdu výš. Funding je neutrální, páka nehraje roli.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2026-12-14-SPX",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "SPX",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 7066.169921875,
+    "range": [
+      -3.5,
+      3
+    ],
+    "reasoning": "Statistika říká flat 47 %, jdu níž kvůli zkušenosti, že flat často mine. VIX 23 a výnos 4,88 % drží tlak, futures po pátku rostou.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-14-NDX",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "NDX",
+    "direction": "flat",
+    "probability": 0.38,
+    "price_at": 26312.849609375,
+    "range": [
+      -5,
+      4.5
+    ],
+    "reasoning": "Statistika říká flat 45 %, jdu níž kvůli volatilitě 2,6 %/den a rizikům kolem financování AI. Páteční odraz +1,3 % zatím obrat nad MA50 nepotvrzuje.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.45
+  },
+  {
+    "id": "2026-12-14-AAPL",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "AAPL",
+    "direction": "flat",
+    "probability": 0.42,
+    "price_at": 338.6499938964844,
+    "range": [
+      -3,
+      3
+    ],
+    "reasoning": "Statistika říká flat 46 % při volatilitě 1,2 %/den; mírně pod ní kvůli kalibraci. Bez specifické zprávy.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-14-NVDA",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "NVDA",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 127.52999877929688,
+    "range": [
+      -12,
+      11
+    ],
+    "reasoning": "Statistika říká up 46 %, snižuji kvůli volatilitě 8,6 %/den a smíšeným zprávám (neocloud financování). Cena je 31 % pod MA50, tedy prostor pro odraz.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-14-MSFT",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "MSFT",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 439.9100036621094,
+    "range": [
+      -4.5,
+      4
+    ],
+    "reasoning": "Statistika říká flat 42 %; trend dolů (momentum -15,9 %, RSI 33) mě drží těsně pod ní.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-14-GOOGL",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "GOOGL",
+    "direction": "flat",
+    "probability": 0.34,
+    "price_at": 268.8500061035156,
+    "range": [
+      -6,
+      5
+    ],
+    "reasoning": "Statistika říká flat 38 %, ale up 29 % a down 33 % je téměř remíza a minulý týden -5,8 %. Proto jen 34 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2026-12-14-AMZN",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "AMZN",
+    "direction": "up",
+    "probability": 0.42,
+    "price_at": 252.38999938964844,
+    "range": [
+      -5,
+      5
+    ],
+    "reasoning": "Statistika říká up 47 % (medián +1,6 %), snižuji kvůli momentu dolů. Cena je u MA50 i MA200.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-14-TSM",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "TSM",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 330.9700012207031,
+    "range": [
+      -10,
+      9
+    ],
+    "reasoning": "Statistika říká up 47 %, snižuji kvůli trendu 17 % pod MA50 a neocloud rizikům. Minulý týden -7,7 %.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-14-AVGO",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "AVGO",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 350.79998779296875,
+    "range": [
+      -9,
+      8
+    ],
+    "reasoning": "Statistika říká up 42 %; po +8,7 % za den a +10,6 % za týden hrozí vybrání zisků.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-14-META",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "META",
+    "direction": "flat",
+    "probability": 0.35,
+    "price_at": 687.3400268554688,
+    "range": [
+      -7,
+      6
+    ],
+    "reasoning": "Statistika říká flat 42 % (obecný základ jen 34 %); RSI 80 a volatilita 3,2 %/den, minule flat 50 % minul o +9,8 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-14-TSLA",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "TSLA",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 349.1700134277344,
+    "range": [
+      -10,
+      9
+    ],
+    "reasoning": "Statistika říká up 42 % proti down 39 %, tedy těsně. Za týden -15 % a titulky o zrušené fúzi se SpaceX, ale cena je blízko 30denního minima.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-14-BRK.B",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "BRK.B",
+    "direction": "flat",
+    "probability": 0.55,
+    "price_at": 560.719970703125,
+    "range": [
+      -2.5,
+      2.5
+    ],
+    "reasoning": "Statistika říká flat 79 % při volatilitě 0,8 %/den; snižuji, protože 55 %+ vycházelo jen 25 % a minule flat minul o -3,6 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.79
+  },
+  {
+    "id": "2026-12-14-ETH",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "ETH",
+    "direction": "down",
+    "probability": 0.44,
+    "price_at": 1482.81,
+    "range": [
+      -10,
+      9
+    ],
+    "reasoning": "Statistika říká down 46 % (n=347); mírně níž kvůli extrémnímu strachu a odrazu +3,8 % za 5 dní.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-14-SOL",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "SOL",
+    "direction": "down",
+    "probability": 0.43,
+    "price_at": 58.04,
+    "range": [
+      -12,
+      11
+    ],
+    "reasoning": "Statistika říká down 45 %; mírně níž kvůli RSI 30 a extrémnímu strachu. Cena je těsně nad 30denním minimem 56,5.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.45
+  },
+  {
+    "id": "2026-12-14-ADA",
+    "created": "2026-12-14",
+    "due": "2026-12-21",
+    "asset": "ADA",
+    "direction": "down",
+    "probability": 0.47,
+    "price_at": 0.12575,
+    "range": [
+      -11,
+      10
+    ],
+    "reasoning": "Statistika říká down 49 % (n=380, medián -1,8 %); malá sleva kvůli extrémnímu strachu.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.49
   }
 ]

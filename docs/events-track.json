@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T06:43+00:00",
+ "updated": "2026-12-14T06:35+00:00",
  "stats": {
   "resolved": 5,
-  "open": 0,
+  "open": 2,
   "hit_rate": 80,
   "ai_brier": 0.384,
   "naive_brier": 0.375,
@@ -50,6 +50,48 @@
   }
  },
  "recent": [
+  {
+   "id": "2026-12-15-core-ppi-m-m",
+   "title": "Core PPI m/m",
+   "cz": "Core PPI m/m",
+   "time": "2026-12-15T08:30:00-05:00",
+   "consensus_raw": "0.2%",
+   "forecast": 0.2,
+   "probs": {
+    "above": 0.25,
+    "inline": 0.5,
+    "below": 0.25
+   },
+   "market": null,
+   "nowcast": null,
+   "reasoning": "Konsenzus 0,2 % je pod minulým 0,3 %, ale nemám Kalshi ani nowcast, takže držím naivní rozdělení.",
+   "impact": "Vyšší jádrové PPI by zvedlo výnosy (4,88 %) a tlačilo na technologie i BTC, nižší by ulevilo.",
+   "resolved": false,
+   "outcome": null,
+   "actual": null,
+   "hit": null
+  },
+  {
+   "id": "2026-12-15-ppi-m-m",
+   "title": "PPI m/m",
+   "cz": "Výrobní ceny PPI",
+   "time": "2026-12-15T08:30:00-05:00",
+   "consensus_raw": "-0.2%",
+   "forecast": -0.1,
+   "probs": {
+    "above": 0.38,
+    "inline": 0.37,
+    "below": 0.25
+   },
+   "market": null,
+   "nowcast": null,
+   "reasoning": "Konsenzus -0,2 % je daleko od minulých +0,3 % a ekonomové se k minulé hodnotě často táhnou, proto mírný posun k vyššímu číslu (o 13 p.b.).",
+   "impact": "Číslo nad konsenzem posílí obavy z Fedu a zatíží indexy i BTC, záporné by výnosy snížilo.",
+   "resolved": false,
+   "outcome": null,
+   "actual": null,
+   "hit": null
+  },
   {
    "id": "2026-12-10-cpi-m-m",
    "title": "CPI m/m",
