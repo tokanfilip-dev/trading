@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-14T15:26+00:00",
+    "kind": "breaking",
+    "headline": "Tesla +4,6 % na 365,25, Broadcom +3,0 % na 361,46",
+    "summary": [
+      "Tesla 365,25 USD (+4,6 % od ranního emailu, 349,17), stále 4,4 % pod MA50.",
+      "Broadcom 361,46 USD (+3,0 %, předtím 350,80), 5 dní +16,5 %, RSI 67.",
+      "Příčinu dnešního pohybu se přes web search nepodařilo potvrdit; ceny platí k 15:21 UTC."
+    ],
+    "points": [
+      {
+        "asset": "TSLA",
+        "title": "Tesla odskočila, příčina nepotvrzena",
+        "what": "Tesla stoupla z 349,17 na 365,25 USD (+4,6 %) a Broadcom z 350,80 na 361,46 USD (+3,0 %). Zpravodajský přehled zmiňuje konec jednání o fúzi se SpaceX a cílovou cenu Citi 400 USD; dnešní spouštěč to ale nepotvrdil.",
+        "why": "Odraz po poklesu pod 350 USD a pokračující nákupy čipařů táhnou technologický sektor; Nasdaq 100 je dnes +1,2 %.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "TSLA",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -9,
+        "range_high_pct": 10,
+        "reasoning": "Statistika říká up 42 %; po skoku o 4,6 % bez ověřeného důvodu zůstávám lehce pod ní. Volatilita 4,6 %/den dělá rozptyl velký.",
+        "invalidation": "Návrat pod 350 USD (dnešní ranní úroveň).",
+        "highlight": true
+      },
+      {
+        "asset": "AVGO",
+        "direction": "up",
+        "probability": 0.36,
+        "range_low_pct": -9,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká up 37 %; po +16,5 % za 5 dní a RSI 67 hrozí odpočinek, proto neodchyluji nahoru.",
+        "invalidation": "Pokles pod 335 USD (MA50 334,73).",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-14T06:35+00:00",
     "kind": "summary",
     "headline": "BTC 47 454 v extrémním strachu, trhy čekají PPI a Oracle",
