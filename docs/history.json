@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-14T19:33+00:00",
+    "kind": "breaking",
+    "headline": "Cardano -4,4 % na 0,1202, nejníž za 90 dní",
+    "summary": [
+      "ADA 0,1202 USD, -4,4 % od ranního emailu (0,1258), 5 dní -8,0 %.",
+      "BTC 46 689 (-2,6 % za 24 h), ETH 1 445, SOL 57,03; Fear & Greed 6.",
+      "Příčinu pádu ADA se přes web search nepodařilo ověřit; ceny platí k 19:30 UTC."
+    ],
+    "points": [
+      {
+        "asset": "ADA",
+        "title": "Cardano na 90denním minimu 0,1202",
+        "what": "ADA spadla z 0,1258 na 0,1202 USD (-4,4 %) a dotkla se minima za 30 i 90 dní. Specifická zpráva k Cardanu ověřena nebyla, celý krypto trh je v mínusu (BTC -2,6 %, extrémní strach 6).",
+        "why": "Pravděpodobně jde o plošný tlak na altcoiny před zítřejším PPI, ne o událost kolem Cardana; jistě to nevíme.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -14,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká down 44 % (RSI 25, pod všemi průměry); drží se jí, jen mírně snižuji kvůli přeprodanosti a mé historické přesebejistotě. Cena je na minimu 90 dní, odraz i prolomení jsou stejně možné.",
+        "invalidation": "Návrat nad MA20 (přibližně 0,134) by zpochybnil pokračování poklesu.",
+        "highlight": false
+      },
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká down 40 % (n=113, medián -0,3 %); neodchyluji se, protože nemám nový důvod. Likvidace longů 15,1 M proti 3,0 M shortů ukazuje pokračující tlak.",
+        "invalidation": "Návrat nad 50 000 by oslabil medvědí scénář.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-14T17:33+00:00",
     "kind": "breaking",
     "headline": "Meta -4,3 % na 657,74, nejhůř z velkých technologií",
