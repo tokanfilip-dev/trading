@@ -175,52 +175,6 @@
   "cons_err": 0.0
  },
  {
-  "id": "2026-12-15-ppi-m-m",
-  "title": "PPI m/m",
-  "cz": "Výrobní ceny PPI",
-  "time": "2026-12-15T08:30:00-05:00",
-  "created": "2026-12-15T06:20+00:00",
-  "consensus": -0.1,
-  "consensus_raw": "-0.1%",
-  "previous": 0.3,
-  "forecast": -0.1,
-  "probs": {
-   "above": 0.3,
-   "inline": 0.4,
-   "below": 0.3
-  },
-  "market": null,
-  "market_median": null,
-  "kalshi_ticker": null,
-  "nowcast": null,
-  "reasoning": "Trh Kalshi ani nowcast v kontextu nejsou; konsenzus -0,1 % po minulých +0,3 % je výrazný pokles, konsenzus bývá ukotvený u minulé hodnoty, proto lehce na stranu nad.",
-  "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo BTC i Nasdaq; nižší by dalo prostor odrazu.",
-  "resolved": false
- },
- {
-  "id": "2026-12-15-core-ppi-m-m",
-  "title": "Core PPI m/m",
-  "cz": "Core PPI m/m",
-  "time": "2026-12-15T08:30:00-05:00",
-  "created": "2026-12-15T06:20+00:00",
-  "consensus": 0.2,
-  "consensus_raw": "0.2%",
-  "previous": 0.3,
-  "forecast": 0.2,
-  "probs": {
-   "above": 0.3,
-   "inline": 0.45,
-   "below": 0.25
-  },
-  "market": null,
-  "market_median": null,
-  "kalshi_ticker": null,
-  "nowcast": null,
-  "reasoning": "Konsenzus 0,2 % po 0,3 %; bez trhu Kalshi se držím blízko konsenzu, mírně nad kvůli ukotvení.",
-  "impact": "Jádro nad 0,2 % by posílilo obavy z utahování a tlačilo na technologie a krypto.",
-  "resolved": false
- },
- {
   "id": "2026-12-16-retail-sales-m-m",
   "title": "Retail Sales m/m",
   "cz": "Maloobchodní tržby",
@@ -264,6 +218,52 @@
   "nowcast": null,
   "reasoning": "Konsenzus -0,1 % po silných +0,6 %; po silném měsíci často následuje odraz nad konsenzus.",
   "impact": "Překvapení nahoru by zvedlo výnosy a zatížilo Nasdaq a BTC; slabý údaj by tlak na sazby uvolnil.",
+  "resolved": false
+ },
+ {
+  "id": "2026-12-15-ppi-m-m",
+  "title": "PPI m/m",
+  "cz": "Výrobní ceny PPI",
+  "time": "2026-12-15T08:30:00-05:00",
+  "created": "2026-12-15T13:21+00:00",
+  "consensus": -0.1,
+  "consensus_raw": "-0.1%",
+  "previous": 0.3,
+  "forecast": -0.1,
+  "probs": {
+   "above": 0.3,
+   "inline": 0.45,
+   "below": 0.25
+  },
+  "market": null,
+  "market_median": null,
+  "kalshi_ticker": null,
+  "nowcast": null,
+  "reasoning": "Bez dostupného trhu Kalshi a nowcastu vycházím z konsenzu -0,1 % a z ukotvení u minulých 0,3 %, které mírně zvyšuje šanci na vyšší číslo. Konsenzus nebyl ověřen web searchem.",
+  "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo Nasdaq i krypto, nižší by tlak mírně uvolnilo.",
+  "resolved": false
+ },
+ {
+  "id": "2026-12-15-core-ppi-m-m",
+  "title": "Core PPI m/m",
+  "cz": "Core PPI m/m",
+  "time": "2026-12-15T08:30:00-05:00",
+  "created": "2026-12-15T13:21+00:00",
+  "consensus": 0.2,
+  "consensus_raw": "0.2%",
+  "previous": 0.3,
+  "forecast": 0.2,
+  "probs": {
+   "above": 0.3,
+   "inline": 0.45,
+   "below": 0.25
+  },
+  "market": null,
+  "market_median": null,
+  "kalshi_ticker": null,
+  "nowcast": null,
+  "reasoning": "Konsenzus 0,2 % je pod minulými 0,3 %, ekonomové se k minulé hodnotě obvykle táhnou, proto lehce vyšší p_above. Neověřeno web searchem.",
+  "impact": "Překvapení nahoru by posílilo obavy z inflace a zvýšilo tlak na BTC a technologie.",
   "resolved": false
  }
 ]

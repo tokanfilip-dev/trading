@@ -108,13 +108,13 @@
     "move:META:2026-12-14:down",
     "move:ADA:2026-12-14:down",
     "BTC:2026-12-15",
-    "ETH:2026-12-15"
+    "ETH:2026-12-15",
+    "alert:eth-above-1400:2026-12-15"
   ],
   "last_sent": "2026-12-15",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-05-intraday-17",
     "2026-12-06-morning",
     "2026-12-06-intraday-11",
     "2026-12-06-intraday-13",
@@ -143,7 +143,8 @@
     "2026-12-14-intraday-15",
     "2026-12-14-intraday-17",
     "2026-12-14-intraday-19",
-    "2026-12-15-morning"
+    "2026-12-15-morning",
+    "2026-12-15-intraday-13"
   ],
   "sent_log": [
     {
@@ -379,6 +380,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "BTC -6,8 % na 44 203, krypto v kapitulaci; PPI dnes 14:30"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "intraday-13",
+      "kind": "breaking",
+      "headline": "ETH zpět nad 1 400 (1 402), PPI vychází 14:30 SEČ"
     }
   ],
   "morning_prices": {

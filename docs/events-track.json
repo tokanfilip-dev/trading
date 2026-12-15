@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:30+00:00",
+ "updated": "2026-12-15T13:24+00:00",
  "stats": {
   "resolved": 5,
   "open": 4,
@@ -101,13 +101,13 @@
    "forecast": -0.1,
    "probs": {
     "above": 0.3,
-    "inline": 0.4,
-    "below": 0.3
+    "inline": 0.45,
+    "below": 0.25
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Trh Kalshi ani nowcast v kontextu nejsou; konsenzus -0,1 % po minulých +0,3 % je výrazný pokles, konsenzus bývá ukotvený u minulé hodnoty, proto lehce na stranu nad.",
-   "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo BTC i Nasdaq; nižší by dalo prostor odrazu.",
+   "reasoning": "Bez dostupného trhu Kalshi a nowcastu vycházím z konsenzu -0,1 % a z ukotvení u minulých 0,3 %, které mírně zvyšuje šanci na vyšší číslo. Konsenzus nebyl ověřen web searchem.",
+   "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo Nasdaq i krypto, nižší by tlak mírně uvolnilo.",
    "resolved": false,
    "outcome": null,
    "actual": null,
@@ -127,8 +127,8 @@
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Konsenzus 0,2 % po 0,3 %; bez trhu Kalshi se držím blízko konsenzu, mírně nad kvůli ukotvení.",
-   "impact": "Jádro nad 0,2 % by posílilo obavy z utahování a tlačilo na technologie a krypto.",
+   "reasoning": "Konsenzus 0,2 % je pod minulými 0,3 %, ekonomové se k minulé hodnotě obvykle táhnou, proto lehce vyšší p_above. Neověřeno web searchem.",
+   "impact": "Překvapení nahoru by posílilo obavy z inflace a zvýšilo tlak na BTC a technologie.",
    "resolved": false,
    "outcome": null,
    "actual": null,

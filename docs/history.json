@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-15T13:24+00:00",
+    "kind": "breaking",
+    "headline": "ETH zpět nad 1 400 (1 402), PPI vychází 14:30 SEČ",
+    "summary": [
+      "ETH 1 401,71 (k 13:21 UTC) nad hlídanou hladinou 1 400, ráno 1 370.",
+      "BTC 45 769 (-2,3 % za 24 h), Fear & Greed stále 5.",
+      "PPI 14:30 SEČ, konsenzus -0,1 %, core 0,2 %."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "ETH nad hlídanou hladinou 1 400",
+        "what": "ETH stoupl na 1 401,71 z ranních 1 370, ale za 24 h je stále -3,4 % a 24h maximum je 1 473,91. Odraz je těsně nad hladinou, 90denní minimum je 1 328.",
+        "why": "Příčinu odrazu se web searchem nepodařilo ověřit; může jít o krátkodobé vykrytí shortů před PPI, ne o obrat trendu.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.45,
+        "range_low_pct": -12,
+        "range_high_pct": 9,
+        "reasoning": "Statistika pro podobnou situaci dává pokles 46 %; ETH je 23 % pod MA50 a odraz nad 1 400 je zatím jen těsný. Drží se blízko statistiky, protože strategie zakazuje čekat odraz nad 45 % bez potvrzení trendu.",
+        "invalidation": "Denní uzávěr nad 1 500 by předpověď zpochybnil.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-15T06:30+00:00",
     "kind": "daily",
     "headline": "BTC -6,8 % na 44 203, krypto v kapitulaci; PPI dnes 14:30",
