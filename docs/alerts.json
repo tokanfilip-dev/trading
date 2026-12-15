@@ -51,12 +51,11 @@
       "note": "Kulatá opora těsně pod 90denním minimem 1 328; prolomení by znamenalo nová minima"
     },
     {
-      "id": "eth-below-1400",
+      "id": "eth-below-1350",
       "asset": "ETH",
       "dir": "below",
-      "price": 1400,
-      "note": "Návrat pod prolomenou hladinu 1 400",
-      "auto": true
+      "price": 1350,
+      "note": "Opora na 24h minimu 1 350 a nad 90denním minimem 1 328; prolomení by otevřelo test dna"
     },
     {
       "id": "eth-above-1500",
