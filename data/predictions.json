@@ -4048,5 +4048,277 @@
     "resolved": false,
     "baseline": "down",
     "baseline_p": 0.49
+  },
+  {
+    "id": "2026-12-15-BTC",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "BTC",
+    "direction": "down",
+    "probability": 0.4,
+    "price_at": 44202.71,
+    "range": [
+      -14,
+      6
+    ],
+    "reasoning": "Statistika říká down 41 %, držím se jí; Fear & Greed 5 a longové likvidace $37,9 M proti shortům $2,9 M tlačí dolů, kapitulace ale nese i riziko odrazu (up 39 %).",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.41
+  },
+  {
+    "id": "2026-12-15-SPX",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "SPX",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 6984.580078125,
+    "range": [
+      -3.5,
+      3.5
+    ],
+    "reasoning": "Statistika říká flat 47 %, snižuji na 40 %: VIX 24,6, PPI dnes a tržby zítra a SPX minulý týden flat minul (-3,3 %). Pohyb nad ±2 % je u indexu vzácnější, směrový sklon nemám.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-15-NDX",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "NDX",
+    "direction": "flat",
+    "probability": 0.38,
+    "price_at": 25951.630859375,
+    "range": [
+      -4,
+      4
+    ],
+    "reasoning": "Statistika říká flat 45 %, jdu níž (38 %): volatilita 2,6 %/den, AI výprodej a cena 8 % pod MA50. Down 28 % je stejně reálný jako up 29 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.45
+  },
+  {
+    "id": "2026-12-15-AAPL",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "AAPL",
+    "direction": "flat",
+    "probability": 0.43,
+    "price_at": 332.6700134277344,
+    "range": [
+      -3.5,
+      4
+    ],
+    "reasoning": "Statistika říká flat 46 %; nízká volatilita 1,3 %/den flat podporuje, snižuji o 3 b. kvůli slabému trhu.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-15-NVDA",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "NVDA",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 123.62000274658203,
+    "range": [
+      -12,
+      14
+    ],
+    "reasoning": "Statistika říká up 46 % (medián +1,6 %), RSI 19 dává šanci na odraz; jdu pod statistiku kvůli zastavení čínských dodávek (Reuters), volatilitě 8,6 %/den a mým slabým výsledkům u NVDA.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-15-MSFT",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "MSFT",
+    "direction": "flat",
+    "probability": 0.38,
+    "price_at": 428.19000244140625,
+    "range": [
+      -5,
+      5
+    ],
+    "reasoning": "Statistika říká flat 40 %; RSI 26 napovídá odraz, ale minulý flat minul (-4,1 %) a trh je slabý.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2026-12-15-GOOGL",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "GOOGL",
+    "direction": "flat",
+    "probability": 0.36,
+    "price_at": 266.5899963378906,
+    "range": [
+      -6,
+      5
+    ],
+    "reasoning": "Statistika říká flat 39 %; volatilita 3 %/den a minulý flat minul o -6,6 %, proto níž.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.39
+  },
+  {
+    "id": "2026-12-15-AMZN",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "AMZN",
+    "direction": "up",
+    "probability": 0.42,
+    "price_at": 253.27999877929688,
+    "range": [
+      -4,
+      6
+    ],
+    "reasoning": "Statistika říká up 47 % (medián +1,6 %); AMZN drží nejlépe z velkých a je 1,3 % pod MA50. Snižuji o 5 b. kvůli makru (tržby zítra) a kalibraci.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-15-TSM",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "TSM",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 323.20001220703125,
+    "range": [
+      -9,
+      9
+    ],
+    "reasoning": "Statistika říká up 47 %; snižuji kvůli volatilitě 5 %/den, čínským omezením u čipů a 18 % pod MA50.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-15-AVGO",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "AVGO",
+    "direction": "up",
+    "probability": 0.36,
+    "price_at": 348.1199951171875,
+    "range": [
+      -9,
+      9
+    ],
+    "reasoning": "Statistika říká up 36 % (poměr up:down vyrovnaný, n=250); po +12 % za 5 dní a výsledcích 9.12. nemám směrový důvod.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.36
+  },
+  {
+    "id": "2026-12-15-META",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "META",
+    "direction": "down",
+    "probability": 0.38,
+    "price_at": 659.1400146484375,
+    "range": [
+      -9,
+      5
+    ],
+    "reasoning": "Statistika říká down 37 % (medián -0,7 %); včerejší -4,1 % a RSI 65 při slabém trhu to potvrzují.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.37
+  },
+  {
+    "id": "2026-12-15-TSLA",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "TSLA",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 362.57000732421875,
+    "range": [
+      -10,
+      10
+    ],
+    "reasoning": "Statistika říká up 42 % vs. down 39 %, prakticky pat; níž kvůli volatilitě 4,6 %/den a slabému trhu, včerejší +3,8 % není obrat.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-15-BRK.B",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "BRK.B",
+    "direction": "flat",
+    "probability": 0.52,
+    "price_at": 561.3800048828125,
+    "range": [
+      -2.5,
+      2.5
+    ],
+    "reasoning": "Statistika říká flat 79 % (volatilita 0,8 %/den), ale minulý flat 60 % minul (-2,7 %) a pásmo 55–65 % vyšlo jen 20 %, proto 52 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.79
+  },
+  {
+    "id": "2026-12-15-ETH",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "ETH",
+    "direction": "down",
+    "probability": 0.41,
+    "price_at": 1370.35,
+    "range": [
+      -16,
+      8
+    ],
+    "reasoning": "Statistika říká down 41 %, souhlasí; ETH je u 90denního minima 1 328, longové likvidace a F&G 5 tlačí dolů, odraz (up 39 %) zůstává reálný.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.41
+  },
+  {
+    "id": "2026-12-15-SOL",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "SOL",
+    "direction": "down",
+    "probability": 0.43,
+    "price_at": 54.93,
+    "range": [
+      -18,
+      9
+    ],
+    "reasoning": "Statistika říká down 46 %; mírně pod ní kvůli riziku kapitulačního odrazu (RSI 24), SOL je u 30denního minima 54,94.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-15-ADA",
+    "created": "2026-12-15",
+    "due": "2026-12-22",
+    "asset": "ADA",
+    "direction": "down",
+    "probability": 0.42,
+    "price_at": 0.11708,
+    "range": [
+      -17,
+      10
+    ],
+    "reasoning": "Statistika říká down 44 % (up 43 %), skoro vyrovnané; směr down drží trend a extrémní strach, mírně níž kvůli odrazu.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.44
   }
 ]
