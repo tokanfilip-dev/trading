@@ -51,11 +51,12 @@
       "note": "Kulatá opora těsně pod 90denním minimem 1 328; prolomení by znamenalo nová minima"
     },
     {
-      "id": "eth-above-1400",
+      "id": "eth-below-1400",
       "asset": "ETH",
-      "dir": "above",
+      "dir": "below",
       "price": 1400,
-      "note": "Návrat nad kulatých 1 400 (ETH 15. 12. ráno 1 370) by zmírnil tlak; 90denní minimum 1 328"
+      "note": "Návrat pod prolomenou hladinu 1 400",
+      "auto": true
     },
     {
       "id": "eth-above-1500",
@@ -94,6 +95,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1400",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1400,
+      "note": "Návrat nad kulatých 1 400 (ETH 15. 12. ráno 1 370) by zmírnil tlak; 90denní minimum 1 328",
+      "hit_date": "2026-12-15",
+      "hit_price": 1401.71
+    },
     {
       "id": "btc-below-46000",
       "asset": "BTC",
@@ -270,15 +280,6 @@
       "note": "Blízko minima za 30 dní (125,53), další opora po propadu pod 140",
       "hit_date": "2026-12-07",
       "hit_price": 129.19
-    },
-    {
-      "id": "btc-above-46000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 46000,
-      "note": "Návrat nad prolomenou 46 000 (cena kolem ní osciluje); potvrzení odrazu",
-      "hit_date": "2026-12-07",
-      "hit_price": 48033.43
     }
   ]
 }
