@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15T13:24+00:00",
+ "updated": "2026-12-15T19:43+00:00",
  "stats": {
-  "resolved": 5,
-  "open": 4,
-  "hit_rate": 80,
-  "ai_brier": 0.384,
-  "naive_brier": 0.375,
+  "resolved": 7,
+  "open": 2,
+  "hit_rate": 71,
+  "ai_brier": 0.447,
+  "naive_brier": 0.446,
   "market_brier": 0.388,
   "ai_brier_vs_market": 0.384,
   "n_market": 5,
   "beat_consensus": 0,
   "tie_consensus": 100,
   "outcomes": {
-   "above": 0,
-   "inline": 5,
+   "above": 1,
+   "inline": 6,
    "below": 0
   },
   "per_event": {
@@ -41,7 +41,19 @@
     "above": 0,
     "below": 0
    },
+   "Core PPI m/m": {
+    "n": 1,
+    "hit": 0,
+    "above": 1,
+    "below": 0
+   },
    "Federal Funds Rate": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
+   "PPI m/m": {
     "n": 1,
     "hit": 100,
     "above": 0,
@@ -56,16 +68,16 @@
    "cz": "Maloobchodní tržby",
    "time": "2026-12-16T08:30:00-05:00",
    "consensus_raw": "0.0%",
-   "forecast": 0.0,
+   "forecast": 0.1,
    "probs": {
-    "above": 0.33,
-    "inline": 0.37,
-    "below": 0.3
+    "above": 0.35,
+    "inline": 0.4,
+    "below": 0.25
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Konsenzus 0,0 % po 0,2 %; bez dalších dat nemám důvod se od něj výrazně odchýlit.",
-   "impact": "Silné tržby při vysokých výnosech tlačí na akcie, slabé zvyšují obavy z recese a podporují sázky na uvolnění.",
+   "reasoning": "Konsenzus 0,0 % (previews 0,0 až +0,1 %), minule 0,2 %; konsenzus se táhne k minulé hodnotě a levnější benzín tlačí headline dolů. Kalshi ani nowcast v kontextu chybí, odchylka od konsenzu je malá.",
+   "impact": "Silnější tržby při horkém PPI podpoří sázky na zvýšení sazeb Fedu a zatíží Nasdaq i BTC, slabší by tlak na výnosy uvolnily.",
    "resolved": false,
    "outcome": null,
    "actual": null,
@@ -77,16 +89,16 @@
    "cz": "Core Retail Sales m/m",
    "time": "2026-12-16T08:30:00-05:00",
    "consensus_raw": "-0.1%",
-   "forecast": -0.1,
+   "forecast": 0.0,
    "probs": {
-    "above": 0.35,
-    "inline": 0.35,
+    "above": 0.4,
+    "inline": 0.3,
     "below": 0.3
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Konsenzus -0,1 % po silných +0,6 %; po silném měsíci často následuje odraz nad konsenzus.",
-   "impact": "Překvapení nahoru by zvedlo výnosy a zatížilo Nasdaq a BTC; slabý údaj by tlak na sazby uvolnil.",
+   "reasoning": "Konsenzus -0,1 % je výrazně pod minulými +0,6 %, takže podle ukotvení skončí skutečnost spíš výš; previews se ale rozcházejí (RBC čeká control group +0,4 %). Jistota je nízká, ověřený konsenzus pro tento údaj chybí.",
+   "impact": "Údaj nad konsenzem zvýší výnosy (10Y 4,84 %) a tlak na technologie a krypto, pod konsenzem by je mírně podpořil.",
    "resolved": false,
    "outcome": null,
    "actual": null,
@@ -108,10 +120,10 @@
    "nowcast": null,
    "reasoning": "Bez dostupného trhu Kalshi a nowcastu vycházím z konsenzu -0,1 % a z ukotvení u minulých 0,3 %, které mírně zvyšuje šanci na vyšší číslo. Konsenzus nebyl ověřen web searchem.",
    "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo Nasdaq i krypto, nižší by tlak mírně uvolnilo.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": -0.1,
+   "hit": true
   },
   {
    "id": "2026-12-15-core-ppi-m-m",
@@ -129,10 +141,10 @@
    "nowcast": null,
    "reasoning": "Konsenzus 0,2 % je pod minulými 0,3 %, ekonomové se k minulé hodnotě obvykle táhnou, proto lehce vyšší p_above. Neověřeno web searchem.",
    "impact": "Překvapení nahoru by posílilo obavy z inflace a zvýšilo tlak na BTC a technologie.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "above",
+   "actual": 0.4,
+   "hit": false
   },
   {
    "id": "2026-12-10-cpi-m-m",

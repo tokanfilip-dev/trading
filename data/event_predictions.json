@@ -175,52 +175,6 @@
   "cons_err": 0.0
  },
  {
-  "id": "2026-12-16-retail-sales-m-m",
-  "title": "Retail Sales m/m",
-  "cz": "Maloobchodní tržby",
-  "time": "2026-12-16T08:30:00-05:00",
-  "created": "2026-12-15T06:20+00:00",
-  "consensus": 0.0,
-  "consensus_raw": "0.0%",
-  "previous": 0.2,
-  "forecast": 0.0,
-  "probs": {
-   "above": 0.33,
-   "inline": 0.37,
-   "below": 0.3
-  },
-  "market": null,
-  "market_median": null,
-  "kalshi_ticker": null,
-  "nowcast": null,
-  "reasoning": "Konsenzus 0,0 % po 0,2 %; bez dalších dat nemám důvod se od něj výrazně odchýlit.",
-  "impact": "Silné tržby při vysokých výnosech tlačí na akcie, slabé zvyšují obavy z recese a podporují sázky na uvolnění.",
-  "resolved": false
- },
- {
-  "id": "2026-12-16-core-retail-sales-m-m",
-  "title": "Core Retail Sales m/m",
-  "cz": "Core Retail Sales m/m",
-  "time": "2026-12-16T08:30:00-05:00",
-  "created": "2026-12-15T06:20+00:00",
-  "consensus": -0.1,
-  "consensus_raw": "-0.1%",
-  "previous": 0.6,
-  "forecast": -0.1,
-  "probs": {
-   "above": 0.35,
-   "inline": 0.35,
-   "below": 0.3
-  },
-  "market": null,
-  "market_median": null,
-  "kalshi_ticker": null,
-  "nowcast": null,
-  "reasoning": "Konsenzus -0,1 % po silných +0,6 %; po silném měsíci často následuje odraz nad konsenzus.",
-  "impact": "Překvapení nahoru by zvedlo výnosy a zatížilo Nasdaq a BTC; slabý údaj by tlak na sazby uvolnil.",
-  "resolved": false
- },
- {
   "id": "2026-12-15-ppi-m-m",
   "title": "PPI m/m",
   "cz": "Výrobní ceny PPI",
@@ -241,7 +195,15 @@
   "nowcast": null,
   "reasoning": "Bez dostupného trhu Kalshi a nowcastu vycházím z konsenzu -0,1 % a z ukotvení u minulých 0,3 %, které mírně zvyšuje šanci na vyšší číslo. Konsenzus nebyl ověřen web searchem.",
   "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo Nasdaq i krypto, nižší by tlak mírně uvolnilo.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": -0.1,
+  "ai_brier": 0.455,
+  "naive_brier": 0.375,
+  "market_brier": null,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-15-core-ppi-m-m",
@@ -264,6 +226,60 @@
   "nowcast": null,
   "reasoning": "Konsenzus 0,2 % je pod minulými 0,3 %, ekonomové se k minulé hodnotě obvykle táhnou, proto lehce vyšší p_above. Neověřeno web searchem.",
   "impact": "Překvapení nahoru by posílilo obavy z inflace a zvýšilo tlak na BTC a technologie.",
+  "resolved": true,
+  "outcome": "above",
+  "actual": 0.4,
+  "ai_brier": 0.755,
+  "naive_brier": 0.875,
+  "market_brier": null,
+  "hit": false,
+  "ai_err": 0.2,
+  "cons_err": 0.2
+ },
+ {
+  "id": "2026-12-16-retail-sales-m-m",
+  "title": "Retail Sales m/m",
+  "cz": "Maloobchodní tržby",
+  "time": "2026-12-16T08:30:00-05:00",
+  "created": "2026-12-15T19:39+00:00",
+  "consensus": 0.0,
+  "consensus_raw": "0.0%",
+  "previous": 0.2,
+  "forecast": 0.1,
+  "probs": {
+   "above": 0.35,
+   "inline": 0.4,
+   "below": 0.25
+  },
+  "market": null,
+  "market_median": null,
+  "kalshi_ticker": null,
+  "nowcast": null,
+  "reasoning": "Konsenzus 0,0 % (previews 0,0 až +0,1 %), minule 0,2 %; konsenzus se táhne k minulé hodnotě a levnější benzín tlačí headline dolů. Kalshi ani nowcast v kontextu chybí, odchylka od konsenzu je malá.",
+  "impact": "Silnější tržby při horkém PPI podpoří sázky na zvýšení sazeb Fedu a zatíží Nasdaq i BTC, slabší by tlak na výnosy uvolnily.",
+  "resolved": false
+ },
+ {
+  "id": "2026-12-16-core-retail-sales-m-m",
+  "title": "Core Retail Sales m/m",
+  "cz": "Core Retail Sales m/m",
+  "time": "2026-12-16T08:30:00-05:00",
+  "created": "2026-12-15T19:39+00:00",
+  "consensus": -0.1,
+  "consensus_raw": "-0.1%",
+  "previous": 0.6,
+  "forecast": 0.0,
+  "probs": {
+   "above": 0.4,
+   "inline": 0.3,
+   "below": 0.3
+  },
+  "market": null,
+  "market_median": null,
+  "kalshi_ticker": null,
+  "nowcast": null,
+  "reasoning": "Konsenzus -0,1 % je výrazně pod minulými +0,6 %, takže podle ukotvení skončí skutečnost spíš výš; previews se ale rozcházejí (RBC čeká control group +0,4 %). Jistota je nízká, ověřený konsenzus pro tento údaj chybí.",
+  "impact": "Údaj nad konsenzem zvýší výnosy (10Y 4,84 %) a tlak na technologie a krypto, pod konsenzem by je mírně podpořil.",
   "resolved": false
  }
 ]
