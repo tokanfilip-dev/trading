@@ -1,52 +1,248 @@
 {
- "date": "2026-12-14",
- "slot": "intraday-19",
- "email": "breaking",
- "reason": "Automatický spouštěč: Cardano -4,4 % od ranního emailu (0,1258 → 0,1202), nad prahem 4 % pro krypto.",
- "headline": "Cardano -4,4 % na 0,1202, nejníž za 90 dní",
- "summary": [
-  "ADA 0,1202 USD, -4,4 % od ranního emailu (0,1258), 5 dní -8,0 %.",
-  "BTC 46 689 (-2,6 % za 24 h), ETH 1 445, SOL 57,03; Fear & Greed 6.",
-  "Příčinu pádu ADA se přes web search nepodařilo ověřit; ceny platí k 19:30 UTC."
- ],
- "points": [
-  {
-   "asset": "ADA",
-   "title": "Cardano na 90denním minimu 0,1202",
-   "what": "ADA spadla z 0,1258 na 0,1202 USD (-4,4 %) a dotkla se minima za 30 i 90 dní. Specifická zpráva k Cardanu ověřena nebyla, celý krypto trh je v mínusu (BTC -2,6 %, extrémní strach 6).",
-   "why": "Pravděpodobně jde o plošný tlak na altcoiny před zítřejším PPI, ne o událost kolem Cardana; jistě to nevíme.",
-   "impact": "negativní"
-  }
- ],
- "forecasts": [
-  {
-   "asset": "ADA",
-   "direction": "down",
-   "probability": 0.42,
-   "range_low_pct": -14,
-   "range_high_pct": 12,
-   "reasoning": "Statistika říká down 44 % (RSI 25, pod všemi průměry); drží se jí, jen mírně snižuji kvůli přeprodanosti a mé historické přesebejistotě. Cena je na minimu 90 dní, odraz i prolomení jsou stejně možné.",
-   "invalidation": "Návrat nad MA20 (přibližně 0,134) by zpochybnil pokračování poklesu.",
-   "highlight": false
-  },
-  {
-   "asset": "BTC",
-   "direction": "down",
-   "probability": 0.4,
-   "range_low_pct": -10,
-   "range_high_pct": 9,
-   "reasoning": "Statistika říká down 40 % (n=113, medián -0,3 %); neodchyluji se, protože nemám nový důvod. Likvidace longů 15,1 M proti 3,0 M shortů ukazuje pokračující tlak.",
-   "invalidation": "Návrat nad 50 000 by oslabil medvědí scénář.",
-   "highlight": false
-  }
- ],
- "event_forecasts": [],
- "event_results": [],
- "strategy_changes": [],
- "watch_next": [
-  "PPI zítra 13:30 UTC",
-  "Maloobchodní tržby ve středu 13:30 UTC",
-  "BTC pod 46 000"
- ],
- "sources": []
+  "date": "2026-12-15",
+  "slot": "morning",
+  "email": "daily",
+  "reason": "Úterní ráno = daily; BTC -6,8 % a ETH -7,6 % za den při Fear & Greed 5 a PPI dnes odpoledne.",
+  "headline": "BTC -6,8 % na 44 203, krypto v kapitulaci; PPI dnes 14:30",
+  "summary": [
+    "BTC 44 203 (-6,8 % za 24 h), ETH 1 370 (-7,6 %); Fear & Greed 5, likvidace longů $37,9 M.",
+    "Indexy: S&P 500 6 985 (-1,15 %) a Nasdaq 100 25 952 (-1,37 %) po pondělní slabosti kolem Oracle a AI.",
+    "Dnes 14:30 SEČ PPI (konsenzus -0,1 %), zítra maloobchodní tržby; NVDA 123,62 pod 30denním minimem."
+  ],
+  "points": [
+    {
+      "asset": "BTC",
+      "title": "BTC pod 46 000 a u minima 30 dní",
+      "what": "BTC padl o 6,8 % na 44 203, těsně nad 30denním minimem 43 018. Longové likvidace na OKX $37,9 M proti shortům $2,9 M.",
+      "why": "Risk-off z AI výprodeje akcií a extrémní strach (F&G 5) zesilují likvidace; příčina podle titulků, nezávisle neověřená.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "NVDA",
+      "title": "Nvidia zastavila dodávky čipů do Číny",
+      "what": "Reuters podle zdrojů píše, že Nvidia zastavila dodávky AI čipů do Číny, i těch splňujících americká pravidla. NVDA je na 123,62, pod 30denním minimem 125,53.",
+      "why": "Ztráta čínské poptávky tlačí na celý čipový sektor.",
+      "impact": "negativní"
+    },
+    {
+      "asset": "SPX",
+      "title": "Pondělní slabost kolem Oracle a AI",
+      "what": "Podle titulků S&P 500 v pondělí klesl o cca 1 % kvůli obavám o financování AI infrastruktury (Oracle, IREN). VIX je 24,6.",
+      "why": "Obavy z návratnosti AI investic tlačí na technologie; zdroj jsou titulky, ne ověřená zpráva.",
+      "impact": "negativní"
+    }
+  ],
+  "forecasts": [
+    {
+      "asset": "BTC",
+      "direction": "down",
+      "probability": 0.4,
+      "range_low_pct": -14,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká down 41 %, držím se jí; Fear & Greed 5 a longové likvidace $37,9 M proti shortům $2,9 M tlačí dolů, kapitulace ale nese i riziko odrazu (up 39 %).",
+      "invalidation": "Denní návrat nad 50 000 nebo short squeeze s růstem open interestu by zrušil medvědí scénář.",
+      "highlight": true
+    },
+    {
+      "asset": "SPX",
+      "direction": "flat",
+      "probability": 0.4,
+      "range_low_pct": -3.5,
+      "range_high_pct": 3.5,
+      "reasoning": "Statistika říká flat 47 %, snižuji na 40 %: VIX 24,6, PPI dnes a tržby zítra a SPX minulý týden flat minul (-3,3 %). Pohyb nad ±2 % je u indexu vzácnější, směrový sklon nemám.",
+      "invalidation": "Silné PPI a výnos 10Y nad 5 % by vedly k poklesu pod -2 %; příznivá data k odrazu nad +2 %.",
+      "highlight": true
+    },
+    {
+      "asset": "NDX",
+      "direction": "flat",
+      "probability": 0.38,
+      "range_low_pct": -4,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 45 %, jdu níž (38 %): volatilita 2,6 %/den, AI výprodej a cena 8 % pod MA50. Down 28 % je stejně reálný jako up 29 %.",
+      "invalidation": "Výnos 10Y nad 5 % a slabé technologie (pokles pod -2 %) nebo odraz AI titulů nad +2 %.",
+      "highlight": true
+    },
+    {
+      "asset": "AAPL",
+      "direction": "flat",
+      "probability": 0.43,
+      "range_low_pct": -3.5,
+      "range_high_pct": 4,
+      "reasoning": "Statistika říká flat 46 %; nízká volatilita 1,3 %/den flat podporuje, snižuji o 3 b. kvůli slabému trhu.",
+      "invalidation": "Pohyb nad ±2 % při dalším výprodeji indexů nebo odrazu.",
+      "highlight": false
+    },
+    {
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -12,
+      "range_high_pct": 14,
+      "reasoning": "Statistika říká up 46 % (medián +1,6 %), RSI 19 dává šanci na odraz; jdu pod statistiku kvůli zastavení čínských dodávek (Reuters), volatilitě 8,6 %/den a mým slabým výsledkům u NVDA.",
+      "invalidation": "Prolomení 120 USD s další vlnou výprodeje čipů by odraz vyvrátilo.",
+      "highlight": true
+    },
+    {
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.38,
+      "range_low_pct": -5,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 40 %; RSI 26 napovídá odraz, ale minulý flat minul (-4,1 %) a trh je slabý.",
+      "invalidation": "Další výprodej technologií nad -2 % nebo odraz nad +2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "GOOGL",
+      "direction": "flat",
+      "probability": 0.36,
+      "range_low_pct": -6,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká flat 39 %; volatilita 3 %/den a minulý flat minul o -6,6 %, proto níž.",
+      "invalidation": "Pohyb nad ±2 % kterýmkoli směrem.",
+      "highlight": false
+    },
+    {
+      "asset": "AMZN",
+      "direction": "up",
+      "probability": 0.42,
+      "range_low_pct": -4,
+      "range_high_pct": 6,
+      "reasoning": "Statistika říká up 47 % (medián +1,6 %); AMZN drží nejlépe z velkých a je 1,3 % pod MA50. Snižuji o 5 b. kvůli makru (tržby zítra) a kalibraci.",
+      "invalidation": "Slabé maloobchodní tržby a pokles pod -2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -9,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 47 %; snižuji kvůli volatilitě 5 %/den, čínským omezením u čipů a 18 % pod MA50.",
+      "invalidation": "Další výprodej polovodičů, pokles pod -2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "AVGO",
+      "direction": "up",
+      "probability": 0.36,
+      "range_low_pct": -9,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká up 36 % (poměr up:down vyrovnaný, n=250); po +12 % za 5 dní a výsledcích 9.12. nemám směrový důvod.",
+      "invalidation": "Návrat pod MA50 (-4 %) při výprodeji čipů.",
+      "highlight": false
+    },
+    {
+      "asset": "META",
+      "direction": "down",
+      "probability": 0.38,
+      "range_low_pct": -9,
+      "range_high_pct": 5,
+      "reasoning": "Statistika říká down 37 % (medián -0,7 %); včerejší -4,1 % a RSI 65 při slabém trhu to potvrzují.",
+      "invalidation": "Udržení nad MA20 a odraz indexů nad +2 %.",
+      "highlight": false
+    },
+    {
+      "asset": "TSLA",
+      "direction": "up",
+      "probability": 0.38,
+      "range_low_pct": -10,
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká up 42 % vs. down 39 %, prakticky pat; níž kvůli volatilitě 4,6 %/den a slabému trhu, včerejší +3,8 % není obrat.",
+      "invalidation": "Uzavření pod 343 (30denní minimum) při rizikovém výprodeji.",
+      "highlight": false
+    },
+    {
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.52,
+      "range_low_pct": -2.5,
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika říká flat 79 % (volatilita 0,8 %/den), ale minulý flat 60 % minul (-2,7 %) a pásmo 55–65 % vyšlo jen 20 %, proto 52 %.",
+      "invalidation": "Pohyb nad ±2 % při širokém výprodeji trhu.",
+      "highlight": false
+    },
+    {
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.41,
+      "range_low_pct": -16,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká down 41 %, souhlasí; ETH je u 90denního minima 1 328, longové likvidace a F&G 5 tlačí dolů, odraz (up 39 %) zůstává reálný.",
+      "invalidation": "Zotavení BTC nad 46 000 a ETH nad 1 500.",
+      "highlight": true
+    },
+    {
+      "asset": "SOL",
+      "direction": "down",
+      "probability": 0.43,
+      "range_low_pct": -18,
+      "range_high_pct": 9,
+      "reasoning": "Statistika říká down 46 %; mírně pod ní kvůli riziku kapitulačního odrazu (RSI 24), SOL je u 30denního minima 54,94.",
+      "invalidation": "Odraz krypta nad +5 % při poklesu likvidací longů.",
+      "highlight": false
+    },
+    {
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.42,
+      "range_low_pct": -17,
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká down 44 % (up 43 %), skoro vyrovnané; směr down drží trend a extrémní strach, mírně níž kvůli odrazu.",
+      "invalidation": "Odraz celého krypta o +8 % u BTC.",
+      "highlight": false
+    }
+  ],
+  "event_forecasts": [
+    {
+      "id": "2026-12-15-ppi-m-m",
+      "forecast": "-0.1",
+      "p_above": 0.3,
+      "p_inline": 0.4,
+      "p_below": 0.3,
+      "reasoning": "Trh Kalshi ani nowcast v kontextu nejsou; konsenzus -0,1 % po minulých +0,3 % je výrazný pokles, konsenzus bývá ukotvený u minulé hodnoty, proto lehce na stranu nad.",
+      "impact": "Vyšší PPI by zvedlo výnosy (10Y 4,86 %) a zatížilo BTC i Nasdaq; nižší by dalo prostor odrazu."
+    },
+    {
+      "id": "2026-12-15-core-ppi-m-m",
+      "forecast": "0.2",
+      "p_above": 0.3,
+      "p_inline": 0.45,
+      "p_below": 0.25,
+      "reasoning": "Konsenzus 0,2 % po 0,3 %; bez trhu Kalshi se držím blízko konsenzu, mírně nad kvůli ukotvení.",
+      "impact": "Jádro nad 0,2 % by posílilo obavy z utahování a tlačilo na technologie a krypto."
+    },
+    {
+      "id": "2026-12-16-retail-sales-m-m",
+      "forecast": "0.0",
+      "p_above": 0.33,
+      "p_inline": 0.37,
+      "p_below": 0.3,
+      "reasoning": "Konsenzus 0,0 % po 0,2 %; bez dalších dat nemám důvod se od něj výrazně odchýlit.",
+      "impact": "Silné tržby při vysokých výnosech tlačí na akcie, slabé zvyšují obavy z recese a podporují sázky na uvolnění."
+    },
+    {
+      "id": "2026-12-16-core-retail-sales-m-m",
+      "forecast": "-0.1",
+      "p_above": 0.35,
+      "p_inline": 0.35,
+      "p_below": 0.3,
+      "reasoning": "Konsenzus -0,1 % po silných +0,6 %; po silném měsíci často následuje odraz nad konsenzus.",
+      "impact": "Překvapení nahoru by zvedlo výnosy a zatížilo Nasdaq a BTC; slabý údaj by tlak na sazby uvolnil."
+    }
+  ],
+  "event_results": [],
+  "strategy_changes": [],
+  "watch_next": [
+    "PPI dnes 14:30 SEČ (konsenzus -0,1 %, jádro 0,2 %)",
+    "BTC 44 000 a 30denní minimum 43 018",
+    "Maloobchodní tržby zítra 14:30 SEČ"
+  ],
+  "sources": [
+    {
+      "title": "Nvidia stops shipping US-approved AI chips to China (TimesLive/Reuters)",
+      "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/"
+    }
+  ]
 }

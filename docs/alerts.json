@@ -6,44 +6,28 @@
       "asset": "BTC",
       "dir": "below",
       "price": 44000,
-      "note": "Opora těsně nad dnešním minimem 43 906 a 30denním minimem 43 018; prolomení by znamenalo návrat kapitulace"
-    },
-    {
-      "id": "btc-above-52500",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 52500,
-      "note": "Odpor nad prolomenou 50 000; další kulatá hladina před MA50 (67 099)"
+      "note": "Opora těsně nad 30denním minimem 43 018; prolomení by znamenalo pokračování kapitulace (Fear & Greed 5)"
     },
     {
       "id": "btc-above-50000",
       "asset": "BTC",
       "dir": "above",
       "price": 50000,
-      "note": "Psychologická hladina, kterou BTC dnes ráno ztratil po testu 47 570; návrat nad ni by potvrdil odraz před CPI"
+      "note": "Psychologický odpor, který BTC ztratil 14.–15. 12.; návrat by potvrdil odraz"
     },
     {
       "id": "spx-below-6500",
       "asset": "SPX",
       "dir": "below",
       "price": 6500,
-      "note": "Další hladina po prolomení 7 000 (2026-12-14)",
-      "auto": true
+      "note": "Kulatá opora pod 30denním minimem 6 910; prolomení 6 910 by otevřelo cestu k 6 500"
     },
     {
       "id": "spx-above-7000",
       "asset": "SPX",
       "dir": "above",
       "price": 7000,
-      "note": "Návrat nad prolomenou hladinu 7 000",
-      "auto": true
-    },
-    {
-      "id": "spx-above-7600",
-      "asset": "SPX",
-      "dir": "above",
-      "price": 7600,
-      "note": "Návrat nad průměr 50 dní (7 569), konec korekce"
+      "note": "Návrat nad kulatých 7 000 (prolomeno 14. 12.); MA200 7 375 je další odpor"
     },
     {
       "id": "ndx-below-25000",
@@ -60,33 +44,25 @@
       "note": "Kulatý odpor nad prolomenou 26 000; zpět k průměrům 50 a 200 dní (28 390, 28 192) je ještě daleko"
     },
     {
-      "id": "ndx-above-29000",
-      "asset": "NDX",
-      "dir": "above",
-      "price": 29000,
-      "note": "Nad průměrem 50 dní (28 775), technologie zpět v trendu"
-    },
-    {
       "id": "eth-below-1300",
       "asset": "ETH",
       "dir": "below",
       "price": 1300,
-      "note": "Kulatá opora pod minimem za 90 dní (1 392), kde ETH dnes ráno testuje dno; RSI 16"
+      "note": "Kulatá opora těsně pod 90denním minimem 1 328; prolomení by znamenalo nová minima"
     },
     {
       "id": "eth-above-1400",
       "asset": "ETH",
       "dir": "above",
       "price": 1400,
-      "note": "Návrat nad prolomenou hladinu 1 400",
-      "auto": true
+      "note": "Návrat nad kulatých 1 400 (ETH 15. 12. ráno 1 370) by zmírnil tlak; 90denní minimum 1 328"
     },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
       "dir": "above",
       "price": 1500,
-      "note": "Kulatá hladina, pod kterou ETH dnes ráno klesl k minimu 1 401; návrat nad ni potvrdí odraz od 90denního minima"
+      "note": "Kulatá hladina, pod kterou ETH klesl; návrat nad ni potvrdí odraz od 90denního minima"
     },
     {
       "id": "nvda-below-120",
@@ -107,16 +83,14 @@
       "asset": "BTC",
       "dir": "below",
       "price": 42000,
-      "note": "Další hladina po prolomení 46 000 (2026-12-14)",
-      "auto": true
+      "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
       "id": "btc-above-46000",
       "asset": "BTC",
       "dir": "above",
       "price": 46000,
-      "note": "Návrat nad prolomenou hladinu 46 000",
-      "auto": true
+      "note": "Návrat nad ztracenou 46 000 by byl první znamením odrazu; MA20 je výrazně výš"
     }
   ],
   "hit": [
