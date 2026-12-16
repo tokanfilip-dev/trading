@@ -55,16 +55,14 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1200,
-      "note": "Další hladina po prolomení 1 350 (2026-12-16)",
-      "auto": true
+      "note": "Kulatá opora níž po prolomení 1 350 a novém 90denním minimu 1 324; prolomení by znamenalo další vlnu výprodeje"
     },
     {
       "id": "eth-above-1350",
       "asset": "ETH",
       "dir": "above",
       "price": 1350,
-      "note": "Návrat nad prolomenou hladinu 1 350",
-      "auto": true
+      "note": "Návrat nad prolomenou 1 350 (ETH 1 326, dnes -5 % od ranního emailu); první znamení odrazu od 90denního minima"
     },
     {
       "id": "eth-above-1500",
@@ -92,8 +90,7 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 120,
-      "note": "Návrat pod prolomenou hladinu 120,00",
-      "auto": true
+      "note": "Návrat pod 120 USD (NVDA 121,40, 30denní minimum 119,22); prolomení by otevřelo cestu k 115"
     },
     {
       "id": "btc-below-42000",

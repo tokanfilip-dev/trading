@@ -1,45 +1,56 @@
 {
   "date": "2026-12-16",
-  "slot": "intraday-13",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Automatický spouštěč: NVDA -3,6 % od ranního emailu a znovu pod hlídanou hladinou 120 USD.",
-  "headline": "NVIDIA znovu pod 120 USD, od rána -3,6 %",
+  "reason": "Automatický spouštěč: ETH -5,0 % od ranního emailu a pod hlídanou hladinou 1 350 USD (dnes ještě neohlášeno).",
+  "headline": "Ethereum pod 1 350 USD, nové 90denní minimum 1 324",
   "summary": [
-    "NVDA 119,22 USD, od ranního emailu -3,6 % (123,62 → 119,22).",
-    "RSI 20, cena 34 % pod průměrem 50 dní; hladinu 115 USD hlídám níž.",
-    "BTC 43 814 USD (-4,3 % za 24 h), Fear & Greed 6."
+    "ETH 1 326 USD, od ranního emailu -5,0 % (1 395 → 1 326), za 24 h -4,2 %.",
+    "ETH je 26 % pod průměrem 50 dní, RSI 29; hlídám 1 300 a 1 200.",
+    "BTC 43 107 USD (-4,2 % za 24 h), Fear & Greed 6, likvidace longů 23,2 M USD."
   ],
   "points": [
     {
-      "asset": "NVDA",
-      "title": "NVIDIA ztratila 120 USD",
-      "what": "NVDA je na 119,22 USD (-3,6 % od ranního emailu), tedy zpět pod kulatou hladinou 120, kterou ráno dobyla. Titulky zmiňují pomalejší platby zákazníků a pochybnosti o vedení firmy.",
-      "why": "Přesnou příčinu dnešního poklesu jsem nenašel, jde o pokračování prosincového výprodeje (RSI 20, 34 % pod MA50).",
+      "asset": "ETH",
+      "title": "Ethereum prolomil hladinu 1 350 USD",
+      "what": "ETH padl na 1 326 USD, tedy pod 24h minimum 1 350 a na nové 90denní minimum (dříve 1 328). Za 24 h OKX zlikvidoval longy za 23,2 M USD, shorty jen za 6,5 M.",
+      "why": "Padá celý krypto trh (BTC -4,2 %, Fear & Greed 6) a ETH jako slabší aktivum ztrácí víc; přesnou specifickou příčinu jsem dnes nenašel.",
       "impact": "negativní"
     }
   ],
   "forecasts": [
     {
-      "asset": "NVDA",
-      "direction": "up",
-      "probability": 0.4,
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.38,
       "range_low_pct": -15,
-      "range_high_pct": 15,
-      "reasoning": "Statistika říká up 46 % (medián +1,5 %), ale předpovědi NVDA mi dosud vycházely jen v 10 %; držím se pod statistikou kvůli trendu a volatilitě 8,6 %/den.",
-      "invalidation": "Uzavření pod 115 USD by oslabilo scénář odrazu.",
+      "range_high_pct": 13,
+      "reasoning": "Statistika říká down 42 % (medián -0,7 %); jdu mírně pod ni, protože moje předpovědi bývají přesebejisté a RSI 29 dává prostor pro odraz.",
+      "invalidation": "Návrat nad 1 350 USD a zavření nad ním by oslabilo scénář dalšího poklesu.",
+      "highlight": true
+    },
+    {
+      "asset": "BTC",
+      "direction": "down",
+      "probability": 0.38,
+      "range_low_pct": -14,
+      "range_high_pct": 12,
+      "reasoning": "Statistika říká down 41 % (medián -0,3 %); cena je těsně nad 30denním minimem 43 018 a RSI 26, takže odraz je stejně možný.",
+      "invalidation": "Návrat nad 46 000 USD by pokles zpochybnil.",
       "highlight": true
     }
   ],
   "event_forecasts": [],
   "event_results": [],
   "watch_next": [
-    "NVDA 115 USD (opora) a 120 USD (návrat)",
-    "BTC 43 018 (30denní minimum)"
+    "ETH 1 300 (opora) a 1 350 (návrat)",
+    "BTC 43 018 (30denní minimum)",
+    "Tržby v USA za listopad (výsledek jsem neověřil)"
   ],
   "sources": [
     {
-      "title": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay - Forbes",
-      "url": "https://www.forbes.com"
+      "title": "Kontext běhu intraday-15 (Coinbase, OKX)",
+      "url": "https://github.com/tokanfilip-dev/trading"
     }
   ]
 }
