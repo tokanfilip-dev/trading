@@ -1,70 +1,45 @@
 {
   "date": "2026-12-16",
-  "slot": "intraday-11",
+  "slot": "intraday-13",
   "email": "breaking",
-  "reason": "Automatický spouštěč: BTC klesl pod hlídanou hladinu 44 000 a do 2 h vyjdou maloobchodní tržby USA bez naší předpovědi.",
-  "headline": "Bitcoin pod 44 000 USD, za 2 hodiny tržby v USA",
+  "reason": "Automatický spouštěč: NVDA -3,6 % od ranního emailu a znovu pod hlídanou hladinou 120 USD.",
+  "headline": "NVIDIA znovu pod 120 USD, od rána -3,6 %",
   "summary": [
-    "BTC 43 965 USD (-3,0 % za 24 h), 30denní minimum 43 018 je 2 % pod cenou.",
-    "Likvidace longů na OKX 21,2 mil. vs. shortů 9,1 mil. USD; Fear & Greed 6.",
-    "Ve 13:30 UTC tržby USA: konsenzus 0,0 %, jádro -0,1 %; S&P 500 6 985, Nasdaq 100 25 952 (k 14. 12.)."
+    "NVDA 119,22 USD, od ranního emailu -3,6 % (123,62 → 119,22).",
+    "RSI 20, cena 34 % pod průměrem 50 dní; hladinu 115 USD hlídám níž.",
+    "BTC 43 814 USD (-4,3 % za 24 h), Fear & Greed 6."
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "Bitcoin prolomil hladinu 44 000",
-      "what": "BTC je na 43 965 USD (-3,0 % za 24 h), 24h minimum bylo 43 646 USD. Longy na OKX přišly o 21,2 mil. USD, shorty o 9,1 mil.",
-      "why": "Prolomení 30denního minima 43 018 by znamenalo pokračování kapitulace, při Fear & Greed 6 je ale možný i prudký odraz.",
+      "asset": "NVDA",
+      "title": "NVIDIA ztratila 120 USD",
+      "what": "NVDA je na 119,22 USD (-3,6 % od ranního emailu), tedy zpět pod kulatou hladinou 120, kterou ráno dobyla. Titulky zmiňují pomalejší platby zákazníků a pochybnosti o vedení firmy.",
+      "why": "Přesnou příčinu dnešního poklesu jsem nenašel, jde o pokračování prosincového výprodeje (RSI 20, 34 % pod MA50).",
       "impact": "negativní"
     }
   ],
   "forecasts": [
     {
-      "asset": "BTC",
-      "direction": "down",
-      "probability": 0.42,
-      "range_low_pct": -10,
-      "range_high_pct": 9,
-      "reasoning": "Statistika dává down 41 % (n=114, medián -0,3 %), trend a likvidace longů to podporují; extrémní strach a RSI 26 ale zvyšují riziko odrazu, proto jen malý odklon.",
-      "invalidation": "Návrat nad 46 000 USD by oslabil scénář dalšího poklesu.",
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.4,
+      "range_low_pct": -15,
+      "range_high_pct": 15,
+      "reasoning": "Statistika říká up 46 % (medián +1,5 %), ale předpovědi NVDA mi dosud vycházely jen v 10 %; držím se pod statistikou kvůli trendu a volatilitě 8,6 %/den.",
+      "invalidation": "Uzavření pod 115 USD by oslabilo scénář odrazu.",
       "highlight": true
-    },
-    {
-      "asset": "ETH",
-      "direction": "down",
-      "probability": 0.45,
-      "range_low_pct": -11,
-      "range_high_pct": 10,
-      "reasoning": "Statistika říká down 46 % a ETH je 4 % nad 90denním minimem 1 328; sleduje BTC.",
-      "invalidation": "Návrat nad 1 500 USD.",
-      "highlight": false
     }
   ],
-  "event_forecasts": [
-    {
-      "id": "2026-12-16-retail-sales-m-m",
-      "forecast": "0.0",
-      "p_above": 0.3,
-      "p_inline": 0.45,
-      "p_below": 0.25,
-      "reasoning": "Bez trhu Kalshi a nowcastu držím konsenzus 0,0 %; minulých 0,2 % dává jen lehký sklon nahoru.",
-      "impact": "Slabší údaj by podpořil sázky na uvolnění Fedu, ale potvrdil slabost spotřeby; krypto dnes reaguje hlavně na riziko."
-    },
-    {
-      "id": "2026-12-16-core-retail-sales-m-m",
-      "forecast": "-0.1",
-      "p_above": 0.3,
-      "p_inline": 0.45,
-      "p_below": 0.25,
-      "reasoning": "Konsenzus -0,1 % po 0,6 % minule vypadá jako návrat k normálu; bez dalších dat se neodchyluji.",
-      "impact": "Silné jádro nad 0,3 % by posílilo dolar a výnosy (DXY 106,3, 10Y 4,86 %) a tlačilo na BTC i technologie."
-    }
-  ],
+  "event_forecasts": [],
   "event_results": [],
   "watch_next": [
-    "BTC 30denní minimum 43 018",
-    "Tržby USA 13:30 UTC",
-    "BTC zpět nad 44 000 / 46 000"
+    "NVDA 115 USD (opora) a 120 USD (návrat)",
+    "BTC 43 018 (30denní minimum)"
   ],
-  "sources": []
+  "sources": [
+    {
+      "title": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay - Forbes",
+      "url": "https://www.forbes.com"
+    }
+  ]
 }

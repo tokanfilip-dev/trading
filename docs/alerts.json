@@ -83,8 +83,7 @@
       "asset": "NVDA",
       "dir": "above",
       "price": 120,
-      "note": "Návrat nad prolomenou hladinu 120,00",
-      "auto": true
+      "note": "Návrat nad prolomenou kulatou 120; cena ji dnes znovu ztratila (119,22), první znamení odrazu při RSI 20"
     },
     {
       "id": "btc-below-42000",
