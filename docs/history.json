@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-16T15:24+00:00",
+    "kind": "breaking",
+    "headline": "Ethereum pod 1 350 USD, nové 90denní minimum 1 324",
+    "summary": [
+      "ETH 1 326 USD, od ranního emailu -5,0 % (1 395 → 1 326), za 24 h -4,2 %.",
+      "ETH je 26 % pod průměrem 50 dní, RSI 29; hlídám 1 300 a 1 200.",
+      "BTC 43 107 USD (-4,2 % za 24 h), Fear & Greed 6, likvidace longů 23,2 M USD."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "Ethereum prolomil hladinu 1 350 USD",
+        "what": "ETH padl na 1 326 USD, tedy pod 24h minimum 1 350 a na nové 90denní minimum (dříve 1 328). Za 24 h OKX zlikvidoval longy za 23,2 M USD, shorty jen za 6,5 M.",
+        "why": "Padá celý krypto trh (BTC -4,2 %, Fear & Greed 6) a ETH jako slabší aktivum ztrácí víc; přesnou specifickou příčinu jsem dnes nenašel.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.38,
+        "range_low_pct": -15,
+        "range_high_pct": 13,
+        "reasoning": "Statistika říká down 42 % (medián -0,7 %); jdu mírně pod ni, protože moje předpovědi bývají přesebejisté a RSI 29 dává prostor pro odraz.",
+        "invalidation": "Návrat nad 1 350 USD a zavření nad ním by oslabilo scénář dalšího poklesu.",
+        "highlight": true
+      },
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.38,
+        "range_low_pct": -14,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká down 41 % (medián -0,3 %); cena je těsně nad 30denním minimem 43 018 a RSI 26, takže odraz je stejně možný.",
+        "invalidation": "Návrat nad 46 000 USD by pokles zpochybnil.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-16T13:42+00:00",
     "kind": "breaking",
     "headline": "NVIDIA znovu pod 120 USD, od rána -3,6 %",
