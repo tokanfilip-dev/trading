@@ -65,13 +65,6 @@
       "note": "Návrat nad prolomenou 1 350 (ETH 1 326, dnes -5 % od ranního emailu); první znamení odrazu od 90denního minima"
     },
     {
-      "id": "eth-above-1500",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1500,
-      "note": "Kulatá hladina, pod kterou ETH klesl; návrat nad ni potvrdí odraz od 90denního minima"
-    },
-    {
       "id": "nvda-below-115",
       "asset": "NVDA",
       "dir": "below",
@@ -90,8 +83,7 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 120,
-      "note": "Návrat pod prolomenou hladinu 120,00",
-      "auto": true
+      "note": "Návrat pod právě znovu dobytou hladinu 120; blízko 90denního minima 119,22, prolomení by znamenalo nová minima"
     },
     {
       "id": "btc-below-42000",
