@@ -79,11 +79,12 @@
       "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19"
     },
     {
-      "id": "nvda-below-120",
+      "id": "nvda-above-120",
       "asset": "NVDA",
-      "dir": "below",
+      "dir": "above",
       "price": 120,
-      "note": "Návrat pod právě znovu dobytou kulatou 120 by odraz zpochybnil"
+      "note": "Návrat nad prolomenou hladinu 120,00",
+      "auto": true
     },
     {
       "id": "btc-below-42000",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-120",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 120,
+      "note": "Návrat pod právě znovu dobytou kulatou 120 by odraz zpochybnil",
+      "hit_date": "2026-12-16",
+      "hit_price": 119.22
+    },
     {
       "id": "btc-below-44000",
       "asset": "BTC",
@@ -277,15 +287,6 @@
       "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak",
       "hit_date": "2026-12-09",
       "hit_price": 50681.6
-    },
-    {
-      "id": "btc-above-48000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 48000,
-      "note": "Kulatý odpor těsně nad cenou; včerejší zmar nad 48 000 neudržel, návrat by potvrdil odraz od minima 43 906",
-      "hit_date": "2026-12-09",
-      "hit_price": 48205.36
     }
   ]
 }
