@@ -2702,9 +2702,15 @@
       12
     ],
     "reasoning": "Statistika říká down 41 % (pod MA50 o 29,8 %, RSI 25), držím se jí; extrémní strach (5) a nízký funding odraz nevylučují, proto o bod níž.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 44520.33,
+    "change": -6.46,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-09-SPX",
@@ -2719,9 +2725,15 @@
       3
     ],
     "reasoning": "Statistika říká flat 47 %; o 2 body níž kvůli FOMC dnes a CPI zítra, které přidávají volatilitu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 6893.4599609375,
+    "change": -5.01,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-NDX",
@@ -2736,9 +2748,15 @@
       4
     ],
     "reasoning": "Statistika říká flat 45 %; o 3 body níž kvůli Broadcomu dnes večer a riziku čipového sektoru, NDX je 6,5 % pod MA50.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.45
+    "baseline_p": 0.45,
+    "price_end": 25728.478515625,
+    "change": -3.61,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-AAPL",
@@ -2753,9 +2771,15 @@
       4
     ],
     "reasoning": "Statistika říká flat 44 %, bez vlastní odchylky; nad MA50 a nízká volatilita.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 327.67999267578125,
+    "change": -7.45,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1936,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-NVDA",
@@ -2770,9 +2794,15 @@
       14
     ],
     "reasoning": "Statistika říká up 47 %, ale po minulém selhání (-17 %) a vyšetřování Megaspeed (Nvidia je svědek) stahuji o 9 bodů.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 119.22000122070312,
+    "change": -8.19,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-MSFT",
@@ -2787,9 +2817,15 @@
       5
     ],
     "reasoning": "Statistika říká flat 42 %, bez odchylky; po +4 % za den chybí další katalyzátor.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 422.2799987792969,
+    "change": -11.45,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-GOOGL",
@@ -2804,9 +2840,15 @@
       6
     ],
     "reasoning": "Statistika říká flat 38 %, rozdíly mezi směry jsou malé, bez odchylky.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 262.57000732421875,
+    "change": -7.72,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-AMZN",
@@ -2821,9 +2863,15 @@
       5
     ],
     "reasoning": "Statistika říká flat 48 %; o 2 body níž kvůli událostem tohoto týdne.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 250.8699951171875,
+    "change": -3.3,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.2116,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-TSM",
@@ -2838,9 +2886,15 @@
       12
     ],
     "reasoning": "Statistika říká up 48 % (16,6 % pod MA50), ale o 8 bodů níž kvůli Broadcomu dnes a exportním rizikům čipů; minule jsem minul o -10,8 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 317.4100036621094,
+    "change": -5.99,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-AVGO",
@@ -2855,9 +2909,15 @@
       13
     ],
     "reasoning": "Statistika říká up 44 %; o 6 bodů níž, protože výsledky Q4 po zavření dnes jsou binární událost (konsenzus tržeb ~34,9 mld. USD).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.44
+    "baseline_p": 0.44,
+    "price_end": 349.95001220703125,
+    "change": 12.15,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3844,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-09-META",
@@ -2872,9 +2932,15 @@
       6
     ],
     "reasoning": "Statistika říká flat 36 %, držím se jí; cena je 5,9 % nad MA20, ale jen na MA50.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.36
+    "baseline_p": 0.36,
+    "price_end": 657.719970703125,
+    "change": -0.44,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3844,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-09-TSLA",
@@ -2889,9 +2955,15 @@
       8
     ],
     "reasoning": "Statistika říká up 42 %, ale odchyluji se: zrušená fúze se SpaceX (TSLA -12 % v den zprávy podle SCMP) a analytici zmiňují 300 USD.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 366.17999267578125,
+    "change": 0.41,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-BRK.B",
@@ -2906,9 +2978,15 @@
       3
     ],
     "reasoning": "Statistika říká flat 74 %; stahuji na 68 % kvůli makro událostem tohoto týdne a po minulé nejistotě kolem titulků.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.74
+    "baseline_p": 0.74,
+    "price_end": 554.25,
+    "change": -4.0,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.4624,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-ETH",
@@ -2923,9 +3001,15 @@
       12
     ],
     "reasoning": "Statistika říká down 42 % (pod MA50 o 27 %, RSI 26), beze změny.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 1388.42,
+    "change": -2.15,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.3364,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-09-SOL",
@@ -2940,9 +3024,15 @@
       14
     ],
     "reasoning": "Statistika je nerozhodná (up 41 %, down 41 %); volím down podle trendu a BTC, který ji vede.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 55.05,
+    "change": -7.63,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-09-ADA",
@@ -2957,9 +3047,15 @@
       10
     ],
     "reasoning": "Statistika říká down 49 % (medián -1,7 %); o 2 body níž kvůli extrémnímu strachu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.49
+    "baseline_p": 0.49,
+    "price_end": 0.1201,
+    "change": -5.71,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.2809,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-10-BTC",

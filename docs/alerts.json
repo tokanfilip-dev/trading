@@ -65,11 +65,20 @@
       "note": "Kulatá hladina, pod kterou ETH klesl; návrat nad ni potvrdí odraz od 90denního minima"
     },
     {
-      "id": "nvda-below-120",
+      "id": "nvda-below-115",
       "asset": "NVDA",
       "dir": "below",
+      "price": 115,
+      "note": "Další hladina po prolomení 120,00 (2026-12-16)",
+      "auto": true
+    },
+    {
+      "id": "nvda-above-120",
+      "asset": "NVDA",
+      "dir": "above",
       "price": 120,
-      "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje"
+      "note": "Návrat nad prolomenou hladinu 120,00",
+      "auto": true
     },
     {
       "id": "nvda-above-135",
@@ -94,6 +103,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-120",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 120,
+      "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje",
+      "hit_date": "2026-12-16",
+      "hit_price": 119.22
+    },
     {
       "id": "eth-above-1400",
       "asset": "ETH",
@@ -270,15 +288,6 @@
       "auto": true,
       "hit_date": "2026-12-08",
       "hit_price": 130.87
-    },
-    {
-      "id": "nvda-below-130",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 130,
-      "note": "Blízko minima za 30 dní (125,53), další opora po propadu pod 140",
-      "hit_date": "2026-12-07",
-      "hit_price": 129.19
     }
   ]
 }
