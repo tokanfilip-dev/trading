@@ -69,31 +69,21 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 115,
-      "note": "Další hladina po prolomení 120,00 (2026-12-16)",
-      "auto": true
+      "note": "Opora pod 30denním minimem 123,62 a kulatá hladina; prolomení by otevřelo cestu k dalším minimům"
     },
     {
       "id": "nvda-above-130",
       "asset": "NVDA",
       "dir": "above",
       "price": 130,
-      "note": "Další hladina po prolomení 120,00 (2026-12-16)",
-      "auto": true
+      "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19"
     },
     {
       "id": "nvda-below-120",
       "asset": "NVDA",
       "dir": "below",
       "price": 120,
-      "note": "Návrat pod prolomenou hladinu 120,00",
-      "auto": true
-    },
-    {
-      "id": "nvda-above-135",
-      "asset": "NVDA",
-      "dir": "above",
-      "price": 135,
-      "note": "Návrat nad 135 (nad 30denním minimem 125,53 a kulatým 130) by zmírnil výprodej"
+      "note": "Návrat pod právě znovu dobytou kulatou 120 by odraz zpochybnil"
     },
     {
       "id": "btc-below-42000",
