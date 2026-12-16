@@ -112,13 +112,14 @@
     "alert:eth-above-1400:2026-12-15",
     "move:ADA:2026-12-15:up",
     "alert:nvda-above-120:2026-12-16",
-    "alert:btc-below-44000:2026-12-16"
+    "alert:btc-below-44000:2026-12-16",
+    "alert:nvda-below-120:2026-12-16",
+    "move:NVDA:2026-12-16:down"
   ],
   "last_sent": "2026-12-16",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-06-intraday-15",
     "2026-12-07-morning",
     "2026-12-07-intraday-15",
     "2026-12-07-intraday-17",
@@ -147,7 +148,8 @@
     "2026-12-15-intraday-13",
     "2026-12-15-intraday-19",
     "2026-12-16-morning",
-    "2026-12-16-intraday-11"
+    "2026-12-16-intraday-11",
+    "2026-12-16-intraday-13"
   ],
   "sent_log": [
     {
@@ -407,6 +409,12 @@
       "slot": "intraday-11",
       "kind": "breaking",
       "headline": "Bitcoin pod 44 000 USD, za 2 hodiny tržby v USA"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "intraday-13",
+      "kind": "breaking",
+      "headline": "NVIDIA znovu pod 120 USD, od rána -3,6 %"
     }
   ],
   "morning_prices": {

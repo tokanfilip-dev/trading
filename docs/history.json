@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-16T13:42+00:00",
+    "kind": "breaking",
+    "headline": "NVIDIA znovu pod 120 USD, od rána -3,6 %",
+    "summary": [
+      "NVDA 119,22 USD, od ranního emailu -3,6 % (123,62 → 119,22).",
+      "RSI 20, cena 34 % pod průměrem 50 dní; hladinu 115 USD hlídám níž.",
+      "BTC 43 814 USD (-4,3 % za 24 h), Fear & Greed 6."
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "NVIDIA ztratila 120 USD",
+        "what": "NVDA je na 119,22 USD (-3,6 % od ranního emailu), tedy zpět pod kulatou hladinou 120, kterou ráno dobyla. Titulky zmiňují pomalejší platby zákazníků a pochybnosti o vedení firmy.",
+        "why": "Přesnou příčinu dnešního poklesu jsem nenašel, jde o pokračování prosincového výprodeje (RSI 20, 34 % pod MA50).",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -15,
+        "range_high_pct": 15,
+        "reasoning": "Statistika říká up 46 % (medián +1,5 %), ale předpovědi NVDA mi dosud vycházely jen v 10 %; držím se pod statistikou kvůli trendu a volatilitě 8,6 %/den.",
+        "invalidation": "Uzavření pod 115 USD by oslabilo scénář odrazu.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-16T11:34+00:00",
     "kind": "breaking",
     "headline": "Bitcoin pod 44 000 USD, za 2 hodiny tržby v USA",
