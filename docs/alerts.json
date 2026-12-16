@@ -73,11 +73,19 @@
       "auto": true
     },
     {
-      "id": "nvda-above-120",
+      "id": "nvda-above-130",
       "asset": "NVDA",
       "dir": "above",
+      "price": 130,
+      "note": "Další hladina po prolomení 120,00 (2026-12-16)",
+      "auto": true
+    },
+    {
+      "id": "nvda-below-120",
+      "asset": "NVDA",
+      "dir": "below",
       "price": 120,
-      "note": "Návrat nad prolomenou hladinu 120,00",
+      "note": "Návrat pod prolomenou hladinu 120,00",
       "auto": true
     },
     {
@@ -103,6 +111,16 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-120",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 120,
+      "note": "Návrat nad prolomenou hladinu 120,00",
+      "auto": true,
+      "hit_date": "2026-12-16",
+      "hit_price": 123.62
+    },
     {
       "id": "nvda-below-120",
       "asset": "NVDA",
@@ -278,16 +296,6 @@
       "note": "Cena je těsně nad 130; návrat pod ni by znamenal test minima 125,53 (30 dní)",
       "hit_date": "2026-12-08",
       "hit_price": 129.81
-    },
-    {
-      "id": "nvda-above-130",
-      "asset": "NVDA",
-      "dir": "above",
-      "price": 130,
-      "note": "Návrat nad prolomenou hladinu 130,00",
-      "auto": true,
-      "hit_date": "2026-12-08",
-      "hit_price": 130.87
     }
   ]
 }
