@@ -119,13 +119,13 @@
     "alert:nvda-above-120:2026-12-16",
     "TSM:2026-12-16",
     "move:AVGO:2026-12-16:up",
-    "move:ETH:2026-12-16:down"
+    "move:ETH:2026-12-16:down",
+    "alert:nvda-above-120:2026-12-16"
   ],
   "last_sent": "2026-12-16",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-07-intraday-15",
     "2026-12-07-intraday-17",
     "2026-12-08-morning",
     "2026-12-08-intraday-17",
@@ -154,7 +154,8 @@
     "2026-12-16-morning",
     "2026-12-16-intraday-11",
     "2026-12-16-intraday-13",
-    "2026-12-16-intraday-15"
+    "2026-12-16-intraday-15",
+    "2026-12-16-intraday-19"
   ],
   "sent_log": [
     {
@@ -426,6 +427,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Ethereum pod 1 350 USD, nové 90denní minimum 1 324"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "intraday-19",
+      "kind": "breaking",
+      "headline": "NVIDIA zpět nad 120 USD: 122,25, den +2,5 %"
     }
   ],
   "morning_prices": {
