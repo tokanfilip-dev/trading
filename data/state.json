@@ -110,13 +110,13 @@
     "BTC:2026-12-15",
     "ETH:2026-12-15",
     "alert:eth-above-1400:2026-12-15",
-    "move:ADA:2026-12-15:up"
+    "move:ADA:2026-12-15:up",
+    "alert:nvda-above-120:2026-12-16"
   ],
-  "last_sent": "2026-12-15",
+  "last_sent": "2026-12-16",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-06-intraday-11",
     "2026-12-06-intraday-13",
     "2026-12-06-intraday-15",
     "2026-12-07-morning",
@@ -145,7 +145,8 @@
     "2026-12-14-intraday-19",
     "2026-12-15-morning",
     "2026-12-15-intraday-13",
-    "2026-12-15-intraday-19"
+    "2026-12-15-intraday-19",
+    "2026-12-16-morning"
   ],
   "sent_log": [
     {
@@ -393,6 +394,12 @@
       "slot": "intraday-19",
       "kind": "breaking",
       "headline": "ADA +4,1 % od rána na 0,1219, krypto jinak dál slabé"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "Krypto v extrémním strachu, dnes tržby v USA a NVDA nad 120 USD"
     }
   ],
   "morning_prices": {

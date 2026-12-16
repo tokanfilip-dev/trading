@@ -1,5 +1,200 @@
 [
   {
+    "generated": "2026-12-16T06:35+00:00",
+    "kind": "daily",
+    "headline": "Krypto v extrémním strachu, dnes tržby v USA a NVDA nad 120 USD",
+    "summary": [
+      "BTC 44 430 USD (+1,8 % za 24 h), Fear & Greed 6, pořád 29 % pod MA50.",
+      "S&P 500 6 985 (-1,2 %) a Nasdaq 100 25 952 (-1,4 %): technologie tlačí AI obavy a VIX 24,6.",
+      "Dnes 14:30 CET maloobchodní tržby USA, konsenzus 0,0 %; NVDA se vrátila nad hlídaných 120 USD."
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "NVIDIA se vrací nad hladinu 120",
+        "what": "Akcie je na 123,62 USD (-3,1 % za den), RSI 19 a 32 % pod MA50. Titulky řeší slabší pozici v Číně a zprávy o CEO.",
+        "why": "Extrémně přeprodaná technologie láká k odrazu, zprávy ale dál tlačí na cenu.",
+        "impact": "negativní"
+      },
+      {
+        "asset": "BTC",
+        "title": "Bitcoin drží u 44 000",
+        "what": "BTC je na 44 430 USD, 24h rozpětí 43 646–46 130; likvidace longů 15,4 mil. a shortů 15,0 mil. USD na OKX. Funding je záporný.",
+        "why": "Záporný funding a extrémní strach historicky předcházejí odrazům, trend ale zůstává dolů.",
+        "impact": "neutrální"
+      },
+      {
+        "asset": "SPX",
+        "title": "Akcie pod tlakem AI obav a Fedu",
+        "what": "Futures po nedávné ztrátě rostou; titulky zmiňují AI obavy a jestrábí výhled Fedu. Výnos 10leté 4,86 %, dolar 106.",
+        "why": "Vysoké výnosy a silný dolar tlačí na ocenění technologií.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká down 41 %, držím se jí; extrémní strach (6) a záporný funding odraz nevylučují, proto nejdu výš.",
+        "invalidation": "Uzavření nad 46 000 a návrat nad MA20 by oslabil medvědí scénář.",
+        "highlight": true
+      },
+      {
+        "asset": "SPX",
+        "direction": "flat",
+        "probability": 0.42,
+        "range_low_pct": -4,
+        "range_high_pct": 4,
+        "reasoning": "Statistika říká flat 47 %; o 5 bodů níž, protože 'flat' minule minul a VIX 24,6 je vysoko.",
+        "invalidation": "Zavření pod 6 910 (30denní minimum) by potvrdilo další pokles.",
+        "highlight": true
+      },
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.42,
+        "range_low_pct": -5,
+        "range_high_pct": 5,
+        "reasoning": "Statistika říká flat 45 %; o 3 body níž kvůli volatilitě 2,6 %/den a ceně 8 % pod MA50.",
+        "invalidation": "Prolomení 25 000 by znamenalo pokles nad ±2 %.",
+        "highlight": true
+      },
+      {
+        "asset": "AAPL",
+        "direction": "flat",
+        "probability": 0.42,
+        "range_low_pct": -5,
+        "range_high_pct": 5,
+        "reasoning": "Statistika říká flat 46 %; stahuji o 4 body po minulém minutí o -7,5 %.",
+        "invalidation": "Pokles pod 331,90 (30denní minimum) by znamenal další slabost.",
+        "highlight": false
+      },
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -14,
+        "range_high_pct": 14,
+        "reasoning": "Statistika říká up 46 %, RSI 19 naznačuje odraz; po minulých minutích a zprávách o Huangovi stahuji o 6 bodů.",
+        "invalidation": "Pád pod 115 USD by odraz zpochybnil.",
+        "highlight": true
+      },
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.38,
+        "range_low_pct": -6,
+        "range_high_pct": 6,
+        "reasoning": "Statistika říká flat 40 %, bez odchylky; RSI 26 po -11 % hrozí odrazem i dalším poklesem.",
+        "invalidation": "Pokles pod 420 USD by potvrdil trend dolů.",
+        "highlight": false
+      },
+      {
+        "asset": "GOOGL",
+        "direction": "flat",
+        "probability": 0.37,
+        "range_low_pct": -7,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká flat 39 %, rozdíly mezi směry jsou malé, bez odchylky.",
+        "invalidation": "Zavření pod 265 USD (30denní minimum) by znamenalo pokles.",
+        "highlight": false
+      },
+      {
+        "asset": "AMZN",
+        "direction": "up",
+        "probability": 0.44,
+        "range_low_pct": -6,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká up 47 %; cena je u MA50 a MA200, o 3 body níž kvůli makro událostem.",
+        "invalidation": "Pokles pod 244 USD by statistiku vyvrátil.",
+        "highlight": false
+      },
+      {
+        "asset": "TSM",
+        "direction": "up",
+        "probability": 0.42,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 47 %, ale cena je 18 % pod MA50 a čipový sektor je pod tlakem; o 5 bodů níž.",
+        "invalidation": "Pokles pod 318 USD (30denní minimum) by odraz zrušil.",
+        "highlight": false
+      },
+      {
+        "asset": "AVGO",
+        "direction": "up",
+        "probability": 0.36,
+        "range_low_pct": -12,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká up 36 %, ale down má stejně; po +12 % za týden se držím statistiky.",
+        "invalidation": "Návrat pod MA50 (334) by znamenal ztrátu momenta.",
+        "highlight": false
+      },
+      {
+        "asset": "META",
+        "direction": "down",
+        "probability": 0.37,
+        "range_low_pct": -8,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká down 37 % (medián -0,7 %); po -4,1 % za den a RSI 65 se jí držím.",
+        "invalidation": "Zavření nad 687 USD by statistiku vyvrátilo.",
+        "highlight": false
+      },
+      {
+        "asset": "TSLA",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -11,
+        "range_high_pct": 11,
+        "reasoning": "Statistika říká up 42 %; volatilita 4,6 %/den, o 2 body níž.",
+        "invalidation": "Pokles pod 344 USD (30denní minimum) by znamenal pokles.",
+        "highlight": false
+      },
+      {
+        "asset": "BRK.B",
+        "direction": "flat",
+        "probability": 0.65,
+        "range_low_pct": -3,
+        "range_high_pct": 3,
+        "reasoning": "Statistika říká flat 79 %, ale minule jsem minul o -4 %; stahuji na 65 %.",
+        "invalidation": "Pohyb nad ±2 % by znamenal změnu režimu nízké volatility.",
+        "highlight": false
+      },
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.44,
+        "range_low_pct": -14,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká down 46 %, 2 body níž kvůli extrémnímu strachu a ceně u 90denního minima 1 328.",
+        "invalidation": "Návrat nad 1 500 by zrušil medvědí scénář.",
+        "highlight": false
+      },
+      {
+        "asset": "SOL",
+        "direction": "down",
+        "probability": 0.44,
+        "range_low_pct": -14,
+        "range_high_pct": 14,
+        "reasoning": "Statistika říká down 46 %, 2 body níž kvůli RSI 25 a možnému odrazu.",
+        "invalidation": "Cena nad 60 USD by znamenala odraz.",
+        "highlight": false
+      },
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -14,
+        "range_high_pct": 12,
+        "reasoning": "Statistika říká down 44 % (obecně 50 %), 2 body níž kvůli extrémnímu strachu.",
+        "invalidation": "Návrat nad 0,13 by oslabil pokles.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-15T19:43+00:00",
     "kind": "breaking",
     "headline": "ADA +4,1 % od rána na 0,1219, krypto jinak dál slabé",

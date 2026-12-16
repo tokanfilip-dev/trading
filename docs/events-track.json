@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:43+00:00",
+ "updated": "2026-12-16T06:35+00:00",
  "stats": {
   "resolved": 7,
   "open": 2,
@@ -68,16 +68,16 @@
    "cz": "Maloobchodní tržby",
    "time": "2026-12-16T08:30:00-05:00",
    "consensus_raw": "0.0%",
-   "forecast": 0.1,
+   "forecast": 0.0,
    "probs": {
-    "above": 0.35,
-    "inline": 0.4,
+    "above": 0.3,
+    "inline": 0.45,
     "below": 0.25
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Konsenzus 0,0 % (previews 0,0 až +0,1 %), minule 0,2 %; konsenzus se táhne k minulé hodnotě a levnější benzín tlačí headline dolů. Kalshi ani nowcast v kontextu chybí, odchylka od konsenzu je malá.",
-   "impact": "Silnější tržby při horkém PPI podpoří sázky na zvýšení sazeb Fedu a zatíží Nasdaq i BTC, slabší by tlak na výnosy uvolnily.",
+   "reasoning": "Konsenzus 0,0 % po 0,2 %; bez Kalshi a nowcastu držím blízko konsenzu.",
+   "impact": "Silnější tržby zvednou výnosy a zatíží technologie a BTC, slabší podpoří naději na uvolnění.",
    "resolved": false,
    "outcome": null,
    "actual": null,
@@ -91,14 +91,14 @@
    "consensus_raw": "-0.1%",
    "forecast": 0.0,
    "probs": {
-    "above": 0.4,
-    "inline": 0.3,
-    "below": 0.3
+    "above": 0.35,
+    "inline": 0.4,
+    "below": 0.25
    },
    "market": null,
    "nowcast": null,
-   "reasoning": "Konsenzus -0,1 % je výrazně pod minulými +0,6 %, takže podle ukotvení skončí skutečnost spíš výš; previews se ale rozcházejí (RBC čeká control group +0,4 %). Jistota je nízká, ověřený konsenzus pro tento údaj chybí.",
-   "impact": "Údaj nad konsenzem zvýší výnosy (10Y 4,84 %) a tlak na technologie a krypto, pod konsenzem by je mírně podpořil.",
+   "reasoning": "Konsenzus -0,1 % po 0,6 %; odhady bývají ukotvené u minulé hodnoty, proto lehce nahoru.",
+   "impact": "Údaj nad konsenzem by zvedl výnosy a tlačil na Nasdaq i krypto.",
    "resolved": false,
    "outcome": null,
    "actual": null,
