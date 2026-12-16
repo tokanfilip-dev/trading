@@ -86,11 +86,12 @@
       "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19"
     },
     {
-      "id": "nvda-below-120",
+      "id": "nvda-above-120",
       "asset": "NVDA",
-      "dir": "below",
+      "dir": "above",
       "price": 120,
-      "note": "Návrat pod 120 USD (NVDA 121,40, 30denní minimum 119,22); prolomení by otevřelo cestu k 115"
+      "note": "Návrat nad prolomenou hladinu 120,00",
+      "auto": true
     },
     {
       "id": "btc-below-42000",
@@ -108,6 +109,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-120",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 120,
+      "note": "Návrat pod 120 USD (NVDA 121,40, 30denní minimum 119,22); prolomení by otevřelo cestu k 115",
+      "hit_date": "2026-12-16",
+      "hit_price": 118.8602
+    },
     {
       "id": "nvda-above-120",
       "asset": "NVDA",
@@ -284,15 +294,6 @@
       "note": "Kulatá hladina, kolem které ETH dnes osciluje; návrat pod ni by odraz zpochybnil (hlídá se směr nad)",
       "hit_date": "2026-12-09",
       "hit_price": 1509.58
-    },
-    {
-      "id": "eth-below-1500",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1500,
-      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil",
-      "hit_date": "2026-12-09",
-      "hit_price": 1499.29
     }
   ]
 }
