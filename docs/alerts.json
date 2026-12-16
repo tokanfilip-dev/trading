@@ -2,11 +2,12 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-below-44000",
+      "id": "btc-above-44000",
       "asset": "BTC",
-      "dir": "below",
+      "dir": "above",
       "price": 44000,
-      "note": "Opora těsně nad 30denním minimem 43 018; prolomení by znamenalo pokračování kapitulace (Fear & Greed 5)"
+      "note": "Návrat nad prolomenou hladinu 44 000",
+      "auto": true
     },
     {
       "id": "btc-above-50000",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "btc-below-44000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 44000,
+      "note": "Opora těsně nad 30denním minimem 43 018; prolomení by znamenalo pokračování kapitulace (Fear & Greed 5)",
+      "hit_date": "2026-12-16",
+      "hit_price": 43965.4
+    },
     {
       "id": "nvda-above-120",
       "asset": "NVDA",
@@ -277,15 +287,6 @@
       "note": "Kulatý odpor těsně nad cenou; včerejší zmar nad 48 000 neudržel, návrat by potvrdil odraz od minima 43 906",
       "hit_date": "2026-12-09",
       "hit_price": 48205.36
-    },
-    {
-      "id": "nvda-below-130",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 130,
-      "note": "Cena je těsně nad 130; návrat pod ni by znamenal test minima 125,53 (30 dní)",
-      "hit_date": "2026-12-08",
-      "hit_price": 129.81
     }
   ]
 }
