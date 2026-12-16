@@ -6,8 +6,7 @@
       "asset": "BTC",
       "dir": "above",
       "price": 44000,
-      "note": "Návrat nad prolomenou hladinu 44 000",
-      "auto": true
+      "note": "Návrat nad prolomenou 44 000 (cena 43 965); MA20 je výrazně výš, první znamení odrazu"
     },
     {
       "id": "btc-above-50000",
