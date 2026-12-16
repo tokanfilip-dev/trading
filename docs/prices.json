@@ -1,229 +1,229 @@
 {
-  "updated": "2026-12-16T13:39+00:00",
+  "updated": "2026-12-16T15:21+00:00",
   "prices": {
     "BTC": {
-      "price": 43813.7,
-      "d1": -4.27,
+      "price": 43107.15,
+      "d1": -4.22,
       "date": "2026-12-16"
     },
     "SPX": {
-      "price": 6893.4599609375,
-      "d1": -1.3,
-      "date": "2026-12-15"
+      "price": 6932.240234375,
+      "d1": 0.56,
+      "date": "2026-12-16"
     },
     "NDX": {
-      "price": 25728.48046875,
-      "d1": -0.86,
-      "date": "2026-12-15"
+      "price": 26111.8984375,
+      "d1": 1.49,
+      "date": "2026-12-16"
     },
     "AAPL": {
-      "price": 327.67999267578125,
-      "d1": -1.5,
-      "date": "2026-12-15"
+      "price": 327.07000732421875,
+      "d1": -0.19,
+      "date": "2026-12-16"
     },
     "NVDA": {
-      "price": 119.22000122070312,
-      "d1": -3.56,
-      "date": "2026-12-15"
+      "price": 121.4000015258789,
+      "d1": 1.83,
+      "date": "2026-12-16"
     },
     "MSFT": {
-      "price": 422.2799987792969,
-      "d1": -1.38,
-      "date": "2026-12-15"
+      "price": 421.8398132324219,
+      "d1": -0.1,
+      "date": "2026-12-16"
     },
     "GOOGL": {
-      "price": 262.57000732421875,
-      "d1": -1.51,
-      "date": "2026-12-15"
+      "price": 262.6050109863281,
+      "d1": 0.01,
+      "date": "2026-12-16"
     },
     "AMZN": {
-      "price": 250.8699951171875,
-      "d1": -0.95,
-      "date": "2026-12-15"
+      "price": 248.6999969482422,
+      "d1": -0.86,
+      "date": "2026-12-16"
     },
     "TSM": {
-      "price": 317.4100036621094,
-      "d1": -1.79,
-      "date": "2026-12-15"
+      "price": 330.5950012207031,
+      "d1": 4.15,
+      "date": "2026-12-16"
     },
     "AVGO": {
-      "price": 349.95001220703125,
-      "d1": 0.53,
-      "date": "2026-12-15"
+      "price": 361.6199951171875,
+      "d1": 3.33,
+      "date": "2026-12-16"
     },
     "META": {
-      "price": 657.719970703125,
-      "d1": -0.22,
-      "date": "2026-12-15"
+      "price": 677.989990234375,
+      "d1": 3.08,
+      "date": "2026-12-16"
     },
     "TSLA": {
-      "price": 366.17999267578125,
-      "d1": 1.0,
-      "date": "2026-12-15"
+      "price": 365.4599914550781,
+      "d1": -0.2,
+      "date": "2026-12-16"
     },
     "BRK.B": {
-      "price": 554.25,
-      "d1": -1.27,
-      "date": "2026-12-15"
+      "price": 553.4100952148438,
+      "d1": -0.15,
+      "date": "2026-12-16"
     },
     "ETH": {
-      "price": 1368.68,
-      "d1": -2.03,
+      "price": 1325.65,
+      "d1": -4.2,
       "date": "2026-12-16"
     },
     "SOL": {
-      "price": 55.05,
-      "d1": -2.13,
+      "price": 54.4,
+      "d1": -1.63,
       "date": "2026-12-16"
     },
     "ADA": {
-      "price": 0.11982,
-      "d1": -2.12,
+      "price": 0.11871,
+      "d1": -1.28,
       "date": "2026-12-16"
     }
   },
   "tech": {
     "BTC": {
-      "vs_ma20": -13.5,
-      "vs_ma50": -29.5,
-      "vs_ma200": -36.7,
-      "mom20": -27.6,
+      "vs_ma20": -14.8,
+      "vs_ma50": -30.7,
+      "vs_ma200": -37.8,
+      "mom20": -28.8,
       "rsi": 26.0,
       "vol": 5.0,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "SPX": {
-      "vs_ma20": -4.4,
-      "vs_ma50": -7.8,
-      "vs_ma200": -6.5,
-      "mom20": -7.1,
-      "rsi": 32.0,
+      "vs_ma20": -3.6,
+      "vs_ma50": -7.1,
+      "vs_ma200": -6.0,
+      "mom20": -5.6,
+      "rsi": 36.0,
       "vol": 1.7,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "NDX": {
-      "vs_ma20": -3.2,
-      "vs_ma50": -8.4,
-      "vs_ma200": -8.8,
-      "mom20": -5.4,
-      "rsi": 45.0,
+      "vs_ma20": -1.6,
+      "vs_ma50": -6.7,
+      "vs_ma200": -7.4,
+      "mom20": -3.3,
+      "rsi": 51.0,
       "vol": 2.6,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "AAPL": {
-      "vs_ma20": -5.8,
-      "vs_ma50": -5.3,
-      "vs_ma200": 5.8,
+      "vs_ma20": -5.7,
+      "vs_ma50": -5.4,
+      "vs_ma200": 5.5,
       "mom20": -7.1,
-      "rsi": 24.0,
+      "rsi": 22.0,
       "vol": 1.3,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "NVDA": {
-      "vs_ma20": -16.0,
-      "vs_ma50": -33.9,
-      "vs_ma200": -40.3,
-      "mom20": -23.6,
-      "rsi": 20.0,
+      "vs_ma20": -13.4,
+      "vs_ma50": -31.8,
+      "vs_ma200": -39.1,
+      "mom20": -21.9,
+      "rsi": 25.0,
       "vol": 8.6,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "MSFT": {
-      "vs_ma20": -10.6,
-      "vs_ma50": -16.7,
-      "vs_ma200": -5.9,
-      "mom20": -18.5,
-      "rsi": 23.0,
+      "vs_ma20": -9.9,
+      "vs_ma50": -16.5,
+      "vs_ma200": -6.1,
+      "mom20": -16.7,
+      "rsi": 24.0,
       "vol": 2.1,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "GOOGL": {
-      "vs_ma20": -6.2,
-      "vs_ma50": -13.0,
+      "vs_ma20": -5.9,
+      "vs_ma50": -12.5,
       "vs_ma200": -21.5,
-      "mom20": -7.5,
-      "rsi": 39.0,
+      "mom20": -6.3,
+      "rsi": 42.0,
       "vol": 2.9,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "AMZN": {
-      "vs_ma20": -1.8,
-      "vs_ma50": -2.2,
-      "vs_ma200": 0.7,
-      "mom20": -2.7,
-      "rsi": 49.0,
+      "vs_ma20": -2.5,
+      "vs_ma50": -3.0,
+      "vs_ma200": -0.2,
+      "mom20": -3.6,
+      "rsi": 54.0,
       "vol": 2.4,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "TSM": {
-      "vs_ma20": -8.9,
-      "vs_ma50": -18.8,
-      "vs_ma200": -21.0,
-      "mom20": -15.0,
-      "rsi": 38.0,
+      "vs_ma20": -4.7,
+      "vs_ma50": -14.7,
+      "vs_ma200": -17.7,
+      "mom20": -8.1,
+      "rsi": 46.0,
       "vol": 4.9,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "AVGO": {
-      "vs_ma20": 6.8,
-      "vs_ma50": 4.7,
-      "vs_ma200": -4.7,
-      "mom20": 5.0,
-      "rsi": 69.0,
+      "vs_ma20": 10.0,
+      "vs_ma50": 8.3,
+      "vs_ma200": -1.6,
+      "mom20": 5.9,
+      "rsi": 72.0,
       "vol": 4.6,
-      "state": "nad MA50, momentum ↑, RSI 30–70"
+      "state": "nad MA50, momentum ↑, RSI>70"
     },
     "META": {
-      "vs_ma20": 4.3,
-      "vs_ma50": 1.0,
-      "vs_ma200": 4.8,
-      "mom20": 5.0,
-      "rsi": 67.0,
-      "vol": 3.2,
+      "vs_ma20": 7.0,
+      "vs_ma50": 4.3,
+      "vs_ma200": 8.0,
+      "mom20": 9.6,
+      "rsi": 68.0,
+      "vol": 3.3,
       "state": "nad MA50, momentum ↑, RSI 30–70"
     },
     "TSLA": {
       "vs_ma20": -4.1,
-      "vs_ma50": -4.0,
-      "vs_ma200": -3.5,
-      "mom20": -3.6,
-      "rsi": 44.0,
+      "vs_ma50": -4.2,
+      "vs_ma200": -3.6,
+      "mom20": -3.9,
+      "rsi": 45.0,
       "vol": 4.6,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "BRK.B": {
-      "vs_ma20": -3.3,
-      "vs_ma50": -0.6,
-      "vs_ma200": 9.0,
-      "mom20": -6.5,
-      "rsi": 28.0,
+      "vs_ma20": -3.1,
+      "vs_ma50": -1.0,
+      "vs_ma200": 8.8,
+      "mom20": -5.7,
+      "rsi": 25.0,
       "vol": 0.8,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "ETH": {
-      "vs_ma20": -8.9,
-      "vs_ma50": -23.9,
-      "vs_ma200": -33.1,
-      "mom20": -18.9,
-      "rsi": 31.0,
-      "vol": 4.1,
-      "state": "pod MA50, momentum ↓, RSI 30–70"
+      "vs_ma20": -11.7,
+      "vs_ma50": -26.3,
+      "vs_ma200": -35.3,
+      "mom20": -21.5,
+      "rsi": 29.0,
+      "vol": 4.2,
+      "state": "pod MA50, momentum ↓, RSI<30"
     },
     "SOL": {
-      "vs_ma20": -11.9,
-      "vs_ma50": -25.8,
-      "vs_ma200": -35.6,
-      "mom20": -22.4,
-      "rsi": 26.0,
-      "vol": 4.8,
+      "vs_ma20": -12.9,
+      "vs_ma50": -26.7,
+      "vs_ma200": -36.4,
+      "mom20": -23.3,
+      "rsi": 25.0,
+      "vol": 4.7,
       "state": "pod MA50, momentum ↓, RSI<30"
     },
     "ADA": {
-      "vs_ma20": -8.9,
-      "vs_ma50": -22.2,
-      "vs_ma200": -35.6,
-      "mom20": -19.2,
-      "rsi": 28.0,
+      "vs_ma20": -9.7,
+      "vs_ma50": -23.0,
+      "vs_ma200": -36.2,
+      "mom20": -20.0,
+      "rsi": 27.0,
       "vol": 4.0,
       "state": "pod MA50, momentum ↓, RSI<30"
     }
@@ -247,15 +247,15 @@
     },
     "SPX": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 142,
+      "n": 143,
       "horizon": 5,
       "up": 0.3,
       "flat": 0.46,
-      "down": 0.23,
+      "down": 0.24,
       "all": {
         "up": 0.15,
         "flat": 0.73,
-        "down": 0.11
+        "down": 0.12
       },
       "median_move": 0.3,
       "baseline": "flat",
@@ -263,11 +263,11 @@
     },
     "NDX": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 159,
+      "n": 160,
       "horizon": 5,
       "up": 0.29,
-      "flat": 0.45,
-      "down": 0.26,
+      "flat": 0.44,
+      "down": 0.27,
       "all": {
         "up": 0.25,
         "flat": 0.56,
@@ -275,7 +275,7 @@
       },
       "median_move": -0.1,
       "baseline": "flat",
-      "baseline_p": 0.45
+      "baseline_p": 0.44
     },
     "AAPL": {
       "condition": "pod MA50, momentum ↓, RSI<30",
@@ -295,7 +295,7 @@
     },
     "NVDA": {
       "condition": "pod MA50, momentum ↓",
-      "n": 219,
+      "n": 220,
       "horizon": 5,
       "up": 0.46,
       "flat": 0.19,
@@ -303,9 +303,9 @@
       "all": {
         "up": 0.4,
         "flat": 0.26,
-        "down": 0.34
+        "down": 0.35
       },
-      "median_move": 1.5,
+      "median_move": 1.3,
       "baseline": "up",
       "baseline_p": 0.46
     },
@@ -327,11 +327,11 @@
     },
     "GOOGL": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 168,
+      "n": 169,
       "horizon": 5,
       "up": 0.29,
-      "flat": 0.39,
-      "down": 0.32,
+      "flat": 0.38,
+      "down": 0.33,
       "all": {
         "up": 0.36,
         "flat": 0.38,
@@ -339,7 +339,7 @@
       },
       "median_move": -0.3,
       "baseline": "flat",
-      "baseline_p": 0.39
+      "baseline_p": 0.38
     },
     "AMZN": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
@@ -359,7 +359,7 @@
     },
     "TSM": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 149,
+      "n": 150,
       "horizon": 5,
       "up": 0.46,
       "flat": 0.2,
@@ -374,20 +374,20 @@
       "baseline_p": 0.46
     },
     "AVGO": {
-      "condition": "nad MA50, momentum ↑, RSI 30–70",
-      "n": 249,
+      "condition": "nad MA50, momentum ↑, RSI>70",
+      "n": 93,
       "horizon": 5,
-      "up": 0.36,
-      "flat": 0.28,
-      "down": 0.36,
+      "up": 0.32,
+      "flat": 0.27,
+      "down": 0.41,
       "all": {
         "up": 0.39,
         "flat": 0.26,
         "down": 0.34
       },
-      "median_move": -0.1,
-      "baseline": "up",
-      "baseline_p": 0.36
+      "median_move": -0.7,
+      "baseline": "down",
+      "baseline_p": 0.41
     },
     "META": {
       "condition": "nad MA50, momentum ↑, RSI 30–70",
@@ -407,19 +407,19 @@
     },
     "TSLA": {
       "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 188,
+      "n": 189,
       "horizon": 5,
-      "up": 0.41,
+      "up": 0.42,
       "flat": 0.2,
       "down": 0.38,
       "all": {
-        "up": 0.39,
+        "up": 0.4,
         "flat": 0.23,
         "down": 0.38
       },
-      "median_move": -0.1,
+      "median_move": 0.0,
       "baseline": "up",
-      "baseline_p": 0.41
+      "baseline_p": 0.42
     },
     "BRK.B": {
       "condition": "pod MA50, momentum ↓",
@@ -438,20 +438,20 @@
       "baseline_p": 0.63
     },
     "ETH": {
-      "condition": "pod MA50, momentum ↓, RSI 30–70",
-      "n": 346,
+      "condition": "pod MA50, momentum ↓, RSI<30",
+      "n": 136,
       "horizon": 7,
-      "up": 0.36,
-      "flat": 0.18,
-      "down": 0.46,
+      "up": 0.38,
+      "flat": 0.2,
+      "down": 0.42,
       "all": {
         "up": 0.38,
         "flat": 0.22,
         "down": 0.41
       },
-      "median_move": -1.1,
+      "median_move": -0.7,
       "baseline": "down",
-      "baseline_p": 0.46
+      "baseline_p": 0.42
     },
     "SOL": {
       "condition": "pod MA50, momentum ↓, RSI<30",
@@ -488,21 +488,21 @@
   },
   "macro": {
     "VIX": {
-      "value": 24.38,
-      "d1": -1.02,
-      "d5": 3.65,
-      "y_pct": 88
+      "value": 24.76,
+      "d1": -0.64,
+      "d5": 4.03,
+      "y_pct": 89
     },
     "US10Y": {
-      "value": 4.87,
-      "d1": 0.03,
-      "d5": -0.07,
+      "value": 4.86,
+      "d1": 0.02,
+      "d5": -0.08,
       "y_pct": 75
     },
     "DXY": {
-      "value": 106.29,
-      "d1": 0.57,
-      "d5": 1.64,
+      "value": 106.35,
+      "d1": 0.63,
+      "d5": 1.7,
       "y_pct": 100
     }
   }

@@ -51,11 +51,20 @@
       "note": "Kulatá opora těsně pod 90denním minimem 1 328; prolomení by znamenalo nová minima"
     },
     {
-      "id": "eth-below-1350",
+      "id": "eth-below-1200",
       "asset": "ETH",
       "dir": "below",
+      "price": 1200,
+      "note": "Další hladina po prolomení 1 350 (2026-12-16)",
+      "auto": true
+    },
+    {
+      "id": "eth-above-1350",
+      "asset": "ETH",
+      "dir": "above",
       "price": 1350,
-      "note": "Opora na 24h minimu 1 350 a nad 90denním minimem 1 328; prolomení by otevřelo test dna"
+      "note": "Návrat nad prolomenou hladinu 1 350",
+      "auto": true
     },
     {
       "id": "eth-above-1500",
@@ -79,11 +88,12 @@
       "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19"
     },
     {
-      "id": "nvda-above-120",
+      "id": "nvda-below-120",
       "asset": "NVDA",
-      "dir": "above",
+      "dir": "below",
       "price": 120,
-      "note": "Návrat nad prolomenou kulatou 120; cena ji dnes znovu ztratila (119,22), první znamení odrazu při RSI 20"
+      "note": "Návrat pod prolomenou hladinu 120,00",
+      "auto": true
     },
     {
       "id": "btc-below-42000",
@@ -101,6 +111,24 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-120",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 120,
+      "note": "Návrat nad prolomenou kulatou 120; cena ji dnes znovu ztratila (119,22), první znamení odrazu při RSI 20",
+      "hit_date": "2026-12-16",
+      "hit_price": 121.4
+    },
+    {
+      "id": "eth-below-1350",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1350,
+      "note": "Opora na 24h minimu 1 350 a nad 90denním minimem 1 328; prolomení by otevřelo test dna",
+      "hit_date": "2026-12-16",
+      "hit_price": 1325.65
+    },
     {
       "id": "nvda-below-120",
       "asset": "NVDA",
@@ -268,24 +296,6 @@
       "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil",
       "hit_date": "2026-12-09",
       "hit_price": 1499.29
-    },
-    {
-      "id": "eth-above-1500",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500 (+6,7 %), první znamení odrazu",
-      "hit_date": "2026-12-09",
-      "hit_price": 1524.15
-    },
-    {
-      "id": "btc-above-50000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 50000,
-      "note": "Návrat nad 50 000 (psychologická hranice, prolomena 4. 12.) by zmírnil tlak",
-      "hit_date": "2026-12-09",
-      "hit_price": 50681.6
     }
   ]
 }
