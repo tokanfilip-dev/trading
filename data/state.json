@@ -122,13 +122,34 @@
     "move:ETH:2026-12-16:down",
     "alert:nvda-above-120:2026-12-16",
     "alert:btc-above-44000:2026-12-17",
-    "alert:eth-above-1400:2026-12-17"
+    "alert:eth-above-1400:2026-12-17",
+    "alert:spx-above-7000:2026-12-17",
+    "alert:ndx-above-27000:2026-12-17",
+    "alert:nvda-above-130:2026-12-17",
+    "BTC:2026-12-17",
+    "SPX:2026-12-17",
+    "NDX:2026-12-17",
+    "NVDA:2026-12-17",
+    "TSM:2026-12-17",
+    "AVGO:2026-12-17",
+    "ETH:2026-12-17",
+    "ADA:2026-12-17",
+    "move:SPX:2026-12-17:up",
+    "move:NDX:2026-12-17:up",
+    "move:NVDA:2026-12-17:up",
+    "move:MSFT:2026-12-17:up",
+    "move:GOOGL:2026-12-17:up",
+    "move:AMZN:2026-12-17:up",
+    "move:TSM:2026-12-17:up",
+    "move:AVGO:2026-12-17:up",
+    "move:META:2026-12-17:up",
+    "move:TSLA:2026-12-17:up",
+    "move:ETH:2026-12-17:up"
   ],
   "last_sent": "2026-12-17",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-08-morning",
     "2026-12-08-intraday-17",
     "2026-12-08-intraday-19",
     "2026-12-09-morning",
@@ -157,7 +178,8 @@
     "2026-12-16-intraday-13",
     "2026-12-16-intraday-15",
     "2026-12-16-intraday-19",
-    "2026-12-17-morning"
+    "2026-12-17-morning",
+    "2026-12-17-intraday-15"
   ],
   "sent_log": [
     {
@@ -441,6 +463,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "BTC 44 977 po pádu o 50 %, akcie se odrážejí, ale trend je dolů"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "Akcie se odrážejí: S&P 500 nad 7 000, Nasdaq 100 nad 27 000"
     }
   ],
   "morning_prices": {
