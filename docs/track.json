@@ -1,109 +1,109 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stats": {
-    "resolved": 134,
-    "open": 96,
-    "hit_rate": 32.1,
-    "brier": 0.232,
+    "resolved": 150,
+    "open": 80,
+    "hit_rate": 32.7,
+    "brier": 0.235,
     "per_asset": {
       "BTC": {
-        "n": 10,
-        "hit_rate": 50.0,
-        "brier": 0.279
+        "n": 11,
+        "hit_rate": 54.5,
+        "brier": 0.286
       },
       "TSLA": {
-        "n": 10,
-        "hit_rate": 70.0,
-        "brier": 0.314
+        "n": 11,
+        "hit_rate": 72.7,
+        "brier": 0.321
       },
       "NVDA": {
-        "n": 10,
-        "hit_rate": 10.0,
-        "brier": 0.171
+        "n": 11,
+        "hit_rate": 9.1,
+        "brier": 0.17
       },
       "ETH": {
-        "n": 9,
-        "hit_rate": 66.7,
-        "brier": 0.271
+        "n": 10,
+        "hit_rate": 70.0,
+        "brier": 0.277
       },
       "AMZN": {
+        "n": 10,
+        "hit_rate": 20.0,
+        "brier": 0.219
+      },
+      "AAPL": {
         "n": 9,
         "hit_rate": 22.2,
         "brier": 0.22
       },
-      "AAPL": {
-        "n": 8,
-        "hit_rate": 25.0,
-        "brier": 0.224
-      },
       "MSFT": {
-        "n": 8,
-        "hit_rate": 25.0,
-        "brier": 0.207
+        "n": 9,
+        "hit_rate": 22.2,
+        "brier": 0.202
       },
       "GOOGL": {
-        "n": 8,
+        "n": 9,
         "hit_rate": 0.0,
         "brier": 0.141
       },
       "TSM": {
-        "n": 8,
+        "n": 9,
         "hit_rate": 0.0,
         "brier": 0.176
       },
       "AVGO": {
-        "n": 8,
-        "hit_rate": 12.5,
-        "brier": 0.202
+        "n": 9,
+        "hit_rate": 22.2,
+        "brier": 0.216
       },
       "META": {
-        "n": 8,
-        "hit_rate": 37.5,
-        "brier": 0.276
-      },
-      "BRK.B": {
-        "n": 8,
-        "hit_rate": 37.5,
-        "brier": 0.288
-      },
-      "SOL": {
-        "n": 8,
-        "hit_rate": 25.0,
-        "brier": 0.202
-      },
-      "ADA": {
-        "n": 8,
-        "hit_rate": 75.0,
+        "n": 9,
+        "hit_rate": 33.3,
         "brier": 0.268
       },
+      "BRK.B": {
+        "n": 9,
+        "hit_rate": 33.3,
+        "brier": 0.302
+      },
+      "SOL": {
+        "n": 9,
+        "hit_rate": 33.3,
+        "brier": 0.222
+      },
+      "ADA": {
+        "n": 9,
+        "hit_rate": 77.8,
+        "brier": 0.272
+      },
       "SPX": {
-        "n": 7,
-        "hit_rate": 14.3,
-        "brier": 0.201
+        "n": 8,
+        "hit_rate": 12.5,
+        "brier": 0.205
       },
       "NDX": {
-        "n": 7,
-        "hit_rate": 28.6,
-        "brier": 0.255
+        "n": 8,
+        "hit_rate": 25.0,
+        "brier": 0.249
       }
     }
   },
   "learning": {
-    "resolved": 134,
-    "ai_hit": 32.1,
+    "resolved": 150,
+    "ai_hit": 32.7,
     "base_hit": 31.0,
     "calibration": [
       {
         "range": "0–45 %",
-        "n": 89,
+        "n": 99,
         "said": 40,
-        "actual": 33
+        "actual": 34
       },
       {
         "range": "45–55 %",
-        "n": 36,
+        "n": 41,
         "said": 47,
-        "actual": 31
+        "actual": 29
       },
       {
         "range": "55–65 %",
@@ -113,165 +113,165 @@
       },
       {
         "range": "65–75 %",
-        "n": 4,
-        "said": 68,
-        "actual": 50
+        "n": 5,
+        "said": 67,
+        "actual": 40
       }
     ],
     "per_asset": {
       "BTC": {
-        "n": 10,
-        "ai": 50,
-        "base": 50
+        "n": 11,
+        "ai": 55,
+        "base": 56
       },
       "TSLA": {
-        "n": 10,
-        "ai": 70,
-        "base": 75
+        "n": 11,
+        "ai": 73,
+        "base": 78
       },
       "NVDA": {
-        "n": 10,
-        "ai": 10,
+        "n": 11,
+        "ai": 9,
         "base": 0
       },
       "ETH": {
-        "n": 9,
-        "ai": 67,
-        "base": 62
+        "n": 10,
+        "ai": 70,
+        "base": 67
       },
       "AMZN": {
-        "n": 9,
-        "ai": 22,
-        "base": 25
+        "n": 10,
+        "ai": 20,
+        "base": 22
       },
       "AAPL": {
-        "n": 8,
-        "ai": 25,
-        "base": 25
+        "n": 9,
+        "ai": 22,
+        "base": 22
       },
       "MSFT": {
-        "n": 8,
-        "ai": 25,
-        "base": 25
+        "n": 9,
+        "ai": 22,
+        "base": 22
       },
       "GOOGL": {
-        "n": 8,
+        "n": 9,
         "ai": 0,
         "base": 0
       },
       "TSM": {
-        "n": 8,
+        "n": 9,
         "ai": 0,
         "base": 0
       },
       "AVGO": {
+        "n": 9,
+        "ai": 22,
+        "base": 22
+      },
+      "META": {
+        "n": 9,
+        "ai": 33,
+        "base": 33
+      },
+      "BRK.B": {
+        "n": 9,
+        "ai": 33,
+        "base": 33
+      },
+      "SOL": {
+        "n": 9,
+        "ai": 33,
+        "base": 11
+      },
+      "ADA": {
+        "n": 9,
+        "ai": 78,
+        "base": 89
+      },
+      "SPX": {
         "n": 8,
         "ai": 12,
         "base": 12
       },
-      "META": {
-        "n": 8,
-        "ai": 38,
-        "base": 38
-      },
-      "BRK.B": {
-        "n": 8,
-        "ai": 38,
-        "base": 38
-      },
-      "SOL": {
+      "NDX": {
         "n": 8,
         "ai": 25,
-        "base": 12
-      },
-      "ADA": {
-        "n": 8,
-        "ai": 75,
-        "base": 88
-      },
-      "SPX": {
-        "n": 7,
-        "ai": 14,
-        "base": 14
-      },
-      "NDX": {
-        "n": 7,
-        "ai": 29,
-        "base": 29
+        "base": 25
       }
     },
     "recent_misses": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "AAPL",
         "said": "flat",
         "prob": 0.44,
         "actual": "down",
-        "change": -7.45,
-        "why": "Statistika říká flat 44 %, bez vlastní odchylky; nad MA50 a nízká volatilita."
+        "change": -7.3,
+        "why": "Statistika flat 44 %, nad MA50 i MA200, bez vlastního katalyzátoru."
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "NVDA",
         "said": "up",
-        "prob": 0.38,
+        "prob": 0.4,
         "actual": "down",
-        "change": -8.19,
-        "why": "Statistika říká up 47 %, ale po minulém selhání (-17 %) a vyšetřování Megaspeed (Nvidia je svědek) stahuji o 9 bodů."
+        "change": -7.18,
+        "why": "Statistika up 47 %, snížil jsem kvůli extrémní volatilitě (8,6 %/den), právním potížím a varování o financování neoclouds; cena 30 % pod MA50 dává prostor k odr"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "MSFT",
         "said": "flat",
-        "prob": 0.42,
+        "prob": 0.4,
         "actual": "down",
-        "change": -11.45,
-        "why": "Statistika říká flat 42 %, bez odchylky; po +4 % za den chybí další katalyzátor."
+        "change": -7.77,
+        "why": "Statistika flat 42 %; pokles o 4 % po kritice Copilotu (Cleveland Research), RSI 31 je přeprodané."
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "GOOGL",
         "said": "flat",
         "prob": 0.38,
         "actual": "down",
-        "change": -7.72,
-        "why": "Statistika říká flat 38 %, rozdíly mezi směry jsou malé, bez odchylky."
+        "change": -5.85,
+        "why": "Statistika flat 38 %, bez odchylky; směr není jasný."
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "AMZN",
         "said": "flat",
         "prob": 0.46,
         "actual": "down",
-        "change": -3.3,
-        "why": "Statistika říká flat 48 %; o 2 body níž kvůli událostem tohoto týdne."
+        "change": -2.82,
+        "why": "Statistika flat 48 %; kolem MA50, bez katalyzátoru."
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "TSM",
         "said": "up",
-        "prob": 0.4,
+        "prob": 0.42,
         "actual": "down",
-        "change": -5.99,
-        "why": "Statistika říká up 48 % (16,6 % pod MA50), ale o 8 bodů níž kvůli Broadcomu dnes a exportním rizikům čipů; minule jsem minul o -10,8 %."
+        "change": -2.35,
+        "why": "Statistika up 47 %, mírně níž kvůli sektorovému tlaku a minulému selhání up u čipů; Broadcom výsledky a rebound v Asii ale podporují."
       },
       {
-        "date": "2026-12-09",
-        "asset": "TSLA",
-        "said": "down",
-        "prob": 0.38,
-        "actual": "flat",
-        "change": 0.41,
-        "why": "Statistika říká up 42 %, ale odchyluji se: zrušená fúze se SpaceX (TSLA -12 % v den zprávy podle SCMP) a analytici zmiňují 300 USD."
+        "date": "2026-12-10",
+        "asset": "META",
+        "said": "flat",
+        "prob": 0.45,
+        "actual": "up",
+        "change": 4.11,
+        "why": "Statistika flat 57 % při malém vzorku (n=40), proto níž; předchozí flat tu minul."
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "asset": "BRK.B",
         "said": "flat",
-        "prob": 0.68,
+        "prob": 0.65,
         "actual": "down",
-        "change": -4.0,
-        "why": "Statistika říká flat 74 %; stahuji na 68 % kvůli makro událostem tohoto týdne a po minulé nejistotě kolem titulků."
+        "change": -2.33,
+        "why": "Statistika flat 79 %, snížil jsem kvůli kalibraci a nízké vzorkové jistotě; volatilita 0,8 %/den."
       }
     ]
   },

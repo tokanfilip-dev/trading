@@ -2,11 +2,20 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-above-44000",
+      "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
+      "price": 48000,
+      "note": "Další hladina po prolomení 44 000 (2026-12-17)",
+      "auto": true
+    },
+    {
+      "id": "btc-below-44000",
+      "asset": "BTC",
+      "dir": "below",
       "price": 44000,
-      "note": "Návrat nad prolomenou 44 000 (cena 43 965); MA20 je výrazně výš, první znamení odrazu"
+      "note": "Návrat pod prolomenou hladinu 44 000",
+      "auto": true
     },
     {
       "id": "btc-above-50000",
@@ -58,11 +67,19 @@
       "note": "Kulatá opora níž po prolomení 1 350 a novém 90denním minimu 1 324; prolomení by znamenalo další vlnu výprodeje"
     },
     {
-      "id": "eth-above-1400",
+      "id": "eth-above-1500",
       "asset": "ETH",
       "dir": "above",
+      "price": 1500,
+      "note": "Další hladina po prolomení 1 400 (2026-12-17)",
+      "auto": true
+    },
+    {
+      "id": "eth-below-1400",
+      "asset": "ETH",
+      "dir": "below",
       "price": 1400,
-      "note": "Další hladina po prolomení 1 350 (2026-12-16)",
+      "note": "Návrat pod prolomenou hladinu 1 400",
       "auto": true
     },
     {
@@ -110,6 +127,25 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1400",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1400,
+      "note": "Další hladina po prolomení 1 350 (2026-12-16)",
+      "auto": true,
+      "hit_date": "2026-12-17",
+      "hit_price": 1401.23
+    },
+    {
+      "id": "btc-above-44000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 44000,
+      "note": "Návrat nad prolomenou 44 000 (cena 43 965); MA20 je výrazně výš, první znamení odrazu",
+      "hit_date": "2026-12-17",
+      "hit_price": 44976.62
+    },
     {
       "id": "eth-above-1350",
       "asset": "ETH",
@@ -276,26 +312,6 @@
       "auto": true,
       "hit_date": "2026-12-09",
       "hit_price": 1504.96
-    },
-    {
-      "id": "btc-above-50000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 50000,
-      "note": "Návrat nad prolomenou hladinu 50 000",
-      "auto": true,
-      "hit_date": "2026-12-09",
-      "hit_price": 50135.06
-    },
-    {
-      "id": "eth-below-1500",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
-      "auto": true,
-      "hit_date": "2026-12-09",
-      "hit_price": 1482.07
     }
   ]
 }
