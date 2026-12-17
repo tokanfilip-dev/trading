@@ -144,13 +144,19 @@
     "move:AVGO:2026-12-17:up",
     "move:META:2026-12-17:up",
     "move:TSLA:2026-12-17:up",
-    "move:ETH:2026-12-17:up"
+    "move:ETH:2026-12-17:up",
+    "alert:btc-above-46000:2026-12-17",
+    "MSFT:2026-12-17",
+    "GOOGL:2026-12-17",
+    "META:2026-12-17",
+    "SOL:2026-12-17",
+    "move:SOL:2026-12-17:up",
+    "move:ADA:2026-12-17:up"
   ],
   "last_sent": "2026-12-17",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-08-intraday-17",
     "2026-12-08-intraday-19",
     "2026-12-09-morning",
     "2026-12-09-intraday-09",
@@ -179,7 +185,8 @@
     "2026-12-16-intraday-15",
     "2026-12-16-intraday-19",
     "2026-12-17-morning",
-    "2026-12-17-intraday-15"
+    "2026-12-17-intraday-15",
+    "2026-12-17-intraday-17"
   ],
   "sent_log": [
     {
@@ -469,6 +476,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Akcie se odrážejí: S&P 500 nad 7 000, Nasdaq 100 nad 27 000"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "BTC nad 46 000, SOL +9,8 %, MSFT, GOOGL i META přes +4 %"
     }
   ],
   "morning_prices": {

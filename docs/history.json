@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-17T17:42+00:00",
+    "kind": "breaking",
+    "headline": "BTC nad 46 000, SOL +9,8 %, MSFT, GOOGL i META přes +4 %",
+    "summary": [
+      "BTC 46 177 (+8,3 % za 24 h), nad hladinou 46 000; ETH 1 493 (+13,7 %).",
+      "SOL 58,20 (+9,8 %), ADA 0,1303 (+11,2 %); Fear & Greed stále 8.",
+      "MSFT 440,42 (+4,3 %), GOOGL 277,71 (+4,4 %), META 708,75 (+4,6 %); S&P 500 7 168."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC překonal 46 000, krypto se odráží",
+        "what": "BTC stoupl na 46 177 (+8,3 % za 24 h, 24h maximum 46 250), ETH +13,7 %, SOL +9,8 %, ADA +11,2 %. Shorty likvidované na OKX ($18,6 M) převýšily longy ($8,7 M).",
+        "why": "Odraz kryptoměn jde ruku v ruce s rally akcií a likvidací shortů; konkrétní spouštěč web search neověřil. BTC je stále 24,9 % pod MA50 a trend zůstává dolů.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-17T15:24+00:00",
     "kind": "breaking",
     "headline": "Akcie se odrážejí: S&P 500 nad 7 000, Nasdaq 100 nad 27 000",
