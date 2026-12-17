@@ -93,14 +93,24 @@
       "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
+      "id": "btc-below-46000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 46000,
+      "note": "Návrat pod prolomenou hladinu 46 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-above-46000",
       "asset": "BTC",
       "dir": "above",
       "price": 46000,
-      "note": "Návrat nad ztracenou 46 000 by byl první znamením odrazu; MA20 je výrazně výš"
-    }
-  ],
-  "hit": [
+      "note": "Návrat nad ztracenou 46 000 by byl první znamením odrazu; MA20 je výrazně výš",
+      "hit_date": "2026-12-17",
+      "hit_price": 46176.65
+    },
     {
       "id": "nvda-above-130",
       "asset": "NVDA",
@@ -274,15 +284,6 @@
       "note": "Cesta k minimu za 30 dní (25 029)",
       "hit_date": "2026-12-10",
       "hit_price": 25980.1172
-    },
-    {
-      "id": "btc-below-48000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 48000,
-      "note": "Návrat pod 48 000 (výchozí cena ranního emailu 47 594) by odraz k 50 000 zpochybnil",
-      "hit_date": "2026-12-10",
-      "hit_price": 47762.59
     }
   ]
 }
