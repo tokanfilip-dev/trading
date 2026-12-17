@@ -93,12 +93,11 @@
       "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
-      "id": "btc-below-46000",
+      "id": "btc-below-45000",
       "asset": "BTC",
       "dir": "below",
-      "price": 46000,
-      "note": "Návrat pod prolomenou hladinu 46 000",
-      "auto": true
+      "price": 45000,
+      "note": "Kulatá opora pod dnešním odrazem; návrat pod ni by znamenal, že 46 000 neudržel (největší long likvidace 45 240)"
     }
   ],
   "hit": [

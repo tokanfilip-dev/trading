@@ -1,20 +1,20 @@
 {
   "date": "2026-12-17",
-  "slot": "intraday-15",
+  "slot": "intraday-17",
   "email": "breaking",
-  "reason": "Automatický spouštěč: velký pohyb od ranního emailu (NDX +3,1 %, SPX +2,2 %, NVDA +7,9 %, ETH +4,5 %) a překročené hladiny SPX 7 000, NDX 27 000, NVDA 130.",
-  "headline": "Akcie se odrážejí: S&P 500 nad 7 000, Nasdaq 100 nad 27 000",
+  "reason": "Automatický spouštěč: BTC překonal hlídanou hladinu 46 000 a MSFT, GOOGL, META, SOL a ADA vyskočily nad laťku; nové oproti dřívější zprávě z 15 h.",
+  "headline": "BTC nad 46 000, SOL +9,8 %, MSFT, GOOGL i META přes +4 %",
   "summary": [
-    "S&P 500 7 126 (+2,2 % od rána), Nasdaq 100 27 057 (+3,1 %): obě překonaly hlídané hladiny.",
-    "NVIDIA 132,96 (+7,9 %), Broadcom 381,36, TSMC 351,36: odraz táhnou čipy.",
-    "BTC 45 397 (+6,1 % za 24 h), ETH 1 464 (+11,5 %); Fear & Greed stále 8."
+    "BTC 46 177 (+8,3 % za 24 h), nad hladinou 46 000; ETH 1 493 (+13,7 %).",
+    "SOL 58,20 (+9,8 %), ADA 0,1303 (+11,2 %); Fear & Greed stále 8.",
+    "MSFT 440,42 (+4,3 %), GOOGL 277,71 (+4,4 %), META 708,75 (+4,6 %); S&P 500 7 168."
   ],
   "points": [
     {
-      "asset": "NDX",
-      "title": "Čipy táhnou prudký odraz akcií",
-      "what": "S&P 500 vystoupal na 7 126 a Nasdaq 100 na 27 057, tedy nad kulatých 7 000 a 27 000. NVIDIA +7,9 % na 132,96, TSMC +5,4 %, Broadcom +5,7 %.",
-      "why": "Po týdnech výprodeje (NVDA stále 24 % pod MA50) se ve čipech zavírají krátké pozice a kupují propady; konkrétní spouštěč web search dnes neověřil.",
+      "asset": "BTC",
+      "title": "BTC překonal 46 000, krypto se odráží",
+      "what": "BTC stoupl na 46 177 (+8,3 % za 24 h, 24h maximum 46 250), ETH +13,7 %, SOL +9,8 %, ADA +11,2 %. Shorty likvidované na OKX ($18,6 M) převýšily longy ($8,7 M).",
+      "why": "Odraz kryptoměn jde ruku v ruce s rally akcií a likvidací shortů; konkrétní spouštěč web search neověřil. BTC je stále 24,9 % pod MA50 a trend zůstává dolů.",
       "impact": "pozitivní"
     }
   ],
@@ -23,9 +23,9 @@
   "event_results": [],
   "strategy_changes": [],
   "watch_next": [
-    "SPX: udrží 7 000, další odpor MA200 7 377",
-    "NDX: 28 000 pod MA200 28 224",
-    "BTC: odpor 46 000, opora 44 000"
+    "BTC: odpor 48 000, opora 45 000 a 44 000",
+    "SPX: udrží 7 000, odpor MA200 7 377",
+    "ETH: odpor 1 500"
   ],
   "sources": []
 }
