@@ -23,11 +23,20 @@
       "note": "Kulatá opora pod 30denním minimem 6 910; prolomení 6 910 by otevřelo cestu k 6 500"
     },
     {
-      "id": "spx-above-7000",
+      "id": "spx-above-7500",
       "asset": "SPX",
       "dir": "above",
+      "price": 7500,
+      "note": "Další hladina po prolomení 7 000 (2026-12-17)",
+      "auto": true
+    },
+    {
+      "id": "spx-below-7000",
+      "asset": "SPX",
+      "dir": "below",
       "price": 7000,
-      "note": "Návrat nad kulatých 7 000 (prolomeno 14. 12.); MA200 7 375 je další odpor"
+      "note": "Návrat pod prolomenou hladinu 7 000",
+      "auto": true
     },
     {
       "id": "ndx-below-25000",
@@ -37,11 +46,20 @@
       "note": "Kulatých 25 000 těsně pod 30denním minimem 25 029; prolomení by otevřelo cestu k 24 000"
     },
     {
-      "id": "ndx-above-27000",
+      "id": "ndx-above-28000",
       "asset": "NDX",
       "dir": "above",
+      "price": 28000,
+      "note": "Další hladina po prolomení 27 000 (2026-12-17)",
+      "auto": true
+    },
+    {
+      "id": "ndx-below-27000",
+      "asset": "NDX",
+      "dir": "below",
       "price": 27000,
-      "note": "Kulatý odpor nad prolomenou 26 000; zpět k průměrům 50 a 200 dní (28 390, 28 192) je ještě daleko"
+      "note": "Návrat pod prolomenou hladinu 27 000",
+      "auto": true
     },
     {
       "id": "eth-below-1300",
@@ -72,11 +90,20 @@
       "note": "Opora pod 30denním minimem 123,62 a kulatá hladina; prolomení by otevřelo cestu k dalším minimům"
     },
     {
-      "id": "nvda-above-130",
+      "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
+      "price": 140,
+      "note": "Další hladina po prolomení 130,00 (2026-12-17)",
+      "auto": true
+    },
+    {
+      "id": "nvda-below-130",
+      "asset": "NVDA",
+      "dir": "below",
       "price": 130,
-      "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19"
+      "note": "Návrat pod prolomenou hladinu 130,00",
+      "auto": true
     },
     {
       "id": "nvda-below-120",
@@ -101,6 +128,33 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-130",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 130,
+      "note": "Kulatý odpor nad prolomeným minimem 125,53; návrat by naznačil odraz z RSI 19",
+      "hit_date": "2026-12-17",
+      "hit_price": 132.9601
+    },
+    {
+      "id": "ndx-above-27000",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 27000,
+      "note": "Kulatý odpor nad prolomenou 26 000; zpět k průměrům 50 a 200 dní (28 390, 28 192) je ještě daleko",
+      "hit_date": "2026-12-17",
+      "hit_price": 27056.8516
+    },
+    {
+      "id": "spx-above-7000",
+      "asset": "SPX",
+      "dir": "above",
+      "price": 7000,
+      "note": "Návrat nad kulatých 7 000 (prolomeno 14. 12.); MA200 7 375 je další odpor",
+      "hit_date": "2026-12-17",
+      "hit_price": 7125.9502
+    },
     {
       "id": "eth-above-1400",
       "asset": "ETH",
@@ -256,36 +310,6 @@
       "note": "Návrat pod 48 000 (výchozí cena ranního emailu 47 594) by odraz k 50 000 zpochybnil",
       "hit_date": "2026-12-10",
       "hit_price": 47762.59
-    },
-    {
-      "id": "eth-below-1500",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
-      "auto": true,
-      "hit_date": "2026-12-10",
-      "hit_price": 1496.4
-    },
-    {
-      "id": "btc-below-50000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 50000,
-      "note": "Návrat pod prolomenou hladinu 50 000",
-      "auto": true,
-      "hit_date": "2026-12-10",
-      "hit_price": 49759.35
-    },
-    {
-      "id": "eth-above-1500",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
-      "auto": true,
-      "hit_date": "2026-12-09",
-      "hit_price": 1504.96
     }
   ]
 }
