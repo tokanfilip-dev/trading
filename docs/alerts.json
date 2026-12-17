@@ -16,27 +16,18 @@
       "note": "Opora těsně nad 30denním minimem 43 018; návrat pod ni by zpochybnil dnešní odraz"
     },
     {
-      "id": "spx-below-6500",
-      "asset": "SPX",
-      "dir": "below",
-      "price": 6500,
-      "note": "Kulatá opora pod 30denním minimem 6 910; prolomení 6 910 by otevřelo cestu k 6 500"
-    },
-    {
       "id": "spx-above-7500",
       "asset": "SPX",
       "dir": "above",
       "price": 7500,
-      "note": "Další hladina po prolomení 7 000 (2026-12-17)",
-      "auto": true
+      "note": "Odpor u 30denního maxima 7 619 a MA50 7 447; MA200 7 377 je první test po odrazu"
     },
     {
       "id": "spx-below-7000",
       "asset": "SPX",
       "dir": "below",
       "price": 7000,
-      "note": "Návrat pod prolomenou hladinu 7 000",
-      "auto": true
+      "note": "Návrat pod 7 000 by znamenal, že dnešní odraz (7 126) neudržel; opora 30denní minimum 6 893"
     },
     {
       "id": "ndx-below-25000",
@@ -50,16 +41,14 @@
       "asset": "NDX",
       "dir": "above",
       "price": 28000,
-      "note": "Další hladina po prolomení 27 000 (2026-12-17)",
-      "auto": true
+      "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu"
     },
     {
       "id": "ndx-below-27000",
       "asset": "NDX",
       "dir": "below",
       "price": 27000,
-      "note": "Návrat pod prolomenou hladinu 27 000",
-      "auto": true
+      "note": "Hladina přímo na ceně (27 057); návrat pod ni by odraz z 25 029 zpochybnil"
     },
     {
       "id": "eth-below-1300",
@@ -83,34 +72,18 @@
       "note": "Kulatá hladina přímo na ceně; návrat pod ni by zpochybnil odraz od 90denního minima 1 328"
     },
     {
-      "id": "nvda-below-115",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 115,
-      "note": "Opora pod 30denním minimem 123,62 a kulatá hladina; prolomení by otevřelo cestu k dalším minimům"
-    },
-    {
       "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
-      "note": "Další hladina po prolomení 130,00 (2026-12-17)",
-      "auto": true
+      "note": "Kulatý odpor nad dobytou 130; MA50 175,83 je daleko, odraz začíná od 90denního minima 119,22"
     },
     {
       "id": "nvda-below-130",
       "asset": "NVDA",
       "dir": "below",
       "price": 130,
-      "note": "Návrat pod prolomenou hladinu 130,00",
-      "auto": true
-    },
-    {
-      "id": "nvda-below-120",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 120,
-      "note": "Návrat pod právě znovu dobytou hladinu 120; blízko 90denního minima 119,22, prolomení by znamenalo nová minima"
+      "note": "Návrat pod dobytých 130 (cena 132,96) by odraz zpochybnil; opora 30denní minimum 119,22"
     },
     {
       "id": "btc-below-42000",
