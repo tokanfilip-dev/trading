@@ -93,14 +93,24 @@
       "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
+      "id": "btc-above-45000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 45000,
+      "note": "Návrat nad prolomenou hladinu 45 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-below-45000",
       "asset": "BTC",
       "dir": "below",
       "price": 45000,
-      "note": "Kulatá opora pod dnešním odrazem; návrat pod ni by znamenal, že 46 000 neudržel (největší long likvidace 45 240)"
-    }
-  ],
-  "hit": [
+      "note": "Kulatá opora pod dnešním odrazem; návrat pod ni by znamenal, že 46 000 neudržel (největší long likvidace 45 240)",
+      "hit_date": "2026-12-18",
+      "hit_price": 44876.66
+    },
     {
       "id": "btc-above-46000",
       "asset": "BTC",
@@ -274,15 +284,6 @@
       "note": "Kulatých 7 000 těsně nad minimem za 30 dní (6 910)",
       "hit_date": "2026-12-14",
       "hit_price": 6984.5801
-    },
-    {
-      "id": "ndx-below-26000",
-      "asset": "NDX",
-      "dir": "below",
-      "price": 26000,
-      "note": "Cesta k minimu za 30 dní (25 029)",
-      "hit_date": "2026-12-10",
-      "hit_price": 25980.1172
     }
   ]
 }
