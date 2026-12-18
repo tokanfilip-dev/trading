@@ -27,7 +27,7 @@
       "asset": "SPX",
       "dir": "below",
       "price": 7000,
-      "note": "Návrat pod 7 000 by znamenal, že dnešní odraz (7 126) neudržel; opora 30denní minimum 6 893"
+      "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
     },
     {
       "id": "ndx-below-25000",
@@ -48,7 +48,7 @@
       "asset": "NDX",
       "dir": "below",
       "price": 27000,
-      "note": "Hladina přímo na ceně (27 057); návrat pod ni by odraz z 25 029 zpochybnil"
+      "note": "Hladina těsně pod cenou (27 406); návrat pod ni by odraz z 25 029 zpochybnil"
     },
     {
       "id": "eth-below-1300",
@@ -83,7 +83,7 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 130,
-      "note": "Návrat pod dobytých 130 (cena 132,96) by odraz zpochybnil; opora 30denní minimum 119,22"
+      "note": "Návrat pod dobytých 130 (cena 137,77) by odraz zpochybnil; opora 30denní minimum 119,22"
     },
     {
       "id": "btc-below-42000",
@@ -97,8 +97,7 @@
       "asset": "BTC",
       "dir": "above",
       "price": 45000,
-      "note": "Návrat nad prolomenou hladinu 45 000",
-      "auto": true
+      "note": "Návrat nad prolomenou hladinu 45 000; první odpor 46 000, kde odraz minule skončil"
     }
   ],
   "hit": [
