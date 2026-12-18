@@ -93,14 +93,24 @@
       "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
+      "id": "btc-below-45000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 45000,
+      "note": "Návrat pod prolomenou hladinu 45 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-above-45000",
       "asset": "BTC",
       "dir": "above",
       "price": 45000,
-      "note": "Návrat nad prolomenou hladinu 45 000; první odpor 46 000, kde odraz minule skončil"
-    }
-  ],
-  "hit": [
+      "note": "Návrat nad prolomenou hladinu 45 000; první odpor 46 000, kde odraz minule skončil",
+      "hit_date": "2026-12-18",
+      "hit_price": 45642.13
+    },
     {
       "id": "btc-below-45000",
       "asset": "BTC",
@@ -274,15 +284,6 @@
       "note": "Opora nad 90denním minimem 1 328; ETH dnes ráno testoval dno, prolomení 1 400 by odraz zpochybnilo",
       "hit_date": "2026-12-14",
       "hit_price": 1375.07
-    },
-    {
-      "id": "spx-below-7000",
-      "asset": "SPX",
-      "dir": "below",
-      "price": 7000,
-      "note": "Kulatých 7 000 těsně nad minimem za 30 dní (6 910)",
-      "hit_date": "2026-12-14",
-      "hit_price": 6984.5801
     }
   ]
 }
