@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-18T17:34+00:00",
+    "kind": "breaking",
+    "headline": "Akcie pokračují v odrazu: S&P 500 +1,6 %, Tesla +4,2 %",
+    "summary": [
+      "S&P 500 7 313 (+1,6 %), Nasdaq 100 27 778 (+1,4 %) od ranního emailu.",
+      "Tesla 391,92 USD (+4,2 %), pět dní +12,2 %.",
+      "BTC 45 301 (-2,0 % za 24 h) tlak drží, Fear & Greed 10."
+    ],
+    "points": [
+      {
+        "asset": "SPX",
+        "title": "Odraz akcií pokračuje, Tesla vede",
+        "what": "S&P 500 vzrostl od ranního emailu z 7 197 na 7 313 (+1,6 %), Nasdaq 100 je na 27 778 (+1,4 %). Tesla zdražila z 376,03 na 391,92 USD (+4,2 %).",
+        "why": "Titulky mluví o pokračujícím rallye technologií po středečním skoku Nasdaqu; konkrétní důvod pohybu Tesly se mi nepodařilo ověřit.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "SPX",
+        "direction": "flat",
+        "probability": 0.62,
+        "range_low_pct": -2.5,
+        "range_high_pct": 2.5,
+        "reasoning": "Statistika říká flat 73 %, po 1,6% denním skoku a třech dnech odrazu ale snižuji jistotu. Index je stále těsně pod MA50 (7 439) a MA200 (7 379).",
+        "invalidation": "Uzavření pod 7 000 by odraz zrušilo.",
+        "highlight": false
+      },
+      {
+        "asset": "TSLA",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -9,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká down 43 % (medián -0,9 %); po +12 % za pět dní je návrat části zisku častější než pokračování.",
+        "invalidation": "Udržení nad 30denním maximem 424,76 by předpověď zpochybnilo.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-18T06:33+00:00",
     "kind": "daily",
     "headline": "Technologie odrazila, BTC kolem 44 900 zůstává pod tlakem",
