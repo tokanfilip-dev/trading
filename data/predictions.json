@@ -3806,9 +3806,15 @@
       9
     ],
     "reasoning": "Statistika říká down 41 % (n=110, medián -0,3 %); RSI 30 a Fear & Greed 7 dávají šanci odrazu, tak jdu jen těsně nad statistiku. Volatilita 5 %/den činí pásmo ±2 % nepravděpodobným.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 46932.44,
+    "change": -1.25,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.1764,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-SPX",
@@ -3823,9 +3829,15 @@
       3.5
     ],
     "reasoning": "Statistika říká flat 47 % (n=140); snižuji kvůli VIX 23 a jestřábímu Fedu. Hladina 7 000 je těsně pod cenou.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 7301.330078125,
+    "change": 3.33,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1849,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-NDX",
@@ -3840,9 +3852,15 @@
       4.5
     ],
     "reasoning": "Statistika říká flat 45 % (n=157), ale volatilita 2,6 %/den a nejistota kolem NVDA dávají nižší jistotu. AVGO a META táhnou nahoru.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.45
+    "baseline_p": 0.45,
+    "price_end": 27826.759765625,
+    "change": 5.75,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-AAPL",
@@ -3857,9 +3875,15 @@
       4.5
     ],
     "reasoning": "Statistika říká flat 46 % (n=138), nízká volatilita 1,2 %/den. Mírně snižuji kvůli slabému trhu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 337.760009765625,
+    "change": -0.26,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-NVDA",
@@ -3874,9 +3898,15 @@
       16
     ],
     "reasoning": "Statistika říká up 46 % (n=186, medián +1,6 %); volatilita 8,6 %/den a skandál kolem Huanga drží nejistotu vysoko, proto ne nad statistiku. Vlastní historie u NVDA je slabá.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 141.22000122070312,
+    "change": 10.73,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-MSFT",
@@ -3891,9 +3921,15 @@
       5
     ],
     "reasoning": "Statistika říká flat 42 % (n=199); cena je na 30denním minimu 439,91, takže pohyb mimo pásmo je pravděpodobnější.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 452.1499938964844,
+    "change": 2.78,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1444,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-GOOGL",
@@ -3908,9 +3944,15 @@
       5.5
     ],
     "reasoning": "Statistika říká flat 38 % (n=170), směry jsou vyrovnané a volatilita 3 %/den. Cena je u 30denního minima 265,29.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 282.489990234375,
+    "change": 5.07,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1369,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-AMZN",
@@ -3925,9 +3967,15 @@
       6
     ],
     "reasoning": "Statistika říká up 47 % (n=155); cena je těsně pod MA50 a nad MA200. Jestřábí Fed brání jít výš.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 264.3800048828125,
+    "change": 4.75,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-TSM",
@@ -3942,9 +3990,15 @@
       10
     ],
     "reasoning": "Statistika říká up 47 % (n=147, medián +1,5 %); čipy se po AVGO stabilizují, ale volatilita 5 %/den a vazba na NVDA brzdí jistotu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 355.05999755859375,
+    "change": 7.28,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3136,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-AVGO",
@@ -3959,9 +4013,15 @@
       7
     ],
     "reasoning": "Statistika říká up 42 % (n=55); po +8,7 % a RSI 66 hrozí vybrání zisků, proto jen 40 %. Flat má historicky jen 22 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 391.04998779296875,
+    "change": 11.47,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.36,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-META",
@@ -3976,9 +4036,15 @@
       6
     ],
     "reasoning": "Statistika říká flat 42 % (n=92); RSI 80 a +9,9 % za 5 dní nahrávají vybrání zisků, silné zprávy riziko hlubšího poklesu tlumí.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 712.4600219726562,
+    "change": 3.65,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.16,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-TSLA",
@@ -3993,9 +4059,15 @@
       11
     ],
     "reasoning": "Statistika říká up 42 % (n=187), down 39 % je skoro stejné; po -15 % za týden a konci fúze se SpaceX je pásmo široké.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.42
+    "baseline_p": 0.42,
+    "price_end": 393.3299865722656,
+    "change": 12.65,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.3721,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-12-BRK.B",
@@ -4010,9 +4082,15 @@
       2.5
     ],
     "reasoning": "Statistika říká flat 79 % (n=78), obecně 67 %, volatilita 0,8 %/den. Minule flat 65 % minulo, proto ne výš.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.79
+    "baseline_p": 0.79,
+    "price_end": 576.1699829101562,
+    "change": 2.76,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.4624,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-ETH",
@@ -4027,9 +4105,15 @@
       10
     ],
     "reasoning": "Statistika říká down 46 % (n=347, medián -1,0 %); extrémní strach a minulé odrazy ukazují na riziko ostrého odrazu, proto pod statistikou.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 1563.04,
+    "change": 7.02,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1849,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-SOL",
@@ -4044,9 +4128,15 @@
       12
     ],
     "reasoning": "Statistika říká down 46 % (n=145); u minima 56,54 s RSI 29 je odraz stejně možný jako průraz.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 60.1,
+    "change": 3.91,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.1849,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-12-ADA",
@@ -4061,9 +4151,15 @@
       11
     ],
     "reasoning": "Statistika říká down 49 % (n=381, medián -1,7 %); u 30denního minima 0,1210 je odraz reálný, tak jdu mírně pod statistiku.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.49
+    "baseline_p": 0.49,
+    "price_end": 0.13551,
+    "change": 7.79,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.2025,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-14-BTC",
