@@ -30,13 +30,6 @@
       "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
     },
     {
-      "id": "ndx-below-25000",
-      "asset": "NDX",
-      "dir": "below",
-      "price": 25000,
-      "note": "Kulatých 25 000 těsně pod 30denním minimem 25 029; prolomení by otevřelo cestu k 24 000"
-    },
-    {
       "id": "ndx-above-28000",
       "asset": "NDX",
       "dir": "above",
@@ -48,7 +41,7 @@
       "asset": "NDX",
       "dir": "below",
       "price": 27000,
-      "note": "Hladina těsně pod cenou (27 406); návrat pod ni by odraz z 25 029 zpochybnil"
+      "note": "Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil"
     },
     {
       "id": "eth-below-1300",
@@ -62,39 +55,28 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1700,
-      "note": "Další hladina po prolomení 1 500 (2026-12-19)",
-      "auto": true
+      "note": "Další odpor po prolomení 1 500; blízko 30denního maxima 1 755 a MA50 1 766"
     },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
       "dir": "below",
       "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
-      "auto": true
-    },
-    {
-      "id": "eth-below-1400",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1400,
-      "note": "Kulatá hladina přímo na ceně; návrat pod ni by zpochybnil odraz od 90denního minima 1 328"
+      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil; 90denní minimum 1 328"
     },
     {
       "id": "nvda-above-150",
       "asset": "NVDA",
       "dir": "above",
       "price": 150,
-      "note": "Další hladina po prolomení 140,00 (2026-12-19)",
-      "auto": true
+      "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
     },
     {
       "id": "nvda-below-140",
       "asset": "NVDA",
       "dir": "below",
       "price": 140,
-      "note": "Návrat pod prolomenou hladinu 140,00",
-      "auto": true
+      "note": "Návrat pod právě dobytou 140 by odraz zpochybnil; další opora 130"
     },
     {
       "id": "nvda-below-130",
@@ -102,13 +84,6 @@
       "dir": "below",
       "price": 130,
       "note": "Návrat pod dobytých 130 (cena 137,77) by odraz zpochybnil; opora 30denní minimum 119,22"
-    },
-    {
-      "id": "btc-below-42000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 42000,
-      "note": "Kulatá opora pod 30denním minimem 43 018; další cíl při pokračující kapitulaci"
     },
     {
       "id": "btc-below-45000",

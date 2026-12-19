@@ -1,33 +1,202 @@
 {
-  "date": "2026-12-18",
-  "slot": "intraday-19",
-  "email": "breaking",
-  "reason": "Automatický spouštěč: Ethereum +4,7 % od ranního emailu (1 431 → 1 498), krypto práh 4 %.",
-  "headline": "Ethereum +4,7 % od rána na 1 498 USD, BTC drží kolem 45 700",
-  "summary": [
-    "ETH 1 498 USD (+4,7 % od ranního emailu), těsně pod kulatým odporem 1 500.",
-    "BTC 45 729 USD (-0,2 % za 24 h), pod 50denním průměrem o 24,8 %.",
-    "Akcie drží zisky: S&P 500 7 293 (+1,4 %), Nasdaq 100 27 759 (+1,3 %)."
-  ],
-  "points": [
-    {
-      "asset": "ETH",
-      "title": "Ethereum odráží, testuje 1 500 USD",
-      "what": "ETH vzrostl od ranního emailu z 1 431 na 1 498 USD (stav k 19:30 UTC). Zprávy zmiňují, že Ether znovu předběhl USDT v tržní kapitalizaci, přesnou příčinu dnešního růstu jsem ale neověřil.",
-      "why": "ETH je stále 15 % pod 50denním průměrem a kulatý odpor 1 500 USD je hned nad cenou, takže jde zatím o odraz v klesajícím trendu.",
-      "impact": "neutrální"
-    }
-  ],
-  "forecasts": [
-    {"asset": "ETH", "direction": "down", "probability": 0.42, "range_low_pct": -10, "range_high_pct": 8,
-     "reasoning": "Statistika pro ETH pod MA50 s klesajícím momentem říká down 46 %; po 4,7% odrazu a u odporu 1 500 USD jsem mírně pod ní.",
-     "invalidation": "Udržení nad 1 500 USD a uzavření nad 1 550 USD by sklon k poklesu oslabilo.", "highlight": true},
-    {"asset": "BTC", "direction": "down", "probability": 0.37, "range_low_pct": -8, "range_high_pct": 7,
-     "reasoning": "Statistika říká down 36 %, BTC je 24,8 % pod MA50 a Fear & Greed je na 10; drží se statistiky.",
-     "invalidation": "Překonání 48 000 USD by zpochybnilo převahu poklesu.", "highlight": true}
-  ],
-  "event_forecasts": [],
-  "event_results": [],
-  "watch_next": ["ETH nad/pod 1 500 USD", "BTC 44 000 USD (opora) a 48 000 USD (odpor)", "Expirace BTC opcí 25. 12."],
-  "sources": [{"title": "Cena Ethereum z kontextu (Coinbase, 19:30 UTC)", "url": "https://www.coinbase.com/price/ethereum"}]
+ "date": "2026-12-19",
+ "slot": "morning",
+ "email": "daily",
+ "reason": "Víkend, ale krypto se hýbe nad 5 % (ETH +9,5 %, SOL +7,9 %, ADA +6,6 %) při Fear & Greed 12 a překročených hladinách ETH 1 500 a NVDA 140.",
+ "headline": "Krypto prudce odrazilo: ETH +9,5 %, BTC 46 932; akcie třetí růstový den",
+ "summary": [
+  "BTC +4,8 % na 46 932, ETH +9,5 % na 1 563; Fear & Greed stále 12.",
+  "S&P 500 +1,46 % na 7 301, Nasdaq 100 +1,53 % na 27 827: třetí růstový den, AI obrat.",
+  "Výnos US10Y 4,98 % a dolar 106,3 zůstávají vysoko; ceny jsou stále pod MA50."
+ ],
+ "points": [
+  {
+   "asset": "ETH",
+   "title": "Prudký odraz krypta z extrémního strachu",
+   "what": "ETH +9,5 % na 1 563 (překročena hladina 1 500), SOL +7,9 %, ADA +6,6 %, BTC +4,8 % na 46 932. Likvidace shortů na OKX ($21,5 M) byly víc než dvojnásobné proti longům ($9,3 M).",
+   "why": "Přeprodaný trh (ceny 11–23 % pod MA50, Fear & Greed 12) a titulek CoinDesku o zvýšení sazeb v Japonsku; příčina není ověřená.",
+   "impact": "neutrální"
+  },
+  {
+   "asset": "SPX",
+   "title": "Akcie: třetí růstový den, S&P nad 7 300",
+   "what": "S&P 500 +1,46 % na 7 301 (5 dní +3,3 %), Nasdaq 100 +1,53 % na 27 827 (5 dní +5,8 %). Podle titulků nejlepší tři dny od dubna 2025; Micron po výsledcích růst čipů brzdil.",
+   "why": "Indexy jsou stále těsně pod MA50 a odpor MA200 je 7 379 (SPX) a 28 224 (NDX).",
+   "impact": "pozitivní"
+  },
+  {
+   "asset": "NVDA",
+   "title": "Nvidia nad 140, stále hluboko pod průměry",
+   "what": "NVDA +2,5 % na 141,22, za 5 dní +10,7 %, ale 18,9 % pod MA50. Nově se hlídá 150 a návrat pod 140.",
+   "why": "Odraz z 90denního minima 119,22; Barron's označuje zotavení za nelehké.",
+   "impact": "neutrální"
+  }
+ ],
+ "forecasts": [
+  {
+   "asset": "BTC",
+   "direction": "down",
+   "probability": 0.38,
+   "range_low_pct": -12,
+   "range_high_pct": 8,
+   "reasoning": "Statistika říká down 36 % (pod MA50, momentum dolů); jdu jen těsně nad ni kvůli extrémnímu strachu (F&G 12) a titulkům o dalším poklesu. Dnešní odraz +4,8 % a short likvidace $21,5 M brzdí jistotu. Dnešní odraz nepovažuji za obrat: cena je hluboko pod MA50 a bez potvrzení trendu.",
+   "invalidation": "Denní zavření nad 48 000 by pokles zpochybnilo.",
+   "highlight": true
+  },
+  {
+   "asset": "SPX",
+   "direction": "flat",
+   "probability": 0.42,
+   "range_low_pct": -3,
+   "range_high_pct": 2.5,
+   "reasoning": "Statistika flat 73 %, snižuji na strop 50 % po třech silných dnech (+3,3 % za 5 dní). Odpor MA200 7 377 a MA50 7 447 je těsně nad cenou.",
+   "invalidation": "Zavření nad 7 500 nebo pod 7 000 by flat vyloučilo.",
+   "highlight": true
+  },
+  {
+   "asset": "NDX",
+   "direction": "flat",
+   "probability": 0.4,
+   "range_low_pct": -4,
+   "range_high_pct": 3.5,
+   "reasoning": "Statistika flat 55 %, snižuji kvůli +5,75 % za 5 dní a volatilitě 2,8 %/den; těsně nad cenou je odpor MA200 28 224.",
+   "invalidation": "Zavření nad 28 300 posune scénář k up, pod 27 000 k down.",
+   "highlight": true
+  },
+  {
+   "asset": "AAPL",
+   "direction": "flat",
+   "probability": 0.45,
+   "range_low_pct": -3,
+   "range_high_pct": 3.5,
+   "reasoning": "Statistika flat 46 % (pod MA50, RSI 35), nízká volatilita to podporuje; bez důvodu se neodchyluji.",
+   "invalidation": "Zavření pod 326 nebo nad 358 by flat zrušilo."
+  },
+  {
+   "asset": "NVDA",
+   "direction": "up",
+   "probability": 0.42,
+   "range_low_pct": -9,
+   "range_high_pct": 14,
+   "reasoning": "Statistika up 46 %, ale volatilita 9,1 %/den a +10,7 % za 5 dní snižují jistotu; titulky o rizicích 2027 si s odrazem odporují.",
+   "invalidation": "Návrat pod 140 a dále pod 130 by up zpochybnil."
+  },
+  {
+   "asset": "MSFT",
+   "direction": "flat",
+   "probability": 0.4,
+   "range_low_pct": -4,
+   "range_high_pct": 5,
+   "reasoning": "Statistika flat 42 % s vyrovnaným up/down; pozitivní titulky jsou slabý důvod k odchylce.",
+   "invalidation": "Zavření pod 422 nebo nad 480 by flat zrušilo."
+  },
+  {
+   "asset": "GOOGL",
+   "direction": "flat",
+   "probability": 0.38,
+   "range_low_pct": -4,
+   "range_high_pct": 4.5,
+   "reasoning": "Statistika flat 38 % s mírným sklonem nahoru; minulý týden +5 % a žaloby čtyř států drží nejistotu.",
+   "invalidation": "Zavření nad 299 nebo pod 262 by flat vyloučilo."
+  },
+  {
+   "asset": "AMZN",
+   "direction": "flat",
+   "probability": 0.45,
+   "range_low_pct": -3,
+   "range_high_pct": 3.5,
+   "reasoning": "Statistika flat 46 % (nad MA50), cena u 30denního maxima 270,9; bez zpráv držím statistiku.",
+   "invalidation": "Zavření nad 271 nebo pod 244 by flat zrušilo."
+  },
+  {
+   "asset": "TSM",
+   "direction": "up",
+   "probability": 0.4,
+   "range_low_pct": -7,
+   "range_high_pct": 9,
+   "reasoning": "Statistika up 42 % (medián +0,9 %); volatilita 5,2 %/den a +7,3 % za 5 dní brzdí jistotu.",
+   "invalidation": "Zavření pod 317 by up zpochybnilo."
+  },
+  {
+   "asset": "AVGO",
+   "direction": "down",
+   "probability": 0.42,
+   "range_low_pct": -10,
+   "range_high_pct": 4,
+   "reasoning": "Statistika down 41 % při RSI nad 70 a přehřátí (+17 % nad MA20) míří stejným směrem.",
+   "invalidation": "Zavření nad 417 by down zpochybnilo."
+  },
+  {
+   "asset": "META",
+   "direction": "down",
+   "probability": 0.4,
+   "range_low_pct": -8,
+   "range_high_pct": 3,
+   "reasoning": "Statistika je rozdělená (flat 37 %, down 37 %); down volím kvůli přehřátí (+10,6 % nad MA20, momentum 20d +19,5 %).",
+   "invalidation": "Zavření nad 730 s růstem by down zpochybnilo."
+  },
+  {
+   "asset": "TSLA",
+   "direction": "down",
+   "probability": 0.45,
+   "range_low_pct": -12,
+   "range_high_pct": 5,
+   "reasoning": "Statistika down 43 % a +12,7 % za 5 dní při volatilitě 4,7 %/den podporuje vybírání zisků; titulky smíšené.",
+   "invalidation": "Zavření nad 424,8 by down vyloučilo."
+  },
+  {
+   "asset": "BRK.B",
+   "direction": "flat",
+   "probability": 0.45,
+   "range_low_pct": -1.5,
+   "range_high_pct": 2,
+   "reasoning": "Statistika flat 73 % při volatilitě 0,9 %/den; kvůli stropu 50 % snižuji.",
+   "invalidation": "Zavření nad 593 nebo pod 554 by flat zrušilo."
+  },
+  {
+   "asset": "ETH",
+   "direction": "down",
+   "probability": 0.42,
+   "range_low_pct": -14,
+   "range_high_pct": 8,
+   "reasoning": "Statistika down 46 %, ale +9,5 % za den a minulý týden +7 % (statistika minula) snižují pravděpodobnost. Cena je 11 % pod MA50. Dnešní odraz nepovažuji za obrat: cena je hluboko pod MA50 a bez potvrzení trendu.",
+   "invalidation": "Zavření nad 1 700 by down zpochybnilo.",
+   "highlight": true
+  },
+  {
+   "asset": "SOL",
+   "direction": "down",
+   "probability": 0.4,
+   "range_low_pct": -14,
+   "range_high_pct": 9,
+   "reasoning": "Statistika down 42 % (up 40 %); odraz +7,9 % za den snižuje jistotu, cena 17 % pod MA50.",
+   "invalidation": "Zavření nad 73 by down vyloučilo."
+  },
+  {
+   "asset": "ADA",
+   "direction": "down",
+   "probability": 0.45,
+   "range_low_pct": -15,
+   "range_high_pct": 8,
+   "reasoning": "Statistika down 50 %, ale minulý týden +7,8 % (statistika minula) je důvod jít pod ni; cena 10,5 % pod MA50, RSI 65.",
+   "invalidation": "Zavření nad 0,1516 by down zpochybnilo."
+  }
+ ],
+ "event_forecasts": [],
+ "event_results": [],
+ "watch_next": [
+  "BTC nad 48 000 nebo pod 45 000",
+  "ETH nad 1 700 / pod 1 500",
+  "Inflační data příští týden, výnos US10Y u 5 %"
+ ],
+ "sources": [
+  {
+   "title": "Stocks close higher for third day but Micron weighs on chip rally (Reuters, titulek z kontextu)",
+   "url": "https://www.reuters.com/markets/"
+  },
+  {
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates (CoinDesk, titulek z kontextu, neověřeno)",
+   "url": "https://www.coindesk.com/"
+  }
+ ]
 }
