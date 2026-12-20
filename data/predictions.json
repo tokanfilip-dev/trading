@@ -5792,5 +5792,277 @@
     "resolved": false,
     "baseline": "down",
     "baseline_p": 0.5
+  },
+  {
+    "id": "2026-12-20-BTC",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "BTC",
+    "direction": "down",
+    "probability": 0.4,
+    "price_at": 46618.0,
+    "range": [
+      -8,
+      7
+    ],
+    "reasoning": "Statistika říká down 36 %, cena je 22,6 % pod MA50 a Fear & Greed je 13. Drobně nad statistiku kvůli slabému trendu.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.36
+  },
+  {
+    "id": "2026-12-20-SPX",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "SPX",
+    "direction": "flat",
+    "probability": 0.55,
+    "price_at": 7301.330078125,
+    "range": [
+      -2.5,
+      3
+    ],
+    "reasoning": "Statistika flat 73 %, odraz po +3,3 % za 5 dní je pod MA50. Pod statistikou kvůli chybám u indexů (flat trefen jen 10 %).",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.73
+  },
+  {
+    "id": "2026-12-20-NDX",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "NDX",
+    "direction": "flat",
+    "probability": 0.48,
+    "price_at": 27826.759765625,
+    "range": [
+      -4,
+      4
+    ],
+    "reasoning": "Statistika flat 55 %, ale volatilita 2,8 %/den a +5,8 % za 5 dní; drženo pod statistikou.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.55
+  },
+  {
+    "id": "2026-12-20-AAPL",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "AAPL",
+    "direction": "flat",
+    "probability": 0.43,
+    "price_at": 337.760009765625,
+    "range": [
+      -3.5,
+      4.5
+    ],
+    "reasoning": "Statistika flat 46 %, cena pod MA50 s RSI 35.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-20-NVDA",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "NVDA",
+    "direction": "up",
+    "probability": 0.42,
+    "price_at": 141.22000122070312,
+    "range": [
+      -10,
+      12
+    ],
+    "reasoning": "Statistika up 46 %, odraz od minima 119, ale vysoká volatilita a politické riziko slyšení.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-20-MSFT",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "MSFT",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 452.1499938964844,
+    "range": [
+      -5,
+      5
+    ],
+    "reasoning": "Statistika flat 42 %, cena 9,9 % pod MA50.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-20-GOOGL",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "GOOGL",
+    "direction": "flat",
+    "probability": 0.38,
+    "price_at": 282.489990234375,
+    "range": [
+      -4,
+      6
+    ],
+    "reasoning": "Statistika flat 38 % a up 36 %, bez konkrétního důvodu odchylky.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2026-12-20-AMZN",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "AMZN",
+    "direction": "flat",
+    "probability": 0.45,
+    "price_at": 264.3800048828125,
+    "range": [
+      -4,
+      4.5
+    ],
+    "reasoning": "Statistika flat 46 %, nad MA50 s rostoucím momentem.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-20-TSM",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "TSM",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 355.05999755859375,
+    "range": [
+      -7,
+      9
+    ],
+    "reasoning": "Statistika up 42 % (bez podmínky), odraz +7 % za 5 dní, volatilita 5,2 %/den.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-20-AVGO",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "AVGO",
+    "direction": "down",
+    "probability": 0.42,
+    "price_at": 391.04998779296875,
+    "range": [
+      -12,
+      6
+    ],
+    "reasoning": "Statistika down 41 %, RSI 73 a cena 17,6 % nad MA20.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.41
+  },
+  {
+    "id": "2026-12-20-META",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "META",
+    "direction": "down",
+    "probability": 0.4,
+    "price_at": 712.4600219726562,
+    "range": [
+      -8,
+      5
+    ],
+    "reasoning": "Statistika down 37 % a flat 37 %, RSI 69, medián -0,7 %.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.37
+  },
+  {
+    "id": "2026-12-20-TSLA",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "TSLA",
+    "direction": "down",
+    "probability": 0.43,
+    "price_at": 393.3299865722656,
+    "range": [
+      -10,
+      7
+    ],
+    "reasoning": "Statistika down 43 %, medián -0,9 % po +12,7 % za 5 dní.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.43
+  },
+  {
+    "id": "2026-12-20-BRK.B",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "BRK.B",
+    "direction": "flat",
+    "probability": 0.55,
+    "price_at": 576.1699829101562,
+    "range": [
+      -2,
+      3
+    ],
+    "reasoning": "Statistika flat 73 %, nízká volatilita 0,9 %/den; sníženo kvůli kalibraci vysokých pásem.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.73
+  },
+  {
+    "id": "2026-12-20-ETH",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "ETH",
+    "direction": "down",
+    "probability": 0.44,
+    "price_at": 1551.82,
+    "range": [
+      -12,
+      9
+    ],
+    "reasoning": "Statistika down 46 %, RSI 69 po +12 % za 5 dní, cena 11 % pod MA50.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-20-SOL",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "SOL",
+    "direction": "down",
+    "probability": 0.4,
+    "price_at": 59.48,
+    "range": [
+      -12,
+      10
+    ],
+    "reasoning": "Statistika down 42 %, 17 % pod MA50.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-20-ADA",
+    "created": "2026-12-20",
+    "due": "2026-12-27",
+    "asset": "ADA",
+    "direction": "down",
+    "probability": 0.46,
+    "price_at": 0.13169,
+    "range": [
+      -14,
+      10
+    ],
+    "reasoning": "Statistika down 50 %, medián -2,2 %, RSI 61 po odrazu.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.5
   }
 ]

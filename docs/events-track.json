@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T06:35+00:00",
+ "updated": "2026-12-20T06:34+00:00",
  "stats": {
-  "resolved": 7,
-  "open": 2,
-  "hit_rate": 71,
-  "ai_brier": 0.447,
-  "naive_brier": 0.446,
+  "resolved": 8,
+  "open": 1,
+  "hit_rate": 75,
+  "ai_brier": 0.448,
+  "naive_brier": 0.438,
   "market_brier": 0.388,
   "ai_brier_vs_market": 0.384,
   "n_market": 5,
@@ -13,7 +13,7 @@
   "tie_consensus": 100,
   "outcomes": {
    "above": 1,
-   "inline": 6,
+   "inline": 7,
    "below": 0
   },
   "per_event": {
@@ -58,6 +58,12 @@
     "hit": 100,
     "above": 0,
     "below": 0
+   },
+   "Retail Sales m/m": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
    }
   }
  },
@@ -78,10 +84,10 @@
    "nowcast": null,
    "reasoning": "Bez trhu Kalshi a nowcastu držím konsenzus 0,0 %; minulých 0,2 % dává jen lehký sklon nahoru.",
    "impact": "Slabší údaj by podpořil sázky na uvolnění Fedu, ale potvrdil slabost spotřeby; krypto dnes reaguje hlavně na riziko.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 0.0,
+   "hit": true
   },
   {
    "id": "2026-12-16-core-retail-sales-m-m",

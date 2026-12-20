@@ -1,5 +1,178 @@
 [
   {
+    "generated": "2026-12-20T06:34+00:00",
+    "kind": "daily",
+    "headline": "Neděle bez zásadních změn: BTC 46 618, indexy po odrazu",
+    "summary": [
+      "BTC 46 618 (-0,87 % za 24 h), 22,6 % pod MA50, Fear & Greed 13.",
+      "S&P 500 7 301 (+1,46 %), Nasdaq 100 27 827 (+1,53 %) po odrazu.",
+      "Likvidace BTC na OKX za 24 h jen $11 M; žádný spouštěč."
+    ],
+    "points": [],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -8,
+        "range_high_pct": 7,
+        "reasoning": "Statistika říká down 36 %, cena je 22,6 % pod MA50 a Fear & Greed je 13. Drobně nad statistiku kvůli slabému trendu.",
+        "invalidation": "Zavřená cena nad 48 000 by oslabila pokles.",
+        "highlight": true
+      },
+      {
+        "asset": "SPX",
+        "direction": "flat",
+        "probability": 0.55,
+        "range_low_pct": -2.5,
+        "range_high_pct": 3,
+        "reasoning": "Statistika flat 73 %, odraz po +3,3 % za 5 dní je pod MA50. Pod statistikou kvůli chybám u indexů (flat trefen jen 10 %).",
+        "invalidation": "Zavření nad 7 500 nebo pod 7 000.",
+        "highlight": true
+      },
+      {
+        "asset": "NDX",
+        "direction": "flat",
+        "probability": 0.48,
+        "range_low_pct": -4,
+        "range_high_pct": 4,
+        "reasoning": "Statistika flat 55 %, ale volatilita 2,8 %/den a +5,8 % za 5 dní; drženo pod statistikou.",
+        "invalidation": "Průraz MA200 28 224 nahoru nebo návrat pod 27 000.",
+        "highlight": true
+      },
+      {
+        "asset": "AAPL",
+        "direction": "flat",
+        "probability": 0.43,
+        "range_low_pct": -3.5,
+        "range_high_pct": 4.5,
+        "reasoning": "Statistika flat 46 %, cena pod MA50 s RSI 35.",
+        "invalidation": "Pohyb nad ±2 % po zprávě.",
+        "highlight": false
+      },
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.42,
+        "range_low_pct": -10,
+        "range_high_pct": 12,
+        "reasoning": "Statistika up 46 %, odraz od minima 119, ale vysoká volatilita a politické riziko slyšení.",
+        "invalidation": "Návrat pod 130.",
+        "highlight": true
+      },
+      {
+        "asset": "MSFT",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -5,
+        "range_high_pct": 5,
+        "reasoning": "Statistika flat 42 %, cena 9,9 % pod MA50.",
+        "invalidation": "Pohyb nad ±2 % po zprávě.",
+        "highlight": false
+      },
+      {
+        "asset": "GOOGL",
+        "direction": "flat",
+        "probability": 0.38,
+        "range_low_pct": -4,
+        "range_high_pct": 6,
+        "reasoning": "Statistika flat 38 % a up 36 %, bez konkrétního důvodu odchylky.",
+        "invalidation": "Rychlý posun nad MA50 297.",
+        "highlight": false
+      },
+      {
+        "asset": "AMZN",
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -4,
+        "range_high_pct": 4.5,
+        "reasoning": "Statistika flat 46 %, nad MA50 s rostoucím momentem.",
+        "invalidation": "Průraz nad 30denní maximum 270,87.",
+        "highlight": false
+      },
+      {
+        "asset": "TSM",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -7,
+        "range_high_pct": 9,
+        "reasoning": "Statistika up 42 % (bez podmínky), odraz +7 % za 5 dní, volatilita 5,2 %/den.",
+        "invalidation": "Pokles pod 330.",
+        "highlight": false
+      },
+      {
+        "asset": "AVGO",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -12,
+        "range_high_pct": 6,
+        "reasoning": "Statistika down 41 %, RSI 73 a cena 17,6 % nad MA20.",
+        "invalidation": "Udržení nad 391 s rostoucím objemem.",
+        "highlight": false
+      },
+      {
+        "asset": "META",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -8,
+        "range_high_pct": 5,
+        "reasoning": "Statistika down 37 % a flat 37 %, RSI 69, medián -0,7 %.",
+        "invalidation": "Nové maximum nad 712.",
+        "highlight": false
+      },
+      {
+        "asset": "TSLA",
+        "direction": "down",
+        "probability": 0.43,
+        "range_low_pct": -10,
+        "range_high_pct": 7,
+        "reasoning": "Statistika down 43 %, medián -0,9 % po +12,7 % za 5 dní.",
+        "invalidation": "Pokračování nad 424,76.",
+        "highlight": false
+      },
+      {
+        "asset": "BRK.B",
+        "direction": "flat",
+        "probability": 0.55,
+        "range_low_pct": -2,
+        "range_high_pct": 3,
+        "reasoning": "Statistika flat 73 %, nízká volatilita 0,9 %/den; sníženo kvůli kalibraci vysokých pásem.",
+        "invalidation": "Pohyb nad ±2 %.",
+        "highlight": false
+      },
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.44,
+        "range_low_pct": -12,
+        "range_high_pct": 9,
+        "reasoning": "Statistika down 46 %, RSI 69 po +12 % za 5 dní, cena 11 % pod MA50.",
+        "invalidation": "Prolomení 1 700.",
+        "highlight": false
+      },
+      {
+        "asset": "SOL",
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -12,
+        "range_high_pct": 10,
+        "reasoning": "Statistika down 42 %, 17 % pod MA50.",
+        "invalidation": "Návrat nad MA50 71,8.",
+        "highlight": false
+      },
+      {
+        "asset": "ADA",
+        "direction": "down",
+        "probability": 0.46,
+        "range_low_pct": -14,
+        "range_high_pct": 10,
+        "reasoning": "Statistika down 50 %, medián -2,2 %, RSI 61 po odrazu.",
+        "invalidation": "Prolomení 0,1484.",
+        "highlight": false
+      }
+    ]
+  },
+  {
     "generated": "2026-12-19T06:35+00:00",
     "kind": "daily",
     "headline": "Krypto prudce odrazilo: ETH +9,5 %, BTC 46 932; akcie třetí růstový den",

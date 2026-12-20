@@ -257,7 +257,15 @@
   "nowcast": null,
   "reasoning": "Bez trhu Kalshi a nowcastu držím konsenzus 0,0 %; minulých 0,2 % dává jen lehký sklon nahoru.",
   "impact": "Slabší údaj by podpořil sázky na uvolnění Fedu, ale potvrdil slabost spotřeby; krypto dnes reaguje hlavně na riziko.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 0.0,
+  "ai_brier": 0.455,
+  "naive_brier": 0.375,
+  "market_brier": null,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-16-core-retail-sales-m-m",
