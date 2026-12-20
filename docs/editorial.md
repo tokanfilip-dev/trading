@@ -22,3 +22,4 @@ Podle tohoto dokumentu ranní tým rozhoduje, jaký email poslat. Nedělní vyle
 - 2026-12-06: bez změny. Zatím žádné připomínky v GitHub issues, vyhodnocených předpovědí je pod 20, tak nic neladím.
 - 2026-12-09: předpovědi makro dat (Fed, CPI, NFP) a náhled před údajem.
 - 2026-12-13: bez změny pravidel. Žádné otevřené připomínky v issues, vzorek emailů malý. Sleduji, zda víkendové krypto emaily dávají smysl při tak volatilním trhu.
+- 2026-12-20: žádné otevřené připomínky v issues. V sent_log 16. 12. odešly 4 horké novinky (11, 13, 15, 19 UTC), což překračuje limit 3 denně: limit platí přísně, další novinku pošli jen při překročené hladině nebo pohybu nad dvojnásobek spouštěče. Víkendový email 20. 12. správně nešel (BTC −0,9 %). Jinak bez změny.

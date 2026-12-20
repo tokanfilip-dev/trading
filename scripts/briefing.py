@@ -686,7 +686,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     econ_rows = event_rows(analysis, ctx)
 
     if kind == "breaking":
-        p = analysis["points"][0]
+        p = (analysis.get("points") or [{"what": analysis.get("headline", ""), "why": analysis.get("reason", "")}])[0]
         body = (f'<div style="font-size:15px;line-height:1.55">{esc(p["what"])}</div>'
                 f'<div style="font-size:14px;line-height:1.55;color:#374151;margin-top:8px"><b>Proč na tom záleží:</b> {esc(p["why"])}</div>'
                 + (section('Co čekám', forecast_rows(forecasts[:2])) if forecasts else '')

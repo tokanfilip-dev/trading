@@ -32,6 +32,8 @@ if ctx and an:
     check("analysis.json je platná", not b.validate_analysis(an, an.get("slot", "morning")), b.validate_analysis(an, an.get("slot", "morning")))
     ctx["live_check"] = {"asof": "00:00", "collected": "00:00", "prices": {}, "moves": []}
     stats = b.track_stats(b.load_json(b.PREDICTIONS_FILE, []))
+    html = b.build_email("breaking", {**an, "points": []}, ctx, stats)
+    check("breaking email bez bodů se vykreslí (záloha na headline)", len(html) > 500)
     for kind in ("daily", "summary", "breaking"):
         try:
             html = b.build_email(kind, an, ctx, stats)
