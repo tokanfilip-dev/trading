@@ -62,16 +62,14 @@
       "asset": "ETH",
       "dir": "below",
       "price": 1400,
-      "note": "Další hladina po prolomení 1 500 (2026-12-21)",
-      "auto": true
+      "note": "Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům"
     },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
       "dir": "above",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Návrat nad prolomenou 1 500 by znamenal, že dnešní pokles byl falešný; další odpor MA50 1 722"
     },
     {
       "id": "nvda-above-150",
