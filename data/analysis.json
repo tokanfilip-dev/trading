@@ -1,38 +1,38 @@
 {
   "date": "2026-12-21",
-  "slot": "intraday-11",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Překročená hlídaná hladina: BTC klesl pod 45 000 (dosud nenahlášeno), krypto slábne.",
-  "headline": "BTC spadl pod 45 000, krypto dál ztrácí",
+  "reason": "Automatický spouštěč: Alphabet +4,7 % od ranního emailu (282,49 → 295,68), nad laťkou 3 % pro akcie.",
+  "headline": "Alphabet +4,7 %: akcie vyskočila na 295,68 $",
   "summary": [
-    "BTC 44 972 (−3,2 % za 24 h), pod hlídanou hladinou 45 000.",
-    "ETH 1 492 (−3,9 %), SOL 57,65 (−3,7 %), ADA 0,1269 (−4,0 %).",
-    "Fear & Greed 14; likvidace OKX 24 h: longy 17,1 mil. $, shorty 6,8 mil. $."
+    "GOOGL 295,68 $ (+4,7 % za den; ráno 282,49 $), za 5 dní +10,9 %.",
+    "S&P 500 7 345 (+0,6 %), Nasdaq 100 27 796 (−0,1 %): růst je užší než trh.",
+    "BTC 45 000 (−2,9 % za 24 h), Fear & Greed 14."
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "BTC pod 45 000, další opora 43 018",
-      "what": "BTC k 11:30 UTC stojí 44 972 (−3,2 % za 24 h) a prolomil kulatou hladinu 45 000. Nejbližší opora je 30denní minimum 43 018.",
-      "why": "Odraz z minima se při extrémním strachu (Fear & Greed 14) neudržel a longy na OKX přišly o 17,1 mil. $; konkrétní spouštěč se ověřit nepodařilo.",
-      "impact": "negativní"
+      "asset": "GOOGL",
+      "title": "Alphabet roste o 4,7 % za den",
+      "what": "GOOGL stojí na 295,68 $ (kontext k 15:39 UTC), od ranního emailu +4,7 %, za 5 dní +10,9 %. Konkrétní spouštěč se přes web ověřit nepodařilo.",
+      "why": "Cena je těsně pod MA50 (−0,2 %) a pořád 11,5 % pod MA200, takže jde zatím o odraz, ne o potvrzený obrat.",
+      "impact": "pozitivní"
     }
   ],
   "forecasts": [
     {
-      "asset": "BTC",
-      "direction": "down",
-      "probability": 0.38,
-      "range_low_pct": -10,
-      "range_high_pct": 9,
-      "reasoning": "Statistika říká down 36 %; cena 44 972 je 23,7 % pod MA50 a těsně nad 30denním minimem 43 018.",
-      "invalidation": "Návrat nad 48 000 by obrátil krátkodobý trend.",
+      "asset": "GOOGL",
+      "direction": "flat",
+      "probability": 0.4,
+      "range_low_pct": -6,
+      "range_high_pct": 8,
+      "reasoning": "Statistika říká flat 38 %; po růstu o 11 % za týden a u MA50 čekám spíš vyčkávání než další vlnu.",
+      "invalidation": "Uzavření nad MA50 (cca 296) s dalším růstem by posunulo výhled k up.",
       "highlight": true
     }
   ],
   "watch_next": [
-    "BTC 43 018 (30denní minimum) a 42 000",
-    "ETH 1 400 a 90denní minimum 1 328",
+    "GOOGL: udrží se cena nad MA50 (~296 $)?",
+    "BTC 44 000 a 30denní minimum 43 018",
     "Expirace BTC opcí a futures 25. 12."
   ],
   "sources": []
