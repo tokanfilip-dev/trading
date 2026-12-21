@@ -101,15 +101,25 @@
       "auto": true
     },
     {
+      "id": "btc-above-45000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 45000,
+      "note": "Návrat nad prolomenou hladinu 45 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-below-45000",
       "asset": "BTC",
       "dir": "below",
       "price": 45000,
       "note": "Návrat pod prolomenou hladinu 45 000",
-      "auto": true
-    }
-  ],
-  "hit": [
+      "auto": true,
+      "hit_date": "2026-12-21",
+      "hit_price": 44980.27
+    },
     {
       "id": "btc-above-45000",
       "asset": "BTC",
@@ -283,15 +293,6 @@
       "note": "Návrat pod právě znovu dobytou kulatou 120 by odraz zpochybnil",
       "hit_date": "2026-12-16",
       "hit_price": 119.22
-    },
-    {
-      "id": "btc-below-44000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 44000,
-      "note": "Opora těsně nad 30denním minimem 43 018; prolomení by znamenalo pokračování kapitulace (Fear & Greed 5)",
-      "hit_date": "2026-12-16",
-      "hit_price": 43965.4
     }
   ]
 }
