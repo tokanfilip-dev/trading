@@ -97,16 +97,7 @@
       "asset": "BTC",
       "dir": "below",
       "price": 42000,
-      "note": "Další hladina po prolomení 45 000 (2026-12-21)",
-      "auto": true
-    },
-    {
-      "id": "btc-above-45000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 45000,
-      "note": "Návrat nad prolomenou hladinu 45 000",
-      "auto": true
+      "note": "Pod 30denním minimem 43 018; kulatá opora, prolomení by znamenalo nová minima"
     }
   ],
   "hit": [
