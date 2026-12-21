@@ -58,11 +58,20 @@
       "note": "Další odpor po prolomení 1 500; blízko 30denního maxima 1 755 a MA50 1 766"
     },
     {
-      "id": "eth-below-1500",
+      "id": "eth-below-1400",
       "asset": "ETH",
       "dir": "below",
+      "price": 1400,
+      "note": "Další hladina po prolomení 1 500 (2026-12-21)",
+      "auto": true
+    },
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
       "price": 1500,
-      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil; 90denní minimum 1 328"
+      "note": "Návrat nad prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-above-150",
@@ -94,6 +103,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod prolomenou 1 500 by odraz zpochybnil; 90denní minimum 1 328",
+      "hit_date": "2026-12-21",
+      "hit_price": 1496.35
+    },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
@@ -267,15 +285,6 @@
       "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje",
       "hit_date": "2026-12-16",
       "hit_price": 119.22
-    },
-    {
-      "id": "eth-above-1400",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1400,
-      "note": "Návrat nad kulatých 1 400 (ETH 15. 12. ráno 1 370) by zmírnil tlak; 90denní minimum 1 328",
-      "hit_date": "2026-12-15",
-      "hit_price": 1401.71
     }
   ]
 }
