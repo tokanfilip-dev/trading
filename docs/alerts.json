@@ -93,14 +93,32 @@
       "note": "Návrat pod dobytých 130 (cena 137,77) by odraz zpochybnil; opora 30denní minimum 119,22"
     },
     {
+      "id": "btc-below-42000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 42000,
+      "note": "Další hladina po prolomení 45 000 (2026-12-21)",
+      "auto": true
+    },
+    {
+      "id": "btc-above-45000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 45000,
+      "note": "Návrat nad prolomenou hladinu 45 000",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "btc-below-45000",
       "asset": "BTC",
       "dir": "below",
       "price": 45000,
-      "note": "Kulatá opora přímo pod cenou (45 301); návrat pod ni by znamenal, že odraz od 43 018 neudržel"
-    }
-  ],
-  "hit": [
+      "note": "Kulatá opora přímo pod cenou (45 301); návrat pod ni by znamenal, že odraz od 43 018 neudržel",
+      "hit_date": "2026-12-21",
+      "hit_price": 44971.89
+    },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
@@ -274,15 +292,6 @@
       "auto": true,
       "hit_date": "2026-12-16",
       "hit_price": 123.62
-    },
-    {
-      "id": "nvda-below-120",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 120,
-      "note": "Kulatá opora pod 30denním minimem 125,53; prolomení by znamenalo další vlnu výprodeje",
-      "hit_date": "2026-12-16",
-      "hit_price": 119.22
     }
   ]
 }
