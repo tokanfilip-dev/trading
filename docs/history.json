@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-21T11:35+00:00",
+    "kind": "breaking",
+    "headline": "BTC spadl pod 45 000, krypto dál ztrácí",
+    "summary": [
+      "BTC 44 972 (−3,2 % za 24 h), pod hlídanou hladinou 45 000.",
+      "ETH 1 492 (−3,9 %), SOL 57,65 (−3,7 %), ADA 0,1269 (−4,0 %).",
+      "Fear & Greed 14; likvidace OKX 24 h: longy 17,1 mil. $, shorty 6,8 mil. $."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC pod 45 000, další opora 43 018",
+        "what": "BTC k 11:30 UTC stojí 44 972 (−3,2 % za 24 h) a prolomil kulatou hladinu 45 000. Nejbližší opora je 30denní minimum 43 018.",
+        "why": "Odraz z minima se při extrémním strachu (Fear & Greed 14) neudržel a longy na OKX přišly o 17,1 mil. $; konkrétní spouštěč se ověřit nepodařilo.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.38,
+        "range_low_pct": -10,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká down 36 %; cena 44 972 je 23,7 % pod MA50 a těsně nad 30denním minimem 43 018.",
+        "invalidation": "Návrat nad 48 000 by obrátil krátkodobý trend.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-21T09:25+00:00",
     "kind": "breaking",
     "headline": "Ethereum spadlo pod 1 500, BTC testuje 45 400",
