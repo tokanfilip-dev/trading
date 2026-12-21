@@ -1,5 +1,46 @@
 [
   {
+    "generated": "2026-12-21T09:25+00:00",
+    "kind": "breaking",
+    "headline": "Ethereum spadlo pod 1 500, BTC testuje 45 400",
+    "summary": [
+      "ETH 1 496 (−3,4 % za 24 h), pod hlídanou hladinou 1 500.",
+      "BTC 45 369 (−2,3 %), SOL 57,99 (−2,7 %), ADA 0,1282 (−2,7 %).",
+      "Fear & Greed 14 (extrémní strach); 90denní minimum ETH je 1 328."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "ETH pod 1 500, krypto slábne",
+        "what": "ETH k 09:21 UTC stojí 1 496 (−3,4 % za 24 h) a prolomil hlídanou hladinu 1 500. Celé krypto jde dolů: BTC 45 369 (−2,3 %), SOL −2,7 %, ADA −2,7 %.",
+        "why": "Odraz minulého týdne (ETH +10,1 % za 5 dní) se při Fear & Greed 14 zatím neudržel; konkrétní zprávu, která pohyb spustila, se ověřit nepodařilo.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "direction": "down",
+        "probability": 0.44,
+        "range_low_pct": -12,
+        "range_high_pct": 10,
+        "reasoning": "Statistika říká down 46 %; cena je 13 % pod MA50 a právě prolomila 1 500, mírně pod statistikou kvůli extrémnímu strachu a možnému odrazu.",
+        "invalidation": "Návrat a uzavření nad 1 500 by oslabil medvědí scénář.",
+        "highlight": true
+      },
+      {
+        "asset": "BTC",
+        "direction": "down",
+        "probability": 0.38,
+        "range_low_pct": -10,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká down 36 %, cena 45 369 je těsně nad hladinou 45 000 a 23 % pod MA50.",
+        "invalidation": "Návrat nad 48 000 by obrátil krátkodobý trend.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-21T06:42+00:00",
     "kind": "summary",
     "headline": "Týdenní souhrn: odraz trhů po propadu, BTC zůstává pod 46 000",
