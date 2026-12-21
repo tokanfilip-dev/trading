@@ -1,5 +1,36 @@
 [
   {
+    "generated": "2026-12-21T15:43+00:00",
+    "kind": "breaking",
+    "headline": "Alphabet +4,7 %: akcie vyskočila na 295,68 $",
+    "summary": [
+      "GOOGL 295,68 $ (+4,7 % za den; ráno 282,49 $), za 5 dní +10,9 %.",
+      "S&P 500 7 345 (+0,6 %), Nasdaq 100 27 796 (−0,1 %): růst je užší než trh.",
+      "BTC 45 000 (−2,9 % za 24 h), Fear & Greed 14."
+    ],
+    "points": [
+      {
+        "asset": "GOOGL",
+        "title": "Alphabet roste o 4,7 % za den",
+        "what": "GOOGL stojí na 295,68 $ (kontext k 15:39 UTC), od ranního emailu +4,7 %, za 5 dní +10,9 %. Konkrétní spouštěč se přes web ověřit nepodařilo.",
+        "why": "Cena je těsně pod MA50 (−0,2 %) a pořád 11,5 % pod MA200, takže jde zatím o odraz, ne o potvrzený obrat.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "GOOGL",
+        "direction": "flat",
+        "probability": 0.4,
+        "range_low_pct": -6,
+        "range_high_pct": 8,
+        "reasoning": "Statistika říká flat 38 %; po růstu o 11 % za týden a u MA50 čekám spíš vyčkávání než další vlnu.",
+        "invalidation": "Uzavření nad MA50 (cca 296) s dalším růstem by posunulo výhled k up.",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "generated": "2026-12-21T11:35+00:00",
     "kind": "breaking",
     "headline": "BTC spadl pod 45 000, krypto dál ztrácí",
