@@ -288,6 +288,14 @@
   "nowcast": null,
   "reasoning": "Konsenzus -0,1 % po 0,6 % minule vypadá jako návrat k normálu; bez dalších dat se neodchyluji.",
   "impact": "Silné jádro nad 0,3 % by posílilo dolar a výnosy (DXY 106,3, 10Y 4,86 %) a tlačilo na BTC i technologie.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "above",
+  "actual": 0.0,
+  "ai_brier": 0.755,
+  "naive_brier": 0.875,
+  "market_brier": null,
+  "hit": false,
+  "ai_err": 0.1,
+  "cons_err": 0.1
  }
 ]

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-20T06:34+00:00",
+ "updated": "2026-12-21T06:42+00:00",
  "stats": {
-  "resolved": 8,
-  "open": 1,
-  "hit_rate": 75,
-  "ai_brier": 0.448,
-  "naive_brier": 0.438,
+  "resolved": 9,
+  "open": 0,
+  "hit_rate": 67,
+  "ai_brier": 0.482,
+  "naive_brier": 0.486,
   "market_brier": 0.388,
   "ai_brier_vs_market": 0.384,
   "n_market": 5,
   "beat_consensus": 0,
   "tie_consensus": 100,
   "outcomes": {
-   "above": 1,
+   "above": 2,
    "inline": 7,
    "below": 0
   },
@@ -42,6 +42,12 @@
     "below": 0
    },
    "Core PPI m/m": {
+    "n": 1,
+    "hit": 0,
+    "above": 1,
+    "below": 0
+   },
+   "Core Retail Sales m/m": {
     "n": 1,
     "hit": 0,
     "above": 1,
@@ -105,10 +111,10 @@
    "nowcast": null,
    "reasoning": "Konsenzus -0,1 % po 0,6 % minule vypadá jako návrat k normálu; bez dalších dat se neodchyluji.",
    "impact": "Silné jádro nad 0,3 % by posílilo dolar a výnosy (DXY 106,3, 10Y 4,86 %) a tlačilo na BTC i technologie.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "above",
+   "actual": 0.0,
+   "hit": false
   },
   {
    "id": "2026-12-15-ppi-m-m",
