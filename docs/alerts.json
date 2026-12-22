@@ -79,11 +79,12 @@
       "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
     },
     {
-      "id": "nvda-below-140",
+      "id": "nvda-above-140",
       "asset": "NVDA",
-      "dir": "below",
+      "dir": "above",
       "price": 140,
-      "note": "Návrat pod právě dobytou 140 by odraz zpochybnil; další opora 130"
+      "note": "Návrat nad prolomenou hladinu 140,00",
+      "auto": true
     },
     {
       "id": "nvda-below-130",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Návrat pod právě dobytou 140 by odraz zpochybnil; další opora 130",
+      "hit_date": "2026-12-22",
+      "hit_price": 135.96
+    },
     {
       "id": "btc-below-45000",
       "asset": "BTC",
@@ -275,15 +285,6 @@
       "note": "Opora na 24h minimu 1 350 a nad 90denním minimem 1 328; prolomení by otevřelo test dna",
       "hit_date": "2026-12-16",
       "hit_price": 1325.65
-    },
-    {
-      "id": "nvda-below-120",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 120,
-      "note": "Návrat pod právě znovu dobytou kulatou 120 by odraz zpochybnil",
-      "hit_date": "2026-12-16",
-      "hit_price": 119.22
     }
   ]
 }
