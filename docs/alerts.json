@@ -83,8 +83,7 @@
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
-      "note": "Návrat nad prolomenou hladinu 140,00",
-      "auto": true
+      "note": "Návrat nad 140 by znamenal, že dnešní pokles po zprávě o exportním zákonu byl jen výkyv; MA20 je blízko (~139), MA50 174 daleko"
     },
     {
       "id": "nvda-below-130",
