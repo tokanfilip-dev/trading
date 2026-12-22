@@ -1,5 +1,44 @@
 [
   {
+    "generated": "2026-12-22T15:43+00:00",
+    "kind": "breaking",
+    "headline": "Čipy klesají: Nvidia −3,9 % pod 140 $, Broadcom −4,1 %",
+    "summary": [
+      "NVDA 135,96 $ (−3,9 %), AVGO 383,39 $ (−4,1 %), TSM 344,18 $ (−3,9 %).",
+      "S&P 500 7 310 (−0,5 %), Nasdaq 100 27 461 (−1,6 %): tahou ho čipy.",
+      "BTC 45 555 $ (+0,9 % za 24 h), Fear & Greed 12."
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "Čipové akcie klesají kvůli exportnímu zákonu",
+        "what": "NVDA je na 135,96 $ (−3,9 %, k 15:39 UTC) a prolomila hlídanou hladinu 140; AVGO −4,1 %, TSM −3,9 %. Yahoo Finance uvádí, že Kongres poslal Trumpovi exportní zákon (hlasování 331–0).",
+        "why": "Přísnější vývozní pravidla ohrožují tržby čipařů, hlavně u prodejů do Číny; podrobnosti zákona se přes web ověřit nepodařilo.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NVDA",
+        "direction": "up",
+        "probability": 0.4,
+        "range_low_pct": -9,
+        "range_high_pct": 9,
+        "reasoning": "Statistika říká up 46 % (medián +1,6 %), ale zpráva o exportech jde proti ní, proto o něco níž.",
+        "invalidation": "Uzavření pod 130 $ by posunulo výhled k down."
+      },
+      {
+        "asset": "AVGO",
+        "direction": "down",
+        "probability": 0.42,
+        "range_low_pct": -10,
+        "range_high_pct": 5,
+        "reasoning": "Statistika při RSI nad 70 říká down 40 %; pád čipů ji potvrzuje.",
+        "invalidation": "Návrat nad 400 $ by pokles zpochybnil."
+      }
+    ]
+  },
+  {
     "generated": "2026-12-21T15:43+00:00",
     "kind": "breaking",
     "headline": "Alphabet +4,7 %: akcie vyskočila na 295,68 $",
