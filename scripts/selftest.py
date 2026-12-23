@@ -126,6 +126,9 @@ idx = pd.DatetimeIndex(["2026-12-18", "2026-12-21"])
 pc = b.put_close(pd.Series([10.0, 11.0], index=idx), date(2026, 12, 22), 9.0)
 check("chybějící uzávěrka se doplní", len(pc) == 3 and pc.iloc[-1] == 9.0)
 check("dnešní uzávěrka se přepíše, starší ne", b.put_close(pc, date(2026, 12, 22), 9.5).iloc[-1] == 9.5 and len(b.put_close(pc, date(2026, 12, 21), 5)) == 3)
+ts = pd.Timestamp("2026-12-22 16:00", tz="America/New_York")
+check("den kotace z obou formátů času", {b.quote_day({"regularMarketTime": x, "exchangeTimezoneName": "America/New_York"})
+                                         for x in (int(ts.timestamp()), ts, ts.tz_convert("UTC"))} == {date(2026, 12, 22)})
 b.SERIES["_T"] = pc
 check("vyhodnocení bere uzávěrku před termínem", b.close_before("_T", date(2026, 12, 22)) == 11.0)
 import routine  # noqa: E402

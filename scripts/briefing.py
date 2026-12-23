@@ -131,6 +131,15 @@ SERIES: dict = {}  # sym -> 3 years of daily closes, used for trend features and
 STALE = set()
 
 
+def quote_day(m: dict) -> date:
+    """Trading day of a quote. regularMarketTime is epoch seconds or a Timestamp, depending on the yfinance version."""
+    raw = m["regularMarketTime"]
+    when = pd.Timestamp(raw) if isinstance(raw, (datetime, str)) else pd.Timestamp(float(raw), unit="s")
+    if when.tzinfo is None:
+        when = when.tz_localize("UTC")
+    return when.tz_convert(m.get("exchangeTimezoneName") or "America/New_York").date()
+
+
 def with_latest_close(a: dict, s):
     """Yahoo sometimes leaves the newest daily close empty for hours, which silently showed the day before
     (2026-12-23: NVDA 141.44 instead of 134.93). Take the newest price from the quote and add or replace that day."""
@@ -138,7 +147,7 @@ def with_latest_close(a: dict, s):
         t = yf.Ticker(a["yf"])
         t.history(period="5d", interval="1d", auto_adjust=False)
         m = t.history_metadata
-        day = datetime.fromtimestamp(m["regularMarketTime"], ZoneInfo(m.get("exchangeTimezoneName") or "America/New_York")).date()
+        day = quote_day(m)
         return put_close(s, day, float(m["regularMarketPrice"]))
     except Exception as e:
         print(f"latest close failed {a['sym']}: {e!r}")
@@ -1264,6 +1273,7 @@ def main() -> int:
     reported_today = [h["headline"] for h in load_json(HISTORY_FILE, []) if h.get("generated", "").startswith(str(today))]
 
     weekday = ["po", "út", "st", "čt", "pá", "so", "ne"][today.weekday()]
+    can_send = slot == "morning" or breaking_allowed(state, today, triggers)
     context = (
         f"Dnes je {today} ({weekday}), běh: {slot}.\n\n"
         f"CENY (stav k {now.strftime('%H:%M')} UTC; krypto živě z Coinbase, změna za 24 h; akcie poslední uzávěrka):\n{fmt_prices_for_prompt(prices) or 'nepodařilo se stáhnout'}\n\n"
@@ -1284,7 +1294,6 @@ def main() -> int:
         f"POSLEDNÍ EMAILY: {'; '.join(e['date'] + ' ' + e['kind'] for e in state.get('sent_log', [])[-10:]) or 'žádné'}\n\n"
         f"TITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
     )
-    can_send = slot == "morning" or breaking_allowed(state, today, triggers)
     must = (slot == "morning" and (mode == "weekly" or args.force)) or (bool(triggers) and can_send)
     reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
     last = state.get("last_sent")
