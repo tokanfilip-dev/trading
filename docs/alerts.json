@@ -86,11 +86,12 @@
       "note": "Kulatá opora nad minimem 119,22; po -4,3 % dnes (čipová omezení, snížení ratingu S&P) by pád pod ni zhoršil odraz"
     },
     {
-      "id": "nvda-above-140",
+      "id": "nvda-below-140",
       "asset": "NVDA",
-      "dir": "above",
+      "dir": "below",
       "price": 140,
-      "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních"
+      "note": "Návrat pod prolomenou hladinu 140,00",
+      "auto": true
     },
     {
       "id": "btc-below-42000",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 140,
+      "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních",
+      "hit_date": "2026-12-23",
+      "hit_price": 140.81
+    },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
@@ -274,15 +284,6 @@
       "auto": true,
       "hit_date": "2026-12-17",
       "hit_price": 1401.23
-    },
-    {
-      "id": "btc-above-44000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 44000,
-      "note": "Návrat nad prolomenou 44 000 (cena 43 965); MA20 je výrazně výš, první znamení odrazu",
-      "hit_date": "2026-12-17",
-      "hit_price": 44976.62
     }
   ]
 }
