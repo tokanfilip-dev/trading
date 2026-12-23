@@ -65,11 +65,12 @@
       "note": "Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu"
     },
     {
-      "id": "eth-above-1500",
+      "id": "eth-below-1500",
       "asset": "ETH",
-      "dir": "above",
+      "dir": "below",
       "price": 1500,
-      "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou"
+      "note": "Návrat pod prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-above-150",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1500,
+      "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou",
+      "hit_date": "2026-12-23",
+      "hit_price": 1504.06
+    },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
@@ -274,15 +284,6 @@
       "note": "Návrat nad prolomenou 44 000 (cena 43 965); MA20 je výrazně výš, první znamení odrazu",
       "hit_date": "2026-12-17",
       "hit_price": 44976.62
-    },
-    {
-      "id": "eth-above-1350",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1350,
-      "note": "Návrat nad prolomenou 1 350 (ETH 1 326, dnes -5 % od ranního emailu); první znamení odrazu od 90denního minima",
-      "hit_date": "2026-12-16",
-      "hit_price": 1350.86
     }
   ]
 }
