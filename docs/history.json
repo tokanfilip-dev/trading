@@ -1,5 +1,39 @@
 [
   {
+    "generated": "2026-12-23T17:24+00:00",
+    "kind": "breaking",
+    "headline": "Ethereum se vrátil nad 1 500 USD, dnes už potřetí přes tuto hladinu",
+    "summary": [
+      "ETH 1 504 USD (17:21 UTC), za 24 h +3,0 %, nad 1 500 těsně.",
+      "SOL +3,1 %, ADA +2,6 %, BTC +4,1 % na 46 823 USD.",
+      "Nálada na trhu: extrémní strach (10 ze 100), rozhoduje udržení 1 500."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "ETH znovu nad hladinou 1 500 USD",
+        "what": "Ethereum se po dopoledním propadu pod 1 500 vrátilo na 1 504 USD (+3,0 % za 24 h). Je jen 0,3 % nad hladinou a 3,4 % nad MA20.",
+        "why": "Hladina 1 500 je dnes hranicí odrazu; další odpor je 1 600, opora 1 400 a 90denní minimum 1 328.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "p_up": 0.38,
+        "p_flat": 0.22,
+        "p_down": 0.4,
+        "reasoning": "Držím se statistiky: cena osciluje kolem 1 500 a je 11 % pod MA50. Bez nového impulzu nemám důvod se odchylovat.",
+        "invalidation": "Uzavření nad 1 600 by přesunulo váhu k růstu.",
+        "highlight": true,
+        "direction": "down",
+        "probability": 0.4,
+        "range_low_pct": -10.6,
+        "range_high_pct": 12.4
+      }
+    ]
+  },
+  {
     "generated": "2026-12-23T15:24+00:00",
     "kind": "breaking",
     "headline": "Ethereum pod 1 500 USD: dnešní odraz zatím neudržel",
