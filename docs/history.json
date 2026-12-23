@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-23T11:24+00:00",
+    "kind": "breaking",
+    "headline": "Ve 14:30 vychází jádrová inflace PCE a HDP: náhled a odhad",
+    "summary": [
+      "Core PCE (14:30 SEČ): konsenzus 0,2 %, minule 0,3 %; čekám spíš soulad.",
+      "Final HDP USA za 3. čtvrtletí: konsenzus 4,3 %, stejně jako minule.",
+      "BTC 47 151 USD (+4,3 % za 24 h) je citlivý na výnosy 10letých dluhopisů 5,01 %."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Dnes 14:30: jádrová inflace PCE a HDP",
+        "what": "Jádrová inflace PCE má vyjít na 0,2 % (minule 0,3 %), konečné HDP za 3. čtvrtletí na 4,3 %. Nowcast ani sázkový trh Kalshi pro tyhle údaje kontext neuvádí, vycházím z konsenzu.",
+        "why": "Vyšší inflace by tlačila výnosy dluhopisů (už 5,01 %) a dolar nahoru, což bývá tlak na krypto a technologické akcie.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-23T06:36+00:00",
     "kind": "daily",
     "headline": "BTC +5 % k 47 200, čipy tlačí omezení; dnes PCE a HDP",
