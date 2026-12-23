@@ -10,6 +10,7 @@ import html
 import json
 import math
 import os
+import re
 import smtplib
 import sys
 import time
@@ -22,10 +23,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib.parse import quote, quote_plus
 
+import pandas as pd
 import requests
 import yfinance as yf
 
-from learning import base_rates, features, fmt_learning, learning_stats
+from learning import CLASSES, base_rates, brier3, features, fmt_learning, forecast_probs, lean, learning_stats, verdict
 import econ as econ_mod
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -126,20 +128,62 @@ def save_json(path: Path, data) -> None:
 SERIES: dict = {}  # sym -> 3 years of daily closes, used for trend features and base rates
 
 
+STALE = set()
+
+
+def with_latest_close(a: dict, s):
+    """Yahoo sometimes leaves the newest daily close empty for hours, which silently showed the day before
+    (2026-12-23: NVDA 141.44 instead of 134.93). Take the newest price from the quote and add or replace that day."""
+    try:
+        t = yf.Ticker(a["yf"])
+        t.history(period="5d", interval="1d", auto_adjust=False)
+        m = t.history_metadata
+        day = datetime.fromtimestamp(m["regularMarketTime"], ZoneInfo(m.get("exchangeTimezoneName") or "America/New_York")).date()
+        return put_close(s, day, float(m["regularMarketPrice"]))
+    except Exception as e:
+        print(f"latest close failed {a['sym']}: {e!r}")
+        STALE.add(a["sym"])
+        return s
+
+
+def put_close(s, day: date, price: float):
+    last = s.index[-1].date()
+    if day < last or price <= 0:
+        return s
+    s = s.copy()
+    if day == last:
+        s.iloc[-1] = price
+    else:
+        s.loc[pd.Timestamp(day, tz=s.index.tz)] = price
+        print(f"added missing close {day}: {price:.2f}")
+    return s
+
+
+def close_before(sym: str, day: date):
+    """Last close before the morning of `day`, so results do not depend on when the evaluation runs."""
+    s = SERIES.get(sym)
+    if s is None:
+        return None
+    s = s[[d.date() < day for d in s.index]]
+    return float(s.iloc[-1]) if len(s) else None
+
+
 def fetch_prices() -> dict:
-    df = yf.download([a["yf"] for a in ASSETS + MACRO], period="3y", interval="1d",
+    df = yf.download([a["yf"] for a in ASSETS + MACRO], period="10y", interval="1d",
                      progress=False, auto_adjust=False, threads=False)["Close"]
     out = {}
     for a in ASSETS:
         s = df[a["yf"]].dropna() if a["yf"] in df else []
         if len(s) < 6:
             try:
-                s = yf.Ticker(a["yf"]).history(period="3y", interval="1d", auto_adjust=False)["Close"].dropna()
+                s = yf.Ticker(a["yf"]).history(period="10y", interval="1d", auto_adjust=False)["Close"].dropna()
             except Exception as e:
                 print(f"price retry failed {a['sym']}: {e}")
                 continue
         if len(s) < 6:
             continue
+        if a["sym"] not in COINBASE:
+            s = with_latest_close(a, s)
         SERIES[a["sym"]] = s
         last, prev = float(s.iloc[-1]), float(s.iloc[-2])
         out[a["sym"]] = {
@@ -147,11 +191,12 @@ def fetch_prices() -> dict:
             "d1": (last / prev - 1) * 100,
             "d5": (last / float(s.iloc[-6]) - 1) * 100,
             "vs50": (last / float(s.tail(50).mean()) - 1) * 100,
-            "date": str(s.index[-1].date()),
+            "date": str(s.index[-1].date()), "stale": a["sym"] in STALE,
         }
     for m in MACRO:
         s = df[m["yf"]].dropna() if m["yf"] in df else []
         if len(s) >= 6:
+            s = with_latest_close(m, s)
             last = float(s.iloc[-1])
             MACRO_NOW[m["sym"]] = {"value": round(last, 2), "d1": round(last - float(s.iloc[-2]), 2),
                                    "d5": round(last - float(s.iloc[-6]), 2), "y_pct": round(float((s.tail(252) < last).mean()) * 100)}
@@ -415,11 +460,15 @@ def resolve_predictions(preds: list, prices: dict, today: date) -> list:
         cur = prices.get(p["asset"])
         if not cur:
             continue
-        change = (cur["price"] / p["price_at"] - 1) * 100
+        due = date.fromisoformat(p["due"])
+        end = cur["price"] if p["asset"] in COINBASE and due == today else close_before(p["asset"], due) or cur["price"]
+        change = (end / p["price_at"] - 1) * 100
         actual = "flat" if abs(change) < FLAT_BAND else ("up" if change > 0 else "down")
         hit = actual == p["direction"]
-        p.update(resolved=True, price_end=cur["price"], change=round(change, 2), actual=actual, hit=hit,
-                 brier=round((p["probability"] - (1 if hit else 0)) ** 2, 4))
+        p.setdefault("probs", forecast_probs(p, p.get("base_probs")))
+        p.update(resolved=True, price_end=end, change=round(change, 2), actual=actual, hit=hit, brier=brier3(p["probs"], actual))
+        if p.get("base_probs"):
+            p["base_brier"] = brier3(p["base_probs"], actual)
         if p.get("baseline"):
             p["baseline_hit"] = actual == p["baseline"]
         resolved_now.append(p)
@@ -546,7 +595,7 @@ def fmt_prices_for_prompt(prices: dict) -> str:
     for a in ASSETS:
         p = prices.get(a["sym"])
         if p:
-            rows.append(f"{a['sym']:6} {a['name']:20} {fmt_price(p['price']):>12}  1d {p['d1']:+6.2f}%  5d {p['d5']:+6.2f}%  vs 50d průměr {p['vs50']:+6.2f}%  (k {p['date']})")
+            rows.append(f"{a['sym']:6} {a['name']:20} {fmt_price(p['price']):>12}  1d {p['d1']:+6.2f}%  5d {p['d5']:+6.2f}%  vs 50d průměr {p['vs50']:+6.2f}%  (k {p['date']}){' POZOR: cenu se nepodařilo ověřit, může být stará' if p.get('stale') else ''}")
     return "\n".join(rows)
 
 
@@ -640,6 +689,20 @@ def proposal_box(repo: str, today: date) -> str:
             f'<a href="{esc(pick("nic"))}" style="color:{C["mut"]}">Nechci ani jedno</a></div></div>')
 
 
+def cz_day(iso: str) -> str:
+    d = date.fromisoformat(iso)
+    return f"{d.day}. {d.month}."
+
+
+def prague(hhmm: str, day: date) -> str:
+    """'06:30' in UTC as Prague time."""
+    try:
+        t = datetime.combine(day, datetime.strptime(hhmm, "%H:%M").time(), timezone.utc)
+        return t.astimezone(ZoneInfo("Europe/Prague")).strftime("%-H:%M")
+    except ValueError:
+        return hhmm
+
+
 def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     """kind: daily (short morning email), summary (longer overview) or breaking (one hot news item)."""
     today = date.fromisoformat(ctx["date"])
@@ -651,11 +714,18 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     def forecast_rows(items, with_reason=False):
         out = ""
         for f in items:
-            label, col = DIR_CZ[f["direction"]]
-            out += (f'<div style="{row}"><div style="display:flex;justify-content:space-between;gap:8px">'
-                    f'<b style="font-family:monospace">{esc(f["asset"])}</b>'
-                    f'<span><b style="color:{col}">{label}</b> <span style="color:{C["mut"]}">· {f["probability"]*100:.0f} % · '
-                    f'{f["range_low_pct"]:+.0f} až {f["range_high_pct"]:+.0f} %</span></span></div>'
+            p = {k: float(f[f"p_{k}"]) for k in CLASSES} if f.get("p_up") is not None else forecast_probs(f, None)
+            side = lean(p)
+            label, col = DIR_CZ.get(side, ("vyrovnané", C["na"]))
+            cells = "".join(
+                f'<td style="width:{max(p[k] * 100, 1):.0f}%;height:6px;font-size:0;line-height:0;background:{c}">&nbsp;</td>'
+                for k, c in (("down", C["dn"]), ("flat", "#D1D5DB"), ("up", C["up"])))
+            out += (f'<div style="{row}"><table role="presentation" style="width:100%;border-collapse:collapse"><tr>'
+                    f'<td style="font-size:14px"><b>{esc(BY_SYM[f["asset"]]["name"])}</b></td>'
+                    f'<td style="text-align:right;font-size:14px;white-space:nowrap"><b style="color:{col}">{label}</b></td></tr></table>'
+                    f'<table role="presentation" style="width:100%;border-collapse:collapse;margin:6px 0 4px"><tr>{cells}</tr></table>'
+                    f'<div style="font-size:12px;color:{C["mut"]}">pokles {p["down"]*100:.0f} % · do ±2 % {p["flat"]*100:.0f} % · růst {p["up"]*100:.0f} %'
+                    f' · obvyklé rozpětí {f["range_low_pct"]:+.0f} až {f["range_high_pct"]:+.0f} %</div>'
                     + (f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(f["reasoning"])}</div>' if with_reason else "")
                     + '</div>')
         return out
@@ -665,11 +735,16 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     core = [f for k in CORE for f in forecasts if f["asset"] == k]
     top = core + [f for f in forecasts if f.get("highlight") and f["asset"] not in CORE]
     top = top or forecasts
-    cp = ctx.get("prices", {})
+    cp = {k: dict(v) for k, v in ctx.get("prices", {}).items()}
+    for k, now_p in ((ctx.get("live_check") or {}).get("prices") or {}).items():  # show the prices verified right before sending
+        if k in cp and cp[k].get("price"):
+            prev = cp[k]["price"] / (1 + cp[k]["d1"] / 100)
+            cp[k].update(price=now_p, d1=(now_p / prev - 1) * 100)
     strip = "".join(
         f'<td style="padding:8px 6px;text-align:center;width:33%"><div style="font-size:11px;color:{C["mut"]};text-transform:uppercase;letter-spacing:.05em">{esc(BY_SYM[k]["name"])}</div>'
         f'<div style="font-size:16px;font-weight:700;font-family:monospace">{fmt_price(cp[k]["price"])}</div>'
-        f'<div style="font-size:12px;font-weight:600;color:{C["up"] if cp[k]["d1"] >= 0 else C["dn"]}">{cp[k]["d1"]:+.1f} %</div></td>'
+        f'<div style="font-size:12px;font-weight:600;color:{C["up"] if cp[k]["d1"] >= 0 else C["dn"]}">{cp[k]["d1"]:+.1f} %</div>'
+        f'<div style="font-size:10px;color:{C["mut"]}">{"za 24 h" if k in COINBASE else "k " + cz_day(cp[k]["date"])}</div></td>'
         for k in CORE if k in cp)
     strip = (f'<table role="presentation" style="width:100%;border-collapse:collapse;background:#F7F9FC;border-radius:8px;margin:0 0 14px">'
              f'<tr>{strip}</tr></table>') if strip else ""
@@ -677,10 +752,9 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     summary_html = "".join(f'<li style="margin:0 0 6px">{esc(s)}</li>' for s in summary[:3])
     learn = ""
     ls = load_json(TRACK_FILE, {}).get("learning", {})
-    if ls.get("resolved"):
-        learn = (f'<div style="font-size:12px;color:{C["mut"]};padding-top:8px">Úspěšnost předpovědí {ls["ai_hit"]} %'
-                 + (f' (samotná statistika {ls["base_hit"]} %)' if ls.get("base_hit") is not None else '')
-                 + f' z {ls["resolved"]} vyhodnocených.</div>')
+    if ls.get("ai_brier") is not None:
+        learn = (f'<div style="font-size:12px;color:{C["mut"]};padding-top:8px">{verdict(ls)} ({ls["resolved"]} vyhodnocených předpovědí). '
+                 f'Směr na týden je hodně nejistý, náhoda je 33 %.</div>')
 
     lab = proposal_box(repo, today) if kind != "breaking" else ""
     econ_rows = event_rows(analysis, ctx)
@@ -740,9 +814,9 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
             f'<div style="margin-top:4px"><b>{esc(m["name"])}</b> {m["pct"]:+.1f} %: {fmt_price(m["was"])} → <b>{fmt_price(m["now"])}</b></div>'
             for m in lc["moves"])
         warn = (f'<div style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px;color:#7F1D1D">'
-                f'<b>⚠️ Od sběru dat ({lc.get("collected", "")} UTC) se cena výrazně pohnula.</b> Analýza níže to ještě nezahrnuje.{rows}</div>')
-    live_txt = f' · Ceny ověřeny v {lc["asof"]} UTC' if lc.get("asof") else ""
-    return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
+                f'<b>⚠️ Od sběru dat v {prague(lc.get("collected", ""), today)} se cena výrazně pohnula.</b> Analýza níže to ještě nezahrnuje.{rows}</div>')
+    live_txt = f' · Ceny ověřeny v {prague(lc["asof"], today)}' if lc.get("asof") else ""
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="margin:0;padding:16px;background:#F7F9FC;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0D1117">
 <div style="max-width:560px;margin:0 auto;background:#fff;border:1px solid {C['bd']};border-radius:12px;padding:20px 22px">
 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:{tag_c}">{tag} · {today.strftime('%-d. %-m. %Y')}</div>
@@ -755,6 +829,7 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
 <div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt}{live_txt} · Nejde o investiční doporučení ·
 <a href="{feedback}" style="color:{C['mut']}">Napiš připomínku</a></div>
 </div></body></html>"""
+    return re.sub(r"(?<=\d) (?=\d{3}(?![\d%p]))", "&nbsp;", page)  # keep "27 898" on one line
 
 
 def send_email(html_body: str, subject: str) -> None:
@@ -857,17 +932,26 @@ def fmt_levels_for_prompt(prices: dict) -> str:
     return "\n".join(rows)
 
 
+def move_limit(a: dict, base: float) -> float:
+    """BTC, S&P 500 and Nasdaq keep fixed limits. For the rest a move must also be unusual for that asset now:
+    at least twice its normal daily move, otherwise volatile weeks bring an email every two hours."""
+    s = SERIES.get(a["sym"])
+    if a["sym"] in CORE or s is None or len(s) < 21:
+        return base
+    return max(base, 2 * float(s.pct_change().tail(20).std() * 100))
+
+
 def hard_triggers(prices: dict, evs: list, today: date, state: dict) -> list:
     out = []
     for al in crossed_alerts(prices):
         if al["id"] not in state.get("alerts_on", []):
             word = "pod" if al["dir"] == "below" else "nad"
-            out.append({"key": f"alert:{al['id']}:{today}",
+            out.append({"key": f"alert:{al['id']}:{today}", "asset": al["asset"],
                         "text": f"{BY_SYM[al['asset']]['name']} {word} hlídanou hladinou {format(al['price'], ',').replace(',', ' ')} ({al.get('note', '')})"})
     for a in ASSETS:
         p = prices.get(a["sym"])
-        if p and abs(p["d1"]) >= a["th"] and f"{a['sym']}:{p['date']}" not in state["alerted"]:
-            out.append({"key": f"{a['sym']}:{p['date']}", "text": f"{a['name']} {p['d1']:+.1f} % za den"})
+        if p and abs(p["d1"]) >= move_limit(a, a["th"]) and f"{a['sym']}:{p['date']}" not in state["alerted"]:
+            out.append({"key": f"{a['sym']}:{p['date']}", "asset": a["sym"], "text": f"{a['name']} {p['d1']:+.1f} % za den"})
     for e in evs:
         du = days_until(e, today)
         if e.get("hi") and du in (-1, 0, 1) and f"ev:{e['id']}:{du}" not in state["alerted"]:
@@ -886,8 +970,8 @@ def intraday_triggers(prices: dict, state: dict, today: date) -> list:
             continue
         move = (p["price"] / b - 1) * 100
         key = f"move:{a['sym']}:{today}:{'up' if move > 0 else 'down'}"
-        if abs(move) >= MOVE_ALERT[a["kind"]] and key not in state.get("alerted", []):
-            out.append({"key": key, "text": f"{a['name']} {move:+.1f} % od ranního emailu ({fmt_price(b)} → {fmt_price(p['price'])})"})
+        if abs(move) >= move_limit(a, MOVE_ALERT[a["kind"]]) and key not in state.get("alerted", []):
+            out.append({"key": key, "asset": a["sym"], "text": f"{a['name']} {move:+.1f} % od ranního emailu ({fmt_price(b)} → {fmt_price(p['price'])})"})
     return out
 
 
@@ -895,20 +979,22 @@ def save_track(preds: list, today: date) -> dict:
     stats = track_stats(preds)
     save_json(TRACK_FILE, {
         "updated": str(today), "stats": stats, "learning": learning_stats(preds),
-        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "resolved", "change", "hit",
+        "recent": [{k: p.get(k) for k in ("created", "due", "asset", "direction", "probability", "probs", "resolved", "change", "actual", "hit",
                                           "baseline", "baseline_p", "baseline_hit", "reasoning")}
                    for p in preds[-60:]][::-1],
     })
     return stats
 
 
-def current_slot(now: datetime) -> str:
-    return "morning" if now.hour < 9 else f"intraday-{now.hour:02d}"
+def current_slot(now: datetime, state: dict | None = None) -> str:
+    """Until 15:00 UTC a missed morning run is made up for (on 2026-12-13 and 12-22 it silently never happened)."""
+    missed = state is not None and f"{now.date()}-morning" not in state.get("published_keys", [])
+    return "morning" if now.hour < 9 or (now.hour < 15 and missed) else f"intraday-{now.hour:02d}"
 
 
 def analysis_task(slot: str, mode: str, resolved: list) -> str:
     if slot == "morning":
-        task = ("RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 16 aktiv (forecasts) a 3–4 nejzajímavější označ highlight=true. "
+        task = ("RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 16 aktiv (forecasts: p_up, p_flat, p_down, součet 1) a kromě BTC, SPX a NDX označ 1–2 nejzajímavější highlight=true. "
                 "Typ emailu (email) vyber podle docs/editorial.md: daily, summary, nebo none."
                 + (" Je pondělí: podle docs/editorial.md zvaž summary." if mode == "weekly" else ""))
     else:
@@ -921,7 +1007,7 @@ def analysis_task(slot: str, mode: str, resolved: list) -> str:
              "what max 2 věty, why 1 věta. reasoning max 2 věty, invalidation 1 věta.")
     if resolved:
         task += "\n\nPRÁVĚ VYHODNOCENÉ PŘEDPOVĚDI:\n" + "\n".join(
-            f"- {p['asset']}: čekal jsi {p['direction']} ({p['probability']:.0%}), statistika {p.get('baseline', '?')}, "
+            f"- {p['asset']}: nejvíc jsi čekal {p['direction']} ({p['probability']:.0%}), statistika {p.get('baseline', '?')}, "
             f"skutečnost {p['change']:+.1f} % → {'trefa' if p['hit'] else 'vedle'}" for p in resolved)
     return task
 
@@ -936,9 +1022,8 @@ def fmt_tech_for_prompt(tech: dict, base: dict) -> str:
                 f"MA200 {t['vs_ma200']:+.1f} % | momentum 20d {t['mom20']:+.1f} % | RSI {t['rsi']:.0f} | volatilita {t['vol']} %/den"
                 if t.get("vs_ma200") is not None else f"{a['sym']:6} {t['state']}")
         if b:
-            line += (f"\n       stav [{b['condition']}]: historicky za 7 dní ▲{b['up']:.0%} ●{b['flat']:.0%} ▼{b['down']:.0%} "
-                     f"(n={b['n']}, medián {b['median_move']:+.1f} %); obecně ▲{b['all']['up']:.0%} ●{b['all']['flat']:.0%} ▼{b['all']['down']:.0%}"
-                     f" → statistika říká {b['baseline']} {b['baseline_p']:.0%}")
+            line += (f"\n       statistika na 7 dní: růst {b['up']:.0%}, do ±2 % {b['flat']:.0%}, pokles {b['down']:.0%} "
+                     f"({b['condition']}); v 8 z 10 případů skončí mezi {b['low']:+.0f} % a {b['high']:+.0f} %")
         lines.append(line)
     return "\n".join(lines)
 
@@ -960,10 +1045,37 @@ def live_check(ctx: dict, analysis: dict) -> dict:
             "prices": snap, "moves": moves}
 
 
+def normalize_forecasts(analysis: dict, ctx: dict) -> None:
+    """Three probabilities within reach of the statistics; direction, probability and range follow from them."""
+    for f in analysis.get("forecasts", []):
+        b = (ctx.get("base_rates") or {}).get(f["asset"]) or None
+        p = forecast_probs(f, b)
+        f.update({f"p_{k}": p[k] for k in CLASSES})
+        f["direction"] = max(p, key=p.get)
+        f["probability"] = p[f["direction"]]
+        if b and b.get("low") is not None:
+            f["range_low_pct"], f["range_high_pct"] = b["low"], b["high"]
+
+
+MAX_BREAKING = 3        # hot-news emails a day; BTC, S&P 500, Nasdaq and macro releases may add up to 2 more
+
+
+def breaking_allowed(state: dict, today, triggers: list) -> bool:
+    sent = sum(e["kind"] == "breaking" and e["date"] == str(today) for e in state.get("sent_log", []))
+    core = any(t.get("asset") in CORE or t["key"].startswith("econ:") for t in triggers)
+    return sent < MAX_BREAKING + (2 if core else 0)
+
+
 def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
     today = date.fromisoformat(ctx["date"])
     slot = ctx.get("slot", "morning")
     kind = analysis.get("email") or ("summary" if ctx.get("mode") == "weekly" else "daily")
+    if kind == "breaking" and not breaking_allowed(state, today, ctx.get("triggers", [])):
+        print("daily limit of hot-news emails reached, dashboard only")
+        kind, quiet = "none", True
+    else:
+        quiet = False
+    normalize_forecasts(analysis, ctx)
     preds = load_json(PREDICTIONS_FILE, [])
     if slot == "morning":
         for f in analysis.get("forecasts", []):
@@ -974,8 +1086,9 @@ def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
             preds = [x for x in preds if x["id"] != f"{today}-{f['asset']}"]
             preds.append({
                 "id": f"{today}-{f['asset']}", "created": str(today), "due": str(today + timedelta(days=HORIZON_DAYS)),
-                "asset": f["asset"], "direction": f["direction"],
-                "probability": max(0.0, min(1.0, float(f["probability"]))), "price_at": p["price"],
+                "asset": f["asset"], "direction": f["direction"], "probability": f["probability"], "price_at": p["price"],
+                "probs": {k: f[f"p_{k}"] for k in CLASSES},
+                "base_probs": {k: ctx["base_rates"][f["asset"]][k] for k in CLASSES} if ctx.get("base_rates", {}).get(f["asset"]) else None,
                 "range": [f["range_low_pct"], f["range_high_pct"]], "reasoning": f["reasoning"], "resolved": False,
                 "baseline": b.get("baseline"), "baseline_p": b.get("baseline_p"),
             })
@@ -1007,10 +1120,10 @@ def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
         state["sent_log"] = state["sent_log"][-60:]
     state["alerted"] = (state.get("alerted", []) + [t["key"] for t in ctx.get("triggers", [])])[-300:]
 
-    entry = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": kind if kind != "none" else "daily",
+    entry = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": "breaking" if quiet else kind if kind != "none" else "daily",
              "slot": slot, "reason": analysis.get("reason") or ctx.get("reason", ""),
              **{k: analysis.get(k, []) for k in ("headline", "summary", "points", "forecasts", "watch_next", "sources", "strategy_changes")}}
-    if slot == "morning" or kind == "breaking":
+    if slot == "morning" or kind == "breaking" or quiet:
         if slot == "morning":
             save_json(LATEST_FILE, entry)
         history = load_json(HISTORY_FILE, [])
@@ -1036,9 +1149,12 @@ def validate_analysis(an: dict, slot: str) -> list:
             if k not in f:
                 errs.append(f"předpověď makro dat bez pole {k}")
     for f in an.get("forecasts", []):
-        for k in ("asset", "direction", "probability", "range_low_pct", "range_high_pct", "reasoning", "invalidation"):
+        for k in ("asset", "reasoning", "invalidation"):
             if k not in f:
                 errs.append(f"předpověď bez pole {k}")
+        if not all(isinstance(f.get(f"p_{k}"), (int, float)) for k in CLASSES) \
+                and not (f.get("direction") in CLASSES and isinstance(f.get("probability"), (int, float))):
+            errs.append(f"předpověď {f.get('asset')} bez p_up, p_flat, p_down")
         if f.get("asset") not in BY_SYM:
             errs.append(f"neznámé aktivum {f.get('asset')}")
     return errs
@@ -1092,7 +1208,7 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     today = now.date()
     mode = args.mode if args.mode != "auto" else ("weekly" if today.weekday() == 0 else "daily")
-    slot = args.slot if args.slot != "auto" else current_slot(now)
+    slot = args.slot if args.slot != "auto" else current_slot(now, load_json(STATE_FILE, {}))
     print(f"mode={mode} slot={slot} today={today}")
     NEXT_HALVING, height = halving_estimate()
     print(f"halving estimate: {NEXT_HALVING} (block {height})")
@@ -1151,7 +1267,7 @@ def main() -> int:
     context = (
         f"Dnes je {today} ({weekday}), běh: {slot}.\n\n"
         f"CENY (stav k {now.strftime('%H:%M')} UTC; krypto živě z Coinbase, změna za 24 h; akcie poslední uzávěrka):\n{fmt_prices_for_prompt(prices) or 'nepodařilo se stáhnout'}\n\n"
-        f"TREND A HISTORICKÝ ZÁKLAD (3 roky dat; 'statistika říká' = nejčastější výsledek v podobné situaci):\n"
+        f"TREND A STATISTIKA (pravděpodobnosti pro příštích 7 dní podle 10 let dat a současné rozkolísanosti; tohle je tvůj výchozí bod):\n"
         f"{fmt_tech_for_prompt(tech, base) or 'nedostupné'}\n\n"
         f"TVOJE DOSAVADNÍ VÝSLEDKY:\n{fmt_learning(ls)}\n\n"
         f"MAKRO (jen pro kontext, bez předpovědí):\n{fmt_macro_for_prompt()}\n\n"
@@ -1163,11 +1279,13 @@ def main() -> int:
         f"UDÁLOSTI POSLEDNÍCH 2 DNÍ:\n{fmt_events_for_prompt(recent, today)}\n\n"
         f"HLÍDANÉ HLADINY{(' (dnes posunuto: ' + '; '.join(rolled) + ')') if rolled else ''}:\n{fmt_levels_for_prompt(prices)}\n\n"
         f"AUTOMATICKÉ SPOUŠTĚČE: {'; '.join(t['text'] for t in triggers) or 'žádné'}\n\n"
+        + ("" if can_send else "LIMIT HORKÝCH NOVINEK NA DNES JE VYČERPANÝ, nic nezapisuj.\n\n") +
         f"UŽ DNES NAHLÁŠENO: {' | '.join(reported_today) or 'nic'}\n\n"
         f"POSLEDNÍ EMAILY: {'; '.join(e['date'] + ' ' + e['kind'] for e in state.get('sent_log', [])[-10:]) or 'žádné'}\n\n"
         f"TITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n{fmt_news_for_prompt(news)}"
     )
-    must = (slot == "morning" and (mode == "weekly" or args.force)) or bool(triggers)
+    can_send = slot == "morning" or breaking_allowed(state, today, triggers)
+    must = (slot == "morning" and (mode == "weekly" or args.force)) or (bool(triggers) and can_send)
     reason = "; ".join(t["text"] for t in triggers) if triggers else ("týdenní přehled" if mode == "weekly" else "")
     last = state.get("last_sent")
     ctx = {

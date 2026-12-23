@@ -14,7 +14,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
 import briefing as b  # noqa: E402
-from learning import base_rates, features, learning_stats  # noqa: E402
+from learning import base_rates, brier3, features, forecast_probs, learning_stats  # noqa: E402
 
 ok = True
 
@@ -112,6 +112,32 @@ rng = np.random.default_rng(1)
 s = pd.Series(100 * np.exp(np.cumsum(rng.normal(0, 0.02, 800))))
 check("trend a statistický základ", "rsi" in features(s) and "baseline" in base_rates(s, 7))
 check("vyhodnocení učení", isinstance(learning_stats(b.load_json(b.PREDICTIONS_FILE, [])), dict))
+br = base_rates(s, 7)
+check("pravděpodobnosti statistiky dávají 1", abs(br["up"] + br["flat"] + br["down"] - 1) < 0.005 and br["low"] < 0 < br["high"])
+base = {"up": .3, "flat": .4, "down": .3}
+fp = forecast_probs({"p_up": .9, "p_flat": .05, "p_down": .05}, base)
+check("AI se odchýlí nejvýš o 10 bodů a součet je 1", fp["up"] <= .45 and abs(sum(fp.values()) - 1) < 0.005, str(fp))
+fp = forecast_probs({"direction": "up", "probability": .35}, base)
+check("starý formát předpovědi se převede", abs(fp["up"] - .35) < .001 and abs(sum(fp.values()) - 1) < 0.005, str(fp))
+check("Brier skóre tří možností", brier3({"up": 1, "flat": 0, "down": 0}, "up") == 0 and brier3({"up": 1, "flat": 0, "down": 0}, "down") == 2)
+
+# Missing newest close (2026-12-23), missed morning run, limit of hot-news emails
+idx = pd.DatetimeIndex(["2026-12-18", "2026-12-21"])
+pc = b.put_close(pd.Series([10.0, 11.0], index=idx), date(2026, 12, 22), 9.0)
+check("chybějící uzávěrka se doplní", len(pc) == 3 and pc.iloc[-1] == 9.0)
+check("dnešní uzávěrka se přepíše, starší ne", b.put_close(pc, date(2026, 12, 22), 9.5).iloc[-1] == 9.5 and len(b.put_close(pc, date(2026, 12, 21), 5)) == 3)
+b.SERIES["_T"] = pc
+check("vyhodnocení bere uzávěrku před termínem", b.close_before("_T", date(2026, 12, 22)) == 11.0)
+import routine  # noqa: E402
+at = lambda h: _dt(2026, 12, 22, h, 25, tzinfo=_tz.utc)  # noqa: E731
+done = {"published_keys": ["2026-12-22-morning"]}
+check("zmeškané ráno se dožene", b.current_slot(at(11), {"published_keys": []}) == "morning" and b.current_slot(at(11), done) == "intraday-11"
+      and b.current_slot(at(17), {"published_keys": []}) == "intraday-17")
+check("routine a sběr dat určí stejný běh", all(routine.plan(at(h), st)[0] == b.current_slot(at(h), st) for h in range(24) for st in (done, {"published_keys": []})))
+check("před 7:15 se nepíše", routine.plan(at(5), {})[1] is not None and routine.plan(at(6), {})[1] is None)
+sent = {"sent_log": [{"date": "2026-12-22", "kind": "breaking"}] * 3}
+check("limit horkých novinek", not b.breaking_allowed(sent, date(2026, 12, 22), [{"key": "ADA:x", "asset": "ADA"}])
+      and b.breaking_allowed(sent, date(2026, 12, 22), [{"key": "BTC:x", "asset": "BTC"}]))
 for f in ("events.json", "alerts.json", "prices.json", "track.json", "events-track.json"):
     try:
         json.loads((b.ROOT / "docs" / f).read_text(encoding="utf-8"))

@@ -3,201 +3,223 @@
   "stats": {
     "resolved": 230,
     "open": 96,
-    "hit_rate": 35.2,
-    "brier": 0.24,
+    "hit_rate": 35.7,
+    "brier": 0.67,
     "per_asset": {
       "BTC": {
         "n": 16,
         "hit_rate": 50.0,
-        "brier": 0.273
+        "brier": 0.664
       },
       "TSLA": {
         "n": 16,
         "hit_rate": 81.2,
-        "brier": 0.337
+        "brier": 0.611
       },
       "NVDA": {
         "n": 16,
         "hit_rate": 37.5,
-        "brier": 0.226
+        "brier": 0.587
       },
       "ETH": {
         "n": 15,
         "hit_rate": 46.7,
-        "brier": 0.246
+        "brier": 0.606
       },
       "AMZN": {
         "n": 15,
         "hit_rate": 46.7,
-        "brier": 0.253
+        "brier": 0.634
       },
       "AAPL": {
         "n": 14,
         "hit_rate": 28.6,
-        "brier": 0.226
+        "brier": 0.728
       },
       "MSFT": {
         "n": 14,
-        "hit_rate": 21.4,
-        "brier": 0.2
+        "hit_rate": 14.3,
+        "brier": 0.737
       },
       "GOOGL": {
         "n": 14,
         "hit_rate": 0.0,
-        "brier": 0.138
+        "brier": 0.743
       },
       "TSM": {
         "n": 14,
         "hit_rate": 35.7,
-        "brier": 0.235
+        "brier": 0.634
       },
       "AVGO": {
         "n": 14,
         "hit_rate": 50.0,
-        "brier": 0.275
+        "brier": 0.6
       },
       "META": {
         "n": 14,
-        "hit_rate": 21.4,
-        "brier": 0.225
+        "hit_rate": 35.7,
+        "brier": 0.625
       },
       "BRK.B": {
         "n": 14,
         "hit_rate": 28.6,
-        "brier": 0.313
+        "brier": 0.84
       },
       "SOL": {
         "n": 14,
         "hit_rate": 28.6,
-        "brier": 0.222
+        "brier": 0.626
       },
       "ADA": {
         "n": 14,
         "hit_rate": 50.0,
-        "brier": 0.243
+        "brier": 0.593
       },
       "SPX": {
         "n": 13,
         "hit_rate": 7.7,
-        "brier": 0.191
+        "brier": 0.773
       },
       "NDX": {
         "n": 13,
         "hit_rate": 15.4,
-        "brier": 0.212
+        "brier": 0.754
       }
     }
   },
   "learning": {
     "resolved": 230,
-    "ai_hit": 35.2,
-    "base_hit": 34.2,
+    "days": 16,
+    "ai_hit": 35.7,
+    "base_hit": 39.1,
+    "ai_brier": 0.67,
+    "base_brier": 0.689,
+    "random_brier": 0.667,
+    "new_format": 0,
+    "outcomes": {
+      "up": 88,
+      "flat": 35,
+      "down": 107
+    },
     "calibration": [
       {
-        "range": "0–45 %",
-        "n": 171,
-        "said": 40,
-        "actual": 37
+        "range": "0–20 %",
+        "n": 49,
+        "said": 18,
+        "actual": 24
       },
       {
-        "range": "45–55 %",
-        "n": 45,
-        "said": 47,
-        "actual": 29
+        "range": "20–30 %",
+        "n": 202,
+        "said": 24,
+        "actual": 28
       },
       {
-        "range": "55–65 %",
-        "n": 7,
-        "said": 56,
-        "actual": 29
+        "range": "30–40 %",
+        "n": 250,
+        "said": 36,
+        "actual": 36
       },
       {
-        "range": "65–75 %",
-        "n": 7,
-        "said": 67,
-        "actual": 29
+        "range": "40–50 %",
+        "n": 164,
+        "said": 42,
+        "actual": 39
+      },
+      {
+        "range": "50–60 %",
+        "n": 16,
+        "said": 52,
+        "actual": 38
+      },
+      {
+        "range": "60–100 %",
+        "n": 9,
+        "said": 66,
+        "actual": 22
       }
     ],
     "per_asset": {
       "BTC": {
         "n": 16,
-        "ai": 50,
-        "base": 50
+        "ai": 0.664,
+        "base": 0.655
       },
       "TSLA": {
         "n": 16,
-        "ai": 81,
-        "base": 86
+        "ai": 0.611,
+        "base": 0.615
       },
       "NVDA": {
         "n": 16,
-        "ai": 38,
-        "base": 36
+        "ai": 0.587,
+        "base": 0.623
       },
       "ETH": {
         "n": 15,
-        "ai": 47,
-        "base": 43
+        "ai": 0.606,
+        "base": 0.627
       },
       "AMZN": {
         "n": 15,
-        "ai": 47,
-        "base": 50
+        "ai": 0.634,
+        "base": 0.651
       },
       "AAPL": {
         "n": 14,
-        "ai": 29,
-        "base": 29
+        "ai": 0.728,
+        "base": 0.728
       },
       "MSFT": {
         "n": 14,
-        "ai": 21,
-        "base": 21
+        "ai": 0.737,
+        "base": 0.74
       },
       "GOOGL": {
         "n": 14,
-        "ai": 0,
-        "base": 0
+        "ai": 0.743,
+        "base": 0.701
       },
       "TSM": {
         "n": 14,
-        "ai": 36,
-        "base": 36
+        "ai": 0.634,
+        "base": 0.641
       },
       "AVGO": {
         "n": 14,
-        "ai": 50,
-        "base": 50
+        "ai": 0.6,
+        "base": 0.536
       },
       "META": {
         "n": 14,
-        "ai": 21,
-        "base": 21
+        "ai": 0.625,
+        "base": 0.606
       },
       "BRK.B": {
         "n": 14,
-        "ai": 29,
-        "base": 29
+        "ai": 0.84,
+        "base": 0.897
       },
       "SOL": {
         "n": 14,
-        "ai": 29,
-        "base": 14
+        "ai": 0.626,
+        "base": 0.612
       },
       "ADA": {
         "n": 14,
-        "ai": 50,
-        "base": 57
+        "ai": 0.593,
+        "base": 0.609
       },
       "SPX": {
         "n": 13,
-        "ai": 8,
-        "base": 8
+        "ai": 0.773,
+        "base": 1.078
       },
       "NDX": {
         "n": 13,
-        "ai": 15,
-        "base": 15
+        "ai": 0.754,
+        "base": 0.777
       }
     },
     "recent_misses": [
@@ -207,7 +229,7 @@
         "said": "flat",
         "prob": 0.42,
         "actual": "up",
-        "change": 2.81,
+        "change": 4.23,
         "why": "Statistika říká flat 46 %; stahuji o 4 body po minulém minutí o -7,5 %."
       },
       {
@@ -216,7 +238,7 @@
         "said": "flat",
         "prob": 0.38,
         "actual": "up",
-        "change": 7.14,
+        "change": 8.67,
         "why": "Statistika říká flat 40 %, bez odchylky; RSI 26 po -11 % hrozí odrazem i dalším poklesem."
       },
       {
@@ -225,7 +247,7 @@
         "said": "flat",
         "prob": 0.37,
         "actual": "up",
-        "change": 8.84,
+        "change": 10.42,
         "why": "Statistika říká flat 39 %, rozdíly mezi směry jsou malé, bez odchylky."
       },
       {
@@ -234,7 +256,7 @@
         "said": "down",
         "prob": 0.37,
         "actual": "up",
-        "change": 9.61,
+        "change": 11.3,
         "why": "Statistika říká down 37 % (medián -0,7 %); po -4,1 % za den a RSI 65 se jí držím."
       },
       {
@@ -243,7 +265,7 @@
         "said": "flat",
         "prob": 0.65,
         "actual": "up",
-        "change": 2.91,
+        "change": 5.4,
         "why": "Statistika říká flat 79 %, ale minule jsem minul o -4 %; stahuji na 65 %."
       },
       {
@@ -282,11 +304,17 @@
       "asset": "ADA",
       "direction": "down",
       "probability": 0.45,
+      "probs": {
+        "up": 0.361,
+        "flat": 0.189,
+        "down": 0.45
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.5,
+      "baseline_p": 0.48,
       "baseline_hit": null,
       "reasoning": "Statistika down 50 %, snižuji na 45 %: ADA za odrazem zaostává, ale minule down minulo."
     },
@@ -296,11 +324,17 @@
       "asset": "SOL",
       "direction": "down",
       "probability": 0.38,
+      "probs": {
+        "up": 0.415,
+        "flat": 0.205,
+        "down": 0.38
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 42 %, snižuji na 38 % kvůli odrazu a extrémnímu strachu; 16 % pod MA50."
     },
@@ -310,11 +344,17 @@
       "asset": "ETH",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.377,
+        "flat": 0.223,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.46,
+      "baseline_p": 0.4,
       "baseline_hit": null,
       "reasoning": "Statistika down 46 %, snižuji na 40 % po odrazu (+4,9 % za den, F&G 10); cena je 11 % pod MA50 a obrat není potvrzen."
     },
@@ -324,11 +364,17 @@
       "asset": "BRK.B",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.355,
+        "flat": 0.4,
+        "down": 0.245
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.72,
+      "baseline_p": 0.66,
       "baseline_hit": null,
       "reasoning": "Statistika flat 72 % při volatilitě 0,9 %/den; strop flat 40 % z kalibrace."
     },
@@ -338,11 +384,17 @@
       "asset": "TSLA",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.375,
+        "flat": 0.205,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.43,
+      "baseline": "up",
+      "baseline_p": 0.41,
       "baseline_hit": null,
       "reasoning": "Statistika down 43 % (medián -0,9 %), držím bez odchylky; zprávy nic nemění."
     },
@@ -352,11 +404,17 @@
       "asset": "META",
       "direction": "down",
       "probability": 0.38,
+      "probs": {
+        "up": 0.342,
+        "flat": 0.278,
+        "down": 0.38
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.37,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika down 37 % po +29 % za 20 dní; zprávy smíšené (cut cílů kvůli nákladům AI), bez odchylky. Minule down minulo, nezvyšuji."
     },
@@ -366,11 +424,17 @@
       "asset": "AVGO",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.374,
+        "flat": 0.206,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.4,
+      "baseline": "up",
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 40 % (RSI 72, +19 % nad MA50); pokles po hlasování Sněmovny o čínských čipech tomu odpovídá, proto mírně nad statistiku."
     },
@@ -380,11 +444,17 @@
       "asset": "TSM",
       "direction": "up",
       "probability": 0.38,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.278,
+        "down": 0.342
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika up 42 %, jdu níž: čipová omezení a slabý Tchaj-wan zvyšují riziko; odraz +10,8 % neextrapoluji."
     },
@@ -394,11 +464,17 @@
       "asset": "AMZN",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.351,
+        "flat": 0.38,
+        "down": 0.269
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.45,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 45 %, snižuji na 38 % kvůli stropu flat; cena u 30denního maxima 270,9 (odpor)."
     },
@@ -408,11 +484,17 @@
       "asset": "GOOGL",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.38,
+        "down": 0.262
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.38,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 38 % vs. up 36 %, bez nové zprávy se jí držím; cena je 13 % pod MA200."
     },
@@ -422,11 +504,17 @@
       "asset": "MSFT",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.349,
+        "flat": 0.38,
+        "down": 0.271
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.42,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 42 %, držím se jí bez důvodu k odchylce; trend pod MA50 je slabý, ale odraz +7 % minulý týden statistiku minul."
     },
@@ -436,11 +524,17 @@
       "asset": "NVDA",
       "direction": "up",
       "probability": 0.36,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.242,
+        "down": 0.398
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
-      "baseline_p": 0.4,
+      "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Statistika up 40 %, snižuji na 36 %: čipový zákon proti Číně a downgrade tlačí dolů, po +14 % odrazu neextrapoluji. Akcie je 18 % pod MA50."
     },
@@ -450,11 +544,17 @@
       "asset": "AAPL",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.4,
+        "down": 0.242
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.45,
+      "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Statistika flat 45 %, držím se jí (strop 40 %); nejmenší expozice čipovým omezením mezi velkými tituly."
     },
@@ -464,11 +564,17 @@
       "asset": "NDX",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.371,
+        "flat": 0.38,
+        "down": 0.249
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.6,
+      "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Statistika flat 60 %, snižuji na 38 % kvůli čipovým omezením a PCE; cena je pod MA200 28 256, odraz +7,5 % čelí odporu."
     },
@@ -478,11 +584,17 @@
       "asset": "SPX",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.4,
+        "down": 0.24
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.65,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 %, ale flat historicky trefil jen 21 %, proto strop 40 %. Index je mezi MA50 a MA200 po odrazu +5 %, dnes PCE a HDP."
     },
@@ -492,10 +604,16 @@
       "asset": "BTC",
       "direction": "down",
       "probability": 0.36,
+      "probs": {
+        "up": 0.367,
+        "flat": 0.273,
+        "down": 0.36
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
+      "baseline": "up",
       "baseline_p": 0.36,
       "baseline_hit": null,
       "reasoning": "Statistika říká down 36 % a držím ji beze změny: BTC po +5,4 % odrazu (47 202) naráží na odpor 48 000 a je 19 % pod MA50. Extrémní strach (F&G 10) a short squeeze brání jít výš v down."
@@ -506,11 +624,17 @@
       "asset": "ADA",
       "direction": "down",
       "probability": 0.44,
+      "probs": {
+        "up": 0.366,
+        "flat": 0.194,
+        "down": 0.44
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.5,
+      "baseline_p": 0.48,
       "baseline_hit": null,
       "reasoning": "Statistika down 50 %; srážím na 44 % po odrazu +9,6 % za týden. Trend pod MA50 i MA200 zůstává záporný."
     },
@@ -520,11 +644,17 @@
       "asset": "SOL",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.401,
+        "flat": 0.199,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 42 % (up 40 %, vyrovnané); mírně níž po odrazu +8 %. Pod MA50 −16,5 %."
     },
@@ -534,11 +664,17 @@
       "asset": "ETH",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.365,
+        "flat": 0.215,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.46,
+      "baseline_p": 0.4,
       "baseline_hit": null,
       "reasoning": "Statistika down 46 %; srážím na 42 % po odrazu +10 % za 5 dní, který down minul. Fear & Greed 14 drží tlak."
     },
@@ -548,11 +684,17 @@
       "asset": "BRK.B",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.354,
+        "flat": 0.4,
+        "down": 0.246
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.66,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 % při volatilitě 0,9 %/den, ale strop flat 40 % (minule +2,8 %). Bez blízké události."
     },
@@ -562,11 +704,17 @@
       "asset": "TSLA",
       "direction": "down",
       "probability": 0.43,
+      "probs": {
+        "up": 0.371,
+        "flat": 0.199,
+        "down": 0.43
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.43,
+      "baseline": "up",
+      "baseline_p": 0.41,
       "baseline_hit": null,
       "reasoning": "Statistika down 43 % (medián −0,9 %); po +13 % za týden hrozí vybírání zisků. Držím se statistiky, jejíž trefa u TSLA je 83 %."
     },
@@ -576,11 +724,17 @@
       "asset": "META",
       "direction": "down",
       "probability": 0.36,
+      "probs": {
+        "up": 0.356,
+        "flat": 0.284,
+        "down": 0.36
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.37,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 37 %, down 37 %, medián −0,7 %; po +19,5 % za 20 dní a RSI 69 kloním riziko dolů."
     },
@@ -590,11 +744,17 @@
       "asset": "AVGO",
       "direction": "down",
       "probability": 0.38,
+      "probs": {
+        "up": 0.4,
+        "flat": 0.22,
+        "down": 0.38
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.41,
+      "baseline": "up",
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 41 % (RSI 73, +17 % nad MA50); snižuji, protože momentum je silné po +11 % za 5 dní."
     },
@@ -604,11 +764,17 @@
       "asset": "TSM",
       "direction": "up",
       "probability": 0.36,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.286,
+        "down": 0.354
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika up 42 %; o 6 b. níž kvůli volatilitě a čerstvým omezením exportu čipů. Cena je pod MA50 i MA200."
     },
@@ -618,11 +784,17 @@
       "asset": "AMZN",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.339,
+        "flat": 0.4,
+        "down": 0.261
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.46,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 46 %, srážím na strop 40 %. Cena je blízko 30denního maxima 270,87."
     },
@@ -632,11 +804,17 @@
       "asset": "GOOGL",
       "direction": "flat",
       "probability": 0.36,
+      "probs": {
+        "up": 0.37,
+        "flat": 0.36,
+        "down": 0.27
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.38,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 38 %, up 36 %; vyrovnané šance po odrazu +5 %, GOOGL se mi dosud netrefoval."
     },
@@ -646,11 +824,17 @@
       "asset": "MSFT",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.347,
+        "flat": 0.38,
+        "down": 0.273
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.42,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 42 %, snižuji kvůli stropu flat; medián −0,3 % a cena −9,9 % pod MA50 brání růstu."
     },
@@ -660,8 +844,14 @@
       "asset": "NVDA",
       "direction": "up",
       "probability": 0.38,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.235,
+        "down": 0.385
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
       "baseline_p": 0.46,
@@ -674,11 +864,17 @@
       "asset": "AAPL",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.356,
+        "flat": 0.4,
+        "down": 0.244
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.46,
+      "baseline_p": 0.45,
       "baseline_hit": null,
       "reasoning": "Statistika flat 46 %, strop 40 %; RSI 35 a medián +1,1 % dávají mírný náklon nahoru, ale směr nemění."
     },
@@ -688,11 +884,17 @@
       "asset": "NDX",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.4,
+        "down": 0.242
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.55,
+      "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Statistika flat 55 %, snižuji na strop 40 % po odrazu +5,8 % za týden. Cena je u MA50 a pod MA200 28 224."
     },
@@ -702,11 +904,17 @@
       "asset": "SPX",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.4,
+        "down": 0.24
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.64,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 %, strop flat je 40 % (flat trefil jen 21 %) a po týdenním odrazu +3,3 % hrozí pohyb za ±2 %. Týden PCE přidá volatilitu."
     },
@@ -716,10 +924,16 @@
       "asset": "BTC",
       "direction": "down",
       "probability": 0.38,
+      "probs": {
+        "up": 0.352,
+        "flat": 0.268,
+        "down": 0.38
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
+      "baseline": "up",
       "baseline_p": 0.36,
       "baseline_hit": null,
       "reasoning": "Statistika říká down 36 % (pod MA50 −23 %, momentum záporné, odtoky z ETF, Fear & Greed 14); přidávám jen 2 b. za shodu zpráv. Páka je nízká, bez extrému. Nejistotu přidává expirace opcí a futures 25. 12. a hladina 45 000 těsně pod cenou."
@@ -730,11 +944,17 @@
       "asset": "ADA",
       "direction": "down",
       "probability": 0.46,
+      "probs": {
+        "up": 0.355,
+        "flat": 0.185,
+        "down": 0.46
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.5,
+      "baseline_p": 0.48,
       "baseline_hit": null,
       "reasoning": "Statistika down 50 %, medián -2,2 %, RSI 61 po odrazu."
     },
@@ -744,11 +964,17 @@
       "asset": "SOL",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.403,
+        "flat": 0.197,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 42 %, 17 % pod MA50."
     },
@@ -758,11 +984,17 @@
       "asset": "ETH",
       "direction": "down",
       "probability": 0.44,
+      "probs": {
+        "up": 0.353,
+        "flat": 0.207,
+        "down": 0.44
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.46,
+      "baseline_p": 0.4,
       "baseline_hit": null,
       "reasoning": "Statistika down 46 %, RSI 69 po +12 % za 5 dní, cena 11 % pod MA50."
     },
@@ -772,11 +1004,17 @@
       "asset": "BRK.B",
       "direction": "flat",
       "probability": 0.55,
+      "probs": {
+        "up": 0.266,
+        "flat": 0.55,
+        "down": 0.184
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.66,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 %, nízká volatilita 0,9 %/den; sníženo kvůli kalibraci vysokých pásem."
     },
@@ -786,11 +1024,17 @@
       "asset": "TSLA",
       "direction": "down",
       "probability": 0.43,
+      "probs": {
+        "up": 0.371,
+        "flat": 0.199,
+        "down": 0.43
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.43,
+      "baseline": "up",
+      "baseline_p": 0.41,
       "baseline_hit": null,
       "reasoning": "Statistika down 43 %, medián -0,9 % po +12,7 % za 5 dní."
     },
@@ -800,11 +1044,17 @@
       "asset": "META",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.334,
+        "flat": 0.266,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.37,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika down 37 % a flat 37 %, RSI 69, medián -0,7 %."
     },
@@ -814,11 +1064,17 @@
       "asset": "AVGO",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.374,
+        "flat": 0.206,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.41,
+      "baseline": "up",
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 41 %, RSI 73 a cena 17,6 % nad MA20."
     },
@@ -828,11 +1084,17 @@
       "asset": "TSM",
       "direction": "up",
       "probability": 0.4,
+      "probs": {
+        "up": 0.4,
+        "flat": 0.268,
+        "down": 0.332
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika up 42 % (bez podmínky), odraz +7 % za 5 dní, volatilita 5,2 %/den."
     },
@@ -842,11 +1104,17 @@
       "asset": "AMZN",
       "direction": "flat",
       "probability": 0.45,
+      "probs": {
+        "up": 0.311,
+        "flat": 0.45,
+        "down": 0.239
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.46,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 46 %, nad MA50 s rostoucím momentem."
     },
@@ -856,11 +1124,17 @@
       "asset": "GOOGL",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.38,
+        "down": 0.262
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.38,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 38 % a up 36 %, bez konkrétního důvodu odchylky."
     },
@@ -870,11 +1144,17 @@
       "asset": "MSFT",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.336,
+        "flat": 0.4,
+        "down": 0.264
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.42,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 42 %, cena 9,9 % pod MA50."
     },
@@ -884,8 +1164,14 @@
       "asset": "NVDA",
       "direction": "up",
       "probability": 0.42,
+      "probs": {
+        "up": 0.42,
+        "flat": 0.22,
+        "down": 0.36
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
       "baseline_p": 0.46,
@@ -898,11 +1184,17 @@
       "asset": "AAPL",
       "direction": "flat",
       "probability": 0.43,
+      "probs": {
+        "up": 0.338,
+        "flat": 0.43,
+        "down": 0.232
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.46,
+      "baseline_p": 0.45,
       "baseline_hit": null,
       "reasoning": "Statistika flat 46 %, cena pod MA50 s RSI 35."
     },
@@ -912,11 +1204,17 @@
       "asset": "NDX",
       "direction": "flat",
       "probability": 0.48,
+      "probs": {
+        "up": 0.31,
+        "flat": 0.48,
+        "down": 0.21
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.55,
+      "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Statistika flat 55 %, ale volatilita 2,8 %/den a +5,8 % za 5 dní; drženo pod statistikou."
     },
@@ -926,11 +1224,17 @@
       "asset": "SPX",
       "direction": "flat",
       "probability": 0.55,
+      "probs": {
+        "up": 0.27,
+        "flat": 0.55,
+        "down": 0.18
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.64,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 %, odraz po +3,3 % za 5 dní je pod MA50. Pod statistikou kvůli chybám u indexů (flat trefen jen 10 %)."
     },
@@ -940,10 +1244,16 @@
       "asset": "BTC",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.342,
+        "flat": 0.258,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
+      "baseline": "up",
       "baseline_p": 0.36,
       "baseline_hit": null,
       "reasoning": "Statistika říká down 36 %, cena je 22,6 % pod MA50 a Fear & Greed je 13. Drobně nad statistiku kvůli slabému trendu."
@@ -954,11 +1264,17 @@
       "asset": "ADA",
       "direction": "down",
       "probability": 0.45,
+      "probs": {
+        "up": 0.363,
+        "flat": 0.187,
+        "down": 0.45
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.5,
+      "baseline_p": 0.48,
       "baseline_hit": null,
       "reasoning": "Statistika down 50 %, ale minulý týden +7,8 % (statistika minula) je důvod jít pod ni; cena 10,5 % pod MA50, RSI 65."
     },
@@ -968,11 +1284,17 @@
       "asset": "SOL",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.403,
+        "flat": 0.197,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 42 % (up 40 %); odraz +7,9 % za den snižuje jistotu, cena 17 % pod MA50."
     },
@@ -982,11 +1304,17 @@
       "asset": "ETH",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.367,
+        "flat": 0.213,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "down",
-      "baseline_p": 0.46,
+      "baseline_p": 0.4,
       "baseline_hit": null,
       "reasoning": "Statistika down 46 %, ale +9,5 % za den a minulý týden +7 % (statistika minula) snižují pravděpodobnost. Cena je 11 % pod MA50. Dnešní odraz nepovažuji za obrat: cena je hluboko pod MA50 a bez potvrzení trendu."
     },
@@ -996,11 +1324,17 @@
       "asset": "BRK.B",
       "direction": "flat",
       "probability": 0.45,
+      "probs": {
+        "up": 0.325,
+        "flat": 0.45,
+        "down": 0.225
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.73,
+      "baseline_p": 0.66,
       "baseline_hit": null,
       "reasoning": "Statistika flat 73 % při volatilitě 0,9 %/den; kvůli stropu 50 % snižuji."
     },
@@ -1010,11 +1344,17 @@
       "asset": "TSLA",
       "direction": "down",
       "probability": 0.45,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.192,
+        "down": 0.45
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.43,
+      "baseline": "up",
+      "baseline_p": 0.41,
       "baseline_hit": null,
       "reasoning": "Statistika down 43 % a +12,7 % za 5 dní při volatilitě 4,7 %/den podporuje vybírání zisků; titulky smíšené."
     },
@@ -1024,11 +1364,17 @@
       "asset": "META",
       "direction": "down",
       "probability": 0.4,
+      "probs": {
+        "up": 0.334,
+        "flat": 0.266,
+        "down": 0.4
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.37,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika je rozdělená (flat 37 %, down 37 %); down volím kvůli přehřátí (+10,6 % nad MA20, momentum 20d +19,5 %)."
     },
@@ -1038,11 +1384,17 @@
       "asset": "AVGO",
       "direction": "down",
       "probability": 0.42,
+      "probs": {
+        "up": 0.374,
+        "flat": 0.206,
+        "down": 0.42
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.41,
+      "baseline": "up",
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika down 41 % při RSI nad 70 a přehřátí (+17 % nad MA20) míří stejným směrem."
     },
@@ -1052,11 +1404,17 @@
       "asset": "TSM",
       "direction": "up",
       "probability": 0.4,
+      "probs": {
+        "up": 0.4,
+        "flat": 0.268,
+        "down": 0.332
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
-      "baseline_p": 0.42,
+      "baseline_p": 0.43,
       "baseline_hit": null,
       "reasoning": "Statistika up 42 % (medián +0,9 %); volatilita 5,2 %/den a +7,3 % za 5 dní brzdí jistotu."
     },
@@ -1066,11 +1424,17 @@
       "asset": "AMZN",
       "direction": "flat",
       "probability": 0.45,
+      "probs": {
+        "up": 0.311,
+        "flat": 0.45,
+        "down": 0.239
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.46,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 46 % (nad MA50), cena u 30denního maxima 270,9; bez zpráv držím statistiku."
     },
@@ -1080,11 +1444,17 @@
       "asset": "GOOGL",
       "direction": "flat",
       "probability": 0.38,
+      "probs": {
+        "up": 0.358,
+        "flat": 0.38,
+        "down": 0.262
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.38,
+      "baseline": "up",
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 38 % s mírným sklonem nahoru; minulý týden +5 % a žaloby čtyř států drží nejistotu."
     },
@@ -1094,11 +1464,17 @@
       "asset": "MSFT",
       "direction": "flat",
       "probability": 0.4,
+      "probs": {
+        "up": 0.336,
+        "flat": 0.4,
+        "down": 0.264
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "flat",
-      "baseline_p": 0.42,
+      "baseline_p": 0.39,
       "baseline_hit": null,
       "reasoning": "Statistika flat 42 % s vyrovnaným up/down; pozitivní titulky jsou slabý důvod k odchylce."
     },
@@ -1108,8 +1484,14 @@
       "asset": "NVDA",
       "direction": "up",
       "probability": 0.42,
+      "probs": {
+        "up": 0.42,
+        "flat": 0.22,
+        "down": 0.36
+      },
       "resolved": false,
       "change": null,
+      "actual": null,
       "hit": null,
       "baseline": "up",
       "baseline_p": 0.46,

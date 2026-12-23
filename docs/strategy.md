@@ -3,24 +3,21 @@
 Živý dokument. Ranní tým se podle něj řídí a nedělní vylepšovatel ho podle výsledků sám upravuje. Každou změnu zapíše do historie dole i s důvodem a čísly.
 
 ## Základní postup
-- Vycházej ze **statistického základu** (sekce „TREND A HISTORICKÝ ZÁKLAD“ v kontextu): co se v podobné situaci (trend vůči MA50, momentum, RSI) stalo za 7 dní v posledních 3 letech.
-- Od statistiky se odchyl jen s **konkrétním důvodem**: zpráva, událost v kalendáři, extrémní páka nebo likvidace, výrazný posun nálady. Důvod napiš do `reasoning`.
-- Když statistika i zprávy ukazují stejným směrem, smíš jít s pravděpodobností nad statistiku. Když si odporují, drž se blíž statistice.
+- Předpověď jsou **tři pravděpodobnosti**: růst nad 2 %, pohyb do ±2 %, pokles pod −2 % za 7 dní. Jejich součet je 1.
+- **Začni přesně na číslech ze sekce TREND A STATISTIKA.** Počítají se z 10 let dat a ze současné rozkolísanosti aktiva. Na zhruba 10 000 zpětných předpovědích měl tenhle výpočet Brier skóre 0,633. Dřívější statistika podle trendu, momenta a RSI měla 0,645, tedy hůř než obyčejný dlouhodobý průměr (0,639).
+- **Trend, momentum a RSI samy o sobě nejsou důvod k odchylce.** Právě to zpětný test vyvrátil.
+- Odchyl se jen s konkrétním důvodem, který v minulých cenách není: čerstvá zpráva, výsledky nebo rozhodnutí v příštích 7 dnech, extrémní páka či likvidace. Důvod napiš do `reasoning`.
 
-## Pravděpodobnosti
-- Tři možné výsledky (růst / do ±2 % / pokles), takže 33 % je náhoda.
-- 40–55 % je běžná, poctivá předpověď.
-- 55–65 % jen když souhlasí trend, statistika a aktuální zprávy.
-- Nad 65 % jen výjimečně, například u silného trendu s nízkou volatilitou nebo u známé události s jasným dopadem.
-- Měřítkem kvality je **kalibrace**: když říkáš 60 %, má to vyjít zhruba v 6 z 10 případů. Vyšší čísla bez důkazu kalibraci zhorší.
+## O kolik se odchýlit
+- Běžný důvod: do 3–5 procentních bodů. Silný a ověřený: do 10. Víc skript nepustí (`AI_MAX_SHIFT` v `scripts/learning.py`).
+- Blížící se událost většinou zvyšuje šanci na velký pohyb **oběma** směry: uber z „do ±2 %“ a přidej na obě strany.
+- Bez důvodu nech čísla statistiky. Je to poctivá předpověď, ne chyba.
+- Směr na týden je skoro nepředvídatelný: i nejlepší model ve zpětném testu trefil nejpravděpodobnější možnost jen ve 43–44 % případů. Hodnota je v dobře odhadnutých šancích a rozpětí.
 
-## Poznatky podle aktiv
-- Vzorek (86 vyhodnocení) pochází hlavně z jednoho týdne tržního propadu (BTC −27 %), takže je silně korelovaný. Berte jako signál volatility, ne jako trvalé pravidlo.
-- **Zvolená „flat“ (do ±2 %) trefila jen 12 z 38 (32 %)**, přitom uváděla průměrně ~50 %. U volatilních aktiv (krypto, NVDA, TSM, AVGO, META, TSLA) dávej „flat“ jen když statistika sama dává flat nad 60 % a není blízko událost (výsledky, makro); jinak max. 45 %.
-- „up“ trefilo jen 3 z 26, „down“ 14 z 22. Po prudkém propadu a v pásmu extrémního strachu nepředpokládej odraz „up“ nad 45 %, dokud trend vůči MA50 nepotvrdí obrat.
-- Kalibrace: pásmo 45–55 % uvádělo ~47 %, vyšlo 33 %; pásmo 55–65 % (n=3) vyšlo 33 %. Do doložení lepšího výsledku drž běžné předpovědi do 50 % a 55 %+ jen při shodě trendu, statistiky i zpráv.
-- **Aktualizace 2026-12-20 (n=182):** „flat“ trefilo 17 z 82 (21 %), „down“ 31 z 49 (63 %), „up“ 16 z 51 (31 %). Flat proto nikdy nad 40 % (u BRK.B/AAPL/MSFT jen při statistice nad 60 % a bez blízké události). Minulý týden po propadu přišel prudký odraz (ETH +7 %, ADA +7,8 %, NDX +5,8 %), který „down“ a „flat“ minuly; po 2–3 dnech silného odrazu nepokračuj automaticky v „down“ nad statistiku.
-- AI 33,7 % vs. statistický základ 34,6 %: AI statistiku zatím neporazila, od statistiky se odchyluj míň.
+## Jak se učíme
+- Měřítkem je **Brier skóre přes všechny tři možnosti** proti samotné statistice na stejných předpovědích (náhoda 0,667, nižší je lepší), pak kalibrace.
+- Předpovědi ze sousedních dnů se překrývají a aktiva se hýbou spolu. 16 aktiv denně tedy **není** 16 nezávislých pokusů. Pravidla neměň podle méně než 40 různých dnů a nikdy podle jednoho propadu nebo odrazu.
+- Limit odchylky smí vylepšovatel zvednout (o 0,05), až AI statistiku porazí na aspoň 60 dnech. Když je po 60 dnech horší, ať ho o 0,05 sníží.
 
 ## Makro data (Fed, inflace, trh práce)
 Předpovídáš, jestli údaj vyjde **nad konsenzem, v souladu s ním, nebo pod ním** (pravděpodobnosti `p_above`, `p_inline`, `p_below`, součet 1), a k tomu bodový odhad. „V souladu“ znamená u CPI a nezaměstnanosti stejné číslo na jedno desetinné místo, u sazby Fedu stejnou sazbu, u NFP ±25 tisíc a u HDP ±0,2 bodu.
@@ -38,3 +35,4 @@ Postup podle výzkumu:
 - 2026-12-09: nová část Makro data (předpovědi vůči konsenzu, start od trhu Kalshi, nowcast Cleveland Fed, ukotvení konsenzu).
 - 2026-12-13: nová pravidla v „Poznatky podle aktiv“ (n=86): AI 33,7 % vs. statistika 34,6 %, kalibrace 45–55 % vyšla 33 % místo 47 %, „flat“ 12/38. Vzorek je z jednoho propadového týdne, takže jen přísnější stropy (50 %) a opatrnost u „flat“, ne zásadní změna. Makro data: 5 vyhodnocených (Brier AI 0,384 vs. trh 0,388 vs. naivní 0,375), vše vyšlo „v souladu“, pod 20, nic neladím.
 - 2026-12-20: n=182, AI 35,2 % vs. statistika 33,9 % (poprvé mírně nad). Kalibrace: 45–55 % (n=43) uvádělo 47 %, vyšlo 30 %; 55–75 % (n=12) vyšlo 33 %. Flat 17/82 (21 %), proto strop flat 40 %. Ostatní stropy beze změny (50 %, 55 %+ jen při shodě). Makro: 8 vyhodnocených (7× v souladu), Brier AI 0,448 vs. naivní 0,438, trh Kalshi jen n=5 (0,388), pod 20, nic neladím.
+- 2026-12-23: nový model statistiky a tři pravděpodobnosti místo jedné. Zrušené stropy a poučky (např. „flat nikdy nad 40 %“), protože vznikly z 16 překrývajících se dnů jednoho propadu a odrazu. Opravené vstupní ceny u 26 předpovědí, které vycházely ze starých uzávěrek akcií, a výsledek u 5 z nich.

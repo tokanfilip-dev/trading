@@ -4,7 +4,7 @@ Spouští se jednou týdně, v neděli v 17:00 UTC. Úkolem je, aby se celá apl
 
 ## Co projdeš
 - `docs/events-track.json` a `data/event_predictions.json`: předpovědi makro dat (Fed, CPI, NFP) a jak dopadly ve srovnání s trhem Kalshi, konsenzem a naivním odhadem. Podle nich uprav část Makro data v `docs/strategy.md` (třeba u kterých údajů se vyplácí odchylovat od trhu a kterým směrem bývají překvapení).
-- `docs/track.json` → `learning`: kalibrace, AI proti statistice, výsledky podle aktiv, poslední chyby,
+- `docs/track.json` → `learning`: `ai_brier` proti `base_brier` (nižší je lepší), `days` (různé dny), kalibrace, výsledky podle aktiv, poslední chyby,
 - `data/predictions.json`: všechny předpovědi včetně zdůvodnění a výsledků,
 - `docs/history.json` a `data/state.json` → `sent_log`: jaké emaily odešly a kdy,
 - `docs/strategy.md`, `docs/editorial.md`, `docs/improvements.md` (včetně poznámek ranního týmu),
@@ -19,7 +19,7 @@ Použij nástroj Agent a spusť **paralelně tři subagenty**:
 3. **Údržbář aplikace:** projde dashboard (`docs/index.html` a datové soubory), poslední email a `data/context.json`. Hledá, co je zastaralé, chybí nebo nedává smysl: překročené či vzdálené hladiny, prošlé události, zdroje dat, které v kontextu hlásí „nedostupné“, chyby v textech, věci, na které si Filip v minulosti stěžoval, a co by mu ušetřilo práci. Vrátí seznam oprav seřazený podle užitku.
 
 Pak sám:
-4. **Uprav `docs/strategy.md` a `docs/editorial.md`.** Na to máš plné oprávnění. Každou změnu zapiš do „Historie změn“ s datem, důvodem a čísly, třeba: „2026-12-13: u ETH snížen strop pravděpodobnosti na 55 %, poslední 4 týdny 8/20 trefa při průměru 58 %.“ Měň jen to, co data podporují. Při malém vzorku (pod 20 vyhodnocení) buď opatrný.
+4. **Uprav `docs/strategy.md` a `docs/editorial.md`.** Na to máš plné oprávnění. Každou změnu zapiš do „Historie změn“ s datem, důvodem a čísly, třeba: „2026-12-13: u ETH snížen strop pravděpodobnosti na 55 %, poslední 4 týdny 8/20 trefa při průměru 58 %.“ Měň jen to, co data podporují. Počítej **různé dny**, ne jednotlivé předpovědi: pod 40 dnů pravidla předpovědí neměň. Poznatek z cen nejdřív ověř na delší historii, když ji máš k dispozici.
 5. **Oprav data:** zastaralé hladiny v `docs/alerts.json` a události v `docs/events.json` rovnou na `main`.
 6. **Vylepšení kódu** (`scripts/`, `docs/index.html`): každý týden naprogramuj **1–2 nejužitečnější vylepšení** od údržbáře, ranního týmu (`docs/improvements.md`) nebo z připomínek. Smíš je poslat přímo na `main`, ale jen takto:
    - změna je malá a srozumitelná (do zhruba 150 řádků) a nemění formát `data/analysis.json` ani workflows,
@@ -28,6 +28,7 @@ Pak sám:
    Velké nebo riskantní změny (nový zdroj dat, přestavba emailu) dělej ve větvi `claude/improve-YYYY-MM-DD`. Každou změnu zapiš do `docs/improvements.md` s datem a stavem („hotovo na main“ nebo „ve větvi …“) a smaž z něj splněné body.
 7. **Návrh pro Filipa ve dvou variantách (jednou týdně).** Jádro aplikace (data, předpovědi, typy emailů, pořadí BTC → S&P 500 → Nasdaq) zůstává. Vymysli **jedno** vylepšení vzhledu nebo provedení, které Filipovi nejvíc pomůže, třeba přehlednější ranní email, hezčí karta předpovědí nebo lepší graf. Připrav ho ve dvou opravdu odlišných variantách:
    - Ověř, že žádný návrh není ve stavu `open`. Pokud je a je mladší než 14 dní, nový nedělej. Starší ukonči: `status` nastav na `expired` a do `docs/preferences.md` zapiš, že na něj Filip nereagoval.
+   - **Návrh připrav pokaždé, když žádný není otevřený.** Málo dat o Filipově vkusu není důvod ho vynechat: vkus se pozná právě z těchto voleb. (6., 13. a 20. 12. 2026 se návrh kvůli tomu nepřipravil a Filip nikdy neměl z čeho vybírat.)
    - Řiď se `docs/preferences.md`. Co Filip vybral, rozvíjej, co odmítl, už nenabízej.
    - Id je `YYYY-MM-DD-tema` (třeba `2026-12-06-email`). Každou variantu naprogramuj ve vlastní větvi z `main`: `claude/variant-<id>-a` a `claude/variant-<id>-b`. Měň jen `scripts/` a `docs/`. V každé větvi musí projít `python scripts/selftest.py`.
    - Na `main` přidej náhledy do `docs/lab/<id>/`:
