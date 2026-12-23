@@ -79,11 +79,20 @@
       "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
     },
     {
-      "id": "nvda-below-140",
+      "id": "nvda-below-130",
       "asset": "NVDA",
       "dir": "below",
+      "price": 130,
+      "note": "Další hladina po prolomení 140,00 (2026-12-23)",
+      "auto": true
+    },
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
       "price": 140,
-      "note": "Návrat pod 140 USD po zprávě o čipových omezeních by znamenal, že odraz od minima 119,22 selhal; MA20 ~139"
+      "note": "Návrat nad prolomenou hladinu 140,00",
+      "auto": true
     },
     {
       "id": "btc-below-42000",
@@ -94,6 +103,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Návrat pod 140 USD po zprávě o čipových omezeních by znamenal, že odraz od minima 119,22 selhal; MA20 ~139",
+      "hit_date": "2026-12-23",
+      "hit_price": 134.93
+    },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
@@ -268,15 +286,6 @@
       "auto": true,
       "hit_date": "2026-12-16",
       "hit_price": 122.25
-    },
-    {
-      "id": "nvda-below-120",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 120,
-      "note": "Návrat pod 120 USD (NVDA 121,40, 30denní minimum 119,22); prolomení by otevřelo cestu k 115",
-      "hit_date": "2026-12-16",
-      "hit_price": 118.8602
     }
   ]
 }
