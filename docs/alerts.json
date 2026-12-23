@@ -88,11 +88,12 @@
       "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
     },
     {
-      "id": "nvda-above-140",
+      "id": "nvda-below-140",
       "asset": "NVDA",
-      "dir": "above",
+      "dir": "below",
       "price": 140,
-      "note": "Návrat nad 140 by znamenal, že dnešní pokles po zprávě o exportním zákonu byl jen výkyv; MA20 je blízko (~139), MA50 174 daleko"
+      "note": "Návrat pod prolomenou hladinu 140,00",
+      "auto": true
     },
     {
       "id": "nvda-below-130",
@@ -110,6 +111,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 140,
+      "note": "Návrat nad 140 by znamenal, že dnešní pokles po zprávě o exportním zákonu byl jen výkyv; MA20 je blízko (~139), MA50 174 daleko",
+      "hit_date": "2026-12-23",
+      "hit_price": 141.44
+    },
     {
       "id": "eth-above-1500",
       "asset": "ETH",
@@ -284,15 +294,6 @@
       "note": "Návrat pod 120 USD (NVDA 121,40, 30denní minimum 119,22); prolomení by otevřelo cestu k 115",
       "hit_date": "2026-12-16",
       "hit_price": 118.8602
-    },
-    {
-      "id": "nvda-above-120",
-      "asset": "NVDA",
-      "dir": "above",
-      "price": 120,
-      "note": "Návrat nad prolomenou kulatou 120; cena ji dnes znovu ztratila (119,22), první znamení odrazu při RSI 20",
-      "hit_date": "2026-12-16",
-      "hit_price": 121.4
     }
   ]
 }
