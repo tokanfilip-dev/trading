@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T15:43+00:00",
+ "updated": "2026-12-23T06:36+00:00",
  "stats": {
   "resolved": 9,
-  "open": 0,
+  "open": 2,
   "hit_rate": 67,
   "ai_brier": 0.482,
   "naive_brier": 0.486,
@@ -74,6 +74,48 @@
   }
  },
  "recent": [
+  {
+   "id": "2026-12-23-core-pce-price-index-m-m",
+   "title": "Core PCE Price Index m/m",
+   "cz": "Jádrová inflace PCE",
+   "time": "2026-12-23T08:30:00-05:00",
+   "consensus_raw": "0.2%",
+   "forecast": 0.2,
+   "probs": {
+    "above": 0.28,
+    "inline": 0.5,
+    "below": 0.22
+   },
+   "market": null,
+   "nowcast": null,
+   "reasoning": "Konsenzus 0,2 % (Bloomberg, Oxford), Pantheon 0,26 % kvůli letenkám; konsenzus se táhne k minulým 0,3 %, proto širší horní křídlo. Kalshi ani nowcast nemám.",
+   "impact": "Nad 0,2 % by zvedlo výnosy a dolar a tlačilo na Nasdaq a BTC; pod 0,2 % by ulevilo technologiím a kryptu.",
+   "resolved": false,
+   "outcome": null,
+   "actual": null,
+   "hit": null
+  },
+  {
+   "id": "2026-12-23-final-gdp-q-q",
+   "title": "Final GDP q/q",
+   "cz": "Final GDP q/q",
+   "time": "2026-12-23T08:30:00-05:00",
+   "consensus_raw": "4.3%",
+   "forecast": 4.3,
+   "probs": {
+    "above": 0.2,
+    "inline": 0.6,
+    "below": 0.2
+   },
+   "market": null,
+   "nowcast": null,
+   "reasoning": "Konsenzus se rovná minulé hodnotě a finální revize bývají malé (±0,2 b. pokrývá většinu); konsenzus 4,3 % jsem nepotvrdil nezávisle.",
+   "impact": "Silnější HDP zvedá výnosy a dolar (tlak na technologie a BTC); slabší zvyšuje obavy o růst, vliv menší než u PCE.",
+   "resolved": false,
+   "outcome": null,
+   "actual": null,
+   "hit": null
+  },
   {
    "id": "2026-12-16-retail-sales-m-m",
    "title": "Retail Sales m/m",

@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-21T06:42+00:00",
-  "kind": "summary",
+  "generated": "2026-12-23T06:36+00:00",
+  "kind": "daily",
   "slot": "morning",
-  "reason": "Pondělí: podle editorial.md vždy týdenní souhrn; předpovědi z minulého týdne z velké části minuly odraz.",
-  "headline": "Týdenní souhrn: odraz trhů po propadu, BTC zůstává pod 46 000",
+  "reason": "Středa, všední den: ranní daily; BTC +5 % a čipová omezení, dnes PCE a HDP.",
+  "headline": "BTC +5 % k 47 200, čipy tlačí omezení; dnes PCE a HDP",
   "summary": [
-    "S&P 500 7 301 (+3,3 % za týden), Nasdaq 100 27 827 (+5,8 %); týden PCE.",
-    "BTC 45 892 (−1,3 % za 24 h), 23 % pod MA50; Fear & Greed 14, odlivy z ETF.",
-    "Minulý týden 8 z 16 předpovědí trefeno; flat a down minuly odraz akcií i kryptu."
+    "BTC 47 202 USD (+5,4 % za 24 h), odpor 48 000, strach F&G 10.",
+    "S&P 500 7 349 (+0,7 %), Nasdaq 100 27 898 (+0,3 %) k uzávěrce 21. 12.",
+    "Dnes 14:30 SEČ Core PCE (konsenzus 0,2 %) a Final GDP (4,3 %)."
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "BTC pod 46 000, odlivy z ETF",
-      "what": "Bitcoin klesl pod 45 000 s minimem kolem 43 666 (15. 12.); spotové ETF měly tři dny odlivů (~527 mil. USD). Wintermute varuje, že týdenní close pod 45 000 otevírá cestu pod 40 000.",
-      "why": "Tlačí ho silný dolar, inflační obavy a slabá institucionální poptávka.",
+      "asset": "NVDA",
+      "title": "Kongres schválil omezení čipů pro Čínu",
+      "what": "Kongres schválil balík omezující vývoz AI čipů do Číny; NVDA v pondělí klesla zhruba o 4 %, Marvell o 9 %. Trump podpis ponechal otevřený („we'll see“).",
+      "why": "Zákon míří na hlavní vývozní produkty Nvidie, ale rozhodnutí prezidenta je nejisté.",
       "impact": "negativní"
     },
     {
-      "asset": "NVDA",
-      "title": "Sněmovna hlasuje o exportu čipů",
-      "what": "V pondělí 21. 12. má Sněmovna hlasovat o zákonech omezujících export AI čipů (AI Overwatch Act, MATCH Act, Chip Security Act). Analytici uvádějí možné snížení výhledu tržeb Nvidie.",
-      "why": "Po slyšení ministra obchodu roste tlak na přísnější kontrolu vývozu do Číny.",
-      "impact": "negativní"
+      "asset": "BTC",
+      "title": "BTC +5 % po zprávě o kvantové bezpečnosti",
+      "what": "Titulky spojují růst s poznámkami Claudea o postkvantové kryptografii; BTC je 47 202 (stav 06:30 UTC). Short likvidace $36,8 M vs. longy $11,4 M odraz zesilují (zdroj titulků nepotvrzen mimo kontext).",
+      "why": "Narativní pohyb nemění technickou realitu, odpor je 48 000.",
+      "impact": "pozitivní"
     },
     {
       "asset": "SPX",
-      "title": "Týden PCE po největším rallye od dubna",
-      "what": "S&P 500 vzrostl ve čtvrtek o víc než 3 %; zkrácený předvánoční týden bude o inflaci (PCE). Retail sales za listopad vyšly 0,0 % (ex-gas +0,5 %).",
-      "why": "Trh doufá v vánoční rallye, drží ho obavy z výdajů na AI infrastrukturu.",
+      "title": "PCE a HDP dnes ve 14:30 SEČ",
+      "what": "Čeká se Core PCE 0,2 % m/m (minule 0,3 %) a finální HDP 4,3 %. Výnos 10letých je 5,01 %, dolar 106,3.",
+      "why": "Při vysokých výnosech jsou akcie i krypto citlivé na inflační překvapení.",
       "impact": "neutrální"
     }
   ],
@@ -36,11 +36,11 @@
     {
       "asset": "BTC",
       "direction": "down",
-      "probability": 0.38,
-      "range_low_pct": -9,
-      "range_high_pct": 6,
-      "reasoning": "Statistika říká down 36 % (pod MA50 −23 %, momentum záporné, odtoky z ETF, Fear & Greed 14); přidávám jen 2 b. za shodu zpráv. Páka je nízká, bez extrému. Nejistotu přidává expirace opcí a futures 25. 12. a hladina 45 000 těsně pod cenou.",
-      "invalidation": "Denní uzávěrka nad 48 000 by pokles zneplatnila.",
+      "probability": 0.36,
+      "range_low_pct": -12,
+      "range_high_pct": 10,
+      "reasoning": "Statistika říká down 36 % a držím ji beze změny: BTC po +5,4 % odrazu (47 202) naráží na odpor 48 000 a je 19 % pod MA50. Extrémní strach (F&G 10) a short squeeze brání jít výš v down.",
+      "invalidation": "Denní zavření nad 48 000 by oslabilo down.",
       "highlight": true
     },
     {
@@ -48,177 +48,170 @@
       "direction": "flat",
       "probability": 0.4,
       "range_low_pct": -2.5,
-      "range_high_pct": 3,
-      "reasoning": "Statistika flat 73 %, strop flat je 40 % (flat trefil jen 21 %) a po týdenním odrazu +3,3 % hrozí pohyb za ±2 %. Týden PCE přidá volatilitu.",
-      "invalidation": "Uzávěrka mimo pásmo cca 7 155–7 447 (±2 %) by flat zneplatnila.",
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika flat 73 %, ale flat historicky trefil jen 21 %, proto strop 40 %. Index je mezi MA50 a MA200 po odrazu +5 %, dnes PCE a HDP.",
+      "invalidation": "Zavření pod 7 000 nebo nad 7 500.",
       "highlight": true
     },
     {
       "asset": "NDX",
       "direction": "flat",
-      "probability": 0.4,
+      "probability": 0.38,
       "range_low_pct": -3,
       "range_high_pct": 3.5,
-      "reasoning": "Statistika flat 55 %, snižuji na strop 40 % po odrazu +5,8 % za týden. Cena je u MA50 a pod MA200 28 224.",
-      "invalidation": "Uzávěrka mimo pásmo cca 27 270–28 380 (±2 %) by flat zneplatnila.",
+      "reasoning": "Statistika flat 60 %, snižuji na 38 % kvůli čipovým omezením a PCE; cena je pod MA200 28 256, odraz +7,5 % čelí odporu.",
+      "invalidation": "Zavření nad 28 400 nebo pod 27 000.",
       "highlight": true
     },
     {
       "asset": "AAPL",
       "direction": "flat",
       "probability": 0.4,
-      "range_low_pct": -3,
+      "range_low_pct": -2.5,
       "range_high_pct": 4,
-      "reasoning": "Statistika flat 46 %, strop 40 %; RSI 35 a medián +1,1 % dávají mírný náklon nahoru, ale směr nemění.",
-      "invalidation": "Uzávěrka pod 326 by znamenala pokles.",
+      "reasoning": "Statistika flat 45 %, držím se jí (strop 40 %); nejmenší expozice čipovým omezením mezi velkými tituly.",
+      "invalidation": "Zavření pod 326.",
       "highlight": false
     },
     {
       "asset": "NVDA",
       "direction": "up",
-      "probability": 0.38,
-      "range_low_pct": -10,
-      "range_high_pct": 12,
-      "reasoning": "Statistika up 46 %; srážím na 38 % kvůli extrémní volatilitě a pondělnímu hlasování Sněmovny o exportu čipů (zprávy negativní). Odraz od 119 pokračuje, 140 je zatím jen dobytá.",
-      "invalidation": "Uzávěrka pod 130 by odraz zrušila.",
+      "probability": 0.36,
+      "range_low_pct": -12,
+      "range_high_pct": 13,
+      "reasoning": "Statistika up 40 %, snižuji na 36 %: čipový zákon proti Číně a downgrade tlačí dolů, po +14 % odrazu neextrapoluji. Akcie je 18 % pod MA50.",
+      "invalidation": "Zavření pod 130 zpochybní odraz od 119.",
       "highlight": true
     },
     {
       "asset": "MSFT",
       "direction": "flat",
       "probability": 0.38,
-      "range_low_pct": -4,
-      "range_high_pct": 4,
-      "reasoning": "Statistika flat 42 %, snižuji kvůli stropu flat; medián −0,3 % a cena −9,9 % pod MA50 brání růstu.",
-      "invalidation": "Uzávěrka mimo ±2 % (cca 443–461) by flat zneplatnila.",
+      "range_low_pct": -5,
+      "range_high_pct": 5,
+      "reasoning": "Statistika flat 42 %, držím se jí bez důvodu k odchylce; trend pod MA50 je slabý, ale odraz +7 % minulý týden statistiku minul.",
+      "invalidation": "Zavření nad 500 nebo pod 422.",
       "highlight": false
     },
     {
       "asset": "GOOGL",
       "direction": "flat",
-      "probability": 0.36,
-      "range_low_pct": -4,
-      "range_high_pct": 5,
-      "reasoning": "Statistika flat 38 %, up 36 %; vyrovnané šance po odrazu +5 %, GOOGL se mi dosud netrefoval.",
-      "invalidation": "Uzávěrka nad 299 by znamenala růst, pod 262 pokles.",
+      "probability": 0.38,
+      "range_low_pct": -3.5,
+      "range_high_pct": 6,
+      "reasoning": "Statistika flat 38 % vs. up 36 %, bez nové zprávy se jí držím; cena je 13 % pod MA200.",
+      "invalidation": "Zavření pod 262,6.",
       "highlight": false
     },
     {
       "asset": "AMZN",
       "direction": "flat",
-      "probability": 0.4,
-      "range_low_pct": -4,
+      "probability": 0.38,
+      "range_low_pct": -3,
       "range_high_pct": 3.5,
-      "reasoning": "Statistika flat 46 %, srážím na strop 40 %. Cena je blízko 30denního maxima 270,87.",
-      "invalidation": "Uzávěrka nad 271 nebo pod 250 by flat zneplatnila.",
+      "reasoning": "Statistika flat 45 %, snižuji na 38 % kvůli stropu flat; cena u 30denního maxima 270,9 (odpor).",
+      "invalidation": "Zavření nad 271 nebo pod 257.",
       "highlight": false
     },
     {
       "asset": "TSM",
       "direction": "up",
-      "probability": 0.36,
-      "range_low_pct": -7,
-      "range_high_pct": 9,
-      "reasoning": "Statistika up 42 %; o 6 b. níž kvůli volatilitě a čerstvým omezením exportu čipů. Cena je pod MA50 i MA200.",
-      "invalidation": "Uzávěrka pod 317 by růst zneplatnila.",
+      "probability": 0.38,
+      "range_low_pct": -9,
+      "range_high_pct": 11,
+      "reasoning": "Statistika up 42 %, jdu níž: čipová omezení a slabý Tchaj-wan zvyšují riziko; odraz +10,8 % neextrapoluji.",
+      "invalidation": "Zavření pod 317.",
       "highlight": false
     },
     {
       "asset": "AVGO",
       "direction": "down",
-      "probability": 0.38,
-      "range_low_pct": -10,
+      "probability": 0.42,
+      "range_low_pct": -13,
       "range_high_pct": 6,
-      "reasoning": "Statistika down 41 % (RSI 73, +17 % nad MA50); snižuji, protože momentum je silné po +11 % za 5 dní.",
-      "invalidation": "Uzávěrka nad 417 by korekci zneplatnila.",
+      "reasoning": "Statistika down 40 % (RSI 72, +19 % nad MA50); pokles po hlasování Sněmovny o čínských čipech tomu odpovídá, proto mírně nad statistiku.",
+      "invalidation": "Nové maximum nad 400 s udržením.",
       "highlight": false
     },
     {
       "asset": "META",
       "direction": "down",
-      "probability": 0.36,
-      "range_low_pct": -7,
-      "range_high_pct": 4,
-      "reasoning": "Statistika flat 37 %, down 37 %, medián −0,7 %; po +19,5 % za 20 dní a RSI 69 kloním riziko dolů.",
-      "invalidation": "Uzávěrka nad 740 by pokles zneplatnila.",
+      "probability": 0.38,
+      "range_low_pct": -10,
+      "range_high_pct": 5,
+      "reasoning": "Statistika down 37 % po +29 % za 20 dní; zprávy smíšené (cut cílů kvůli nákladům AI), bez odchylky. Minule down minulo, nezvyšuji.",
+      "invalidation": "Zavření nad 740 s momentem.",
       "highlight": false
     },
     {
       "asset": "TSLA",
       "direction": "down",
-      "probability": 0.43,
-      "range_low_pct": -10,
-      "range_high_pct": 6,
-      "reasoning": "Statistika down 43 % (medián −0,9 %); po +13 % za týden hrozí vybírání zisků. Držím se statistiky, jejíž trefa u TSLA je 83 %.",
-      "invalidation": "Uzávěrka nad 425 by pokles zneplatnila.",
+      "probability": 0.42,
+      "range_low_pct": -12,
+      "range_high_pct": 8,
+      "reasoning": "Statistika down 43 % (medián -0,9 %), držím bez odchylky; zprávy nic nemění.",
+      "invalidation": "Zavření nad 425.",
       "highlight": false
     },
     {
       "asset": "BRK.B",
       "direction": "flat",
       "probability": 0.4,
-      "range_low_pct": -2.5,
-      "range_high_pct": 3,
-      "reasoning": "Statistika flat 73 % při volatilitě 0,9 %/den, ale strop flat 40 % (minule +2,8 %). Bez blízké události.",
-      "invalidation": "Uzávěrka mimo ±2 % (cca 565–588) by flat zneplatnila.",
+      "range_low_pct": -2,
+      "range_high_pct": 2.5,
+      "reasoning": "Statistika flat 72 % při volatilitě 0,9 %/den; strop flat 40 % z kalibrace.",
+      "invalidation": "Zavření nad 593 nebo pod 554.",
       "highlight": false
     },
     {
       "asset": "ETH",
       "direction": "down",
-      "probability": 0.42,
-      "range_low_pct": -12,
-      "range_high_pct": 8,
-      "reasoning": "Statistika down 46 %; srážím na 42 % po odrazu +10 % za 5 dní, který down minul. Fear & Greed 14 drží tlak.",
-      "invalidation": "Uzávěrka nad 1 700 by pokles zneplatnila.",
-      "highlight": false
+      "probability": 0.4,
+      "range_low_pct": -14,
+      "range_high_pct": 12,
+      "reasoning": "Statistika down 46 %, snižuji na 40 % po odrazu (+4,9 % za den, F&G 10); cena je 11 % pod MA50 a obrat není potvrzen.",
+      "invalidation": "Zavření nad 1 700 (MA50 ~1 707) potvrdí obrat.",
+      "highlight": true
     },
     {
       "asset": "SOL",
       "direction": "down",
-      "probability": 0.4,
-      "range_low_pct": -13,
-      "range_high_pct": 9,
-      "reasoning": "Statistika down 42 % (up 40 %, vyrovnané); mírně níž po odrazu +8 %. Pod MA50 −16,5 %.",
-      "invalidation": "Uzávěrka nad 66 by pokles zneplatnila.",
+      "probability": 0.38,
+      "range_low_pct": -15,
+      "range_high_pct": 12,
+      "reasoning": "Statistika down 42 %, snižuji na 38 % kvůli odrazu a extrémnímu strachu; 16 % pod MA50.",
+      "invalidation": "Zavření nad 69,7.",
       "highlight": false
     },
     {
       "asset": "ADA",
       "direction": "down",
-      "probability": 0.44,
-      "range_low_pct": -13,
-      "range_high_pct": 9,
-      "reasoning": "Statistika down 50 %; srážím na 44 % po odrazu +9,6 % za týden. Trend pod MA50 i MA200 zůstává záporný.",
-      "invalidation": "Uzávěrka nad 0,149 by pokles zneplatnila.",
+      "probability": 0.45,
+      "range_low_pct": -16,
+      "range_high_pct": 10,
+      "reasoning": "Statistika down 50 %, snižuji na 45 %: ADA za odrazem zaostává, ale minule down minulo.",
+      "invalidation": "Zavření nad 0,146.",
       "highlight": false
     }
   ],
   "watch_next": [
-    "Hlasování Sněmovny o exportu čipů (po 21. 12.)",
-    "PCE inflace tento týden",
-    "Expirace BTC opcí a futures 25. 12."
+    "Core PCE a Final GDP dnes 14:30 SEČ",
+    "BTC nad/pod 48 000 a 44 000",
+    "Trumpovo rozhodnutí o čipovém zákonu"
   ],
   "sources": [
     {
-      "title": "Kitco/Reuters – Wall St Week Ahead",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+      "title": "Trump leaves open whether he'll sign AI chip export control bill (CNBC)",
+      "url": "https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
     },
     {
-      "title": "TheStreet Pro – House will revisit chip regulations",
-      "url": "https://pro.thestreet.com/portfolio/following-lutnicks-testimony-house-will-revisit-chip-regulations"
+      "title": "Stock Market Midday, Dec. 22 (Nasdaq)",
+      "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-new-china-chip-restrictions"
     },
     {
-      "title": "CoinStats – ETF outflows $527M",
-      "url": "https://coinstats.app/news/b47176d021884df0ecb352242d8ac01bf06ebe68932ec73c083d8c160dff14c9_Bitcoin-Fell-Below-45000-Three-ETF-Sessions-Have-Now-Taken-Out-527-Million/"
-    },
-    {
-      "title": "InvestingLive – US November retail sales",
-      "url": "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/"
+      "title": "Forecasts for November PCE Preview (Morningstar)",
+      "url": "https://www.morningstar.com/economy/forecasts-november-pce-preview-show-more-moderation-inflation"
     }
   ],
-  "strategy_changes": [
-    "2026-12-20: flat strop 40 % (flat trefil jen 21 %)",
-    "2026-12-20: po odrazu nepokračovat automaticky v down nad statistiku"
-  ]
+  "strategy_changes": []
 }
