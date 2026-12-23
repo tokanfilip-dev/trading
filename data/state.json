@@ -168,13 +168,13 @@
     "alert:nvda-above-140:2026-12-23",
     "BTC:2026-12-23",
     "econ:2026-12-23-core-pce-price-index-m-m",
-    "econ:2026-12-23-final-gdp-q-q"
+    "econ:2026-12-23-final-gdp-q-q",
+    "alert:eth-below-1500:2026-12-23"
   ],
   "last_sent": "2026-12-23",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-11-intraday-15",
     "2026-12-11-intraday-17",
     "2026-12-12-morning",
     "2026-12-14-morning",
@@ -203,15 +203,10 @@
     "2026-12-21-intraday-15",
     "2026-12-22-intraday-15",
     "2026-12-23-morning",
-    "2026-12-23-intraday-11"
+    "2026-12-23-intraday-11",
+    "2026-12-23-intraday-15"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-02",
-      "slot": "morning",
-      "kind": "daily",
-      "headline": "Čipy rostou, Buffettova zpráva nepotvrzena, před Fedem 9.12."
-    },
     {
       "date": "2026-12-03",
       "slot": "morning",
@@ -565,6 +560,12 @@
       "slot": "intraday-11",
       "kind": "breaking",
       "headline": "Ve 14:30 vychází jádrová inflace PCE a HDP: náhled a odhad"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "intraday-15",
+      "kind": "breaking",
+      "headline": "Ethereum pod 1 500 USD: dnešní odraz zatím neudržel"
     }
   ],
   "morning_prices": {
