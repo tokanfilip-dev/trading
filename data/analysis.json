@@ -1,42 +1,40 @@
 {
   "date": "2026-12-23",
-  "slot": "intraday-15",
+  "slot": "intraday-17",
   "email": "breaking",
-  "reason": "ETH spadl pod hlídanou hladinu 1 500 (automatický spouštěč), horká novinka podle pravidel.",
-  "headline": "Ethereum pod 1 500 USD: dnešní odraz zatím neudržel",
+  "reason": "Ethereum překonal hlídanou hladinu 1 500 (spouštěč must_publish), poprvé zpět nad ni po dnešním propadu pod ni.",
+  "headline": "Ethereum se vrátil nad 1 500 USD, dnes už potřetí přes tuto hladinu",
   "summary": [
-    "ETH je k 16:21 pražského času na 1 485 USD, pod hladinou 1 500.",
-    "BTC drží 46 153 USD (+1,4 % za 24 h), ETH zaostává.",
-    "Další opora 1 400 USD, 90denní minimum 1 328 USD."
+    "ETH 1 504 USD (17:21 UTC), za 24 h +3,0 %, nad 1 500 těsně.",
+    "SOL +3,1 %, ADA +2,6 %, BTC +4,1 % na 46 823 USD.",
+    "Nálada na trhu: extrémní strach (10 ze 100), rozhoduje udržení 1 500."
   ],
   "points": [
     {
       "asset": "ETH",
-      "title": "Ethereum zpět pod 1 500 USD",
-      "what": "ETH klesl pod 1 500 USD a stojí na 1 485 USD (+0,69 % za 24 h, za 5 dní -1,99 %). Cena je 12 % pod 50denním průměrem a strach na krypto trhu je extrémní (10 ze 100).",
-      "why": "Slabší nákupní zájem a nejistota kolem inflace PCE nechávají ETH zaostávat za BTC; konkrétní jednotlivou příčinu jsem nenašel.",
-      "impact": "negativní"
+      "title": "ETH znovu nad hladinou 1 500 USD",
+      "what": "Ethereum se po dopoledním propadu pod 1 500 vrátilo na 1 504 USD (+3,0 % za 24 h). Je jen 0,3 % nad hladinou a 3,4 % nad MA20.",
+      "why": "Hladina 1 500 je dnes hranicí odrazu; další odpor je 1 600, opora 1 400 a 90denní minimum 1 328.",
+      "impact": "neutrální"
     }
   ],
   "forecasts": [
     {
       "asset": "ETH",
-      "p_up": 0.37,
+      "p_up": 0.38,
       "p_flat": 0.22,
-      "p_down": 0.41,
-      "reasoning": "Vycházím ze statistiky (38/22/40) a jen mírně přidávám poklesu, protože cena je pod prolomenou hladinou a pod MA50 i MA200.",
-      "invalidation": "Návrat nad 1 600 USD by zrušil medvědí výklad."
+      "p_down": 0.4,
+      "reasoning": "Držím se statistiky: cena osciluje kolem 1 500 a je 11 % pod MA50. Bez nového impulzu nemám důvod se odchylovat.",
+      "invalidation": "Uzavření nad 1 600 by přesunulo váhu k růstu.",
+      "highlight": true
     }
   ],
+  "event_forecasts": [],
+  "event_results": [],
   "watch_next": [
-    "ETH pod 1 400 USD",
-    "ETH zpět nad 1 500 USD",
-    "Expirace BTC opcí 25. 12."
+    "ETH: udržení 1 500, odpor 1 600",
+    "BTC: odpor 48 000, opora 44 000",
+    "Čtvrtletní expirace BTC opcí 25. 12."
   ],
-  "sources": [
-    {
-      "title": "FXStreet: ETH slides below 1,500",
-      "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-slides-below-1-500-psychological-support-level-202612211548"
-    }
-  ]
+  "sources": []
 }
