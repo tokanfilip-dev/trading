@@ -1,27 +1,42 @@
 {
   "date": "2026-12-23",
-  "slot": "intraday-11",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Do údajů o jádrové inflaci PCE a HDP zbývají 2 hodiny a ještě nemají předpověď, tak posílám krátký náhled.",
-  "headline": "Ve 14:30 vychází jádrová inflace PCE a HDP: náhled a odhad",
+  "reason": "ETH spadl pod hlídanou hladinu 1 500 (automatický spouštěč), horká novinka podle pravidel.",
+  "headline": "Ethereum pod 1 500 USD: dnešní odraz zatím neudržel",
   "summary": [
-    "Core PCE (14:30 SEČ): konsenzus 0,2 %, minule 0,3 %; čekám spíš soulad.",
-    "Final HDP USA za 3. čtvrtletí: konsenzus 4,3 %, stejně jako minule.",
-    "BTC 47 151 USD (+4,3 % za 24 h) je citlivý na výnosy 10letých dluhopisů 5,01 %."
+    "ETH je k 16:21 pražského času na 1 485 USD, pod hladinou 1 500.",
+    "BTC drží 46 153 USD (+1,4 % za 24 h), ETH zaostává.",
+    "Další opora 1 400 USD, 90denní minimum 1 328 USD."
   ],
   "points": [
-    {"asset": "BTC", "title": "Dnes 14:30: jádrová inflace PCE a HDP", "what": "Jádrová inflace PCE má vyjít na 0,2 % (minule 0,3 %), konečné HDP za 3. čtvrtletí na 4,3 %. Nowcast ani sázkový trh Kalshi pro tyhle údaje kontext neuvádí, vycházím z konsenzu.", "why": "Vyšší inflace by tlačila výnosy dluhopisů (už 5,01 %) a dolar nahoru, což bývá tlak na krypto a technologické akcie.", "impact": "neutrální"}
+    {
+      "asset": "ETH",
+      "title": "Ethereum zpět pod 1 500 USD",
+      "what": "ETH klesl pod 1 500 USD a stojí na 1 485 USD (+0,69 % za 24 h, za 5 dní -1,99 %). Cena je 12 % pod 50denním průměrem a strach na krypto trhu je extrémní (10 ze 100).",
+      "why": "Slabší nákupní zájem a nejistota kolem inflace PCE nechávají ETH zaostávat za BTC; konkrétní jednotlivou příčinu jsem nenašel.",
+      "impact": "negativní"
+    }
   ],
-  "forecasts": [],
-  "event_forecasts": [
-    {"id": "2026-12-23-core-pce-price-index-m-m", "forecast": "0.2", "p_above": 0.27, "p_inline": 0.5, "p_below": 0.23,
-     "reasoning": "Konsenzus 0,2 % leží pod minulými 0,3 %, a takové konsenzy se bývají k minulé hodnotě táhnout, proto lehce vyšší šance nad. Bez trhu Kalshi a nowcastu vycházím z konsenzu.",
-     "impact": "Překvapení nahoru by zvedlo výnosy a tlačilo na Nasdaq a BTC, pod konsenzem by naopak ulevilo."},
-    {"id": "2026-12-23-final-gdp-q-q", "forecast": "4.3", "p_above": 0.2, "p_inline": 0.6, "p_below": 0.2,
-     "reasoning": "Třetí odhad HDP se od druhého mění zřídka o víc než 0,2 bodu a konsenzus se rovná minulé hodnotě. Bez dalších dat nemám důvod se odchylovat.",
-     "impact": "Silné HDP podpoří akcie, ale zvyšuje obavy z vyšších sazeb; slabší by nahrávalo uvolnění, dopad čekám menší než u inflace."}
+  "forecasts": [
+    {
+      "asset": "ETH",
+      "p_up": 0.37,
+      "p_flat": 0.22,
+      "p_down": 0.41,
+      "reasoning": "Vycházím ze statistiky (38/22/40) a jen mírně přidávám poklesu, protože cena je pod prolomenou hladinou a pod MA50 i MA200.",
+      "invalidation": "Návrat nad 1 600 USD by zrušil medvědí výklad."
+    }
   ],
-  "event_results": [],
-  "watch_next": ["Core PCE a HDP ve 14:30", "Odpor BTC 48 000", "Čtvrtletní expirace BTC opcí 25. 12."],
-  "sources": []
+  "watch_next": [
+    "ETH pod 1 400 USD",
+    "ETH zpět nad 1 500 USD",
+    "Expirace BTC opcí 25. 12."
+  ],
+  "sources": [
+    {
+      "title": "FXStreet: ETH slides below 1,500",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-slides-below-1-500-psychological-support-level-202612211548"
+    }
+  ]
 }

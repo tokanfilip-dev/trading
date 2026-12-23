@@ -69,8 +69,7 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1500,
-      "note": "Návrat nad prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou"
     },
     {
       "id": "nvda-above-150",
@@ -84,16 +83,14 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 130,
-      "note": "Další hladina po prolomení 140,00 (2026-12-23)",
-      "auto": true
+      "note": "Kulatá opora nad minimem 119,22; po -4,3 % dnes (čipová omezení, snížení ratingu S&P) by pád pod ni zhoršil odraz"
     },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
-      "note": "Návrat nad prolomenou hladinu 140,00",
-      "auto": true
+      "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních"
     },
     {
       "id": "btc-below-42000",
