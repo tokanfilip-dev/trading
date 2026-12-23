@@ -44,13 +44,6 @@
       "note": "Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil"
     },
     {
-      "id": "eth-below-1300",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1300,
-      "note": "Kulatá opora těsně pod 90denním minimem 1 328; prolomení by znamenalo nová minima"
-    },
-    {
       "id": "eth-above-1700",
       "asset": "ETH",
       "dir": "above",
@@ -69,16 +62,14 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1600,
-      "note": "Další hladina po prolomení 1 500 (2026-12-22)",
-      "auto": true
+      "note": "Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu"
     },
     {
       "id": "eth-below-1500",
       "asset": "ETH",
       "dir": "below",
       "price": 1500,
-      "note": "Návrat pod prolomenou hladinu 1 500",
-      "auto": true
+      "note": "Návrat pod 1 500 by znamenal, že dnešní odraz neudržel; opora 1 400 a 90denní minimum 1 328"
     },
     {
       "id": "nvda-above-150",
@@ -92,15 +83,7 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 140,
-      "note": "Návrat pod prolomenou hladinu 140,00",
-      "auto": true
-    },
-    {
-      "id": "nvda-below-130",
-      "asset": "NVDA",
-      "dir": "below",
-      "price": 130,
-      "note": "Návrat pod dobytých 130 (cena 137,77) by odraz zpochybnil; opora 30denní minimum 119,22"
+      "note": "Návrat pod 140 USD po zprávě o čipových omezeních by znamenal, že odraz od minima 119,22 selhal; MA20 ~139"
     },
     {
       "id": "btc-below-42000",
