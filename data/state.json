@@ -171,13 +171,13 @@
     "econ:2026-12-23-final-gdp-q-q",
     "alert:eth-below-1500:2026-12-23",
     "alert:eth-above-1500:2026-12-23",
-    "ev:btc-qexp-2026-12-25:1"
+    "ev:btc-qexp-2026-12-25:1",
+    "alert:btc-above-48000:2026-12-24"
   ],
   "last_sent": "2026-12-24",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-14-morning",
     "2026-12-14-intraday-15",
     "2026-12-14-intraday-17",
     "2026-12-14-intraday-19",
@@ -206,15 +206,10 @@
     "2026-12-23-intraday-11",
     "2026-12-23-intraday-15",
     "2026-12-23-intraday-17",
-    "2026-12-24-morning"
+    "2026-12-24-morning",
+    "2026-12-24-intraday-09"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-03",
-      "slot": "intraday-11",
-      "kind": "breaking",
-      "headline": "BTC padl na 52,5 tis., pod hladinu 55 000; krypto -9 až -12 %"
-    },
     {
       "date": "2026-12-04",
       "slot": "morning",
@@ -568,6 +563,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "BTC před vánoční expirací opcí za ~9 mld. USD, trhy čekají zvýšení sazeb"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "intraday-09",
+      "kind": "breaking",
+      "headline": "Bitcoin překonal 48 000 USD, za 24 h +2,1 %"
     }
   ],
   "morning_prices": {

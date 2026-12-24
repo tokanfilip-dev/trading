@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-24T09:24+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin překonal 48 000 USD, za 24 h +2,1 %",
+    "summary": [
+      "BTC 48 111 USD (+2,12 % za 24 h) nad hlídanou hladinou 48 000.",
+      "Likvidace OKX za 24 h: shorty 12,5 mil. USD, longy 5,8 mil.",
+      "Nálada zůstává extrémní strach (13 ze 100); BTC je 15,8 % pod MA50."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Bitcoin nad hlídanou hladinou 48 000",
+        "what": "BTC je v 10:21 pražského času na 48 111 USD (+2,12 % za 24 h, +2,26 % za 5 dní). Za 24 h se na OKX likvidovaly shorty za 12,5 mil. USD, longy za 5,8 mil.",
+        "why": "Uzavírání shortů průraz podpořilo; konkrétní zpravodajský důvod jsem přes web search nenašel. Další hladina je 50 000, MA50 je daleko na 57 104.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-24T06:26+00:00",
     "kind": "daily",
     "headline": "BTC před vánoční expirací opcí za ~9 mld. USD, trhy čekají zvýšení sazeb",
