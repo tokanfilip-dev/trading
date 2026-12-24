@@ -1,25 +1,46 @@
 {
   "date": "2026-12-24",
-  "slot": "intraday-15",
+  "slot": "intraday-17",
   "email": "breaking",
-  "reason": "Nasdaq 100 překonal hlídanou hladinu 28 000 a Bitcoin vyskočil o 5,8 % za den.",
-  "headline": "Bitcoin +5,8 % a Nasdaq nad 28 000 před Vánoci",
-  "lede": "Bitcoin skočil o necelých šest procent a stáhl s sebou Ethereum i Solanu. Nasdaq 100 se vyšplhal nad 28 000 bodů, když oslabil dolar a klesl index strachu na akciích.",
+  "reason": "Automatický spouštěč: Bitcoin +4,2 % od ranního emailu a těsně pod hladinou 50 000; nový je tlak na shorty a uklidnění kolem kvantových rizik.",
+  "headline": "Bitcoin zkouší hranici 50 000 USD, shorty se zavírají",
+  "lede": "Bitcoin je od rána o 4,2 % výš a stojí těsně pod kulatou hranicí 50 000 USD. Táhne ho zavírání sázek na pokles a menší obavy z kvantových počítačů.",
   "summary": [
-    "BTC 49 311 USD (+5,8 % za den), od 48 000 USD je to +2,7 %.",
-    "Nasdaq 100 28 063 (+0,71 %), S&P 500 7 427 (+0,65 %).",
-    "Likvidace na OKX: shorty 23,2 mil. USD proti longům 4,2 mil. USD."
+    "BTC 49 804 USD, od ranního emailu +4,2 %, 0,4 % pod hranicí 50 000",
+    "Likvidace na OKX za 24 h: shorty 26,3 mil. USD, longy 5,7 mil.",
+    "Index strachu u krypta je 13 ze 100 (extrémní strach), zítra expirace opcí"
   ],
   "points": [
-    {"asset": "BTC", "title": "Bitcoin +5,8 %, nad 49 000 USD", "what": "Bitcoin stojí na 49 311 USD (k 16:21 pražského času). Za 24 hodin se na OKX likvidovaly hlavně sázky na pokles (23,2 mil. USD proti 4,2 mil. USD u sázek na růst).", "why": "Nucené uzavírání shortů pohání růst, zároveň slábne dolar (-0,37 %); konkrétní zprávu jsem k pohybu neověřil. Index strachu u kryptoměn je stále 13 ze 100, tedy extrémní strach.", "impact": "pozitivní"}
+    {
+      "asset": "BTC",
+      "title": "Bitcoin tlačí na 50 000, shorty jsou nuceně zavírány",
+      "what": "Za 24 h se na OKX zlikvidovalo 26,3 mil. USD shortů proti 5,7 mil. longů, největší short 2,55 mil. při 48 106. Zprávy mluví o výzkumu Anthropicu, který zmírnil obavy z kvantových počítačů, a o prodloužení obchodního příměří USA a Číny.",
+      "why": "Nucené odkupy shortů žene cenu výš, ale zítřejší vypršení opcí a extrémní strach (13 ze 100) nechávají prostor pro silné výkyvy.",
+      "impact": "pozitivní"
+    }
   ],
   "forecasts": [
-    {"asset": "BTC", "p_up": 0.36, "p_flat": 0.27, "p_down": 0.37, "reasoning": "Držím se statistiky: po skoku o 5,8 % je cena ještě 13,7 % pod 50denním průměrem. Vánoční expirace opcí zítra může pohyb zvětšit oběma směry.", "invalidation": "Návrat pod 48 000 USD by znamenal, že dnešní průraz neudržel.", "highlight": true},
-    {"asset": "NDX", "p_up": 0.32, "p_flat": 0.47, "p_down": 0.21, "reasoning": "Cena je těsně nad 28 000, ale pod 200denním průměrem (28 299), který bývá odporem. Statistiku neměním.", "invalidation": "Uzavření pod 28 000 by dnešní průraz zrušilo.", "highlight": true}
+    {
+      "asset": "BTC",
+      "p_up": 0.38,
+      "p_flat": 0.27,
+      "p_down": 0.35,
+      "reasoning": "Držím se statistiky; odraz je silný, ale cena je stále 12,8 % pod 50denním průměrem a blíží se odpor 50 000.",
+      "invalidation": "Návrat pod 48 000 by znamenal, že dnešní průraz neudržel.",
+      "highlight": true
+    }
   ],
   "event_forecasts": [],
   "event_results": [],
-  "strategy_changes": [],
-  "watch_next": ["BTC: odpor 50 000 USD a zítřejší expirace opcí", "NDX: 200denní průměr 28 299 a hladina 28 000"],
-  "sources": []
+  "watch_next": [
+    "Zda BTC udrží 50 000 USD",
+    "Vánoční expirace BTC opcí 25. 12.",
+    "Návrat pod 48 000 USD"
+  ],
+  "sources": [
+    {
+      "title": "PrimeXBT: Bitcoin rebounds toward $50,000, squeezing short sellers as quantum fears ease",
+      "url": "https://primexbt.com/news/bitcoin-rebounds-toward-50000-squeezing-short-sellers-as-quantum-fears-ease/"
+    }
+  ]
 }

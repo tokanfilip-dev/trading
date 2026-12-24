@@ -37,20 +37,18 @@
       "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
     },
     {
-      "id": "ndx-above-30000",
+      "id": "ndx-above-28300",
       "asset": "NDX",
       "dir": "above",
-      "price": 30000,
-      "note": "Další hladina po prolomení 28 000 (2026-12-24)",
-      "auto": true
+      "price": 28300,
+      "note": "Odpor: 30denní maximum 28 289 a MA200 28 299; po prolomení 28 000 první větší test"
     },
     {
       "id": "ndx-below-28000",
       "asset": "NDX",
       "dir": "below",
       "price": 28000,
-      "note": "Návrat pod prolomenou hladinu 28 000",
-      "auto": true
+      "note": "Návrat pod prolomenou 28 000 by znamenal, že dnešní průraz neudržel; MA50 27 655 je další opora"
     },
     {
       "id": "ndx-below-27000",
