@@ -90,8 +90,7 @@
       "asset": "NVDA",
       "dir": "below",
       "price": 140,
-      "note": "Návrat pod prolomenou hladinu 140,00",
-      "auto": true
+      "note": "Kulatá opora u dobyté 140; návrat pod ni by po sondě a čipových omezeních zpochybnil odraz od minima 119,22"
     },
     {
       "id": "btc-below-42000",
