@@ -1,30 +1,25 @@
 {
   "date": "2026-12-24",
-  "slot": "intraday-09",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Bitcoin překonal hlídanou hladinu 48 000 (must_publish).",
-  "headline": "Bitcoin překonal 48 000 USD, za 24 h +2,1 %",
+  "reason": "Nasdaq 100 překonal hlídanou hladinu 28 000 a Bitcoin vyskočil o 5,8 % za den.",
+  "headline": "Bitcoin +5,8 % a Nasdaq nad 28 000 před Vánoci",
+  "lede": "Bitcoin skočil o necelých šest procent a stáhl s sebou Ethereum i Solanu. Nasdaq 100 se vyšplhal nad 28 000 bodů, když oslabil dolar a klesl index strachu na akciích.",
   "summary": [
-    "BTC 48 111 USD (+2,12 % za 24 h) nad hlídanou hladinou 48 000.",
-    "Likvidace OKX za 24 h: shorty 12,5 mil. USD, longy 5,8 mil.",
-    "Nálada zůstává extrémní strach (13 ze 100); BTC je 15,8 % pod MA50."
+    "BTC 49 311 USD (+5,8 % za den), od 48 000 USD je to +2,7 %.",
+    "Nasdaq 100 28 063 (+0,71 %), S&P 500 7 427 (+0,65 %).",
+    "Likvidace na OKX: shorty 23,2 mil. USD proti longům 4,2 mil. USD."
   ],
   "points": [
-    {
-      "asset": "BTC",
-      "title": "Bitcoin nad hlídanou hladinou 48 000",
-      "what": "BTC je v 10:21 pražského času na 48 111 USD (+2,12 % za 24 h, +2,26 % za 5 dní). Za 24 h se na OKX likvidovaly shorty za 12,5 mil. USD, longy za 5,8 mil.",
-      "why": "Uzavírání shortů průraz podpořilo; konkrétní zpravodajský důvod jsem přes web search nenašel. Další hladina je 50 000, MA50 je daleko na 57 104.",
-      "impact": "pozitivní"
-    }
+    {"asset": "BTC", "title": "Bitcoin +5,8 %, nad 49 000 USD", "what": "Bitcoin stojí na 49 311 USD (k 17:21 pražského času). Za 24 hodin se na OKX likvidovaly hlavně sázky na pokles (23,2 mil. USD proti 4,2 mil. USD u sázek na růst).", "why": "Nucené uzavírání shortů pohání růst, zároveň slábne dolar (-0,37 %); konkrétní zprávu jsem k pohybu neověřil. Index strachu u kryptoměn je stále 13 ze 100, tedy extrémní strach.", "impact": "pozitivní"}
   ],
-  "forecasts": [],
+  "forecasts": [
+    {"asset": "BTC", "p_up": 0.36, "p_flat": 0.27, "p_down": 0.37, "reasoning": "Držím se statistiky: po skoku o 5,8 % je cena ještě 13,7 % pod 50denním průměrem. Vánoční expirace opcí zítra může pohyb zvětšit oběma směry.", "invalidation": "Návrat pod 48 000 USD by znamenal, že dnešní průraz neudržel.", "highlight": true},
+    {"asset": "NDX", "p_up": 0.32, "p_flat": 0.47, "p_down": 0.21, "reasoning": "Cena je těsně nad 28 000, ale pod 200denním průměrem (28 299), který bývá odporem. Statistiku neměním.", "invalidation": "Uzavření pod 28 000 by dnešní průraz zrušilo.", "highlight": true}
+  ],
   "event_forecasts": [],
   "event_results": [],
-  "watch_next": [
-    "Test hladiny 50 000 USD",
-    "Čtvrtletní expirace BTC opcí a futures 25. 12.",
-    "Návrat pod 48 000 by průraz zpochybnil"
-  ],
+  "strategy_changes": [],
+  "watch_next": ["BTC: odpor 50 000 USD a zítřejší expirace opcí", "NDX: 200denní průměr 28 299 a hladina 28 000"],
   "sources": []
 }
