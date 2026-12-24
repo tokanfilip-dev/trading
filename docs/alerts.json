@@ -37,11 +37,20 @@
       "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
     },
     {
-      "id": "ndx-above-28000",
+      "id": "ndx-above-30000",
       "asset": "NDX",
       "dir": "above",
+      "price": 30000,
+      "note": "Další hladina po prolomení 28 000 (2026-12-24)",
+      "auto": true
+    },
+    {
+      "id": "ndx-below-28000",
+      "asset": "NDX",
+      "dir": "below",
       "price": 28000,
-      "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu"
+      "note": "Návrat pod prolomenou hladinu 28 000",
+      "auto": true
     },
     {
       "id": "ndx-below-27000",
@@ -94,6 +103,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "ndx-above-28000",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 28000,
+      "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu",
+      "hit_date": "2026-12-24",
+      "hit_price": 28063.238
+    },
     {
       "id": "btc-above-48000",
       "asset": "BTC",
@@ -266,15 +284,6 @@
       "note": "Kulatý odpor nad prolomenou 26 000; zpět k průměrům 50 a 200 dní (28 390, 28 192) je ještě daleko",
       "hit_date": "2026-12-17",
       "hit_price": 27056.8516
-    },
-    {
-      "id": "spx-above-7000",
-      "asset": "SPX",
-      "dir": "above",
-      "price": 7000,
-      "note": "Návrat nad kulatých 7 000 (prolomeno 14. 12.); MA200 7 375 je další odpor",
-      "hit_date": "2026-12-17",
-      "hit_price": 7125.9502
     }
   ]
 }
