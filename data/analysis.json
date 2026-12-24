@@ -11,7 +11,7 @@
     "Likvidace na OKX: shorty 23,2 mil. USD proti longům 4,2 mil. USD."
   ],
   "points": [
-    {"asset": "BTC", "title": "Bitcoin +5,8 %, nad 49 000 USD", "what": "Bitcoin stojí na 49 311 USD (k 16:21 pražského času). Za 24 hodin se na OKX likvidovaly hlavně sázky na pokles (23,2 mil. USD proti 4,2 mil. USD u sázek na růst).", "why": "Nucené uzavírání shortů pohání růst, zároveň slábne dolar (-0,37 %); konkrétní zprávu jsem k pohybu neověřil. Index strachu u kryptoměn je stále 13 ze 100, tedy extrémní strach.", "impact": "pozitivní"}
+    {"asset": "BTC", "title": "Bitcoin +5,8 %, nad 49 000 USD", "what": "Bitcoin stojí na 49 311 USD (k 17:21 pražského času). Za 24 hodin se na OKX likvidovaly hlavně sázky na pokles (23,2 mil. USD proti 4,2 mil. USD u sázek na růst).", "why": "Nucené uzavírání shortů pohání růst, zároveň slábne dolar (-0,37 %); konkrétní zprávu jsem k pohybu neověřil. Index strachu u kryptoměn je stále 13 ze 100, tedy extrémní strach.", "impact": "pozitivní"}
   ],
   "forecasts": [
     {"asset": "BTC", "p_up": 0.36, "p_flat": 0.27, "p_down": 0.37, "reasoning": "Držím se statistiky: po skoku o 5,8 % je cena ještě 13,7 % pod 50denním průměrem. Vánoční expirace opcí zítra může pohyb zvětšit oběma směry.", "invalidation": "Návrat pod 48 000 USD by znamenal, že dnešní průraz neudržel.", "highlight": true},
