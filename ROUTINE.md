@@ -33,7 +33,8 @@ Jiné soubory neměň. Strategii, redakční pravidla a kód upravuje nedělní 
   "slot": "morning | intraday-HH (stejný jako v context.json)",
   "email": "daily | summary | breaking | none",
   "reason": "proč tento typ emailu (jedna věta)",
-  "headline": "titulek (max 80 znaků)",
+  "headline": "titulek běžnou češtinou, max 70 znaků (je velkým písmem nahoře v emailu i na dashboardu)",
+  "lede": "přesně 2 krátké věty pod titulek, dohromady max 35 slov: co se děje s BTC a co s indexy a proč. Bez zkratek a žargonu (ne F&G, strike, put; piš index strachu, opce). Ceny nevypisuj, jsou hned vedle",
   "summary": ["3 odrážky, každá max 15 slov, s čísly"],
   "points": [
     {"asset": "NVDA", "title": "max 8 slov", "what": "co se stalo, max 2 věty", "why": "proč to hýbe cenou, 1 věta", "impact": "pozitivní | negativní | neutrální"}

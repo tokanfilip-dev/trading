@@ -35,6 +35,7 @@ Osobní tržní přehled pro S&P 500, Nasdaq 100, top 10 amerických akcií a BT
 ## Technické poznámky
 - Claude Artifact (claude.ai) nemůže stahovat externí data kvůli CSP, proto je dashboard na GitHub Pages.
 - TradingView widgety potřebují výšku přímo v konfiguraci (`height`), jinak spadnou na 150 px.
+- Vzhled (schválený 24. 12. 2026): barvy jsou jako proměnné v `:root` v `docs/index.html` a v `C` ve `scripts/briefing.py`, měň je na obou místech. Nahoře je měřítko pro BTC, S&P 500 a Nasdaq (`ruler`), méně důležité věci patří do sbalených `details` v části Podrobnosti.
 - `docs/index.html` nefunguje otevřený přes `file://`. Na lokální test použij `python3 -m http.server` ve složce `docs`.
 - Seznam aktiv je na dvou místech: `ASSETS` ve skriptu a `ASSETS` v `docs/index.html`.
 - Data zapisovaná botem: `docs/latest.json`, `history.json`, `track.json`, `derivs.json`, `prices.json`, `email-preview.html`, `data/*.json`.

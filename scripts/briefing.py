@@ -623,9 +623,8 @@ def fmt_events_for_prompt(evs: list, today: date) -> str:
 
 
 # ── Email ──────────────────────────────────────────────────────────────────
-C = {"up": "#15803D", "dn": "#B91C1C", "na": "#6B7280", "bt": "#EA580C", "bd": "#E5E7EB", "mut": "#6B7280"}
-DIR_CZ = {"up": ("▲ růst", C["up"]), "down": ("▼ pokles", C["dn"]), "flat": ("● do ±2 %", C["na"])}
-IMPACT_C = {"pozitivní": C["up"], "negativní": C["dn"], "neutrální": C["na"]}
+C = {"up": "#0B7548", "dn": "#C4351A", "na": "#5A607A", "bd": "#DFE2EC", "mut": "#5A607A", "ink": "#10142B",
+     "hero": "#1B36C9", "hm": "#D3DBFF", "soft": "#F1F3FA", "flat": "#C3C8D8"}
 
 
 def esc(s) -> str:
@@ -633,8 +632,7 @@ def esc(s) -> str:
 
 
 def section(title: str, body: str) -> str:
-    return (f'<div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;'
-            f'color:{C["mut"]};margin:22px 0 8px">{esc(title)}</div>{body}')
+    return f'<h2 style="font-size:21px;line-height:1.2;font-weight:700;color:{C["ink"]};margin:28px 0 12px">{esc(title)}</h2>{body}'
 
 
 def open_proposals(today: date) -> list:
@@ -662,17 +660,17 @@ def event_rows(analysis: dict, ctx: dict) -> str:
         pa, pi, pb = (float(f.get(k, 0)) for k in ("p_above", "p_inline", "p_below"))
         m = e.get("market")
         mk = (f' · trh {m["above"]*100:.0f}/{m["inline"]*100:.0f}/{m["below"]*100:.0f}' if m else "")
-        out += (f'<div style="padding:9px 0;border-top:1px solid {C["bd"]}"><div style="display:flex;justify-content:space-between;gap:8px">'
-                f'<b>{esc(e["cz"])}</b><span style="color:{C["mut"]};font-size:13px">{t.strftime("%-d. %-m. %H:%M")}</span></div>'
-                f'<div style="font-size:13px;margin-top:2px">Konsenzus <b>{esc(e["consensus_raw"] or "—")}</b>'
+        out += (f'<div style="padding:14px 0;border-top:1px solid {C["bd"]}"><div style="display:flex;justify-content:space-between;gap:8px">'
+                f'<b>{esc(e["cz"])}</b><span style="color:{C["mut"]};font-size:14px">{t.strftime("%-d. %-m. %H:%M")}</span></div>'
+                f'<div style="font-size:14px;margin-top:2px">Konsenzus <b>{esc(e["consensus_raw"] or "—")}</b>'
                 + (f' · můj odhad <b>{esc(f.get("forecast"))}</b>' if f.get("forecast") not in (None, "") else "")
                 + f' · nad / v souladu / pod: <b>{pa*100:.0f} / {pi*100:.0f} / {pb*100:.0f} %</b>'
                 f'<span style="color:{C["mut"]}">{mk}</span></div>'
-                f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(f.get("reasoning", ""))}'
+                f'<div style="font-size:14px;color:#5A607A;margin-top:2px">{esc(f.get("reasoning", ""))}'
                 + (f' <b>Dopad:</b> {esc(f["impact"])}' if f.get("impact") else "") + '</div></div>')
     st = ctx.get("econ_stats") or (ctx.get("econ") or {}).get("stats") or {}
     if out and st.get("resolved"):
-        out += (f'<div style="font-size:12px;color:{C["mut"]};padding-top:6px">U makro dat zatím trefa {st["hit_rate"]} % '
+        out += (f'<div style="font-size:14px;color:{C["mut"]};padding-top:6px">U makro dat zatím trefa {st["hit_rate"]} % '
                 f'z {st["resolved"]} údajů' + (f', blíž než konsenzus v {st["beat_consensus"]} %' if st.get("beat_consensus") is not None else '') + '.</div>')
     return out
 
@@ -684,17 +682,17 @@ def proposal_box(repo: str, today: date) -> str:
     p = props[0]
     base = DASHBOARD_URL.rstrip("/") + "/" if DASHBOARD_URL.startswith("https://") else f"https://{repo.split('/')[0]}.github.io/{repo.split('/')[1]}/"
     pick = lambda k: f"https://github.com/{repo}/issues/new?title=" + quote(f"Volba {p['id']}: {k}")
-    btn = "display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border-radius:7px;text-decoration:none;font-weight:600;font-size:13px"
+    btn = "display:inline-block;margin:6px 6px 0 0;padding:11px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px"
     rows = "".join(
-        f'<div style="margin-top:8px;font-size:13px"><b>{esc(v["key"].upper())}: {esc(v["label"])}</b> · {esc(v["desc"])}<br>'
-        f'<a href="{esc(base + v["preview"])}" style="{btn};background:#fff;border:1px solid {C["bd"]};color:#0D1117">Prohlédnout</a>'
-        f'<a href="{esc(pick(v["key"]))}" style="{btn};background:#0D1117;color:#fff">Chci {esc(v["key"].upper())}</a></div>'
+        f'<div style="margin-top:8px;font-size:14px"><b>{esc(v["key"].upper())}: {esc(v["label"])}</b> · {esc(v["desc"])}<br>'
+        f'<a href="{esc(base + v["preview"])}" style="{btn};background:#fff;border:1px solid {C["bd"]};color:#1B36C9">Prohlédnout</a>'
+        f'<a href="{esc(pick(v["key"]))}" style="{btn};background:#1B36C9;color:#fff">Chci {esc(v["key"].upper())}</a></div>'
         for v in p["variants"])
-    return (f'<div style="margin-top:22px;padding:12px 14px;border:1px dashed #93C5FD;border-radius:10px;background:#EFF6FF">'
-            f'<div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#1D4ED8">Vyber vylepšení</div>'
-            f'<div style="font-size:14px;font-weight:600;margin-top:4px">{esc(p["title"])}</div>'
-            f'<div style="font-size:13px;color:#374151;margin-top:2px">{esc(p.get("what", ""))}</div>{rows}'
-            f'<div style="font-size:12px;color:{C["mut"]};margin-top:8px">Kliknutím se otevře GitHub, stačí dát „Create“. Do textu můžeš napsat, co by se ti líbilo jinak. '
+    return (f'<div style="margin-top:22px;padding:12px 14px;border:2px solid #1B36C9;border-radius:8px">'
+            f'<div style="font-size:21px;font-weight:700;color:#10142B">Vyber vylepšení</div>'
+            f'<div style="font-size:16px;font-weight:600;margin-top:4px">{esc(p["title"])}</div>'
+            f'<div style="font-size:14px;color:#5A607A;margin-top:2px">{esc(p.get("what", ""))}</div>{rows}'
+            f'<div style="font-size:14px;color:{C["mut"]};margin-top:8px">Kliknutím se otevře GitHub, stačí dát „Create“. Do textu můžeš napsat, co by se ti líbilo jinak. '
             f'<a href="{esc(pick("nic"))}" style="color:{C["mut"]}">Nechci ani jedno</a></div></div>')
 
 
@@ -715,129 +713,130 @@ def prague(hhmm: str, day: date) -> str:
 def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
     """kind: daily (short morning email), summary (longer overview) or breaking (one hot news item)."""
     today = date.fromisoformat(ctx["date"])
-    upcoming, resolved, fg = ctx.get("upcoming", []), ctx.get("resolved", []), ctx.get("fg")
-    row = 'padding:9px 0;border-top:1px solid ' + C["bd"]
+    upcoming, resolved = ctx.get("upcoming", []), ctx.get("resolved", [])
+    row = f'padding:14px 0;border-top:1px solid {C["bd"]}'
+    note = f'font-size:14px;line-height:1.5;color:{C["mut"]}'
     repo = os.environ.get("GITHUB_REPOSITORY", "tokanfilip-dev/trading")
     feedback = f"https://github.com/{repo}/issues/new?title=P%C5%99ipom%C3%ADnka"
+    pct = lambda x, d=1: f"{abs(x):.{d}f}".replace(".", ",").join(("+" if x >= 0 else "−", "&nbsp;%"))
+    table = 'role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse"'
+
+    cp = {k: dict(v) for k, v in ctx.get("prices", {}).items()}
+    for k, now_p in ((ctx.get("live_check") or {}).get("prices") or {}).items():  # show the prices verified right before sending
+        if k in cp and cp[k].get("price"):
+            prev = cp[k]["price"] / (1 + cp[k]["d1"] / 100)
+            cp[k].update(price=now_p, d1=(now_p / prev - 1) * 100)
 
     def forecast_rows(items, with_reason=False):
         out = ""
         for f in items:
             p = {k: float(f[f"p_{k}"]) for k in CLASSES} if f.get("p_up") is not None else forecast_probs(f, None)
-            side = lean(p)
-            label, col = DIR_CZ.get(side, ("vyrovnané", C["na"]))
+            at = f.get("price_at") or ctx.get("prices", {}).get(f["asset"], {}).get("price")
+            lo, hi = f["range_low_pct"], f["range_high_pct"]
+            rng = (f'{fmt_price(at * (1 + lo / 100))} až {fmt_price(at * (1 + hi / 100))}' if at else f'{pct(lo, 0)} až {pct(hi, 0)}')
             cells = "".join(
-                f'<td style="width:{max(p[k] * 100, 1):.0f}%;height:6px;font-size:0;line-height:0;background:{c}">&nbsp;</td>'
-                for k, c in (("down", C["dn"]), ("flat", "#D1D5DB"), ("up", C["up"])))
-            out += (f'<div style="{row}"><table role="presentation" style="width:100%;border-collapse:collapse"><tr>'
-                    f'<td style="font-size:14px"><b>{esc(BY_SYM[f["asset"]]["name"])}</b></td>'
-                    f'<td style="text-align:right;font-size:14px;white-space:nowrap"><b style="color:{col}">{label}</b></td></tr></table>'
-                    f'<table role="presentation" style="width:100%;border-collapse:collapse;margin:6px 0 4px"><tr>{cells}</tr></table>'
-                    f'<div style="font-size:12px;color:{C["mut"]}">pokles {p["down"]*100:.0f} % · do ±2 % {p["flat"]*100:.0f} % · růst {p["up"]*100:.0f} %'
-                    f' · obvyklé rozpětí {f["range_low_pct"]:+.0f} až {f["range_high_pct"]:+.0f} %</div>'
-                    + (f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(f["reasoning"])}</div>' if with_reason else "")
+                f'<td style="width:{max(p[k] * 100, 1):.0f}%;height:10px;font-size:0;line-height:0;background:{c};border-right:2px solid #fff">&nbsp;</td>'
+                for k, c in (("down", C["dn"]), ("flat", C["flat"]), ("up", C["up"])))
+            out += (f'<div style="{row}"><table {table}><tr><td style="font-size:16px;font-weight:700">{esc(BY_SYM[f["asset"]]["name"])}</td>'
+                    f'<td style="text-align:right;font-size:16px;white-space:nowrap">{rng}</td></tr></table>'
+                    f'<table {table}><tr><td colspan="3" style="height:7px;font-size:0;line-height:0">&nbsp;</td></tr><tr>{cells}</tr></table>'
+                    f'<table {table}><tr><td style="{note};padding-top:5px;width:33%">pokles {p["down"]*100:.0f}&nbsp;%</td>'
+                    f'<td style="{note};padding-top:5px;text-align:center">do ±2&nbsp;% {p["flat"]*100:.0f}&nbsp;%</td>'
+                    f'<td style="{note};padding-top:5px;text-align:right;width:33%">růst {p["up"]*100:.0f}&nbsp;%</td></tr></table>'
+                    + (f'<div style="font-size:16px;line-height:1.5;color:{C["mut"]};margin-top:6px">{esc(f["reasoning"])}</div>' if with_reason else "")
                     + '</div>')
         return out
+
+    def news_rows(points, keys):
+        return "".join(
+            f'<div style="{row}"><div style="font-size:17px;font-weight:700;line-height:1.3">'
+            f'<span style="color:{C["hero"]}">{esc(name)}:</span> {esc(title)}</div>'
+            + "".join(f'<div style="font-size:16px;line-height:1.5;color:{C["mut"]};margin-top:4px">{esc(p[k])}</div>' for k in keys)
+            + '</div>' for p in points
+            for name in [BY_SYM.get(p["asset"], {}).get("name", p["asset"])]
+            for title in [re.sub(rf"^{re.escape(name)}:\s*", "", p["title"], flags=re.I) or p["title"]])
 
     forecasts = analysis.get("forecasts", [])
     # BTC, S&P 500 and Nasdaq 100 always come first, then the AI's highlights
     core = [f for k in CORE for f in forecasts if f["asset"] == k]
     top = core + [f for f in forecasts if f.get("highlight") and f["asset"] not in CORE]
     top = top or forecasts
-    cp = {k: dict(v) for k, v in ctx.get("prices", {}).items()}
-    for k, now_p in ((ctx.get("live_check") or {}).get("prices") or {}).items():  # show the prices verified right before sending
-        if k in cp and cp[k].get("price"):
-            prev = cp[k]["price"] / (1 + cp[k]["d1"] / 100)
-            cp[k].update(price=now_p, d1=(now_p / prev - 1) * 100)
     strip = "".join(
-        f'<td style="padding:8px 6px;text-align:center;width:33%"><div style="font-size:11px;color:{C["mut"]};text-transform:uppercase;letter-spacing:.05em">{esc(BY_SYM[k]["name"])}</div>'
-        f'<div style="font-size:16px;font-weight:700;font-family:monospace">{fmt_price(cp[k]["price"])}</div>'
-        f'<div style="font-size:12px;font-weight:600;color:{C["up"] if cp[k]["d1"] >= 0 else C["dn"]}">{cp[k]["d1"]:+.1f} %</div>'
-        f'<div style="font-size:10px;color:{C["mut"]}">{"za 24 h" if k in COINBASE else "k " + cz_day(cp[k]["date"])}</div></td>'
+        f'<td style="width:33%;vertical-align:top;padding:18px 8px 0 0"><div style="font-size:14px;color:{C["hm"]}">{esc(BY_SYM[k]["name"])}</div>'
+        f'<div style="font-size:23px;font-weight:700;line-height:1.2;color:#fff;white-space:nowrap">{fmt_price(cp[k]["price"])}</div>'
+        f'<div style="font-size:14px;color:#fff;white-space:nowrap">{"▲" if cp[k]["d1"] >= 0 else "▼"} {pct(cp[k]["d1"])}</div>'
+        f'<div style="font-size:13px;color:{C["hm"]};white-space:nowrap">{"za 24 h" if k in COINBASE else "k " + cz_day(cp[k]["date"])}</div></td>'
         for k in CORE if k in cp)
-    strip = (f'<table role="presentation" style="width:100%;border-collapse:collapse;background:#F7F9FC;border-radius:8px;margin:0 0 14px">'
-             f'<tr>{strip}</tr></table>') if strip else ""
+    strip = f'<table {table}><tr>{strip}</tr></table>' if strip else ""
     summary = analysis.get("summary") or [p["title"] for p in analysis.get("points", [])[:3]]
-    summary_html = "".join(f'<li style="margin:0 0 6px">{esc(s)}</li>' for s in summary[:3])
+    lede = "" if kind == "breaking" else esc(analysis["lede"]) if analysis.get("lede") else "<br>".join(esc(s) for s in summary[:3])
+    lede = f'<div style="font-size:16px;line-height:1.5;color:#fff;margin-top:12px">{lede}</div>' if lede else ""
     learn = ""
     ls = load_json(TRACK_FILE, {}).get("learning", {})
     if ls.get("ai_brier") is not None:
-        learn = (f'<div style="font-size:12px;color:{C["mut"]};padding-top:8px">{verdict(ls)} ({ls["resolved"]} vyhodnocených předpovědí). '
-                 f'Směr na týden je hodně nejistý, náhoda je 33 %.</div>')
-
+        learn = (f'<div style="{note};padding-top:4px">{verdict(ls)} ({ls["resolved"]} vyhodnocených předpovědí). '
+                 f'Směr na týden je hodně nejistý, náhoda je 33&nbsp;%.</div>')
     lab = proposal_box(repo, today) if kind != "breaking" else ""
     econ_rows = event_rows(analysis, ctx)
+    econ_html = section('Makro data: můj odhad', econ_rows) if econ_rows else ''
 
     if kind == "breaking":
         p = (analysis.get("points") or [{"what": analysis.get("headline", ""), "why": analysis.get("reason", "")}])[0]
-        body = (f'<div style="font-size:15px;line-height:1.55">{esc(p["what"])}</div>'
-                f'<div style="font-size:14px;line-height:1.55;color:#374151;margin-top:8px"><b>Proč na tom záleží:</b> {esc(p["why"])}</div>'
-                + (section('Co čekám', forecast_rows(forecasts[:2])) if forecasts else '')
-                + (section('Makro data', econ_rows) if econ_rows else ''))
-        tag, tag_c = "Horká novinka", C["dn"]
+        body = (f'<div style="font-size:17px;line-height:1.5">{esc(p["what"])}</div>'
+                + section('Proč na tom záleží', f'<div style="font-size:16px;line-height:1.5;color:{C["mut"]}">{esc(p["why"])}</div>')
+                + (section('Kde může být cena za týden', forecast_rows(forecasts[:2])) if forecasts else '') + econ_html)
+        tag = "Horká novinka"
     elif kind == "summary":
-        pts = "".join(
-            f'<div style="{row}"><span style="color:{IMPACT_C.get(p["impact"], C["na"])}">●</span> '
-            f'<b style="font-family:monospace">{esc(p["asset"])}</b> <b>{esc(p["title"])}</b>'
-            f'<div style="font-size:13px;color:#374151;margin-top:3px">{esc(p["what"])}</div>'
-            f'<div style="font-size:13px;color:#4B5563;margin-top:2px"><b>Proč:</b> {esc(p["why"])}</div></div>'
-            for p in analysis["points"][:6])
         res = ""
         if resolved:
             hits = sum(1 for p in resolved if p["hit"])
-            res = (f'<div style="font-size:13px;padding-top:6px">Vyhodnoceno {len(resolved)}, vyšlo {hits}: '
+            res = (f'<div style="{note};padding-top:6px">Vyhodnoceno {len(resolved)}, vyšlo {hits}: '
                    + ", ".join(f'{esc(p["asset"])} {"✓" if p["hit"] else "✗"}' for p in resolved) + '</div>')
-        changes = analysis.get("strategy_changes") or []
-        ch = "".join(f'<li style="margin:0 0 4px">{esc(c)}</li>' for c in changes[:4])
-        body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
-                + section('Co se stalo', pts)
-                + section('Předpověď na 7 dní', forecast_rows(top[:7], with_reason=True) + learn + res)
-                + (section('Makro data: můj odhad', econ_rows) if econ_rows else '')
-                + (section('Co se AI naučila', f'<ul style="margin:0;padding-left:18px;font-size:13px">{ch}</ul>') if ch else ''))
-        tag, tag_c = "Souhrn", "#1D4ED8"
+        ch = "".join(f'<li style="margin:0 0 4px">{esc(c)}</li>' for c in (analysis.get("strategy_changes") or [])[:4])
+        body = (section('Co hýbe trhem', news_rows(analysis["points"][:6], ("what", "why")))
+                + section('Kde může být cena za týden', forecast_rows(top[:7], with_reason=True) + learn + res) + econ_html
+                + (section('Co se AI naučila', f'<ul style="margin:0;padding-left:20px;font-size:16px;line-height:1.5">{ch}</ul>') if ch else ''))
+        tag = "Souhrn"
     else:
-        pts = "".join(
-            f'<div style="{row}"><span style="color:{IMPACT_C.get(p["impact"], C["na"])}">●</span> '
-            f'<b style="font-family:monospace">{esc(p["asset"])}</b> <b>{esc(p["title"])}</b>'
-            f'<div style="font-size:13px;color:#4B5563;margin-top:2px">{esc(p["why"])}</div></div>'
-            for p in analysis.get("points", [])[:3])
         today_ev = [e for e in upcoming if days_until(e, today) == 0 or (e.get("hi") and days_until(e, today) <= 2)][:3]
-        ev = "".join(
-            f'<div style="{row};font-size:13px"><b style="font-family:monospace">{date.fromisoformat(e["d"]).strftime("%-d. %-m.")}</b> '
-            f'{esc(e["t"])}</div>' for e in today_ev)
-        body = (f'<ul style="margin:0;padding-left:18px;font-size:15px;line-height:1.45">{summary_html}</ul>'
-                + (section('Důležité dnes', pts) if pts else '')
-                + section('Předpověď na 7 dní', forecast_rows(top[:5]) + learn)
-                + (section('Makro data: můj odhad', econ_rows) if econ_rows else '')
-                + (section('Na co se dívat', ev) if ev else ''))
-        tag, tag_c = "Ráno", C["bt"]
+        ev = "".join(f'<div style="{row};font-size:16px;line-height:1.4"><b>{cz_day(e["d"])}</b> {esc(e["t"])}</div>' for e in today_ev)
+        pts = news_rows(analysis.get("points", [])[:3], ("why",))
+        body = ((section('Co hýbe trhem', pts) if pts else '')
+                + section('Kde může být cena za týden', forecast_rows(top[:5]) + learn) + econ_html
+                + (section('Co přijde', ev) if ev else ''))
+        tag = "Ranní briefing"
 
-    button = (f'<a href="{esc(DASHBOARD_URL)}" style="display:inline-block;margin-top:20px;padding:10px 16px;'
-              f'background:#0D1117;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">'
-              f'Celá analýza a grafy →</a>') if DASHBOARD_URL.startswith("https://") else ""
-    fg_txt = f' · Strach a chamtivost {fg["value"]}' if fg else ""
+    button = (f'<a href="{esc(DASHBOARD_URL)}" style="display:block;margin-top:28px;padding:14px 16px;text-align:center;'
+              f'background:{C["hero"]};color:#fff;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px">'
+              f'Otevřít celý přehled</a>') if DASHBOARD_URL.startswith("https://") else ""
     lc = ctx.get("live_check") or {}
     warn = ""
     if lc.get("moves"):
         rows = "".join(
-            f'<div style="margin-top:4px"><b>{esc(m["name"])}</b> {m["pct"]:+.1f} %: {fmt_price(m["was"])} → <b>{fmt_price(m["now"])}</b></div>'
+            f'<div style="margin-top:4px"><b>{esc(m["name"])}</b> {pct(m["pct"])}: {fmt_price(m["was"])} → <b>{fmt_price(m["now"])}</b></div>'
             for m in lc["moves"])
-        warn = (f'<div style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px;color:#7F1D1D">'
-                f'<b>⚠️ Od sběru dat v {prague(lc.get("collected", ""), today)} se cena výrazně pohnula.</b> Analýza níže to ještě nezahrnuje.{rows}</div>')
-    live_txt = f' · Ceny ověřeny v {prague(lc["asof"], today)}' if lc.get("asof") else ""
-    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
-<body style="margin:0;padding:16px;background:#F7F9FC;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0D1117">
-<div style="max-width:560px;margin:0 auto;background:#fff;border:1px solid {C['bd']};border-radius:12px;padding:20px 22px">
-<div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:{tag_c}">{tag} · {today.strftime('%-d. %-m. %Y')}</div>
-<div style="font-size:20px;font-weight:700;line-height:1.3;margin:6px 0 14px">{esc(analysis['headline'])}</div>
-{warn}
+        warn = (f'<div style="background:#FFE14D;border-radius:8px;padding:12px 14px;margin:24px 0 0;font-size:16px;line-height:1.45;color:{C["ink"]}">'
+                f'<b>Od sběru dat v {prague(lc.get("collected", ""), today)} se cena výrazně pohnula.</b> Text níže to ještě nezahrnuje.{rows}</div>')
+    live_txt = f'Ceny ověřeny v {prague(lc["asof"], today)}, akcie k poslední uzávěrce. ' if lc.get("asof") else ""
+    day = f'{["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "neděle"][today.weekday()]} {cz_day(str(today))}'
+    page = f"""<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
+<body style="margin:0;padding:0;background:{C['soft']};font-family:'Schibsted Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:{C['ink']}">
+<div style="max-width:600px;margin:0 auto;background:#fff">
+<div style="background:{C['hero']};padding:24px 24px 22px">
+<div style="font-size:15px;color:#fff"><b>{tag}</b>, {day}</div>
+<h1 style="font-size:28px;font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:12px 0 0;color:#fff">{esc(analysis['headline'])}</h1>
+{lede}
 {strip}
-{body}
+</div>
+<div style="padding:0 24px 28px">
+{warn}
+<div style="{'padding-top:24px' if kind == 'breaking' else ''}">{body}</div>
 {lab}
 {button}
-<div style="font-size:11px;color:{C['mut']};margin-top:18px">Halving za {(NEXT_HALVING - today).days} dní{fg_txt}{live_txt} · Nejde o investiční doporučení ·
+<div style="font-size:14px;line-height:1.5;color:{C['mut']};margin-top:20px">{live_txt}Není to investiční doporučení.
 <a href="{feedback}" style="color:{C['mut']}">Napiš připomínku</a></div>
-</div></body></html>"""
+</div></div></body></html>"""
+    page = re.sub(r"(?<=\d) (?=%)", "&nbsp;", page)
     return re.sub(r"(?<=\d) (?=\d{3}(?![\d%p]))", "&nbsp;", page)  # keep "27 898" on one line
 
 
@@ -953,9 +952,11 @@ def move_limit(a: dict, base: float) -> float:
 def hard_triggers(prices: dict, evs: list, today: date, state: dict) -> list:
     out = []
     for al in crossed_alerts(prices):
-        if al["id"] not in state.get("alerts_on", []):
+        # One level at most once a day, whichever way it is crossed (2026-12-23: ETH went back and forth over 1500).
+        key = f"alert:{al['asset']}:{al['price']:g}:{today}"
+        if al["id"] not in state.get("alerts_on", []) and key not in state.get("alerted", []):
             word = "pod" if al["dir"] == "below" else "nad"
-            out.append({"key": f"alert:{al['id']}:{today}", "asset": al["asset"],
+            out.append({"key": key, "asset": al["asset"],
                         "text": f"{BY_SYM[al['asset']]['name']} {word} hlídanou hladinou {format(al['price'], ',').replace(',', ' ')} ({al.get('note', '')})"})
     for a in ASSETS:
         p = prices.get(a["sym"])
@@ -1064,6 +1065,7 @@ def normalize_forecasts(analysis: dict, ctx: dict) -> None:
         f["probability"] = p[f["direction"]]
         if b and b.get("low") is not None:
             f["range_low_pct"], f["range_high_pct"] = b["low"], b["high"]
+        f["price_at"] = (ctx.get("prices") or {}).get(f["asset"], {}).get("price")
 
 
 MAX_BREAKING = 3        # hot-news emails a day; BTC, S&P 500, Nasdaq and macro releases may add up to 2 more
@@ -1131,7 +1133,7 @@ def publish_analysis(ctx: dict, analysis: dict, state: dict) -> None:
 
     entry = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "kind": "breaking" if quiet else kind if kind != "none" else "daily",
              "slot": slot, "reason": analysis.get("reason") or ctx.get("reason", ""),
-             **{k: analysis.get(k, []) for k in ("headline", "summary", "points", "forecasts", "watch_next", "sources", "strategy_changes")}}
+             **{k: analysis.get(k, []) for k in ("headline", "lede", "summary", "points", "forecasts", "watch_next", "sources", "strategy_changes")}}
     if slot == "morning" or kind == "breaking" or quiet:
         if slot == "morning":
             save_json(LATEST_FILE, entry)

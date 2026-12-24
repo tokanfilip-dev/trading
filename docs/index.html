@@ -6,176 +6,181 @@
 <title>Ranní briefing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <style>
 :root{
-  --bg:#F4F2EC;--sf:#FFFFFF;--sf2:#EFECE4;--sf3:#E7E3D9;
-  --tx:#15181D;--tx2:#4A505A;--tx3:#868B94;
-  --bd:#E3DFD5;--bd2:#D3CEC2;
-  --ac:#C2410C;--ac-bg:#FBEBDD;
-  --up:#16834F;--up-bg:#E1F2E8;
-  --dn:#C2382F;--dn-bg:#F8E3E1;
-  --short:#2F6FD0;--long:#E0533D;
-  --stk:#2F6FD0;--stk-bg:#E3ECFA;
-  --cry:#7C4DCC;--cry-bg:#EEE7FA;
-  --mac:#0F766E;--mac-bg:#DFF2EF;
-  --serif:'Newsreader',Georgia,'Times New Roman',serif;
-  --sans:'Inter',system-ui,-apple-system,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
-  color-scheme:light;
+  --bg:#FFFFFF;--sf:#FFFFFF;--sf2:#F1F3FA;--sf3:#DFE2EC;
+  --tx:#10142B;--tx2:#5A607A;--tx3:#646A84;
+  --bd:#DFE2EC;--bd2:#C3C8D8;
+  --hero:#1B36C9;--hm:#D3DBFF;--band:#5E77F2;--now:#FFE14D;
+  --ac:#1B36C9;--ac-bg:#E8ECFF;
+  --up:#0B7548;--up-bg:#E1F3EA;
+  --dn:#C4351A;--dn-bg:#FBE7E2;
+  --short:#1B36C9;--long:#C4351A;
+  --stk:#1B36C9;--stk-bg:#E8ECFF;
+  --cry:#6B3FC0;--cry-bg:#F0E9FC;
+  --mac:#0B6A64;--mac-bg:#DFF3F0;
+  --sans:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--serif:var(--sans);--mono:var(--sans);
 }
 @media(prefers-color-scheme:dark){
   :root{
-    --bg:#0B0E13;--sf:#11151C;--sf2:#171C25;--sf3:#1E2430;
-    --tx:#E9EDF2;--tx2:#A3ACB8;--tx3:#6C7684;
-    --bd:#212833;--bd2:#2C3441;
-    --ac:#F7931A;--ac-bg:#2A1C0B;
-    --up:#2EBD85;--up-bg:#0C2A1F;
-    --dn:#F6465D;--dn-bg:#2E1217;
-    --short:#4A88E0;--long:#E25A3E;
-    --stk:#6FA3EE;--stk-bg:#132238;
-    --cry:#A98BF0;--cry-bg:#21183A;
-    --mac:#3CC9B6;--mac-bg:#0D2A27;
+    --bg:#0E1122;--sf:#0E1122;--sf2:#181C33;--sf3:#2A2F4A;
+    --tx:#EEF0FA;--tx2:#A5ABC6;--tx3:#979DBA;
+    --bd:#2A2F4A;--bd2:#565C7A;
+    --hero:#1B2F9E;
+    --ac:#A9B8FF;--ac-bg:#1D2550;
+    --up:#4CC38A;--up-bg:#12301F;
+    --dn:#FF8266;--dn-bg:#3A1A14;
+    --short:#8FA3FF;--long:#FF8266;
+    --stk:#A9B8FF;--stk-bg:#1D2550;
+    --cry:#C3A6FF;--cry-bg:#291D47;
+    --mac:#5FD0C4;--mac-bg:#12322F;
     color-scheme:dark;
   }
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:var(--sans);font-size:14px;line-height:1.5;
-  background:var(--bg);color:var(--tx);
-  padding-left:max(16px,env(safe-area-inset-left,0px));
-  padding-right:max(16px,env(safe-area-inset-right,0px));
-  padding-block:0 32px;
-  -webkit-font-smoothing:antialiased;
-}
-a{color:var(--ac);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
-.num{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+html{scroll-padding-top:16px}
+body{font-family:var(--sans);font-size:16px;line-height:1.5;background:var(--bg);color:var(--tx);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--ac);text-underline-offset:3px}
+a:hover{text-decoration:none}
+:focus-visible{outline:3px solid var(--now);outline-offset:2px}
+button{font:inherit;color:inherit}
+.in{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.num{font-variant-numeric:normal}
 
-/* Masthead */
-.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 14px;border-bottom:2px solid var(--tx)}
-.mast h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5vw,44px);letter-spacing:-.02em;line-height:1}
-.mast-sub{font-size:12px;color:var(--tx2);margin-top:6px;letter-spacing:.01em}
-.mast-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:12px;color:var(--tx2);text-align:right}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--up)}
-.live i{width:7px;height:7px;border-radius:50%;background:var(--up);animation:pulse 2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.3}}
-@media(prefers-reduced-motion:reduce){.live i{animation:none}}
+/* Header: price, weekly range and watched levels on one ruler */
+.hero{background:var(--hero);color:#fff;padding:16px 0 20px}
+.hero .in{display:flex;flex-direction:column;gap:20px}
+.hero a{color:#fff}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px}
+.top nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.top nav a{display:inline-flex;align-items:center;min-height:44px}
+.lead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 48px}
+.lead h1{flex:2 1 480px;min-width:0;font-size:clamp(31px,4vw,46px);font-weight:700;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.lead div{flex:1 1 320px;min-width:0;font-size:17px;line-height:1.5}
+.hero .fresh{color:#10142B;background:var(--now);border-radius:8px;padding:10px 14px;font-weight:600}
+.core{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px;padding:20px 0;border-top:1px solid var(--band)}
+.core .who{flex:0 0 200px;display:flex;flex-direction:column;gap:4px}
+.core h2{font-size:18px;font-weight:600;line-height:1.2}
+.core .big{font-size:44px;font-weight:700;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.core .chg{font-size:14px;color:var(--hm)} .core .chg b{color:#fff}
+.core .ruler{flex:999 1 420px;min-width:0;position:relative;height:84px;font-size:14px;line-height:1.2}
+.ruler>*{position:absolute}
+.ruler .axis{left:0;right:0;top:42px;height:2px;background:var(--band)}
+.ruler .rng{top:33px;height:20px;border-radius:4px;background:var(--band)}
+.ruler .end{top:8px;color:var(--hm);white-space:nowrap}
+.ruler .lv{top:26px;height:34px;border-left:2px dashed #fff}
+.ruler .lvt{top:64px;font-weight:600;white-space:nowrap}
+.ruler .now{top:25px;width:6px;height:36px;margin-left:-3px;border-radius:3px;background:var(--now)}
+.odds{flex:1 0 230px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.odds b{display:block;font-size:22px;line-height:1.1} .odds span{font-size:14px;color:var(--hm)}
+.core details{flex:1 0 100%;font-size:15px;margin-top:-10px}
+.core summary{display:inline-flex;align-items:center;min-height:36px;cursor:pointer;color:var(--hm);text-decoration:underline;text-underline-offset:3px}
+.core details p{max-width:80ch;margin-top:4px}
+.key{font-size:14px;color:var(--hm)}
+.tape{min-height:46px;border-bottom:1px solid var(--bd)}
 
-.tape{border-bottom:1px solid var(--bd);min-height:46px;margin-top:-18px}
-.majors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 4px}
-.majors .card{padding:6px 8px;min-height:96px;min-width:0}
-.majors-m{display:none}
-@media (max-width:700px){
-  .majors{display:none}
-  .majors-m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 0}
-  .mm{padding:9px 8px;text-align:center}
-  .mm .n{font-size:11px;color:var(--tx2);white-space:nowrap}
-  .mm .p{font-family:var(--mono);font-weight:700;font-size:15px;letter-spacing:-.03em;margin:2px 0;white-space:nowrap}
-  .mm .c{font-size:12px;font-weight:600}
-  .mm .t{font-size:10px;color:var(--tx3);white-space:nowrap}
-}
-.nav{position:sticky;top:0;z-index:20;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--bd)}
-.nav::-webkit-scrollbar{display:none}
-.nav a{flex:none;padding:5px 11px;border-radius:999px;font-size:13px;color:var(--tx2)}
-.nav a:hover{background:var(--sf2);text-decoration:none;color:var(--tx)}
-.sec,.hero{scroll-margin-top:56px}
-.sec-x{display:none}
-@media (max-width:700px){
-  .sec-x{display:inline-block;margin-left:auto;font:inherit;font-size:13px;font-weight:600;color:var(--ac);background:none;border:0;padding:6px 0;cursor:pointer}
-  .sec-h .sec-d{flex-basis:100%}
-  .sec.closed>:not(.sec-h){display:none}
-  .cal{max-height:420px}
-  .chart{min-height:380px}
-}
-.tri{display:flex;gap:2px;height:8px}
-.tri i{display:block;border-radius:2px;min-width:3px}
-.tri .d{background:var(--dn)} .tri .f{background:var(--bd2)} .tri .u{background:var(--up)}
-.tri-l{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--tx2)}
-.tri-l b{font-family:var(--mono);color:var(--tx)}
-.dir.even{background:var(--sf2);color:var(--tx2)}
-.verdict{padding:12px 16px;font-size:13px;color:var(--tx2)}
-.verdict b{color:var(--tx)}
-.lab{margin:12px 0 4px;border-style:dashed;border-color:var(--ac)}
-.lab-v{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:10px}
+main{padding:44px 0 56px}
+main>.in{display:flex;flex-direction:column;gap:60px}
+h2.t{font-size:28px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px 64px;align-items:start}
+.col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.news article{display:flex;flex-direction:column;gap:6px;min-width:0}
+.news span{font-size:14px;font-weight:600;color:var(--ac)}
+.news h3{font-size:19px;font-weight:700;line-height:1.25}
+.news p{color:var(--tx2)}
+.next>div{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--bd);line-height:1.35}
+.next b{flex:0 0 62px;white-space:nowrap} .next span{flex:1 1 0;min-width:0} .next small{flex:none;font-size:14px;line-height:1.6;color:var(--tx2)}
+
+/* Other assets: one row each, opens to the reasoning */
+.as summary,.as-h{display:grid;grid-template-columns:1.25fr .9fr .8fr 2.6fr 1.1fr 1.3fr;gap:0 24px;align-items:center;padding:11px 0;border-top:1px solid var(--bd)}
+.as-h{border-top:0;padding-top:0;font-size:14px;font-weight:600;color:var(--tx2)}
+.as summary{cursor:pointer;list-style:none}
+.as summary::-webkit-details-marker{display:none}
+.as summary:hover{background:var(--sf2)}
+.as .r{text-align:right;white-space:nowrap} .as .chg{font-weight:600} .as .pc3{color:var(--tx2);white-space:nowrap}
+.as .why{padding:2px 0 16px;color:var(--tx2);max-width:80ch}
+.as .why button{margin-top:8px;min-height:44px;background:none;border:0;color:var(--ac);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-weight:600}
+.tri{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}
+.tri i{display:block;min-width:3px} .tri .d{background:var(--dn)} .tri .f{background:var(--bd2)} .tri .u{background:var(--up)}
+.tri-l{display:none;justify-content:space-between;gap:8px;font-size:14px;color:var(--tx2)}
+.all{display:none;width:100%;min-height:48px;border:1.5px solid var(--tx);border-radius:8px;background:none;font-weight:600;cursor:pointer}
+.facts{display:grid;gap:24px 32px}
+.facts div{display:flex;flex-direction:column;gap:3px} .facts span,.facts small{font-size:14px;line-height:1.4;color:var(--tx2)} .facts b{font-size:26px;line-height:1.1}
+
+/* Details */
+.more>details{border-top:1px solid var(--bd)} .more>details:last-child{border-bottom:1px solid var(--bd)}
+.more>details>summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;cursor:pointer;list-style:none;font-size:19px;font-weight:700}
+.more>details>summary::-webkit-details-marker{display:none}
+.more>details>summary::after{content:"Zobrazit";font-size:15px;font-weight:600;color:var(--ac)}
+.more>details[open]>summary::after{content:"Skrýt"}
+.more .body{display:flex;flex-direction:column;gap:14px;padding:4px 0 28px;min-width:0}
+.foot-b{background:var(--sf2);padding:36px 0}
+.foot-b .in{display:flex;flex-wrap:wrap;gap:12px 64px}
+.foot-b #track{flex:1 1 480px;min-width:0;max-width:70ch}
+.lab{padding:18px 20px;border:2px solid var(--ac)!important}
+.lab-v{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:10px}
 .lab-v>div{min-width:0;flex:1 1 260px}
-.lab a.btn{display:inline-block;padding:6px 11px;border-radius:7px;border:1px solid var(--bd);text-decoration:none;font-weight:600;font-size:13px;margin-right:6px;color:inherit}
-.lab a.btn.pri{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.lab a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--ac);text-decoration:none;font-weight:600;margin:8px 8px 0 0}
+.lab a.btn.pri{background:var(--hero);border-color:var(--hero);color:#fff}
+#graf .g2{grid-template-columns:minmax(0,1fr) 390px}
+@media(max-width:1000px){#graf .g2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+  .in{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .top nav{display:none}
+  .lead h1,.lead div{flex-basis:100%} .lead div{font-size:16px}
+  .core{flex-direction:column;align-items:stretch;gap:14px} .core .who{flex:none} .core .big{font-size:38px}
+  .core .ruler,.odds,.core details{flex:none} .core .ruler{font-size:13px}
+  main{padding-top:36px} main>.in{gap:44px} h2.t{font-size:25px}
+  .news{grid-template-columns:minmax(0,1fr)}
+  .as-h{display:none}
+  .as summary{grid-template-columns:minmax(0,1fr) auto auto;gap:7px 10px;padding:12px 0}
+  .as summary b{font-weight:700} .as .bar3{grid-column:1/-1} .as .pc3,.as .rg{display:none} .tri-l{display:flex;margin-top:7px}
+  .as:not(.open) details:nth-of-type(n+5){display:none} .as:not(.open)+.all{display:block}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 /* Sections */
 .sec{display:flex;flex-direction:column;gap:12px}
 .sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--bd)}
-.sec-n{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--ac)}
+.sec-n{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ac)}
 .sec-t{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
-.sec-d{font-size:12px;color:var(--tx3);flex:1 1 220px}
+.sec-d{font-size:13px;color:var(--tx3);flex:1 1 220px}
 
 .card{background:var(--sf);border:1px solid var(--bd);border-radius:12px;min-width:0}
 .pad{padding:16px 18px}
-.eyebrow{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--tx3)}
+.eyebrow{font-size:14px;font-weight:600;color:var(--tx2)}
 .muted{color:var(--tx3);font-size:13px}
 
-/* Hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;align-items:start}
-@media(max-width:960px){.hero{grid-template-columns:minmax(0,1fr)}}
-.brief{padding:22px 24px;display:flex;flex-direction:column;gap:16px}
-.brief-h{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
-.brief-reason{font-size:13px;color:var(--tx2)}
-.sum{margin:0;padding:14px 16px 14px 34px;background:var(--sf2);border-radius:10px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.45}
-.sum li::marker{color:var(--ac)}
-.pts{list-style:none;counter-reset:p;display:flex;flex-direction:column}
-.pts li{counter-increment:p;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:14px 0;border-top:1px solid var(--bd)}
-.pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx3);padding-top:3px}
-.pt-t{font-weight:600;font-size:15px;line-height:1.35;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.pt-w{font-size:14px;color:var(--tx2);margin-top:4px;max-width:68ch}
-.pt-w b{color:var(--tx);font-weight:600}
-.imp{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0;transform:translateY(-1px)}
-.imp.pozitivní{background:var(--up)} .imp.negativní{background:var(--dn)} .imp.neutrální{background:var(--tx3)}
-
-.pulse{display:flex;flex-direction:column;gap:12px}
+/* Tiles */
 .pc{padding:15px 18px;display:flex;flex-direction:column;gap:8px}
-.big{font-family:var(--mono);font-weight:700;font-size:34px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.big{font-family:var(--mono);font-weight:700;font-size:34px;line-height:1;letter-spacing:-.02em;}
 .big small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--tx2);letter-spacing:0;margin-left:6px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .bar{position:relative;height:6px;border-radius:3px;background:var(--sf3);overflow:visible}
 .bar-fill{position:absolute;inset:0 auto 0 0;border-radius:3px;background:var(--ac)}
 .fg-scale{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--dn),var(--sf3) 50%,var(--up));position:relative}
 .fg-mark{position:absolute;top:-5px;width:4px;height:16px;border-radius:2px;background:var(--tx);box-shadow:0 0 0 2px var(--sf);transform:translateX(-2px)}
-.scale-l{display:flex;justify-content:space-between;font-size:10.5px;color:var(--tx3)}
-.small{font-size:12px;color:var(--tx2)}
-.cd{display:flex;gap:6px;font-family:var(--mono);font-size:12px;color:var(--tx2)}
+.scale-l{display:flex;justify-content:space-between;font-size:13px;color:var(--tx3)}
+.small{font-size:13px;color:var(--tx2)}
+.cd{display:flex;gap:6px;font-family:var(--mono);font-size:13px;color:var(--tx2)}
 .cd b{color:var(--tx);font-weight:700}
 
-.soon-list{display:flex;flex-direction:column}
-.soon-i{display:grid;grid-template-columns:58px auto minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--bd);font-size:13px}
-.soon-i:first-child{border-top:none}
-.soon-i .d{font-family:var(--mono);font-size:12px;font-weight:700}
-.soon-i .w{grid-column:3;font-size:11px;color:var(--ac);font-weight:600}
-
 /* Badges */
-.ab{display:inline-block;min-width:46px;text-align:center;padding:2px 6px;border-radius:4px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:-.01em}
+.ab{display:inline-block;min-width:46px;text-align:center;padding:2px 6px;border-radius:4px;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:-.01em}
 .ab-btc{background:var(--ac-bg);color:var(--ac)}
 .ab-cry{background:var(--cry-bg);color:var(--cry)}
 .ab-stk{background:var(--stk-bg);color:var(--stk)}
 .ab-mac{background:var(--mac-bg);color:var(--mac)}
 .ab-idx{background:var(--sf3);color:var(--tx)}
-.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10.5px;font-weight:600;white-space:nowrap}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:13px;font-weight:600;white-space:nowrap}
 .t-ok{background:var(--up-bg);color:var(--up)}
 .t-est{background:var(--sf2);color:var(--tx2)}
 .t-hi{background:var(--dn-bg);color:var(--dn)}
 
-/* Forecasts */
-.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.fcc{padding:15px 16px;display:flex;flex-direction:column;gap:8px}
-.fcc-h{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.fcc-s{font-family:var(--mono);font-weight:700;font-size:15px}
-.dir{font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px}
-.dir.up{background:var(--up-bg);color:var(--up)} .dir.down{background:var(--dn-bg);color:var(--dn)} .dir.flat{background:var(--sf2);color:var(--tx2)}
-.prob{display:flex;align-items:center;gap:10px}
-.prob .bar{flex:1}
-.prob .bar-fill{background:var(--tx2)}
-.fcc p{font-size:13px;color:var(--tx2);line-height:1.5}
-.fcc .inv{font-size:12px;color:var(--tx3);border-top:1px dashed var(--bd2);padding-top:8px}
 .track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:700px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .track .pc .big{font-size:26px}
@@ -185,20 +190,20 @@ a:hover{text-decoration:underline}
 @media(max-width:860px){.lev{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.lev{grid-template-columns:minmax(0,1fr)}}
 .lev .big{font-size:26px}
-.key{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--tx2)}
-.key i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.lg{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--tx2)}
+.lg i{width:10px;height:10px;border-radius:2px;display:inline-block}
 .liq-chart{position:relative;padding:4px 18px 14px}
 .liq-chart svg{display:block;width:100%;height:220px;overflow:visible}
-.ax{position:absolute;left:18px;font-family:var(--mono);font-size:10.5px;color:var(--tx3)}
-.ticks{position:relative;height:16px;margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--tx3)}
+.ax{position:absolute;left:18px;font-family:var(--mono);font-size:13px;color:var(--tx3)}
+.ticks{position:relative;height:16px;margin-top:4px;font-family:var(--mono);font-size:13px;color:var(--tx3)}
 .ticks span{position:absolute;transform:translateX(-50%)}
-.tip{position:absolute;pointer-events:none;background:var(--tx);color:var(--bg);font-size:12px;padding:8px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .1s;z-index:5}
+.tip{position:absolute;pointer-events:none;background:var(--tx);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .1s;z-index:5}
 .tip b{font-family:var(--mono)}
 .read{padding:12px 18px;border-top:1px solid var(--bd);font-size:13px;color:var(--tx2);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .read b{color:var(--tx)}
 details.tbl-v{padding:0 18px 14px}
-details.tbl-v summary{font-size:12px;color:var(--tx3);cursor:pointer}
-details.tbl-v table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+details.tbl-v summary{font-size:13px;color:var(--tx3);cursor:pointer}
+details.tbl-v table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
 details.tbl-v td,details.tbl-v th{padding:4px 6px;border-bottom:1px solid var(--bd);text-align:right}
 details.tbl-v th:first-child,details.tbl-v td:first-child{text-align:left}
 
@@ -210,7 +215,7 @@ details.tbl-v th:first-child,details.tbl-v td:first-child{text-align:left}
 .ch-h{padding:12px 16px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .ch-t{font-family:var(--serif);font-size:18px;font-weight:600}
 .chips{display:flex;gap:4px;flex-wrap:wrap}
-.chipb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:3px 8px;border-radius:6px;font-family:var(--mono);font-size:11px;font-weight:700;cursor:pointer}
+.chipb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:3px 8px;border-radius:6px;font-family:var(--mono);font-size:13px;font-weight:700;cursor:pointer}
 .chipb:hover{background:var(--sf2)}
 .chipb[aria-pressed="true"]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
 .chart{min-height:500px;border-radius:0 0 12px 12px;overflow:hidden}
@@ -221,29 +226,29 @@ details.tbl-v th:first-child,details.tbl-v td:first-child{text-align:left}
 /* Stocks + calendar */
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table.tbl{width:100%;border-collapse:collapse}
-.tbl th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:10px 14px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
+.tbl th{font-size:13px;font-weight:600;color:var(--tx3);padding:10px 14px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
 .tbl td{padding:11px 14px;font-size:13px;border-bottom:1px solid var(--bd);vertical-align:top}
 .tbl tbody tr:last-child td{border-bottom:none}
 .tbl tr.rw{cursor:pointer}
 .tbl tr.rw:hover td{background:var(--sf2)}
 .rk{font-family:var(--mono);color:var(--tx3);width:30px}
 .sym{font-family:var(--mono);font-weight:700}
-.sname{font-size:11.5px;color:var(--tx3);white-space:nowrap}
+.sname{font-size:13px;color:var(--tx3);white-space:nowrap}
 .nev{min-width:190px;line-height:1.4}
-.nev-d{font-size:11.5px;color:var(--tx3);margin-top:2px}
-.when{font-family:var(--mono);font-size:12px;font-weight:700;white-space:nowrap;color:var(--tx2)}
+.nev-d{font-size:13px;color:var(--tx3);margin-top:2px}
+.when{font-family:var(--mono);font-size:13px;font-weight:700;white-space:nowrap;color:var(--tx2)}
 .when.soon{color:var(--ac)}
 .r{text-align:right}
 .exp td{background:var(--sf2);padding:8px 14px 14px}
 .exp ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.exp li{font-size:12.5px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.exp .d{font-family:var(--mono);color:var(--tx2);min-width:96px;font-size:12px}
+.exp li{font-size:13px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.exp .d{font-family:var(--mono);color:var(--tx2);min-width:96px;font-size:13px}
 .caret{color:var(--tx3);font-size:9px;margin-left:5px;display:inline-block;transition:transform .15s}
 tr.open .caret{transform:rotate(90deg)}
 
 .cal-h{padding:12px 16px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .filters{display:flex;gap:4px;flex-wrap:wrap}
-.fb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:4px 10px;border-radius:999px;font-size:12px;cursor:pointer;font-family:inherit}
+.fb{background:transparent;border:1px solid var(--bd);color:var(--tx2);padding:4px 10px;border-radius:999px;font-size:13px;cursor:pointer;font-family:inherit}
 .fb:hover{background:var(--sf2)}
 .fb[aria-pressed="true"]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
 .cal{max-height:720px;overflow-y:auto}
@@ -252,11 +257,11 @@ tr.open .caret{transform:rotate(90deg)}
 .ev:last-child{border-bottom:none}
 .ev.soon{box-shadow:inset 3px 0 0 var(--ac)}
 .ev-d{font-family:var(--mono);font-weight:700;font-size:13px;line-height:1.2}
-.ev-d small{display:block;font-family:var(--sans);font-weight:400;font-size:10.5px;color:var(--tx3);margin-top:2px}
-.ev-t{font-size:13.5px;font-weight:500;line-height:1.35;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.ev-n{font-size:12.5px;color:var(--tx2);margin-top:3px;line-height:1.45}
+.ev-d small{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--tx3);margin-top:2px}
+.ev-t{font-size:14px;font-weight:500;line-height:1.35;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ev-n{font-size:13px;color:var(--tx2);margin-top:3px;line-height:1.45}
 .ev-m{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
-.ev-w{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx3);white-space:nowrap;text-align:right}
+.ev-w{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--tx3);white-space:nowrap;text-align:right}
 .ev.soon .ev-w{color:var(--ac)}
 @media(max-width:520px){.ev{grid-template-columns:54px minmax(0,1fr)}.ev-w{grid-column:2;text-align:left}}
 
@@ -268,24 +273,24 @@ tr.open .caret{transform:rotate(90deg)}
 .coin:hover{border-color:var(--bd2);background:var(--sf2)}
 .coin-h{display:flex;justify-content:space-between;align-items:baseline}
 .coin-n{font-family:var(--serif);font-size:19px;font-weight:600}
-.coin p{font-size:12.5px;color:var(--tx2);line-height:1.5}
+.coin p{font-size:13px;color:var(--tx2);line-height:1.5}
 .coin p b{color:var(--tx);font-weight:600}
-.coin .go{font-size:12px;color:var(--ac);font-weight:500}
+.coin .go{font-size:13px;color:var(--ac);font-weight:500}
 .risks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media(max-width:860px){.risks{grid-template-columns:minmax(0,1fr)}}
 .risk{padding:15px 16px;display:flex;flex-direction:column;gap:8px}
 .risk-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .risk-t{font-family:var(--serif);font-size:17px;font-weight:600}
-.lvl{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.lvl{font-size:13px;font-weight:700;padding:2px 7px;border-radius:4px;white-space:nowrap}
 .lvl.lo{background:var(--up-bg);color:var(--up)}
 .lvl.md{background:var(--ac-bg);color:var(--ac)}
 .meter{display:flex;gap:3px}
 .meter span{flex:1;height:4px;border-radius:2px;background:var(--sf3)}
 .meter span.on{background:var(--ac)}
-.risk p{font-size:12.5px;color:var(--tx2);line-height:1.5}
+.risk p{font-size:13px;color:var(--tx2);line-height:1.5}
 .risk .trig{color:var(--tx3);border-top:1px dashed var(--bd2);padding-top:8px}
 .cze{display:flex;gap:8px;flex-wrap:wrap}
-.cze a{border:1px solid var(--bd);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--tx2);background:var(--sf)}
+.cze a{border:1px solid var(--bd);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--tx2);background:var(--sf)}
 .cze a b{font-family:var(--mono);color:var(--tx);margin-right:4px}
 .cze a:hover{border-color:var(--bd2);text-decoration:none}
 
@@ -293,139 +298,66 @@ tr.open .caret{transform:rotate(90deg)}
 .lv{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
 .lv.hit{border-color:var(--ac);box-shadow:inset 3px 0 0 var(--ac)}
 .lv-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.lv-l{font-family:var(--mono);font-weight:700;font-size:18px;letter-spacing:-.02em}
-.lv-l small{font-family:var(--sans);font-size:12px;font-weight:500;color:var(--tx2);letter-spacing:0;margin-right:4px}
-.lv p{font-size:12.5px;color:var(--tx2)}
+.lv-l{font-family:var(--mono);font-weight:700;font-size:18px;}
+.lv-l small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--tx2);letter-spacing:0;margin-right:4px}
+.lv p{font-size:13px;color:var(--tx2)}
 .lv .bar-fill{background:var(--tx2)}
 .lv.hit .bar-fill{background:var(--ac)}
-.pa{width:100%;border-collapse:collapse;font-size:12.5px}
-.pa th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:9px 14px;text-align:left;border-bottom:1px solid var(--bd)}
+.pa{width:100%;border-collapse:collapse;font-size:13px}
+.pa th{font-size:13px;font-weight:600;color:var(--tx3);padding:9px 14px;text-align:left;border-bottom:1px solid var(--bd)}
 .pa td{padding:8px 14px;border-bottom:1px solid var(--bd)}
 .pa tr:last-child td{border-bottom:none}
 .pa .bar{width:120px;display:inline-block;vertical-align:middle;margin-left:8px}
-.net{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11.5px;color:var(--tx3);border-top:1px solid var(--bd);padding-top:8px}
+.net{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--tx3);border-top:1px solid var(--bd);padding-top:8px}
 .net b{font-family:var(--mono);color:var(--tx2);font-weight:700}
 .hi{border-bottom:1px solid var(--bd)}
 .hi:last-child{border-bottom:none}
 .hi summary{list-style:none;cursor:pointer;padding:11px 16px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px}
 .hi summary::-webkit-details-marker{display:none}
 .hi summary:hover{background:var(--sf2)}
-.hi-d{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tx2)}
-.hi-d small{display:block;font-family:var(--sans);font-weight:400;font-size:10.5px;color:var(--tx3)}
+.hi-d{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--tx2)}
+.hi-d small{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--tx3)}
 .hi-t{font-family:var(--serif);font-size:16px;font-weight:600;line-height:1.3}
 .hi-b{padding:0 16px 12px 112px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--tx2)}
 @media(max-width:520px){.hi-b{padding-left:16px}}
 .hi-b b{color:var(--tx)}
-.fh{width:100%;border-collapse:collapse;font-size:12.5px}
-.fh th{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tx3);padding:9px 12px;text-align:left;border-bottom:1px solid var(--bd);position:sticky;top:0;background:var(--sf)}
+.fh{width:100%;border-collapse:collapse;font-size:13px}
+.fh th{font-size:13px;font-weight:600;color:var(--tx3);padding:9px 12px;text-align:left;border-bottom:1px solid var(--bd);position:sticky;top:0;background:var(--sf)}
 .fh td{padding:9px 12px;border-bottom:1px solid var(--bd);white-space:nowrap}
 .res{font-weight:700}
 .res.ok{color:var(--up)} .res.no{color:var(--dn)} .res.wait{color:var(--tx3);font-weight:500}
-.fcc .stat{font-size:12px;color:var(--tx2);background:var(--sf);border-radius:6px;padding:6px 8px}
-.fcc .stat span{color:var(--tx3)}
-.more-fc{grid-column:1/-1}
-.more-fc summary{cursor:pointer;font-size:13px;color:var(--tx2);padding:6px 0}
-.more-fc .fc{margin-top:10px}
 .md{padding:12px 16px 16px;font-size:13px;line-height:1.55;color:var(--tx2);max-height:520px;overflow-y:auto}
 .md h3{font-family:var(--serif);font-size:16px;color:var(--tx);margin:14px 0 4px}
 .md h3:first-child{margin-top:0}
 .md ul{padding-left:18px;margin:4px 0}
 .md p{margin:4px 0}
 .md b{color:var(--tx)}
-.foot{font-size:11.5px;color:var(--tx3);line-height:1.7;border-top:1px solid var(--bd);padding-top:14px}
+.foot{font-size:13px;color:var(--tx3);line-height:1.7;border-top:1px solid var(--bd);padding-top:14px}
+.lvl.md{padding:3px 8px}
+iframe{color-scheme:light} /* otherwise dark mode paints a white box behind transparent TradingView widgets */
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="mast">
-    <div>
-      <h1>Ranní briefing</h1>
-      <div class="mast-sub" id="today">—</div>
-    </div>
-    <div class="mast-r">
-      <span class="live"><i></i>Ceny živě</span>
-      <span id="ai-when">—</span>
-    </div>
-  </header>
-
-  <div class="card pad" id="file-warn" hidden style="border-color:var(--ac);background:var(--ac-bg)">
-    <b>Stránka je otevřená přímo ze souboru.</b> Grafy, kalendář a analýza se takhle nenačtou. Otevři ji přes GitHub Pages, nebo lokálně příkazem
+<header class="hero" id="analyza"><div class="in">
+  <div class="top"><span><strong>Ranní briefing</strong>, <span id="today">—</span></span>
+    <nav aria-label="Části stránky"><a href="#predpovedi">Předpovědi</a><a href="#graf">Graf</a><a href="#hladiny">Hladiny</a><a href="#kalendar">Kalendář</a><a href="#uceni">Přesnost AI</a></nav></div>
+  <div class="lead"><h1 id="headline">Načítám dnešní přehled…</h1><div id="lede"></div></div>
+  <a class="fresh" id="fresh" href="#archiv" hidden></a>
+  <div id="cores"></div>
+  <p class="key">Žlutá čára je cena teď. Světlý pruh ukazuje, kde by měla být za týden v 8 z 10 případů. Přerušované čáry jsou nejbližší hlídané hladiny. <span id="ai-when"></span></p>
+</div></header>
+<div class="tape tradingview-widget-container" id="tv-tape" aria-label="Živé ceny"></div>
+<main><div class="in">
+  <div class="card pad" id="file-warn" hidden><b>Stránka je otevřená přímo ze souboru.</b> Grafy, kalendář a analýza se takhle nenačtou. Otevři ji přes GitHub Pages, nebo lokálně příkazem
     <code class="num">python3 -m http.server 8000</code> ve složce <code class="num">docs</code> a pak adresu <code class="num">http://localhost:8000</code>.
   </div>
-
-  <div class="tape tradingview-widget-container" id="tv-tape"></div>
-  <div class="majors" id="majors" aria-label="Bitcoin, S&amp;P 500 a Nasdaq 100 živě"></div>
-  <div class="majors-m" id="majors-m"></div>
-  <nav class="nav" aria-label="Části stránky">
-    <a href="#analyza">Analýza</a><a href="#predpovedi">Předpovědi</a><a href="#hladiny">Hladiny</a><a href="#paka">Páka</a><a href="#graf">Graf</a><a href="#kalendar">Kalendář</a><a href="#krypto">Krypto</a><a href="#archiv">Archiv</a><a href="#uceni">Přesnost AI</a>
-  </nav>
-  <div class="card pad lab" id="lab" hidden></div>
-
-  <!-- 01 Briefing -->
-  <div class="hero" id="analyza">
-    <article class="card brief" id="brief">
-      <div class="eyebrow" id="brief-eyebrow">01 · Analýza</div>
-      <p class="muted">Načítám…</p>
-    </article>
-
-    <aside class="pulse">
-      <div class="card pc">
-        <div class="row"><span class="eyebrow">Do 7 dní</span><span class="small" id="soon-count"></span></div>
-        <div class="soon-list" id="soon"></div>
-      </div>
-      <div class="card pc">
-        <div class="eyebrow">Strach a chamtivost · krypto</div>
-        <div class="row"><span class="big" id="fg">—</span><span class="small" id="fg-l"></span></div>
-        <div class="fg-scale"><span class="fg-mark" id="fg-m" hidden></span></div>
-        <div class="scale-l"><span>panika</span><span>euforie</span></div>
-      </div>
-      <div class="card pc">
-        <div class="eyebrow">Bitcoin halving</div>
-        <div class="big"><span id="hv-d">—</span><small>dní</small></div>
-        <div class="cd"><span><b id="cd-h">—</b> h</span><span><b id="cd-m">—</b> min</span><span><b id="cd-s">—</b> s</span><span style="margin-left:auto" id="hv-date"></span></div>
-        <div class="bar"><span class="bar-fill" id="hv-p"></span></div>
-        <div class="small" id="hv-phase"></div>
-        <div class="net" id="hv-net"></div>
-      </div>
-    </aside>
+  <div class="card lab" id="lab" hidden></div>
+  <div class="two">
+    <section class="col"><h2 class="t">Co hýbe trhem</h2><div class="news" id="news"></div></section>
+    <section class="col"><h2 class="t">Co přijde</h2><div class="next" id="soon"></div><a href="#kalendar">Celý kalendář</a></section>
   </div>
-
-  <!-- 02 Forecasts -->
-  <section class="sec" id="predpovedi">
-    <div class="sec-h"><span class="sec-n">02</span><h2 class="sec-t">Předpovědi na 7 dní</h2><span class="sec-d">Šance, že cena za týden klesne o víc než 2 %, zůstane do ±2 %, nebo vzroste o víc než 2 %. Každá předpověď se pak porovná se skutečností.</span></div>
-    <div class="fc" id="fc"></div>
-    <div class="card verdict" id="track"></div>
-  </section>
-
-  <!-- 03 Price levels -->
-  <section class="sec" id="hladiny">
-    <div class="sec-h"><span class="sec-n">03</span><h2 class="sec-t">Hlídané hladiny</h2><span class="sec-d">Když cena hladinu překročí, ranní analýza to rozebere. Krypto živě, akcie podle ranního uzavření. <a id="alerts-edit" hidden target="_blank" rel="noopener">Upravit hladiny ↗</a></span></div>
-    <div class="lvls" id="lvls"><p class="muted">Načítám…</p></div>
-  </section>
-
-  <!-- 03 Leverage -->
-  <section class="sec" id="paka">
-    <div class="sec-h"><span class="sec-n">04</span><h2 class="sec-t">Páka a likvidace · Bitcoin</h2><span class="sec-d">Kdo na trhu sází s půjčenými penězi a koho trh právě vyhazuje. Živě z OKX, Bybit a Hyperliquid.</span></div>
-    <div class="lev">
-      <div class="card pc"><div class="eyebrow">Likvidace 24 h · OKX</div><div class="big num" id="liq-tot">—</div><div class="small" id="liq-split">načítám…</div></div>
-      <div class="card pc"><div class="eyebrow">Funding · ročně</div><div class="big num" id="fund">—</div><div class="small" id="fund-l">načítám…</div></div>
-      <div class="card pc"><div class="eyebrow">Open interest · perpetuals</div><div class="big num" id="oi">—</div><div class="small" id="oi-l">načítám…</div></div>
-      <div class="card pc"><div class="eyebrow">Účty long : short · OKX</div><div class="big num" id="ls">—</div><div class="small" id="ls-l">z denní aktualizace</div></div>
-    </div>
-    <div class="card">
-      <div class="ch-h">
-        <span class="ch-t">Likvidace po hodinách</span>
-        <span style="display:flex;gap:14px;flex-wrap:wrap"><span class="key"><i style="background:var(--short)"></i>Shorty ↑ (cena rostla)</span><span class="key"><i style="background:var(--long)"></i>Longy ↓ (cena padala)</span></span>
-      </div>
-      <div class="liq-chart" id="liq-chart"><div class="tip" id="tip"></div><p class="muted" style="padding:40px 0;text-align:center">Načítám likvidace…</p></div>
-      <details class="tbl-v"><summary>Zobrazit jako tabulku</summary><div class="tscroll" id="liq-table"></div></details>
-      <div class="read" id="liq-read"></div>
-    </div>
-  </section>
-
-  <!-- 04 Chart -->
-  <section class="sec" id="graf">
-    <div class="sec-h"><span class="sec-n">05</span><h2 class="sec-t">Graf a ceny</h2><span class="sec-d">TradingView. Graf přepneš kliknutím na ticker, akcii v tabulce nebo kartu kryptoměny.</span></div>
+  <section class="col" id="predpovedi"><h2 class="t">Ostatní akcie a krypto</h2><div><div class="as" id="fc"></div><button class="all" id="fc-all" type="button"></button></div></section>
+  <section class="col" id="graf"><h2 class="t">Graf a živé ceny</h2>
     <div class="g2">
       <div class="card">
         <div class="ch-h"><span class="ch-t" id="chart-ttl">Bitcoin</span><div class="chips" id="chips"></div></div>
@@ -434,11 +366,35 @@ tr.open .caret{transform:rotate(90deg)}
       <div class="card quotes tradingview-widget-container" id="tv-quotes"></div>
     </div>
   </section>
-
-  <!-- 05 Calendar -->
-  <section class="sec" id="kalendar">
-    <div class="sec-h"><span class="sec-n">06</span><h2 class="sec-t">Kalendář</h2><span class="sec-d">Výsledky, nové produkty, Fed a krypto. Termíny se každé pondělí ověřují na webu. <span id="ev-verified"></span></span></div>
-    <div class="g2 even">
+  <section class="col"><h2 class="t">Nálada a páka</h2><div class="facts" id="facts" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+    <div><span>Strach a chamtivost</span><b id="fg">—</b><small id="fg-l"></small></div>
+    <div><span>Likvidace BTC za 24 h</span><b id="f-liq">—</b><small id="f-liq-l"></small></div>
+    <div><span>Cena páky na BTC, ročně</span><b id="f-fund">—</b><small id="f-fund-l"></small></div>
+    <div><span>Výnos 10letých dluhopisů</span><b id="f-y">—</b><small id="f-y-l"></small></div>
+  </div></section>
+  <section class="col"><h2 class="t">Podrobnosti</h2><div class="more">
+<details id="hladiny"><summary>Hlídané hladiny</summary><div class="body">
+<p class="small">Když cena hladinu překročí, přijde zpráva a přidá se další. Krypto živě, akcie podle uzavření. <a id="alerts-edit" hidden target="_blank" rel="noopener">Upravit hladiny</a></p><div class="lvls" id="lvls"><p class="muted">Načítám…</p></div>
+</div></details>
+<details id="paka"><summary>Páka a likvidace bitcoinu</summary><div class="body">
+<p class="small">Kdo na trhu sází s půjčenými penězi a koho trh právě vyhazuje. Živě z OKX, Bybit a Hyperliquid.</p><div class="lev">
+      <div class="card pc"><div class="eyebrow">Likvidace 24 h · OKX</div><div class="big num" id="liq-tot">—</div><div class="small" id="liq-split">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Funding · ročně</div><div class="big num" id="fund">—</div><div class="small" id="fund-l">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Open interest · perpetuals</div><div class="big num" id="oi">—</div><div class="small" id="oi-l">načítám…</div></div>
+      <div class="card pc"><div class="eyebrow">Účty long : short · OKX</div><div class="big num" id="ls">—</div><div class="small" id="ls-l">z denní aktualizace</div></div>
+    </div>
+    <div class="card">
+      <div class="ch-h">
+        <span class="ch-t">Likvidace po hodinách</span>
+        <span style="display:flex;gap:14px;flex-wrap:wrap"><span class="lg"><i style="background:var(--short)"></i>Shorty ↑ (cena rostla)</span><span class="lg"><i style="background:var(--long)"></i>Longy ↓ (cena padala)</span></span>
+      </div>
+      <div class="liq-chart" id="liq-chart"><div class="tip" id="tip"></div><p class="muted" style="padding:40px 0;text-align:center">Načítám likvidace…</p></div>
+      <details class="tbl-v"><summary>Zobrazit jako tabulku</summary><div class="tscroll" id="liq-table"></div></details>
+      <div class="read" id="liq-read"></div>
+    </div>
+</div></details>
+<details id="kalendar"><summary>Celý kalendář</summary><div class="body">
+<p class="small">Výsledky, nové produkty, Fed a krypto. <span id="ev-verified"></span></p><div class="g2 even">
       <div class="card">
         <div class="cal-h"><span class="ch-t">Top 10 akcií</span><span class="small">kapitalizace k 11/2026</span></div>
         <div class="tscroll"><table class="tbl"><thead><tr><th>#</th><th>Firma</th><th>Nejbližší událost</th><th class="r">Kdy</th></tr></thead><tbody id="st-body"></tbody></table></div>
@@ -457,25 +413,26 @@ tr.open .caret{transform:rotate(90deg)}
         <div class="cal" id="cal"></div>
       </div>
     </div>
-    <div class="card" style="margin-top:14px">
-      <div class="cal-h"><span class="ch-t">Makro data: odhad AI proti trhu</span><span class="small" id="ev-stats"></span></div>
-      <p class="small muted">Jestli údaj vyjde nad konsenzem, v souladu, nebo pod ním. Trh = sázkový trh Kalshi. Po zveřejnění se odhad sám vyhodnotí.</p>
+    
+</div></details>
+<details id="makro"><summary>Makro data: odhad AI proti trhu</summary><div class="body">
+<p class="small" id="ev-stats"></p><p class="small muted">Jestli údaj vyjde nad konsenzem, v souladu, nebo pod ním. Trh = sázkový trh Kalshi. Po zveřejnění se odhad sám vyhodnotí.</p>
       <div class="tscroll"><table class="tbl"><thead><tr><th>Údaj</th><th>Kdy</th><th>Konsenzus</th><th class="r">AI nad / souhlas / pod</th><th class="r">Trh</th><th>Výsledek</th></tr></thead><tbody id="ev-fc"><tr><td colspan="6" class="muted">Načítám…</td></tr></tbody></table></div>
-    </div>
-  </section>
-
-  <!-- 06 Crypto & risks -->
-  <section class="sec" id="krypto">
-    <div class="sec-h"><span class="sec-n">07</span><h2 class="sec-t">Krypto a rizika</h2><span class="sec-d">Na co se dívat u každé mince a co by mohlo ohrozit Bitcoin dlouhodobě.</span></div>
-    <div class="g3" id="coins"></div>
+</div></details>
+<details id="halving"><summary>Bitcoin halving</summary><div class="body">
+<div class="big"><span id="hv-d">—</span><small>dní</small></div>
+        <div class="cd"><span><b id="cd-h">—</b> h</span><span><b id="cd-m">—</b> min</span><span><b id="cd-s">—</b> s</span><span style="margin-left:auto" id="hv-date"></span></div>
+        <div class="bar"><span class="bar-fill" id="hv-p"></span></div>
+        <div class="small" id="hv-phase"></div>
+        <div class="net" id="hv-net"></div>
+</div></details>
+<details id="krypto"><summary>Krypto, rizika a pražská burza</summary><div class="body">
+<div class="g3" id="coins"></div>
     <div class="risks" id="risks"></div>
     <div class="cze"><span class="eyebrow" style="align-self:center;margin-right:4px">Praha</span><span id="cze" style="display:contents"></span></div>
-  </section>
-
-  <!-- 07 Archive -->
-  <section class="sec" id="archiv">
-    <div class="sec-h"><span class="sec-n">08</span><h2 class="sec-t">Archiv</h2><span class="sec-d">Předchozí analýzy a jak dopadly jednotlivé předpovědi.</span></div>
-    <div class="g2 even">
+</div></details>
+<details id="archiv"><summary>Archiv analýz a předpovědí</summary><div class="body">
+<div class="g2 even">
       <div class="card">
         <div class="cal-h"><span class="ch-t">Předchozí analýzy</span><span class="small" id="hist-n"></span></div>
         <div class="cal" id="hist"></div>
@@ -485,12 +442,9 @@ tr.open .caret{transform:rotate(90deg)}
         <div class="cal tscroll" id="fh"></div>
       </div>
     </div>
-  </section>
-
-  <!-- 09 Learning -->
-  <section class="sec" id="uceni">
-    <div class="sec-h"><span class="sec-n">09</span><h2 class="sec-t">Přesnost AI a jak se učí</h2><span class="sec-d">Každou neděli AI vyhodnotí výsledky, sama upraví svou strategii i pravidla emailů a zapíše proč. <a id="fb-link" target="_blank" rel="noopener">Napsat připomínku ↗</a></span></div>
-    <div class="track" id="learn-tiles"></div>
+</div></details>
+<details id="uceni"><summary>Přesnost AI a jak se učí</summary><div class="body">
+<p class="small">Každou neděli AI vyhodnotí výsledky, sama upraví svou strategii i pravidla emailů a zapíše proč. <a id="fb-link" target="_blank" rel="noopener">Napsat připomínku</a></p><div class="track" id="learn-tiles"></div>
     <div class="g2 even">
       <div class="card"><div class="cal-h"><span class="ch-t">Kalibrace</span><span class="small">říkala → skutečnost</span></div><div class="tscroll" id="calib"></div></div>
       <div class="card"><div class="cal-h"><span class="ch-t">AI proti statistice</span><span class="small">Brier skóre, nižší je lepší</span></div><div class="tscroll" id="vsbase"></div></div>
@@ -499,13 +453,14 @@ tr.open .caret{transform:rotate(90deg)}
       <div class="card"><div class="cal-h"><span class="ch-t">Strategie předpovědí</span><span class="small">přepisuje ji AI</span></div><div class="md" id="strategy"></div></div>
       <div class="card"><div class="cal-h"><span class="ch-t">Pravidla emailů</span><span class="small">přepisuje je AI</span></div><div class="md" id="editorial"></div></div>
     </div>
-  </section>
-
-  <footer class="foot">
+</div></details>
+  </div></section>
+</div></main>
+<div class="foot-b"><div class="in"><h2 class="t">Jak přesná je AI</h2><p id="track"></p></div></div>
+<footer><div class="in foot" style="border:0;padding-top:20px;padding-bottom:28px">
     Ceny a grafy: TradingView. Páka a likvidace: veřejná data OKX, Bybit a Hyperliquid. OKX je jen část trhu, odhad budoucích likvidačních hladin najdeš na <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">CoinGlass</a>.
     Analýzy a předpovědi píše Claude každé ráno. Nejde o investiční doporučení.
-  </footer>
-</div>
+  </div></footer>
 
 <script>
 const ASSETS = [
@@ -557,10 +512,13 @@ const COIN_NOTE = {
 const DARK = matchMedia('(prefers-color-scheme: dark)').matches;
 const $ = id => document.getElementById(id);
 if (location.protocol === 'file:') $('file-warn').hidden = false;
+const noName = (t, n) => { const m = String(t).match(/^([^:]{2,25}):\s+(.+)$/); return m && m[1].toLowerCase() === String(n).toLowerCase() ? m[2][0].toUpperCase() + m[2].slice(1) : t; };
+const nb = t => String(t ?? '').replace(/(\d) (?=%|\d{3}(?!\d))/g, '$1\u00a0');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const usdM = x => '$' + (x / 1e6).toLocaleString('cs-CZ', {maximumFractionDigits: x >= 1e8 ? 0 : 1}) + ' M';
-const usdB = x => '$' + (x / 1e9).toLocaleString('cs-CZ', {maximumFractionDigits: 2}) + ' mld.';
-const pct = (x, d = 1) => (x > 0 ? '+' : '') + x.toLocaleString('cs-CZ', {maximumFractionDigits: d, minimumFractionDigits: d}) + ' %';
+const usdM = x => (x / 1e6).toLocaleString('cs-CZ', {maximumFractionDigits: x >= 1e8 ? 0 : 1}) + ' mil. $';
+const usdB = x => (x / 1e9).toLocaleString('cs-CZ', {maximumFractionDigits: 2}) + ' mld. $';
+const pct = (x, d = 1) => (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toLocaleString('cs-CZ', {maximumFractionDigits: d, minimumFractionDigits: d}) + '\u00a0%';
+const money = x => x.toLocaleString('cs-CZ', {maximumFractionDigits: x < 10 ? 4 : x < 1000 ? 2 : 0, minimumFractionDigits: x >= 10 && x < 1000 ? 2 : 0});
 
 // ---------- TradingView ----------
 function tv(el, type, cfg) {
@@ -598,18 +556,12 @@ setTimeout(async () => { // after getJSON is defined further down
   if (!p) return;
   const repo = location.hostname.endsWith('.github.io') ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'tokanfilip-dev/trading';
   const pick = k => `https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Volba ${p.id}: ${k}`)}`;
-  $('lab').innerHTML = `<div class="eyebrow">Vyber vylepšení</div><b>${esc(p.title)}</b><p class="small">${esc(p.what || '')}</p>
+  $('lab').innerHTML = `<h2 class="t" style="margin-bottom:6px">Vyber vylepšení</h2><b>${esc(p.title)}</b><p class="small">${esc(p.what || '')}</p>
     <div class="lab-v">${p.variants.map(v => `<div><b>${esc(v.key.toUpperCase())}: ${esc(v.label)}</b> <span class="small">${esc(v.desc)}</span><br>
       <a class="btn" href="${esc(v.preview)}" target="_blank" rel="noopener">Prohlédnout</a><a class="btn pri" href="${pick(v.key)}" target="_blank" rel="noopener">Chci ${esc(v.key.toUpperCase())}</a></div>`).join('')}</div>
     <p class="small muted" style="margin-top:8px">Otevře se GitHub, stačí dát „Create“. Do textu můžeš napsat, co by se ti líbilo jinak. <a href="${pick('nic')}" target="_blank" rel="noopener">Nechci ani jedno</a></p>`;
   $('lab').hidden = false;
 }, 0);
-MAJORS.forEach(sym => {
-  const el = document.createElement('div');
-  el.className = 'card tradingview-widget-container';
-  $('majors').appendChild(el);
-  tv(el, 'single-quote', {symbol: BY[sym].tv, width: '100%'});
-});
 tv($('tv-quotes'), 'market-quotes', {width: '100%', height: 574, showSymbolLogo: true, symbolsGroups: [
   {name: 'Hlavní', symbols: MAJORS.map(k => BY[k]).concat(MACRO).map(a => ({name: a.tv, displayName: a.name}))},
   {name: 'Akcie', symbols: STOCKS.map(a => ({name: a.tv, displayName: a.name}))},
@@ -635,7 +587,7 @@ const iso = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') 
 const fmt = d => d.getDate() + '. ' + (d.getMonth()+1) + '.';
 const dow = d => d.toLocaleDateString('cs-CZ',{weekday:'short'});
 const TODAY = dayStart(new Date());
-$('today').textContent = new Date().toLocaleDateString('cs-CZ',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ' · Bitcoin, S&P 500, Nasdaq, top 10 akcií, krypto, makro';
+$('today').textContent = new Date().toLocaleDateString('cs-CZ',{weekday:'long',day:'numeric',month:'long'});
 
 const span = ev => { const s = Math.round((parse(ev.d) - TODAY) / DAY); return {s, e: ev.e ? Math.round((parse(ev.e) - TODAY) / DAY) : s}; };
 function whenText(ev) {
@@ -683,10 +635,8 @@ const chips = ev => (ev.ok ? '<span class="tag t-ok">potvrzeno</span>' : '<span 
 
 let ALL = [], filter = 'all';
 function renderEvents() {
-  const soon = ALL.filter(ev => span(ev).s <= 7 && (ev.hi || ev.cat !== 'mac'));
-  $('soon-count').textContent = soon.length ? soon.length + (soon.length === 1 ? ' událost' : soon.length < 5 ? ' události' : ' událostí') : '';
-  $('soon').innerHTML = soon.map(ev => `<div class="soon-i"><span class="d">${fmt(parse(ev.d))}</span>${badge(ev)}<span>${esc(ev.t)}</span><span class="w">${whenText(ev)}</span></div>`).join('')
-    || '<p class="muted">Žádná důležitá událost. Klidný týden.</p>';
+  const soon = ALL.filter(ev => ev.hi || span(ev).s <= 7).slice(0, 6);
+  $('soon').innerHTML = soon.map(ev => `<div><b>${fmt(parse(ev.d))}</b><span>${esc(ev.t.replace(' — ', ': '))}</span><small>${whenText(ev)}</small></div>`).join('') || '<p class="muted">Žádná důležitá událost.</p>';
 
   const tb = $('st-body');
   tb.innerHTML = '';
@@ -749,65 +699,78 @@ function leanOf(p) {
   const o = Object.entries(p).sort((a, b) => b[1] - a[1]);
   return o[0][1] - o[1][1] >= 0.05 ? o[0][0] : 'even';
 }
-function renderBrief(latest) {
-  if (!latest) {
-    $('brief').innerHTML = `<div class="eyebrow">01 · Analýza</div><h2 class="brief-h">První analýza dorazí zítra ráno.</h2>
-      <p class="pt-w">Každé ráno v 7:30 projde Claude ceny, zprávy a data o páce. Když se děje něco důležitého, napíše sem, co se stalo, proč a co čekat dál. V pondělí sem vždy přidá týdenní přehled.</p>`;
-    $('ai-when').textContent = 'čeká se na první analýzu';
-    return;
-  }
-  const g = new Date(latest.generated);
-  const when = g.toLocaleString('cs-CZ',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
-  $('ai-when').textContent = 'Analýza: ' + when;
-  const pts = latest.points.map(p => `<li><div><div class="pt-t"><span class="imp ${esc(p.impact)}" title="${esc(p.impact)}"></span><span class="ab ab-${BY[p.asset]?.kind || 'mac'}">${esc(p.asset)}</span><span>${esc(p.title)}</span></div>
-    <p class="pt-w">${esc(p.what)}</p><p class="pt-w"><b>Proč:</b> ${esc(p.why)}</p></div></li>`).join('');
-  const watch = (latest.watch_next || []).length ? `<div><div class="eyebrow" style="margin-bottom:6px">Co sledovat dál</div><p class="pt-w">${latest.watch_next.map(esc).join(' · ')}</p></div>` : '';
-  $('brief').innerHTML = `<div class="eyebrow">01 · ${KIND[latest.kind] || 'Přehled'} · ${esc(when)}</div>
-    <h2 class="brief-h">${esc(latest.headline)}</h2>
-    ${(latest.summary || []).length ? `<ul class="sum">${latest.summary.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
-    <ol class="pts">${pts}</ol>${watch}`;
-
-  const card = f => {
-    const p = probsOf(f), r = k => Math.round(p[k] * 100);
-    const b = BASE[f.asset];
-    const stat = b ? `<p class="stat">Samotná statistika: pokles ${Math.round(b.down * 100)} % · do ±2 % ${Math.round(b.flat * 100)} % · růst ${Math.round(b.up * 100)} %</p>` : '';
-    const side = leanOf(p);
-    return `<div class="card fcc">
-    <div class="fcc-h"><span class="fcc-s">${esc(BY[f.asset]?.name || f.asset)}</span><span class="dir ${side}">${DIR[side] || 'vyrovnané'}</span></div>
-    <div class="tri" role="img" aria-label="pokles ${r('down')} %, do ±2 % ${r('flat')} %, růst ${r('up')} %"><i class="d" style="flex:${p.down}"></i><i class="f" style="flex:${p.flat}"></i><i class="u" style="flex:${p.up}"></i></div>
-    <div class="tri-l"><span>pokles <b>${r('down')} %</b></span><span>do ±2 % <b>${r('flat')} %</b></span><span>růst <b>${r('up')} %</b></span></div>
-    <div class="small">Obvyklé rozpětí za týden: <span class="num">${pct(+f.range_low_pct, 0)} až ${pct(+f.range_high_pct, 0)}</span></div>
-    <p>${esc(f.reasoning)}</p>${stat}<p class="inv">Vyvrátí to: ${esc(f.invalidation)}</p></div>`;
-  };
-  const fcs = latest.forecasts || [];
-  const core = f => ['BTC', 'SPX', 'NDX'].includes(f.asset);
-  const hi = [...['BTC', 'SPX', 'NDX'].map(k => fcs.find(f => f.asset === k)).filter(Boolean), ...fcs.filter(f => f.highlight && !core(f))];
-  const rest = fcs.filter(f => !hi.includes(f));
-  const main = hi.length ? hi : fcs, more = hi.length ? rest : [];
-  $('fc').innerHTML = (main.map(card).join('') || '<p class="muted">V poslední analýze nebyly předpovědi.</p>')
-    + (more.length ? `<details class="more-fc"><summary>Ostatní předpovědi (${more.length})</summary><div class="fc">${more.map(card).join('')}</div></details>` : '');
+function tri(p) {
+  const r = k => Math.round(p[k] * 100);
+  return `<div class="tri" role="img" aria-label="pokles ${r('down')} %, do ±2 % ${r('flat')} %, růst ${r('up')} %"><i class="d" style="flex:${p.down}"></i><i class="f" style="flex:${p.flat}"></i><i class="u" style="flex:${p.up}"></i></div>`;
 }
-async function renderMajorsMobile(prices) {
+function whyHtml(f) {
+  const b = BASE[f.asset];
+  return `<p>${esc(f.reasoning)}</p><p>Předpověď vyvrátí: ${esc(f.invalidation)}</p>`
+    + (b ? `<p>Samotná statistika: pokles ${Math.round(b.down * 100)} %, do ±2 % ${Math.round(b.flat * 100)} %, růst ${Math.round(b.up * 100)} %.</p>` : '');
+}
+// One line with the price now, the usual weekly range and the nearest watched level on each side.
+function ruler(price, f, base, alerts) {
+  const lo = f ? base * (1 + f.range_low_pct / 100) : null, hi = f ? base * (1 + f.range_high_pct / 100) : null;
+  const near = a => Math.abs(a.price / price - 1) < 0.2;
+  const under = alerts.filter(a => a.price <= price && near(a)).sort((a, b) => b.price - a.price)[0];
+  const over = alerts.filter(a => a.price > price && near(a)).sort((a, b) => a.price - b.price)[0];
+  const all = [price, lo, hi, under?.price, over?.price].filter(x => x != null);
+  let m = Math.min(...all), M = Math.max(...all);
+  const pad = (M - m || price * 0.02) * 0.13; m -= pad; M += pad;
+  const x = v => ((v - m) / (M - m) * 100).toFixed(2);
+  const close = under && over && x(over.price) - x(under.price) < 28;
+  const lvl = (a, w, side) => a ? `<i class="lv" style="left:${x(a.price)}%"></i><span class="lvt" style="left:${x(a.price)}%;transform:translateX(${close ? side : '-50%'})">${close ? '' : w + '\u00a0'}${money(a.price)}</span>` : '';
+  return `<div class="ruler" role="img" aria-label="Cena ${money(price)}${f ? `, obvyklé rozpětí za týden ${money(lo)} až ${money(hi)}` : ''}"><i class="axis"></i>`
+    + (f ? `<i class="rng" style="left:${x(lo)}%;width:${x(hi) - x(lo)}%"></i><span class="end" style="left:${x(lo)}%">${money(Math.round(lo))}</span><span class="end" style="right:${(100 - x(hi)).toFixed(2)}%">${money(Math.round(hi))}</span>` : '')
+    + lvl(under, 'pod', '-100%') + lvl(over, 'nad', '0') + `<i class="now" style="left:${x(price)}%"></i></div>`;
+}
+let CORE_ARGS = null;
+async function renderCores() {
+  const {forecasts, prices, alerts} = CORE_ARGS;
   const live = await getJSON('https://api.exchange.coinbase.com/products/BTC-USD/stats');
-  $('majors-m').innerHTML = MAJORS.map(k => {
+  const open = new Set([...document.querySelectorAll('#cores details[open]')].map(d => d.dataset.s));
+  $('cores').innerHTML = MAJORS.map(k => {
     const p = prices[k]; if (!p) return '';
-    let price = p.price, d1 = p.d1, t = 'zavřeno ' + fmt(parse(p.date));
-    if (k === 'BTC') { t = 'ranní cena'; if (live?.last) { price = +live.last; d1 = (live.last / live.open - 1) * 100; t = 'živě, 24 h'; } }
-    return `<div class="card mm"><div class="n">${esc(BY[k].name)}</div><div class="p">${Math.round(price).toLocaleString('cs-CZ')}</div><div class="c" style="color:${d1 >= 0 ? 'var(--up)' : 'var(--dn)'}">${pct(d1)}</div><div class="t">${t}</div></div>`;
+    const f = forecasts.find(x => x.asset === k);
+    let price = p.price, d1 = p.d1, t = 'uzávěrka ' + fmt(parse(p.date));
+    if (k === 'BTC') { t = 'poslední sběr dat'; if (live?.last) { price = +live.last; d1 = (live.last / live.open - 1) * 100; t = 'živě, za 24 h'; } }
+    const pr = f && probsOf(f), o = (key, label) => `<div><b>${Math.round(pr[key] * 100)} %</b><span>${label}</span></div>`;
+    return `<section class="core"><div class="who"><h2>${esc(BY[k].name)}</h2><div class="big">${money(Math.round(price))}</div><div class="chg"><b>${d1 >= 0 ? '▲' : '▼'} ${pct(d1)}</b> ${t}</div></div>
+      ${ruler(price, f, f?.price_at || p.price, alerts.filter(a => a.asset === k))}
+      ${f ? `<div class="odds">${o('down', 'pokles')}${o('flat', 'do ±2 %')}${o('up', 'růst')}</div><details data-s="${k}" ${open.has(k) ? 'open' : ''}><summary>Proč tahle předpověď</summary>${whyHtml(f)}</details>` : ''}</section>`;
   }).join('');
 }
-// On a phone the long sections start collapsed.
-['paka', 'kalendar', 'krypto', 'archiv', 'uceni'].forEach(id => {
-  const sec = $(id), b = document.createElement('button');
-  const set = closed => { sec.classList.toggle('closed', closed); b.textContent = closed ? 'Zobrazit' : 'Skrýt'; b.setAttribute('aria-expanded', !closed); };
-  b.className = 'sec-x'; b.type = 'button';
-  b.addEventListener('click', () => set(!sec.classList.contains('closed')));
-  sec.querySelector('.sec-h').insertBefore(b, sec.querySelector('.sec-d'));
-  set(true);
-  document.querySelectorAll(`a[href="#${id}"]`).forEach(a => a.addEventListener('click', () => set(false)));
-  if (location.hash === '#' + id) set(false);
-});
-document.addEventListener('click', e => { if (e.target.closest('#track a[href="#uceni"]') && $('uceni').classList.contains('closed')) $('uceni').querySelector('.sec-x').click(); });
+function renderBrief(latest, prices, alerts, history) {
+  const forecasts = latest?.forecasts || [];
+  CORE_ARGS = {forecasts, prices, alerts};
+  renderCores(); setInterval(renderCores, 60000);
+  if (!latest) { $('headline').textContent = 'První analýza dorazí zítra ráno'; return; }
+  const g = new Date(latest.generated), hm = d => d.toLocaleTimeString('cs-CZ', {hour: 'numeric', minute: '2-digit'});
+  $('ai-when').textContent = `Analýza je z ${fmt(g)} ${hm(g)}.`;
+  $('headline').textContent = nb(latest.headline);
+  $('lede').innerHTML = latest.lede ? esc(nb(latest.lede)) : (latest.summary || []).map(x => `<p>${esc(nb(x))}</p>`).join('');
+  const hot = (history || [])[0];
+  if (hot?.kind === 'breaking' && new Date(hot.generated) > g && dayStart(new Date(hot.generated)) >= TODAY) {
+    $('fresh').textContent = `Novinka v ${hm(new Date(hot.generated))}: ${nb(hot.headline)}`;
+    $('fresh').hidden = false;
+  }
+  $('news').innerHTML = (latest.points || []).map(p => `<article><span>${esc(BY[p.asset]?.name || p.asset)}</span><h3>${esc(nb(noName(p.title, BY[p.asset]?.name)))}</h3><p>${esc(nb(p.what))}</p><p>${esc(nb(p.why))}</p></article>`).join('') || '<p class="muted">Dnes nic zásadního.</p>';
+  const rest = forecasts.filter(f => !MAJORS.includes(f.asset)).sort((a, b) => (b.highlight ? 1 : 0) - (a.highlight ? 1 : 0));
+  const pc = v => Math.round(v * 100);
+  $('fc').innerHTML = `<div class="as-h"><span>Název</span><span class="r">Cena</span><span class="r">Za den</span><span>Šance na týden: pokles, do ±2 %, růst</span><span>V procentech</span><span class="r">Obvyklé rozpětí</span></div>` + rest.map(f => {
+    const p = probsOf(f), q = prices[f.asset];
+    return `<details><summary><b>${esc(BY[f.asset]?.name || f.asset)}</b><span class="r">${q ? money(q.price) : '—'}</span><span class="r chg" style="color:${q?.d1 >= 0 ? 'var(--up)' : 'var(--dn)'}">${q ? pct(q.d1) : ''}</span>
+      <span class="bar3">${tri(p)}<span class="tri-l"><span>pokles ${pc(p.down)} %</span><span>do ±2 % ${pc(p.flat)} %</span><span>růst ${pc(p.up)} %</span></span></span>
+      <span class="pc3">${pc(p.down)} / ${pc(p.flat)} / ${pc(p.up)}</span><span class="r rg">${pct(+f.range_low_pct, 0)} až ${pct(+f.range_high_pct, 0)}</span></summary>
+      <div class="why">${whyHtml(f)}<p>Obvyklé rozpětí za týden: ${pct(+f.range_low_pct, 0)} až ${pct(+f.range_high_pct, 0)}.</p><button type="button" data-s="${esc(f.asset)}">Ukázat v grafu</button></div></details>`;
+  }).join('');
+  $('fc-all').textContent = `Zobrazit všech ${rest.length}`;
+}
+$('fc-all').addEventListener('click', () => $('fc').classList.add('open'));
+$('fc').addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (b) showChart(b.dataset.s, true); });
+function openTarget() { const d = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (d?.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } }
+addEventListener('hashchange', openTarget);
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.hash === location.hash) openTarget(); });
 // Same rule as verdict() in learning.py.
 function verdictOf(l) {
   if (l.ai_brier >= l.random_brier - 0.01) return 'Předpovědi zatím nejsou lepší než náhoda.';
@@ -817,8 +780,7 @@ function verdictOf(l) {
 function renderTrack(track) {
   const l = track?.learning || {}, open = track?.stats?.open || 0;
   if (!l.resolved || l.ai_brier == null) { $('track').textContent = 'Zatím není co vyhodnotit. Přesnost se tu objeví po prvním týdnu.'; return; }
-  $('track').innerHTML = `<b>${verdictOf(l)}</b>
-    Nejpravděpodobnější možnost vyšla v ${l.ai_hit} % z ${l.resolved} vyhodnocených předpovědí (náhoda je 33 %), dalších ${open} čeká na výsledek. Směr na týden je hodně nejistý, spolehlivější je rozpětí. <a href="#uceni">Podrobnosti</a>`;
+  $('track').innerHTML = `<b>${verdictOf(l)}</b> Nejpravděpodobnější možnost vyšla v ${l.ai_hit.toLocaleString('cs-CZ')} % z ${l.resolved} vyhodnocených předpovědí (náhoda je 33 %), dalších ${open} čeká na výsledek. Směr na týden je hodně nejistý, proto ber hlavně rozpětí. <a href="#uceni">Podrobnosti</a>`;
 }
 
 // ---------- Pulse ----------
@@ -848,12 +810,9 @@ function renderFG(fg) {
   const f = fg?.data?.[0];
   if (!f) { $('fg-l').textContent = 'nedostupné'; return; }
   const v = +f.value;
-  $('fg').textContent = v;
-  $('fg').style.color = v <= 25 ? 'var(--dn)' : v >= 75 ? 'var(--up)' : 'var(--tx)';
+  $('fg').textContent = v + ' ze 100';
   const cz = {'Extreme Fear':'extrémní strach','Fear':'strach','Neutral':'neutrální','Greed':'chamtivost','Extreme Greed':'extrémní chamtivost'}[f.value_classification] || f.value_classification;
   $('fg-l').textContent = cz;
-  $('fg-m').hidden = false;
-  $('fg-m').style.left = v + '%';
 }
 
 // ---------- Leverage & liquidations ----------
@@ -888,6 +847,7 @@ function renderLiq(liq, live) {
   if (!liq) { $('liq-chart').innerHTML = '<p class="muted" style="padding:40px 0;text-align:center">Likvidace se nepodařilo načíst.</p>'; $('liq-split').textContent = 'nedostupné'; return; }
   const tot = liq.long_usd + liq.short_usd;
   $('liq-tot').textContent = usdM(tot);
+  $('f-liq').textContent = usdM(tot); $('f-liq-l').textContent = `longy ${usdM(liq.long_usd)}, shorty ${usdM(liq.short_usd)} (OKX)`;
   $('liq-split').innerHTML = `<span style="color:var(--long);font-weight:600">longy ${usdM(liq.long_usd)}</span> · <span style="color:var(--short);font-weight:600">shorty ${usdM(liq.short_usd)}</span>${live ? '' : ' · z rána'}`;
 
   const nowH = Math.floor(Date.now() / 36e5), map = new Map(liq.hourly.map(r => [r[0] / 3600, r]));
@@ -910,7 +870,7 @@ function renderLiq(liq, live) {
   });
   let ticks = '';
   rows.forEach((r, i) => { const d = new Date(r.h * 36e5); if (d.getHours() % 6 === 0) ticks += `<span style="left:${(40 + i * bw + bw / 2) / W * 100}%">${d.getHours()}:00</span>`; });
-  const lab = usdM(max).replace(' M', 'M');
+  const lab = usdM(max);
   $('liq-chart').innerHTML = `<div class="tip" id="tip"></div>
     <span class="ax" style="top:${pad - 2}px">${lab}</span><span class="ax" style="top:${H - pad - 12}px">${lab}</span>
     <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Likvidace BTC po hodinách za 24 hodin">
@@ -933,7 +893,7 @@ function renderLiq(liq, live) {
     : ratio < 0.5 ? '<b>Short squeeze.</b> Růst nutí shorty uzavírat pozice nákupem, a to cenu dál tlačí nahoru.'
     : '<b>Vyrovnané.</b> Ani jedna strana netrpí výrazně víc. Žádná likvidační kaskáda.';
   const big = liq.biggest ? ` Největší likvidace: ${liq.biggest.side === 'long' ? 'long' : 'short'} ${usdM(liq.biggest.usd)} při ${Math.round(liq.biggest.price).toLocaleString('cs-CZ')} $.` : '';
-  $('liq-read').innerHTML = `<span class="eyebrow">Co to znamená</span><span>${read}${big}</span>`;
+  $('liq-read').innerHTML = `<b>Co to znamená:</b><span>${read}${big}</span>`;
 }
 
 function renderLeverage(stat, saved) {
@@ -946,6 +906,7 @@ function renderLeverage(stat, saved) {
     $('fund').textContent = pct(avg);
     $('fund').style.color = avg > 30 ? 'var(--dn)' : avg < -5 ? 'var(--up)' : 'var(--tx)';
     const meaning = avg > 30 ? 'Přehřáté longy, riziko prudkého poklesu.' : avg > 10 ? 'Longy platí shortům, mírný optimismus.' : avg < -5 ? 'Shorti platí longům, trh je pesimistický.' : 'Neutrální, páka není přehřátá.';
+    $('f-fund').textContent = pct(avg); $('f-fund-l').textContent = meaning;
     $('fund-l').textContent = meaning + ' ' + fr.map(f => f[0] + ' ' + pct(f[1], 0)).join(' · ');
   } else $('fund-l').textContent = 'nedostupné';
   const oi = [['OKX', stat.okxOi], ['Bybit', stat.bybitOi], ['Hyperliquid', stat.hlOi]].filter(x => x[1]);
@@ -1023,7 +984,7 @@ async function loadAlerts() {
   }).join('');
   const hit = (cfg?.hit || []).slice(0, 5);
   if (hit.length) $('lvls').insertAdjacentHTML('afterend', `<p class="small muted" id="lvls-hit" style="margin-top:10px">Nedávno překročeno: ${hit.map(h =>
-    `${esc(h.asset)} ${h.dir === 'below' ? 'pod' : 'nad'} ${priceFmt(h.price)} $ (${esc(h.hit_date)})`).join(' · ')}. Po překročení se automaticky přidá další hladina.</p>`);
+    `${esc(h.asset)} ${h.dir === 'below' ? 'pod' : 'nad'} ${priceFmt(h.price)} $ (${fmt(parse(h.hit_date))})`).join(' · ')}. Po překročení se automaticky přidá další hladina.</p>`);
 }
 
 const DIR_SHORT = {up:'▲', down:'▼', flat:'●'};
@@ -1084,28 +1045,34 @@ function renderArchive(history, track) {
 }
 
 (async () => {
-  await loadChain();
-  renderHalving();
   const [events, latest, track, saved, fg, history] = await Promise.all([
     getJSON('events.json'), getJSON('latest.json'), getJSON('track.json'), getJSON('derivs.json'),
     getJSON('https://api.alternative.me/fng/?limit=1'), getJSON('history.json'),
   ]);
-  const saved_p = await getJSON('prices.json');
+  const [saved_p, lv] = await Promise.all([getJSON('prices.json'), getJSON('alerts.json')]);
   BASE = saved_p?.base_rates || {};
-  renderMajorsMobile(saved_p?.prices || {});
+  const y = saved_p?.macro?.US10Y;
+  if (y) { $('f-y').textContent = y.value.toLocaleString('cs-CZ', {minimumFractionDigits: 2}) + ' %'; $('f-y-l').textContent = `vyšší než v ${y.y_pct} % posledního roku`; }
+  renderBrief(latest, saved_p?.prices || {}, (lv?.alerts || []).filter(a => typeof a.price === 'number'), history);
   renderArchive(history, track);
   Promise.all([fetch('strategy.md').then(r => r.ok ? r.text() : null).catch(() => null),
                fetch('editorial.md').then(r => r.ok ? r.text() : null).catch(() => null)])
     .then(([st, ed]) => renderLearning(track, st, ed));
   loadAlerts();
-  ALL = [...(events?.events || []), ...computedEvents()].filter(ev => span(ev).e >= 0)
-    .sort((a, b) => parse(a.d) - parse(b.d) || (b.hi ? 1 : 0) - (a.hi ? 1 : 0));
-  if (events?.verified) $('ev-verified').textContent = 'Naposledy ověřeno ' + fmt(parse(events.verified));
-  renderEvents();
-  renderBrief(latest);
   renderTrack(track);
   renderFG(fg);
   loadLeverage(saved);
+  const showEvents = () => {
+    ALL = [...(events?.events || []), ...computedEvents()].filter(ev => span(ev).e >= 0)
+      .sort((a, b) => parse(a.d) - parse(b.d) || (b.hi ? 1 : 0) - (a.hi ? 1 : 0));
+    renderEvents();
+  };
+  showEvents();
+  if (events?.verified) $('ev-verified').textContent = 'Naposledy ověřeno ' + fmt(parse(events.verified));
+  openTarget();
+  await loadChain(); // refines the halving date
+  renderHalving();
+  showEvents();
 })();
 </script>
 </body>

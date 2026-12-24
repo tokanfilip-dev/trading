@@ -131,6 +131,16 @@ check("den kotace z obou formátů času", {b.quote_day({"regularMarketTime": x,
                                          for x in (int(ts.timestamp()), ts, ts.tz_convert("UTC"))} == {date(2026, 12, 22)})
 b.SERIES["_T"] = pc
 check("vyhodnocení bere uzávěrku před termínem", b.close_before("_T", date(2026, 12, 22)) == 11.0)
+b.ALERTS_FILE = Path(tempfile.mkdtemp()) / "alerts.json"
+b.save_json(b.ALERTS_FILE, {"alerts": [{"id": "eth-above-1500", "asset": "ETH", "dir": "above", "price": 1500, "note": "x"}]})
+px, st = {"ETH": {"price": 1510.0, "d1": 0.5, "date": "2026-12-23"}}, {"alerted": []}
+t1 = b.hard_triggers(px, [], date(2026, 12, 23), st)
+st["alerted"] = [t["key"] for t in t1]
+b.save_json(b.ALERTS_FILE, {"alerts": [{"id": "eth-below-1500", "asset": "ETH", "dir": "below", "price": 1500, "note": "x"}]})
+px["ETH"]["price"] = 1490.0
+check("stejná hladina se hlásí jednou denně", len(t1) == 1 and not b.hard_triggers(px, [], date(2026, 12, 23), st)
+      and len(b.hard_triggers(px, [], date(2026, 12, 24), st)) == 1)
+b.ALERTS_FILE = orig
 import routine  # noqa: E402
 at = lambda h: _dt(2026, 12, 22, h, 25, tzinfo=_tz.utc)  # noqa: E731
 done = {"published_keys": ["2026-12-22-morning"]}
