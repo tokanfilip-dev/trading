@@ -342,6 +342,14 @@
   "nowcast": null,
   "reasoning": "Třetí odhad HDP se od druhého mění zřídka o víc než 0,2 bodu a konsenzus se rovná minulé hodnotě. Bez dalších dat nemám důvod se odchylovat.",
   "impact": "Silné HDP podpoří akcie, ale zvyšuje obavy z vyšších sazeb; slabší by nahrávalo uvolnění, dopad čekám menší než u inflace.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 4.3,
+  "ai_brier": 0.24,
+  "naive_brier": 0.375,
+  "market_brier": null,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  }
 ]

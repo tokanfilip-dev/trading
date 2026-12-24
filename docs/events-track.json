@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T17:24+00:00",
+ "updated": "2026-12-24T06:26+00:00",
  "stats": {
-  "resolved": 9,
-  "open": 2,
-  "hit_rate": 67,
-  "ai_brier": 0.482,
-  "naive_brier": 0.486,
+  "resolved": 10,
+  "open": 1,
+  "hit_rate": 70,
+  "ai_brier": 0.458,
+  "naive_brier": 0.475,
   "market_brier": 0.388,
   "ai_brier_vs_market": 0.384,
   "n_market": 5,
@@ -13,7 +13,7 @@
   "tie_consensus": 100,
   "outcomes": {
    "above": 2,
-   "inline": 7,
+   "inline": 8,
    "below": 0
   },
   "per_event": {
@@ -54,6 +54,12 @@
     "below": 0
    },
    "Federal Funds Rate": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
+   "Final GDP q/q": {
     "n": 1,
     "hit": 100,
     "above": 0,
@@ -111,10 +117,10 @@
    "nowcast": null,
    "reasoning": "Třetí odhad HDP se od druhého mění zřídka o víc než 0,2 bodu a konsenzus se rovná minulé hodnotě. Bez dalších dat nemám důvod se odchylovat.",
    "impact": "Silné HDP podpoří akcie, ale zvyšuje obavy z vyšších sazeb; slabší by nahrávalo uvolnění, dopad čekám menší než u inflace.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 4.3,
+   "hit": true
   },
   {
    "id": "2026-12-16-retail-sales-m-m",
