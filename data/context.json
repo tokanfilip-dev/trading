@@ -1,21 +1,21 @@
 {
   "date": "2026-12-24",
-  "slot": "morning",
+  "slot": "intraday-09",
   "mode": "daily",
   "must_publish": true,
-  "reason": "Čtvrtletní expirace BTC opcí a futures je zítra",
-  "collected_at": "2026-12-24T06:21+00:00",
-  "days_since_last": 1,
-  "context": "Dnes je 2026-12-24 (čt), běh: morning.\n\nCENY (stav k 06:21 UTC; krypto živě z Coinbase, změna za 24 h; akcie poslední uzávěrka):\nBTC    Bitcoin                    47 812  1d  +1.27%  5d  +4.61%  vs 50d průměr -17.23%  (k 2026-12-24)\nSPX    S&P 500                     7 378  1d  +0.82%  5d  +5.80%  vs 50d průměr  -0.45%  (k 2026-12-23)\nNDX    Nasdaq 100                 27 865  1d  +1.22%  5d  +6.14%  vs 50d průměr  +0.62%  (k 2026-12-23)\nAAPL   Apple                      342,43  1d  +0.26%  5d  +4.86%  vs 50d průměr  -0.93%  (k 2026-12-23)\nNVDA   NVIDIA                     140,81  1d  +4.36%  5d +14.22%  vs 50d průměr -16.58%  (k 2026-12-23)\nMSFT   Microsoft                  460,21  1d  +0.28%  5d  +8.98%  vs 50d průměr  -7.40%  (k 2026-12-23)\nGOOGL  Alphabet                   289,42  1d  -0.17%  5d  +8.80%  vs 50d průměr  -1.46%  (k 2026-12-23)\nAMZN   Amazon                     273,24  1d  +0.15%  5d  +9.17%  vs 50d průměr  +6.20%  (k 2026-12-23)\nTSM    TSMC                       349,85  1d  +0.80%  5d  +4.93%  vs 50d průměr  -7.36%  (k 2026-12-23)\nAVGO   Broadcom                   399,65  1d  +2.75%  5d +10.80%  vs 50d průměr +18.57%  (k 2026-12-23)\nMETA   Meta                       730,22  1d  -0.25%  5d  +7.72%  vs 50d průměr +12.53%  (k 2026-12-23)\nTSLA   Tesla                      394,02  1d  +0.47%  5d  +8.38%  vs 50d průměr  +3.03%  (k 2026-12-23)\nBRK.B  Berkshire Hathaway         585,42  1d  +0.21%  5d  +4.88%  vs 50d průměr  +3.56%  (k 2026-12-23)\nETH    Ethereum                    1 546  1d  +1.66%  5d  +2.09%  vs 50d průměr  -8.67%  (k 2026-12-24)\nSOL    Solana                      59,60  1d  +1.88%  5d  +3.30%  vs 50d průměr -13.68%  (k 2026-12-24)\nADA    Cardano                    0,1290  1d  +2.43%  5d  -1.52%  vs 50d průměr -11.16%  (k 2026-12-24)\n\nTREND A STATISTIKA (pravděpodobnosti pro příštích 7 dní podle 10 let dat a současné rozkolísanosti; tohle je tvůj výchozí bod):\nBTC    vs MA20 +3.1 %, MA50 -17.2 %, MA200 -30.3 % | momentum 20d -9.4 % | RSI 42 | volatilita 5.0 %/den\n       statistika na 7 dní: růst 36%, do ±2 % 28%, pokles 36% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -10 % a +13 %\nSPX    vs MA20 +2.1 %, MA50 -0.4 %, MA200 -0.1 % | momentum 20d +2.5 % | RSI 49 | volatilita 1.3 %/den\n       statistika na 7 dní: růst 21%, do ±2 % 65%, pokles 14% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -3 % a +4 %\nNDX    vs MA20 +3.6 %, MA50 +0.6 %, MA200 -1.5 % | momentum 20d +6.3 % | RSI 52 | volatilita 1.9 %/den\n       statistika na 7 dní: růst 32%, do ±2 % 46%, pokles 22% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -5 % a +6 %\nAAPL   vs MA20 -0.4 %, MA50 -0.9 %, MA200 +9.8 % | momentum 20d -3.3 % | RSI 46 | volatilita 1.3 %/den\n       statistika na 7 dní: růst 32%, do ±2 % 46%, pokles 22% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -4 % a +4 %\nNVDA   vs MA20 +2.1 %, MA50 -16.6 %, MA200 -29.0 % | momentum 20d -9.4 % | RSI 44 | volatilita 4.5 %/den\n       statistika na 7 dní: růst 46%, do ±2 % 20%, pokles 33% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -12 % a +15 %\nMSFT   vs MA20 +0.5 %, MA50 -7.4 %, MA200 +2.2 % | momentum 20d -7.2 % | RSI 47 | volatilita 2.4 %/den\n       statistika na 7 dní: růst 34%, do ±2 % 39%, pokles 27% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -5 % a +6 %\nGOOGL  vs MA20 +2.7 %, MA50 -1.5 %, MA200 -13.3 % | momentum 20d +3.7 % | RSI 48 | volatilita 2.6 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 34%, pokles 28% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -6 % a +7 %\nAMZN   vs MA20 +5.8 %, MA50 +6.2 %, MA200 +9.0 % | momentum 20d +8.3 % | RSI 65 | volatilita 1.9 %/den\n       statistika na 7 dní: růst 35%, do ±2 % 39%, pokles 26% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -5 % a +6 %\nTSM    vs MA20 +0.5 %, MA50 -7.4 %, MA200 -13.0 % | momentum 20d +0.2 % | RSI 41 | volatilita 3.4 %/den\n       statistika na 7 dní: růst 43%, do ±2 % 25%, pokles 31% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -9 % a +11 %\nAVGO   vs MA20 +15.5 %, MA50 +18.6 %, MA200 +8.3 % | momentum 20d +32.7 % | RSI 68 | volatilita 3.7 %/den\n       statistika na 7 dní: růst 43%, do ±2 % 24%, pokles 34% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -9 % a +11 %\nMETA   vs MA20 +9.7 %, MA50 +12.5 %, MA200 +16.0 % | momentum 20d +23.8 % | RSI 77 | volatilita 2.4 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 32%, pokles 30% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -7 % a +8 %\nTSLA   vs MA20 +2.4 %, MA50 +3.0 %, MA200 +4.0 % | momentum 20d +2.4 % | RSI 38 | volatilita 3.5 %/den\n       statistika na 7 dní: růst 40%, do ±2 % 22%, pokles 37% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -9 % a +10 %\nBRK.B  vs MA20 +2.2 %, MA50 +3.6 %, MA200 +14.6 % | momentum 20d +1.4 % | RSI 58 | volatilita 0.9 %/den\n       statistika na 7 dní: růst 20%, do ±2 % 66%, pokles 14% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -2 % a +3 %\nETH    vs MA20 +6.2 %, MA50 -8.7 %, MA200 -24.1 % | momentum 20d -4.0 % | RSI 53 | volatilita 4.8 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 23%, pokles 39% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -10 % a +12 %\nSOL    vs MA20 +2.5 %, MA50 -13.7 %, MA200 -29.9 % | momentum 20d -13.4 % | RSI 43 | volatilita 5.1 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 19%, pokles 43% (klidnější než obvykle); v 8 z 10 případů skončí mezi -10 % a +14 %\nADA    vs MA20 +2.2 %, MA50 -11.2 %, MA200 -29.8 % | momentum 20d -8.6 % | RSI 48 | volatilita 4.5 %/den\n       statistika na 7 dní: růst 34%, do ±2 % 18%, pokles 48% (klidnější než obvykle); v 8 z 10 případů skončí mezi -10 % a +13 %\n\nTVOJE DOSAVADNÍ VÝSLEDKY:\nVyhodnoceno 246 předpovědí z 17 dnů (sousední dny se překrývají, takže nezávislých pozorování je mnohem míň). Skutečnost: růst 104×, do ±2 % 35×, pokles 107×.\nBrier skóre (nižší je lepší, náhoda 0,667): ty 0.665, samotná statistika 0.687. Předpovědi zatím nejsou lepší než náhoda. Odchyluj se od statistiky jen s konkrétním důvodem.\nKalibrace všech tří pravděpodobností (říkal jsi → skutečnost): 18 % → 24 % (n=51); 24 % → 26 % (n=216); 36 % → 38 % (n=273); 42 % → 38 % (n=173); 52 % → 38 % (n=16); 66 % → 22 % (n=9)\nBrier podle aktiv (ty / statistika): BTC 0.664/0.652; TSLA 0.61/0.611; NVDA 0.587/0.612; ETH 0.607/0.624; AMZN 0.628/0.652; AAPL 0.72/0.727; MSFT 0.729/0.735; GOOGL 0.732/0.692; TSM 0.63/0.631; AVGO 0.599/0.533; META 0.623/0.602; BRK.B 0.831/0.912; SOL 0.623/0.612; ADA 0.594/0.616; SPX 0.763/1.078; NDX 0.743/0.773\nPoslední chyby: 2026-12-17 MSFT čekal flat 36%, bylo +9.0 % | 2026-12-17 GOOGL čekal flat 34%, bylo +8.8 % | 2026-12-17 AVGO čekal down 40%, bylo +10.8 % | 2026-12-17 META čekal flat 34%, bylo +7.7 % | 2026-12-17 BRK.B čekal flat 45%, bylo +4.9 % | 2026-12-17 ETH čekal down 42%, bylo +10.4 % | 2026-12-17 SOL čekal down 42%, bylo +7.1 % | 2026-12-17 ADA čekal down 42%, bylo +3.9 %\n\nMAKRO (jen pro kontext, bez předpovědí):\nVIX    VIX (strach na akciích): 15.68 (za den -1.67, za 5 dní -8.09; výš než 20 % dní za poslední rok)\nUS10Y  Výnos 10letých US dluhopisů (%): 5.03 (za den +0.02, za 5 dní +0.13; výš než 87 % dní za poslední rok)\nDXY    Dolarový index: 106.22 (za den -0.15, za 5 dní +0.17; výš než 98 % dní za poslední rok)\n\nFear & Greed (krypto): 13 Extreme Fear\n\nBTC PÁKA A LIKVIDACE:\nLikvidace BTC na OKX za 24 h: longy $5.3 M, shorty $6.2 M, největší short $0.47 M při 47,212 (OKX je jen část trhu, poměr je ale vypovídající)\nFunding OKX (8 h): +0.0048 % (ročně +5.3 %)\nFunding Hyperliquid (1 h): +0.00125 % (ročně +11.0 %)\nPoměr účtů long/short OKX: 2.40 (před 24 h 2.30)\nOpen interest BTC perp (OKX + Hyperliquid): $3.91 mld.\n\nMAKRO DATA PŘÍŠTÍCH 48 H (konsenzus z Forex Factory, pravděpodobnosti ze sázkového trhu Kalshi, nowcast Cleveland Fed):\nžádné důležité americké údaje v příštích 48 h\nČEKÁ NA SKUTEČNOU HODNOTU (doplň do event_results, když ji znáš z web search): 2026-12-23-core-pce-price-index-m-m (konsenzus 0.2); 2026-12-23-final-gdp-q-q (konsenzus 4.3)\n\nTVOJE VÝSLEDKY U MAKRO DAT:\nVyhodnoceno 9, trefa nejpravděpodobnějšího výsledku 67 %. Brier (3 možnosti, nižší = lepší): ty 0.482, naivní 25/50/25 0.486, trh Kalshi 0.388 (ty na stejných 5 událostech 0.384). Tvůj bodový odhad byl blíž než konsenzus v 0 % případů (stejně v 100 %). Výsledky vůči konsenzu: nad 2, v souladu 7, pod 0.\n  CPI m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n  CPI y/y: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Core CPI m/m: 1× (nad 0, pod 0), tvoje trefa 0 %\n  Core CPI y/y: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Core PPI m/m: 1× (nad 1, pod 0), tvoje trefa 0 %\n  Core Retail Sales m/m: 1× (nad 1, pod 0), tvoje trefa 0 %\n  Federal Funds Rate: 1× (nad 0, pod 0), tvoje trefa 100 %\n  PPI m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Retail Sales m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n\nUDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n- 2026-12-25 (za 1 d) [BTC] Čtvrtletní expirace BTC opcí a futures — VYSOKÝ DOPAD (potvrzeno)\n\nUDÁLOSTI POSLEDNÍCH 2 DNÍ:\n- nic\n\nHLÍDANÉ HLADINY:\n- btc-above-48000: BTC nad 48 000 (+0.4 % od ceny) · Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)\n- btc-below-44000: BTC pod 44 000 (-8.0 % od ceny) · Opora těsně nad 30denním minimem 43 018; návrat pod ni by zpochybnil dnešní odraz\n- spx-above-7500: SPX nad 7 500 (+1.6 % od ceny) · Odpor u 30denního maxima 7 619 a MA50 7 447; MA200 7 377 je první test po odrazu\n- spx-below-7000: SPX pod 7 000 (-5.1 % od ceny) · Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893\n- ndx-above-28000: NDX nad 28 000 (+0.5 % od ceny) · Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu\n- ndx-below-27000: NDX pod 27 000 (-3.1 % od ceny) · Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil\n- eth-above-1700: ETH nad 1 700 (+9.9 % od ceny) · Další odpor po prolomení 1 500; blízko 30denního maxima 1 755 a MA50 1 766\n- eth-below-1400: ETH pod 1 400 (-9.5 % od ceny) · Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům\n- eth-above-1600: ETH nad 1 600 (+3.5 % od ceny) · Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu\n- eth-below-1500: ETH pod 1 500 (-3.0 % od ceny) · Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328\n- nvda-above-150: NVDA nad 150,00 (+6.5 % od ceny) · Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22\n- nvda-below-130: NVDA pod 130,00 (-7.7 % od ceny) · Kulatá opora nad minimem 119,22; po -4,3 % dnes (čipová omezení, snížení ratingu S&P) by pád pod ni zhoršil odraz\n- nvda-below-140: NVDA pod 140,00 (-0.6 % od ceny) [automaticky, uprav poznámku nebo úroveň] · Návrat pod prolomenou hladinu 140,00\n- btc-below-42000: BTC pod 42 000 (-12.2 % od ceny) · Pod 30denním minimem 43 018; kulatá opora, prolomení by znamenalo nová minima\nOpěry a odpory (min/max za 30 a 90 dní, průměr 50 a 200 dní):\n  BTC    30d 43 018–60 495 · 90d 43 018–86 480 · MA50 57 767 · MA200 68 586\n  SPX    30d 6 893–7 619 · 90d 6 893–7 819 · MA50 7 411 · MA200 7 388\n  NDX    30d 25 029–28 374 · 90d 25 029–31 224 · MA50 27 693 · MA200 28 283\n  AAPL   30d 326,57–358,54 · 90d 309,35–358,54 · MA50 345,63 · MA200 311,89\n  NVDA   30d 119,22–173,73 · 90d 119,22–239,24 · MA50 168,80 · MA200 198,29\n  MSFT   30d 422,28–523,88 · 90d 422,28–555,80 · MA50 497,00 · MA200 450,16\n  GOOGL  30d 262,57–299,98 · 90d 262,57–354,97 · MA50 293,72 · MA200 333,98\n  AMZN   30d 244,43–273,24 · 90d 240,35–273,24 · MA50 257,30 · MA200 250,58\n  TSM    30d 317,41–413,35 · 90d 317,41–485,80 · MA50 377,64 · MA200 401,96\n  AVGO   30d 300,86–399,79 · 90d 291,53–399,79 · MA50 337,07 · MA200 369,09\n  META   30d 560,84–732,04 · 90d 543,67–777,59 · MA50 648,91 · MA200 629,26\n  TSLA   30d 345,82–424,76 · 90d 336,87–424,76 · MA50 382,44 · MA200 378,99\n  BRK.B  30d 554,25–592,94 · 90d 495,82–592,94 · MA50 565,30 · MA200 510,93\n  ETH    30d 1 328–1 691 · 90d 1 328–2 727 · MA50 1 693 · MA200 2 036\n  SOL    30d 54,15–72,47 · 90d 54,15–122,06 · MA50 69,04 · MA200 85,01\n  ADA    30d 0,1176–0,1484 · 90d 0,1176–0,2705 · MA50 0,1452 · MA200 0,1837\n\nAUTOMATICKÉ SPOUŠTĚČE: Čtvrtletní expirace BTC opcí a futures je zítra\n\nUŽ DNES NAHLÁŠENO: nic\n\nPOSLEDNÍ EMAILY: 2026-12-19 daily; 2026-12-21 summary; 2026-12-21 breaking; 2026-12-21 breaking; 2026-12-21 breaking; 2026-12-22 breaking; 2026-12-23 daily; 2026-12-23 breaking; 2026-12-23 breaking; 2026-12-23 breaking\n\nTITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n[Akcie (Yahoo Finance)]\n- Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization\n- The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.\n- AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside\n- The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives\n- Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum\n- Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know\n- Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%\n- Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.\n- TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic\n- Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000\n- Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid\n- Nvidia stumbled in China; now Intel wants its spot\n- Here's Where Nvidia Will Be by 2030\n- Why United States Antimony Stock Wilted on Wedensday\n- Is Sandisk Stock a Buy at About 70% Below Its June Peak?\n- Can GPGI (GPGI) Still Be Undervalued On Book Value?\n- 'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill\n- Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked\n- Asian shares advance on US-China trade truce extension and a rally by US stocks\n[AI čipy (NVDA, TSM, AVGO)]\n- META_TITLE_QUOTE - Yahoo Finance (Yahoo Finance)\n- Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq (Nasdaq)\n- Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ - CNBC (CNBC)\n- Better AI Stock: Nvidia vs. Anthropic - The Motley Fool (The Motley Fool)\n- These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily (Investor's Business Daily)\n- Morgan Stanley sends strong signal to Broadcom stock investors - TheStreet (TheStreet)\n- Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy. - Barron's (Barron's)\n- Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos)\n[Big tech (AAPL, MSFT, GOOGL, META)]\n- Price Prediction: Meta Stock Could Hit $1,000 on This Date - 24/7 Wall St. (24/7 Wall St.)\n- What Apple’s Stock Ascendancy Signals for AI Devices - The Information (The Information)\n- Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms - The Motley Fool (The Motley Fool)\n- Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - Yahoo Finance (Yahoo Finance)\n- 6 AI Stocks to Buy for 2027, According to Citi: Amazon, Alphabet, Meta, 3 Surprises - Barron's (Barron's)\n- Apple Eyes AI Advancements, Smart Glasses In 2027 - Investor's Business Daily (Investor's Business Daily)\n- Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis (Trefis)\n[AMZN, TSLA, BRK.B]\n- Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know - Nasdaq (Nasdaq)\n- Is Now a Good Time to Buy Amazon Stock? - Yahoo Finance (Yahoo Finance)\n- Amazon Stock's 2027 Debates Focus On Agentic Shopping, AI Spending - Investor's Business Daily (Investor's Business Daily)\n- Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context - Amazon Web Services (Amazon Web Services)\n- What Happened to Every Major Tesla Stock Prediction for 2026? - CryptoRank (CryptoRank)\n- What’s The One Risk Amazon Stock Investors Should Know? - Trefis (Trefis)\n- Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027 - 24/7 Wall St. (24/7 Wall St.)\n- Is Now a Good Time to Buy Amazon Stock? - The Motley Fool (The Motley Fool)\n[Krypto]\n- Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC (CNBC)\n- BTC news: Bitcoin’s quantum security plans face a $1 fee for small balances - CoinDesk (CoinDesk)\n- Battered Bitcoin Braces for $9 Billion Christmas Options Expiry - Bloomberg.com (Bloomberg.com)\n- Oklahoma bitcoin mines bypass safety inspections: Here’s what to know. - The Frontier (The Frontier)\n- Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - Yahoo Finance (Yahoo Finance)\n- What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - 24/7 Wall St. (24/7 Wall St.)\n- Bitcoin Treasury Companies 2027: Forced Selling, Mergers, Risks - Forbes (Forbes)\n- Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? - Barron's (Barron's)\n- Here’s what happened in crypto today\n- Over 70% of surveyed Korean banks, brokers eye stablecoin deals\n- Singapore police, Tether recover $3.8M in stolen crypto in 6 hours\n- Evernode to shut down and relaunch after hack, warns against buying EVR\n- 5 unsettling ways AI could change privacy forever\n- Crypto wallet tracker Cielo to shut down five months after trading bot acquisition\n- Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits\n- Bitcoin trades near $47K as US inflation fuels rate hike expectations\n[Akciové indexy (SPX, NDX)]\n- Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters (Reuters)\n- Football Manager SPAC Inc. Class A ordinary shares (FBLL) Historical Quotes - Nasdaq (Nasdaq)\n- Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - Yahoo Finance (Yahoo Finance)\n- BeyondSpring Inc. Regains Compliance With Nasdaq Listing Rule 5550(b)(1) - Nasdaq (Nasdaq)\n- Taiwan Stock Market May Stop The Bleeding On Thursday - Nasdaq (Nasdaq)\n- Thai Stock Market May Reverse Wednesday's Losses - Nasdaq (Nasdaq)\n- Stock Market News for Dec 23, 2026 - Nasdaq (Nasdaq)\n- Netcapital Inc. Receives Additional Nasdaq Notice Over Delayed October Form 10-Q - Nasdaq (Nasdaq)\n[Makro]\n- Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters (Reuters)\n- Inflation outlook 2027: What treasury yields and financial conditions are signaling - Silicon Valley Bank (Silicon Valley Bank)\n- Treasuries Steady as Traders Await Release of PCE Inflation Data - Bloomberg.com (Bloomberg.com)\n- Inflation Raises Fed-Hike Odds; Markets Mixed - Briefs Finance (Briefs Finance)\n- Market Shrugs Off Inflation Ahead of Christmas Holiday - RealMoney Pro (RealMoney Pro)\n- Stocks Rally Despite Higher Inflation as Trump Signals Concern Over China Chip Restrictions - International Business Times (International Business Times)\n[Bitcoin a kvantové počítače]\n- Bitcoin Rallies After Anthropic Research on Quantum Threat - Yahoo Finance (Yahoo Finance)\n- T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound - Bitcoin Magazine (Bitcoin Magazine)",
-  "task": "RANNÍ BĚH. Napiš předpovědi na 7 dní pro všech 16 aktiv (forecasts: p_up, p_flat, p_down, součet 1) a kromě BTC, SPX a NDX označ 1–2 nejzajímavější highlight=true. Typ emailu (email) vyber podle docs/editorial.md: daily, summary, nebo none.\n\nMAKRO DATA: ke každé události ze sekce MAKRO DATA PŘÍŠTÍCH 48 H, která ještě nemá tvou předpověď, přidej do event_forecasts odhad (postup v docs/strategy.md, část Makro data). Skutečné hodnoty minulých údajů ze seznamu ČEKÁ NA SKUTEČNOU HODNOTU doplň do event_results.\n\nDÉLKA: headline max 80 znaků. summary = 3 odrážky, každá max 15 slov, s čísly. Body: title max 8 slov, what max 2 věty, why 1 věta. reasoning max 2 věty, invalidation 1 věta.\n\nPRÁVĚ VYHODNOCENÉ PŘEDPOVĚDI:\n- BTC: nejvíc jsi čekal down (40%), statistika up, skutečnost +6.3 % → vedle\n- SPX: nejvíc jsi čekal flat (40%), statistika flat, skutečnost +5.8 % → vedle\n- NDX: nejvíc jsi čekal flat (38%), statistika flat, skutečnost +6.1 % → vedle\n- AAPL: nejvíc jsi čekal up (38%), statistika flat, skutečnost +4.9 % → trefa\n- NVDA: nejvíc jsi čekal up (38%), statistika up, skutečnost +14.2 % → trefa\n- MSFT: nejvíc jsi čekal flat (36%), statistika flat, skutečnost +9.0 % → vedle\n- GOOGL: nejvíc jsi čekal flat (34%), statistika up, skutečnost +8.8 % → vedle\n- AMZN: nejvíc jsi čekal up (40%), statistika flat, skutečnost +9.2 % → trefa\n- TSM: nejvíc jsi čekal up (38%), statistika up, skutečnost +4.9 % → trefa\n- AVGO: nejvíc jsi čekal down (40%), statistika up, skutečnost +10.8 % → vedle\n- META: nejvíc jsi čekal flat (34%), statistika up, skutečnost +7.7 % → vedle\n- TSLA: nejvíc jsi čekal up (38%), statistika up, skutečnost +8.4 % → trefa\n- BRK.B: nejvíc jsi čekal flat (45%), statistika flat, skutečnost +4.9 % → vedle\n- ETH: nejvíc jsi čekal down (42%), statistika down, skutečnost +10.4 % → vedle\n- SOL: nejvíc jsi čekal down (42%), statistika down, skutečnost +7.1 % → vedle\n- ADA: nejvíc jsi čekal down (42%), statistika down, skutečnost +3.9 % → vedle",
+  "reason": "Bitcoin nad hlídanou hladinou 48 000 (Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209))",
+  "collected_at": "2026-12-24T09:21+00:00",
+  "days_since_last": 0,
+  "context": "Dnes je 2026-12-24 (čt), běh: intraday-09.\n\nCENY (stav k 09:21 UTC; krypto živě z Coinbase, změna za 24 h; akcie poslední uzávěrka):\nBTC    Bitcoin                    48 111  1d  +2.12%  5d  +2.26%  vs 50d průměr -15.75%  (k 2026-12-24)\nSPX    S&P 500                     7 378  1d  +0.82%  5d  +5.80%  vs 50d průměr  -0.45%  (k 2026-12-23)\nNDX    Nasdaq 100                 27 865  1d  +1.22%  5d  +6.14%  vs 50d průměr  +0.62%  (k 2026-12-23)\nAAPL   Apple                      342,43  1d  +0.26%  5d  +4.86%  vs 50d průměr  -0.93%  (k 2026-12-23)\nNVDA   NVIDIA                     140,81  1d  +4.36%  5d +14.22%  vs 50d průměr -16.58%  (k 2026-12-23)\nMSFT   Microsoft                  460,21  1d  +0.28%  5d  +8.98%  vs 50d průměr  -7.40%  (k 2026-12-23)\nGOOGL  Alphabet                   289,42  1d  -0.17%  5d  +8.80%  vs 50d průměr  -1.46%  (k 2026-12-23)\nAMZN   Amazon                     273,24  1d  +0.15%  5d  +9.17%  vs 50d průměr  +6.20%  (k 2026-12-23)\nTSM    TSMC                       349,85  1d  +0.80%  5d  +4.93%  vs 50d průměr  -7.36%  (k 2026-12-23)\nAVGO   Broadcom                   399,65  1d  +2.75%  5d +10.80%  vs 50d průměr +18.57%  (k 2026-12-23)\nMETA   Meta                       730,22  1d  -0.25%  5d  +7.72%  vs 50d průměr +12.53%  (k 2026-12-23)\nTSLA   Tesla                      394,02  1d  +0.47%  5d  +8.38%  vs 50d průměr  +3.03%  (k 2026-12-23)\nBRK.B  Berkshire Hathaway         585,42  1d  +0.21%  5d  +4.88%  vs 50d průměr  +3.56%  (k 2026-12-23)\nETH    Ethereum                    1 568  1d  +3.29%  5d  +0.30%  vs 50d průměr  -6.43%  (k 2026-12-24)\nSOL    Solana                      60,34  1d  +2.39%  5d  +0.10%  vs 50d průměr -11.70%  (k 2026-12-24)\nADA    Cardano                    0,1310  1d  +2.65%  5d  -2.02%  vs 50d průměr  -8.95%  (k 2026-12-24)\n\nTREND A STATISTIKA (pravděpodobnosti pro příštích 7 dní podle 10 let dat a současné rozkolísanosti; tohle je tvůj výchozí bod):\nBTC    vs MA20 +3.5 %, MA50 -15.8 %, MA200 -29.8 % | momentum 20d +6.0 % | RSI 54 | volatilita 3.9 %/den\n       statistika na 7 dní: růst 36%, do ±2 % 28%, pokles 36% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -10 % a +13 %\nSPX    vs MA20 +2.1 %, MA50 -0.4 %, MA200 -0.1 % | momentum 20d +2.5 % | RSI 49 | volatilita 1.3 %/den\n       statistika na 7 dní: růst 21%, do ±2 % 65%, pokles 14% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -3 % a +4 %\nNDX    vs MA20 +3.6 %, MA50 +0.6 %, MA200 -1.5 % | momentum 20d +6.3 % | RSI 52 | volatilita 1.9 %/den\n       statistika na 7 dní: růst 32%, do ±2 % 46%, pokles 22% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -5 % a +6 %\nAAPL   vs MA20 -0.4 %, MA50 -0.9 %, MA200 +9.8 % | momentum 20d -3.3 % | RSI 46 | volatilita 1.3 %/den\n       statistika na 7 dní: růst 32%, do ±2 % 46%, pokles 22% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -4 % a +4 %\nNVDA   vs MA20 +2.1 %, MA50 -16.6 %, MA200 -29.0 % | momentum 20d -9.4 % | RSI 44 | volatilita 4.5 %/den\n       statistika na 7 dní: růst 46%, do ±2 % 20%, pokles 33% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -12 % a +15 %\nMSFT   vs MA20 +0.5 %, MA50 -7.4 %, MA200 +2.2 % | momentum 20d -7.2 % | RSI 47 | volatilita 2.4 %/den\n       statistika na 7 dní: růst 34%, do ±2 % 39%, pokles 27% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -5 % a +6 %\nGOOGL  vs MA20 +2.7 %, MA50 -1.5 %, MA200 -13.3 % | momentum 20d +3.7 % | RSI 48 | volatilita 2.6 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 34%, pokles 28% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -6 % a +7 %\nAMZN   vs MA20 +5.8 %, MA50 +6.2 %, MA200 +9.0 % | momentum 20d +8.3 % | RSI 65 | volatilita 1.9 %/den\n       statistika na 7 dní: růst 35%, do ±2 % 39%, pokles 26% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -5 % a +6 %\nTSM    vs MA20 +0.5 %, MA50 -7.4 %, MA200 -13.0 % | momentum 20d +0.2 % | RSI 41 | volatilita 3.4 %/den\n       statistika na 7 dní: růst 43%, do ±2 % 25%, pokles 31% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -9 % a +11 %\nAVGO   vs MA20 +15.5 %, MA50 +18.6 %, MA200 +8.3 % | momentum 20d +32.7 % | RSI 68 | volatilita 3.7 %/den\n       statistika na 7 dní: růst 43%, do ±2 % 24%, pokles 34% (rozkolísanější než obvykle); v 8 z 10 případů skončí mezi -9 % a +11 %\nMETA   vs MA20 +9.7 %, MA50 +12.5 %, MA200 +16.0 % | momentum 20d +23.8 % | RSI 77 | volatilita 2.4 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 32%, pokles 30% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -7 % a +8 %\nTSLA   vs MA20 +2.4 %, MA50 +3.0 %, MA200 +4.0 % | momentum 20d +2.4 % | RSI 38 | volatilita 3.5 %/den\n       statistika na 7 dní: růst 40%, do ±2 % 22%, pokles 37% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -9 % a +10 %\nBRK.B  vs MA20 +2.2 %, MA50 +3.6 %, MA200 +14.6 % | momentum 20d +1.4 % | RSI 58 | volatilita 0.9 %/den\n       statistika na 7 dní: růst 20%, do ±2 % 66%, pokles 14% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -2 % a +3 %\nETH    vs MA20 +7.1 %, MA50 -6.5 %, MA200 -23.0 % | momentum 20d +11.0 % | RSI 61 | volatilita 3.9 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 23%, pokles 39% (běžná rozkolísanost); v 8 z 10 případů skončí mezi -10 % a +12 %\nSOL    vs MA20 +3.5 %, MA50 -11.8 %, MA200 -29.1 % | momentum 20d +4.7 % | RSI 57 | volatilita 3.6 %/den\n       statistika na 7 dní: růst 38%, do ±2 % 19%, pokles 43% (klidnější než obvykle); v 8 z 10 případů skončí mezi -10 % a +14 %\nADA    vs MA20 +3.5 %, MA50 -9.0 %, MA200 -28.6 % | momentum 20d +8.3 % | RSI 58 | volatilita 3.1 %/den\n       statistika na 7 dní: růst 34%, do ±2 % 18%, pokles 48% (klidnější než obvykle); v 8 z 10 případů skončí mezi -10 % a +13 %\n\nTVOJE DOSAVADNÍ VÝSLEDKY:\nVyhodnoceno 246 předpovědí z 17 dnů (sousední dny se překrývají, takže nezávislých pozorování je mnohem míň). Skutečnost: růst 104×, do ±2 % 35×, pokles 107×.\nBrier skóre (nižší je lepší, náhoda 0,667): ty 0.665, samotná statistika 0.687. Předpovědi zatím nejsou lepší než náhoda. Odchyluj se od statistiky jen s konkrétním důvodem.\nKalibrace všech tří pravděpodobností (říkal jsi → skutečnost): 18 % → 24 % (n=51); 24 % → 26 % (n=216); 36 % → 38 % (n=273); 42 % → 38 % (n=173); 52 % → 38 % (n=16); 66 % → 22 % (n=9)\nBrier podle aktiv (ty / statistika): BTC 0.664/0.652; TSLA 0.61/0.611; NVDA 0.587/0.612; ETH 0.607/0.624; AMZN 0.628/0.652; AAPL 0.72/0.727; MSFT 0.729/0.735; GOOGL 0.732/0.692; TSM 0.63/0.631; AVGO 0.599/0.533; META 0.623/0.602; BRK.B 0.831/0.912; SOL 0.623/0.612; ADA 0.594/0.616; SPX 0.763/1.078; NDX 0.743/0.773\nPoslední chyby: 2026-12-17 MSFT čekal flat 36%, bylo +9.0 % | 2026-12-17 GOOGL čekal flat 34%, bylo +8.8 % | 2026-12-17 AVGO čekal down 40%, bylo +10.8 % | 2026-12-17 META čekal flat 34%, bylo +7.7 % | 2026-12-17 BRK.B čekal flat 45%, bylo +4.9 % | 2026-12-17 ETH čekal down 42%, bylo +10.4 % | 2026-12-17 SOL čekal down 42%, bylo +7.1 % | 2026-12-17 ADA čekal down 42%, bylo +3.9 %\n\nMAKRO (jen pro kontext, bez předpovědí):\nVIX    VIX (strach na akciích): 15.62 (za den -0.06, za 5 dní -4.76; výš než 18 % dní za poslední rok)\nUS10Y  Výnos 10letých US dluhopisů (%): 5.03 (za den +0.02, za 5 dní +0.13; výš než 87 % dní za poslední rok)\nDXY    Dolarový index: 106.34 (za den -0.03, za 5 dní +0.29; výš než 99 % dní za poslední rok)\n\nFear & Greed (krypto): 13 Extreme Fear\n\nBTC PÁKA A LIKVIDACE:\nLikvidace BTC na OKX za 24 h: longy $5.8 M, shorty $12.5 M, největší short $2.55 M při 48,106 (OKX je jen část trhu, poměr je ale vypovídající)\nFunding OKX (8 h): +0.0037 % (ročně +4.1 %)\nFunding Hyperliquid (1 h): +0.00125 % (ročně +11.0 %)\nPoměr účtů long/short OKX: 2.17 (před 24 h 2.21)\nOpen interest BTC perp (OKX + Hyperliquid): $3.96 mld.\n\nMAKRO DATA PŘÍŠTÍCH 48 H (konsenzus z Forex Factory, pravděpodobnosti ze sázkového trhu Kalshi, nowcast Cleveland Fed):\nžádné důležité americké údaje v příštích 48 h\nČEKÁ NA SKUTEČNOU HODNOTU (doplň do event_results, když ji znáš z web search): 2026-12-23-core-pce-price-index-m-m (konsenzus 0.2)\n\nTVOJE VÝSLEDKY U MAKRO DAT:\nVyhodnoceno 10, trefa nejpravděpodobnějšího výsledku 70 %. Brier (3 možnosti, nižší = lepší): ty 0.458, naivní 25/50/25 0.475, trh Kalshi 0.388 (ty na stejných 5 událostech 0.384). Tvůj bodový odhad byl blíž než konsenzus v 0 % případů (stejně v 100 %). Výsledky vůči konsenzu: nad 2, v souladu 8, pod 0.\n  CPI m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n  CPI y/y: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Core CPI m/m: 1× (nad 0, pod 0), tvoje trefa 0 %\n  Core CPI y/y: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Core PPI m/m: 1× (nad 1, pod 0), tvoje trefa 0 %\n  Core Retail Sales m/m: 1× (nad 1, pod 0), tvoje trefa 0 %\n  Federal Funds Rate: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Final GDP q/q: 1× (nad 0, pod 0), tvoje trefa 100 %\n  PPI m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n  Retail Sales m/m: 1× (nad 0, pod 0), tvoje trefa 100 %\n\nUDÁLOSTI PŘÍŠTÍCH 7 DNÍ:\n- 2026-12-25 (za 1 d) [BTC] Čtvrtletní expirace BTC opcí a futures — VYSOKÝ DOPAD (potvrzeno)\n\nUDÁLOSTI POSLEDNÍCH 2 DNÍ:\n- nic\n\nHLÍDANÉ HLADINY (dnes posunuto: BTC nad 48 000 překročeno → nově hlídám nad 50 000 a návrat pod 48 000):\n- btc-above-50000: BTC nad 50 000 (+3.9 % od ceny) [automaticky, uprav poznámku nebo úroveň] · Další hladina po prolomení 48 000 (2026-12-24)\n- btc-below-48000: BTC pod 48 000 (-0.2 % od ceny) [automaticky, uprav poznámku nebo úroveň] · Návrat pod prolomenou hladinu 48 000\n- btc-below-44000: BTC pod 44 000 (-8.5 % od ceny) · Opora těsně nad 30denním minimem 43 018; návrat pod ni by zpochybnil dnešní odraz\n- spx-above-7500: SPX nad 7 500 (+1.6 % od ceny) · Odpor u 30denního maxima 7 619 a MA50 7 447; MA200 7 377 je první test po odrazu\n- spx-below-7000: SPX pod 7 000 (-5.1 % od ceny) · Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893\n- ndx-above-28000: NDX nad 28 000 (+0.5 % od ceny) · Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu\n- ndx-below-27000: NDX pod 27 000 (-3.1 % od ceny) · Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil\n- eth-above-1700: ETH nad 1 700 (+8.4 % od ceny) · Další odpor po prolomení 1 500; blízko 30denního maxima 1 755 a MA50 1 766\n- eth-below-1400: ETH pod 1 400 (-10.7 % od ceny) · Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům\n- eth-above-1600: ETH nad 1 600 (+2.0 % od ceny) · Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu\n- eth-below-1500: ETH pod 1 500 (-4.3 % od ceny) · Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328\n- nvda-above-150: NVDA nad 150,00 (+6.5 % od ceny) · Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22\n- nvda-below-130: NVDA pod 130,00 (-7.7 % od ceny) · Kulatá opora nad minimem 119,22; po -4,3 % dnes (čipová omezení, snížení ratingu S&P) by pád pod ni zhoršil odraz\n- nvda-below-140: NVDA pod 140,00 (-0.6 % od ceny) · Kulatá opora u dobyté 140; návrat pod ni by po sondě a čipových omezeních zpochybnil odraz od minima 119,22\n- btc-below-42000: BTC pod 42 000 (-12.7 % od ceny) · Pod 30denním minimem 43 018; kulatá opora, prolomení by znamenalo nová minima\nOpěry a odpory (min/max za 30 a 90 dní, průměr 50 a 200 dní):\n  BTC    30d 43 018–60 495 · 90d 43 018–86 480 · MA50 57 104 · MA200 68 506\n  SPX    30d 6 893–7 619 · 90d 6 893–7 819 · MA50 7 411 · MA200 7 388\n  NDX    30d 25 029–28 374 · 90d 25 029–31 224 · MA50 27 693 · MA200 28 283\n  AAPL   30d 326,57–358,54 · 90d 309,35–358,54 · MA50 345,63 · MA200 311,89\n  NVDA   30d 119,22–173,73 · 90d 119,22–239,24 · MA50 168,80 · MA200 198,29\n  MSFT   30d 422,28–523,88 · 90d 422,28–555,80 · MA50 497,00 · MA200 450,16\n  GOOGL  30d 262,57–299,98 · 90d 262,57–354,97 · MA50 293,72 · MA200 333,98\n  AMZN   30d 244,43–273,24 · 90d 240,35–273,24 · MA50 257,30 · MA200 250,58\n  TSM    30d 317,41–413,35 · 90d 317,41–485,80 · MA50 377,64 · MA200 401,96\n  AVGO   30d 300,86–399,79 · 90d 291,53–399,79 · MA50 337,07 · MA200 369,09\n  META   30d 560,84–732,04 · 90d 543,67–777,59 · MA50 648,91 · MA200 629,26\n  TSLA   30d 345,82–424,76 · 90d 336,87–424,76 · MA50 382,44 · MA200 378,99\n  BRK.B  30d 554,25–592,94 · 90d 495,82–592,94 · MA50 565,30 · MA200 510,93\n  ETH    30d 1 328–1 691 · 90d 1 328–2 727 · MA50 1 676 · MA200 2 036\n  SOL    30d 54,15–72,47 · 90d 54,15–122,06 · MA50 68,33 · MA200 84,98\n  ADA    30d 0,1176–0,1484 · 90d 0,1176–0,2705 · MA50 0,1438 · MA200 0,1835\n\nAUTOMATICKÉ SPOUŠTĚČE: Bitcoin nad hlídanou hladinou 48 000 (Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209))\n\nUŽ DNES NAHLÁŠENO: BTC před vánoční expirací opcí za ~9 mld. USD, trhy čekají zvýšení sazeb\n\nPOSLEDNÍ EMAILY: 2026-12-21 summary; 2026-12-21 breaking; 2026-12-21 breaking; 2026-12-21 breaking; 2026-12-22 breaking; 2026-12-23 daily; 2026-12-23 breaking; 2026-12-23 breaking; 2026-12-23 breaking; 2026-12-24 daily\n\nTITULKY ZPRÁV (posledních ~24 h, Google News / Yahoo / CoinDesk / Cointelegraph):\n[Akcie (Yahoo Finance)]\n- OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry\n- Here's the Broadcom Stock Price I Expect in 2 Years\n- Trump warns China chip curbs bill risks trade war\n- ‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track\n- ‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze\n- Could Nvidia Stock Really Fall to $62 a Share?\n- Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses\n- Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now\n- 'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands\n- Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails\n- Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization\n- The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.\n- AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside\n- ’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone\n- ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women\n- AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune\n- Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada\n- Zacks Investment Ideas feature highlights: Lattice\n- Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models\n- 1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.\n[AI čipy (NVDA, TSM, AVGO)]\n- META_TITLE_QUOTE - Yahoo Finance (Yahoo Finance)\n- Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool (The Motley Fool)\n- Here's the Broadcom Stock Price I Expect in 2 Years - Nasdaq (Nasdaq)\n- Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ - CNBC (CNBC)\n- These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily (Investor's Business Daily)\n- Morgan Stanley sends strong signal to Broadcom stock investors - TheStreet (TheStreet)\n- Is Nvidia Stock Still Worth Buying as US Export Control Legislation Looms? - NewsBreak: Local News & Alerts (NewsBreak: Local News & Alerts)\n- Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy. - Barron's (Barron's)\n[Big tech (AAPL, MSFT, GOOGL, META)]\n- Price Prediction: Meta Stock Could Hit $1,000 on This Date - 24/7 Wall St. (24/7 Wall St.)\n- Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - Yahoo Finance (Yahoo Finance)\n- What Apple’s Stock Ascendancy Signals for AI Devices - The Information (The Information)\n- Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade) - Seeking Alpha (Seeking Alpha)\n- 6 AI Stocks to Buy for 2027, According to Citi: Amazon, Alphabet, Meta, 3 Surprises - Barron's (Barron's)\n- Apple Eyes AI Advancements, Smart Glasses In 2027 - Investor's Business Daily (Investor's Business Daily)\n[AMZN, TSLA, BRK.B]\n- Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know - Nasdaq (Nasdaq)\n- Is Now a Good Time to Buy Amazon Stock? - Yahoo Finance (Yahoo Finance)\n- Tesla Tokenized Stock (Robinhood) price today, TSLA to USD live price, marketcap and chart - CoinMarketCap (CoinMarketCap)\n- Amazon Stock's 2027 Debates Focus On Agentic Shopping, AI Spending - Investor's Business Daily (Investor's Business Daily)\n- Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid - 24/7 Wall St. (24/7 Wall St.)\n- What Happened to Every Major Tesla Stock Prediction for 2026? - CryptoRank (CryptoRank)\n- Amazon Stock Price Forecast: AMZN at $272.40, $287 Target - TradingNEWS (TradingNEWS)\n- What’s The One Risk Amazon Stock Investors Should Know? - Trefis (Trefis)\n[Krypto]\n- Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC (CNBC)\n- BTC price analysis: Focus on triangular pattern - CoinDesk (CoinDesk)\n- Bitcoin holds near $47,600 as quantum-security push expands to banks - Yahoo Finance (Yahoo Finance)\n- Battered Bitcoin Braces for $9 Billion Christmas Options Expiry - Bloomberg.com (Bloomberg.com)\n- Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope? - BeInCrypto (BeInCrypto)\n- Battered Bitcoin braces for $9 billion Christmas options expiry - Los Angeles Times (Los Angeles Times)\n- What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - 24/7 Wall St. (24/7 Wall St.)\n- Gold vs Bitcoin: Ratio Breakout Favours Gold Over Bitcoin - FXEmpire (FXEmpire)\n- Bitcoin, Asian stocks find Christmas cheer in US-China trade truce\n- Here’s what happened in crypto today\n- Over 70% of surveyed Korean banks, brokers eye stablecoin deals\n- Singapore police, Tether recover $3.8M in stolen crypto in 6 hours\n- Evernode to shut down and relaunch after hack, warns against buying EVR\n- 5 unsettling ways AI could change privacy forever\n- Crypto wallet tracker Cielo to shut down five months after trading bot acquisition\n- Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits\n[Akciové indexy (SPX, NDX)]\n- The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends. - Nasdaq (Nasdaq)\n- Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters (Reuters)\n- Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - Yahoo Finance (Yahoo Finance)\n- Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - Nasdaq (Nasdaq)\n- Football Manager SPAC Inc. Class A ordinary shares (FBLL) News Headlines - Nasdaq (Nasdaq)\n- Sui Group Holdings Limited Received Nasdaq Minimum Bid Price Deficiency Notice - Nasdaq (Nasdaq)\n[Makro]\n- Gold rises as dollar eases; Fed rate hike concerns linger - Reuters (Reuters)\n- Inflation outlook 2027: What treasury yields and financial conditions are signaling - Silicon Valley Bank (Silicon Valley Bank)\n- UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data - Yahoo Finance (Yahoo Finance)\n- Treasuries Steady as Traders Await Release of PCE Inflation Data - Bloomberg.com (Bloomberg.com)\n- Western Asset Inflation-Linked Income Fund Q3 2026 Commentary (WIA) - Seeking Alpha (Seeking Alpha)\n- Indian shares subdued as US inflation data reinforces rate hike bets - Reuters (Reuters)\n[Bitcoin a kvantové počítače]\n- BTC news: Bitcoin’s quantum security plans face a $1 fee for small balances - CoinDesk (CoinDesk)\n- Bitcoin’s proposed quantum fix could cost 7% to spend a $20 holding - Crypto News (Crypto News)",
+  "task": "KONTROLA BĚHEM DNE. Napiš jen tehdy, když je tu horká novinka podle docs/editorial.md (email=breaking, 1 bod, nejvýš 2 předpovědi k dotčeným aktivům). Jinak nic nezapisuj. Nic, co už bylo dnes nahlášeno, neopakuj.\n\nMAKRO DATA: ke každé události ze sekce MAKRO DATA PŘÍŠTÍCH 48 H, která ještě nemá tvou předpověď, přidej do event_forecasts odhad (postup v docs/strategy.md, část Makro data). Skutečné hodnoty minulých údajů ze seznamu ČEKÁ NA SKUTEČNOU HODNOTU doplň do event_results.\n\nDÉLKA: headline max 80 znaků. summary = 3 odrážky, každá max 15 slov, s čísly. Body: title max 8 slov, what max 2 věty, why 1 věta. reasoning max 2 věty, invalidation 1 věta.",
   "econ": {
     "upcoming": [],
     "stats": {
-      "resolved": 9,
-      "open": 2,
-      "hit_rate": 67,
-      "ai_brier": 0.482,
-      "naive_brier": 0.486,
+      "resolved": 10,
+      "open": 1,
+      "hit_rate": 70,
+      "ai_brier": 0.458,
+      "naive_brier": 0.475,
       "market_brier": 0.388,
       "ai_brier_vs_market": 0.384,
       "n_market": 5,
@@ -23,7 +23,7 @@
       "tie_consensus": 100,
       "outcomes": {
         "above": 2,
-        "inline": 7,
+        "inline": 8,
         "below": 0
       },
       "per_event": {
@@ -69,6 +69,12 @@
           "above": 0,
           "below": 0
         },
+        "Final GDP q/q": {
+          "n": 1,
+          "hit": 100,
+          "above": 0,
+          "below": 0
+        },
         "PPI m/m": {
           "n": 1,
           "hit": 100,
@@ -86,572 +92,12 @@
   },
   "triggers": [
     {
-      "key": "ev:btc-qexp-2026-12-25:1",
-      "text": "Čtvrtletní expirace BTC opcí a futures je zítra"
-    }
-  ],
-  "resolved": [
-    {
-      "id": "2026-12-17-BTC",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
+      "key": "alert:btc-above-48000:2026-12-24",
       "asset": "BTC",
-      "direction": "down",
-      "probability": 0.4,
-      "price_at": 44976.62,
-      "range": [
-        -13,
-        10
-      ],
-      "reasoning": "Statistika říká down 41 %, jdu o bod pod ni: trend je 28 % pod MA50, ale Fear & Greed 8 a long/short 2,41 nesou riziko prudkého odrazu i squeeze.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.37,
-      "base_probs": {
-        "up": 0.368,
-        "flat": 0.268,
-        "down": 0.364
-      },
-      "probs": {
-        "up": 0.347,
-        "flat": 0.253,
-        "down": 0.4
-      },
-      "derived": true,
-      "price_end": 47811.73,
-      "change": 6.3,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.6504,
-      "base_brier": 0.6037,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-SPX",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "SPX",
-      "direction": "flat",
-      "probability": 0.4,
-      "price_at": 6974.080078125,
-      "range": [
-        -3,
-        3
-      ],
-      "reasoning": "Statistika říká flat 46 %, snižuji o 6 bodů: VIX 23,8, dolar na 99. percentilu a výnos 4,89 % dělají flat křehký, minulý týden vyšel pokles -3,9 %.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.66,
-      "base_probs": {
-        "up": 0.205,
-        "flat": 0.655,
-        "down": 0.14
-      },
-      "probs": {
-        "up": 0.357,
-        "flat": 0.4,
-        "down": 0.243
-      },
-      "derived": true,
-      "price_end": 7378.44,
-      "change": 5.8,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.6325,
-      "base_brier": 1.0807,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-NDX",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "NDX",
-      "direction": "flat",
-      "probability": 0.38,
-      "price_at": 26252.6796875,
-      "range": [
-        -4,
-        4
-      ],
-      "reasoning": "Statistika říká flat 44 %, snižuji kvůli vyšší volatilitě (2,6 %/den) a riziku, že včerejší technologický odraz +2 % se vrátí.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.47,
-      "base_probs": {
-        "up": 0.317,
-        "flat": 0.467,
-        "down": 0.216
-      },
-      "probs": {
-        "up": 0.369,
-        "flat": 0.38,
-        "down": 0.251
-      },
-      "derived": true,
-      "price_end": 27865.043,
-      "change": 6.14,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.6056,
-      "base_brier": 0.7312,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-AAPL",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "AAPL",
-      "direction": "up",
-      "probability": 0.38,
-      "price_at": 326.57000732421875,
-      "range": [
-        -3,
-        4.5
-      ],
-      "reasoning": "Statistika říká up 41 %, jdu mírně pod ni: RSI 22 nahrává odrazu, ale up trefilo jen 3 z 26 a titulky o Vision Pro to vyrovnávají.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.46,
-      "base_probs": {
-        "up": 0.322,
-        "flat": 0.459,
-        "down": 0.219
-      },
-      "probs": {
-        "up": 0.38,
-        "flat": 0.42,
-        "down": 0.2
-      },
-      "derived": true,
-      "price_end": 342.43,
-      "change": 4.86,
-      "actual": "up",
-      "hit": true,
-      "brier": 0.6008,
-      "base_brier": 0.7183,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-NVDA",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "NVDA",
-      "direction": "up",
-      "probability": 0.38,
-      "price_at": 123.27999877929688,
-      "range": [
-        -12,
-        14
-      ],
-      "reasoning": "Statistika říká up 46 %, snižuji o 8 bodů: moje trefa na NVDA je 9 % a volatilita 8,7 %/den, ale RSI 28 a zprávy o čínských čipech odraz podporují.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.46,
-      "base_probs": {
-        "up": 0.458,
-        "flat": 0.207,
-        "down": 0.334
-      },
-      "probs": {
-        "up": 0.38,
-        "flat": 0.237,
-        "down": 0.383
-      },
-      "derived": true,
-      "price_end": 140.81,
-      "change": 14.22,
-      "actual": "up",
-      "hit": true,
-      "brier": 0.5873,
-      "base_brier": 0.4482,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-MSFT",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "MSFT",
-      "direction": "flat",
-      "probability": 0.36,
-      "price_at": 422.2900085449219,
-      "range": [
-        -5,
-        5
-      ],
-      "reasoning": "Statistika říká flat 40 %, snižuji: RSI 24 nahrává odrazu, trend je ale silně dolů a flat minulý týden minul o 7,8 %.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.39,
-      "base_probs": {
-        "up": 0.34,
-        "flat": 0.394,
-        "down": 0.266
-      },
-      "probs": {
-        "up": 0.359,
-        "flat": 0.36,
-        "down": 0.281
-      },
-      "derived": true,
-      "price_end": 460.21,
-      "change": 8.98,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.6194,
-      "base_brier": 0.6616,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-GOOGL",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "GOOGL",
-      "direction": "flat",
-      "probability": 0.34,
-      "price_at": 266.0,
-      "range": [
-        -5,
-        5
-      ],
-      "reasoning": "Statistika říká flat 38 %, snižuji: flat u GOOGL dosud netrefil a trend je slabý (-11 % pod MA50).",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.38,
-      "base_probs": {
-        "up": 0.383,
-        "flat": 0.337,
-        "down": 0.28
-      },
-      "probs": {
-        "up": 0.381,
-        "flat": 0.34,
-        "down": 0.279
-      },
-      "derived": true,
-      "price_end": 289.42,
-      "change": 8.8,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.5766,
-      "base_brier": 0.5727,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-AMZN",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "AMZN",
-      "direction": "up",
-      "probability": 0.4,
-      "price_at": 250.2899932861328,
-      "range": [
-        -4,
-        5
-      ],
-      "reasoning": "Statistika říká up 47 %, snižuji o 7 bodů kvůli špatné kalibraci; cena je jen 2,4 % pod MA50 a RSI 56.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.39,
-      "base_probs": {
-        "up": 0.344,
-        "flat": 0.392,
-        "down": 0.264
-      },
-      "probs": {
-        "up": 0.4,
-        "flat": 0.359,
-        "down": 0.241
-      },
-      "derived": true,
-      "price_end": 273.24,
-      "change": 9.17,
-      "actual": "up",
-      "hit": true,
-      "brier": 0.547,
-      "base_brier": 0.6537,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-TSM",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "TSM",
-      "direction": "up",
-      "probability": 0.38,
-      "price_at": 333.3999938964844,
-      "range": [
-        -9,
-        11
-      ],
-      "reasoning": "Statistika říká up 46 %, snižuji o 8 bodů: volatilita 5 %/den a trend 14 % pod MA50, včerejší +5 % z čipového odrazu je krátkodobé.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.43,
-      "base_probs": {
-        "up": 0.431,
-        "flat": 0.255,
-        "down": 0.314
-      },
-      "probs": {
-        "up": 0.38,
-        "flat": 0.278,
-        "down": 0.342
-      },
-      "derived": true,
-      "price_end": 349.85,
-      "change": 4.93,
-      "actual": "up",
-      "hit": true,
-      "brier": 0.5786,
-      "base_brier": 0.4874,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-AVGO",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "AVGO",
-      "direction": "down",
-      "probability": 0.4,
-      "price_at": 360.67999267578125,
-      "range": [
-        -10,
-        7
-      ],
-      "reasoning": "Statistika říká down 41 %, držím se jí: po +14 % za týden je RSI 72 a cena u MA200 367,6.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.42,
-      "base_probs": {
-        "up": 0.425,
-        "flat": 0.239,
-        "down": 0.336
-      },
-      "probs": {
-        "up": 0.384,
-        "flat": 0.216,
-        "down": 0.4
-      },
-      "derived": true,
-      "price_end": 399.65,
-      "change": 10.8,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.5861,
-      "base_brier": 0.5006,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-META",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "META",
-      "direction": "flat",
-      "probability": 0.34,
-      "price_at": 677.9099731445312,
-      "range": [
-        -6,
-        5
-      ],
-      "reasoning": "Statistika říká flat 37 %, snižuji: RSI 67 a cena u 30denního maxima drží riziko poklesu, pohyb nad ±2 % je u META běžný.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.39,
-      "base_probs": {
-        "up": 0.39,
-        "flat": 0.31,
-        "down": 0.3
-      },
-      "probs": {
-        "up": 0.373,
-        "flat": 0.34,
-        "down": 0.287
-      },
-      "derived": true,
-      "price_end": 730.22,
-      "change": 7.72,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.5911,
-      "base_brier": 0.5582,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-TSLA",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "TSLA",
-      "direction": "up",
-      "probability": 0.38,
-      "price_at": 363.55999755859375,
-      "range": [
-        -10,
-        10
-      ],
-      "reasoning": "Statistika říká up 42 %, snižuji kvůli volatilitě 4,6 %/den; schválení autonomního softwaru v EU je mírně pozitivní.",
-      "resolved": true,
-      "baseline": "up",
-      "baseline_p": 0.41,
-      "base_probs": {
-        "up": 0.405,
-        "flat": 0.219,
-        "down": 0.376
-      },
-      "probs": {
-        "up": 0.38,
-        "flat": 0.228,
-        "down": 0.392
-      },
-      "derived": true,
-      "price_end": 394.02,
-      "change": 8.38,
-      "actual": "up",
-      "hit": true,
-      "brier": 0.59,
-      "base_brier": 0.5434,
-      "baseline_hit": true
-    },
-    {
-      "id": "2026-12-17-BRK.B",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "BRK.B",
-      "direction": "flat",
-      "probability": 0.45,
-      "price_at": 558.1699829101562,
-      "range": [
-        -2.5,
-        2
-      ],
-      "reasoning": "Statistika říká flat 61 %, ale minule flat 65 % nevyšel (-2,3 %) a kalibrace nad 45 % je špatná, proto jen 45 %.",
-      "resolved": true,
-      "baseline": "flat",
-      "baseline_p": 0.67,
-      "base_probs": {
-        "up": 0.194,
-        "flat": 0.671,
-        "down": 0.135
-      },
-      "probs": {
-        "up": 0.324,
-        "flat": 0.45,
-        "down": 0.226
-      },
-      "derived": true,
-      "price_end": 585.42,
-      "change": 4.88,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.7106,
-      "base_brier": 1.1181,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-ETH",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "ETH",
-      "direction": "down",
-      "probability": 0.42,
-      "price_at": 1401.23,
-      "range": [
-        -12,
-        9
-      ],
-      "reasoning": "Statistika říká down 46 %, snižuji: ETH se vrátil nad 1 400 a extrémní strach nahrává krátkému odrazu, trend (-22 % pod MA50) ale drží down.",
-      "resolved": true,
-      "baseline": "down",
-      "baseline_p": 0.4,
-      "base_probs": {
-        "up": 0.381,
-        "flat": 0.224,
-        "down": 0.396
-      },
-      "probs": {
-        "up": 0.365,
-        "flat": 0.215,
-        "down": 0.42
-      },
-      "derived": true,
-      "price_end": 1546.5,
-      "change": 10.37,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.6259,
-      "base_brier": 0.5902,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-SOL",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "SOL",
-      "direction": "down",
-      "probability": 0.42,
-      "price_at": 55.65,
-      "range": [
-        -13,
-        10
-      ],
-      "reasoning": "Statistika říká down 46 %, snižuji ze stejného důvodu jako u ETH; cena je u 90denního minima 54,87.",
-      "resolved": true,
-      "baseline": "down",
-      "baseline_p": 0.43,
-      "base_probs": {
-        "up": 0.382,
-        "flat": 0.185,
-        "down": 0.433
-      },
-      "probs": {
-        "up": 0.391,
-        "flat": 0.189,
-        "down": 0.42
-      },
-      "derived": true,
-      "price_end": 59.6,
-      "change": 7.1,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.583,
-      "base_brier": 0.6036,
-      "baseline_hit": false
-    },
-    {
-      "id": "2026-12-17-ADA",
-      "created": "2026-12-17",
-      "due": "2026-12-24",
-      "asset": "ADA",
-      "direction": "down",
-      "probability": 0.42,
-      "price_at": 0.12421,
-      "range": [
-        -13,
-        10
-      ],
-      "reasoning": "Statistika říká down 50 %, snižuji o 8 bodů: včerejších +3,3 % a extrémní strach dávají prostor odrazu, medián -2,1 % ale drží sklon dolů.",
-      "resolved": true,
-      "baseline": "down",
-      "baseline_p": 0.48,
-      "base_probs": {
-        "up": 0.34,
-        "flat": 0.176,
-        "down": 0.484
-      },
-      "probs": {
-        "up": 0.382,
-        "flat": 0.198,
-        "down": 0.42
-      },
-      "derived": true,
-      "price_end": 0.12899,
-      "change": 3.85,
-      "actual": "up",
-      "hit": false,
-      "brier": 0.5975,
-      "base_brier": 0.7008,
-      "baseline_hit": false
+      "text": "Bitcoin nad hlídanou hladinou 48 000 (Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209))"
     }
   ],
+  "resolved": [],
   "upcoming": [
     {
       "id": "btc-qexp-2026-12-25",
@@ -670,13 +116,13 @@
   },
   "prices": {
     "BTC": {
-      "price": 47811.73,
-      "d1": 1.266666511344483,
-      "d5": 4.614379375455768,
-      "vs50": -17.233368259295645,
+      "price": 48111.32,
+      "d1": 2.123976081866763,
+      "d5": 2.262596509744985,
+      "vs50": -15.748488617652068,
       "date": "2026-12-24",
       "stale": false,
-      "high24": 47892.29,
+      "high24": 48232.34,
       "low24": 46073.1,
       "live": true
     },
@@ -777,35 +223,35 @@
       "stale": false
     },
     "ETH": {
-      "price": 1546.5,
-      "d1": 1.6578144720235555,
-      "d5": 2.093151161820872,
-      "vs50": -8.670783657443737,
+      "price": 1567.99,
+      "d1": 3.2924684290617234,
+      "d5": 0.2962754049924188,
+      "vs50": -6.43248062321301,
       "date": "2026-12-24",
       "stale": false,
-      "high24": 1550.0,
+      "high24": 1571.28,
       "low24": 1481.4,
       "live": true
     },
     "SOL": {
-      "price": 59.6,
-      "d1": 1.8803418803418737,
-      "d5": 3.304312201828119,
-      "vs50": -13.679042672399333,
+      "price": 60.34,
+      "d1": 2.392669268623804,
+      "d5": 0.09625631495864262,
+      "vs50": -11.695037343808657,
       "date": "2026-12-24",
       "stale": false,
-      "high24": 59.81,
+      "high24": 60.42,
       "low24": 57.85,
       "live": true
     },
     "ADA": {
-      "price": 0.12899,
-      "d1": 2.429921384896372,
-      "d5": -1.520817140010422,
-      "vs50": -11.158454800480843,
+      "price": 0.13095,
+      "d1": 2.649525750568338,
+      "d5": -2.0209374984321182,
+      "vs50": -8.954118270179713,
       "date": "2026-12-24",
       "stale": false,
-      "high24": 0.12928,
+      "high24": 0.13135,
       "low24": 0.12373,
       "live": true
     }
@@ -896,13 +342,13 @@
   },
   "tech": {
     "BTC": {
-      "vs_ma20": 3.1,
-      "vs_ma50": -17.2,
-      "vs_ma200": -30.3,
-      "mom20": -9.4,
-      "rsi": 42.0,
-      "vol": 5.0,
-      "state": "pod MA50, momentum ↓, RSI 30–70"
+      "vs_ma20": 3.5,
+      "vs_ma50": -15.8,
+      "vs_ma200": -29.8,
+      "mom20": 6.0,
+      "rsi": 54.0,
+      "vol": 3.9,
+      "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SPX": {
       "vs_ma20": 2.1,
@@ -1013,40 +459,40 @@
       "state": "nad MA50, momentum ↑, RSI 30–70"
     },
     "ETH": {
-      "vs_ma20": 6.2,
-      "vs_ma50": -8.7,
-      "vs_ma200": -24.1,
-      "mom20": -4.0,
-      "rsi": 53.0,
-      "vol": 4.8,
-      "state": "pod MA50, momentum ↓, RSI 30–70"
+      "vs_ma20": 7.1,
+      "vs_ma50": -6.5,
+      "vs_ma200": -23.0,
+      "mom20": 11.0,
+      "rsi": 61.0,
+      "vol": 3.9,
+      "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SOL": {
-      "vs_ma20": 2.5,
-      "vs_ma50": -13.7,
-      "vs_ma200": -29.9,
-      "mom20": -13.4,
-      "rsi": 43.0,
-      "vol": 5.1,
-      "state": "pod MA50, momentum ↓, RSI 30–70"
+      "vs_ma20": 3.5,
+      "vs_ma50": -11.8,
+      "vs_ma200": -29.1,
+      "mom20": 4.7,
+      "rsi": 57.0,
+      "vol": 3.6,
+      "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "ADA": {
-      "vs_ma20": 2.2,
-      "vs_ma50": -11.2,
-      "vs_ma200": -29.8,
-      "mom20": -8.6,
-      "rsi": 48.0,
-      "vol": 4.5,
-      "state": "pod MA50, momentum ↓, RSI 30–70"
+      "vs_ma20": 3.5,
+      "vs_ma50": -9.0,
+      "vs_ma200": -28.6,
+      "mom20": 8.3,
+      "rsi": 58.0,
+      "vol": 3.1,
+      "state": "pod MA50, momentum ↑, RSI 30–70"
     }
   },
   "base_rates": {
     "BTC": {
       "condition": "běžná rozkolísanost",
-      "n": 3585,
+      "n": 3586,
       "horizon": 7,
-      "up": 0.364,
-      "flat": 0.275,
+      "up": 0.363,
+      "flat": 0.276,
       "down": 0.361,
       "all": {
         "up": 0.31,
@@ -1055,7 +501,7 @@
       },
       "median_move": 0.5,
       "low": -9.6,
-      "high": 12.9,
+      "high": 12.8,
       "baseline": "up",
       "baseline_p": 0.36
     },
@@ -1277,47 +723,47 @@
     },
     "ETH": {
       "condition": "běžná rozkolísanost",
-      "n": 3265,
+      "n": 3266,
       "horizon": 7,
-      "up": 0.38,
-      "flat": 0.226,
-      "down": 0.394,
+      "up": 0.379,
+      "flat": 0.227,
+      "down": 0.393,
       "all": {
         "up": 0.36,
         "flat": 0.23,
         "down": 0.41
       },
       "median_move": 0.1,
-      "low": -10.5,
-      "high": 12.3,
+      "low": -10.4,
+      "high": 12.2,
       "baseline": "down",
       "baseline_p": 0.39
     },
     "SOL": {
       "condition": "klidnější než obvykle",
-      "n": 2382,
+      "n": 2383,
       "horizon": 7,
       "up": 0.382,
-      "flat": 0.19,
-      "down": 0.428,
+      "flat": 0.191,
+      "down": 0.427,
       "all": {
         "up": 0.35,
         "flat": 0.19,
         "down": 0.46
       },
       "median_move": -0.1,
-      "low": -9.9,
-      "high": 14.3,
+      "low": -9.7,
+      "high": 14.2,
       "baseline": "down",
       "baseline_p": 0.43
     },
     "ADA": {
       "condition": "klidnější než obvykle",
-      "n": 3265,
+      "n": 3266,
       "horizon": 7,
       "up": 0.339,
-      "flat": 0.18,
-      "down": 0.481,
+      "flat": 0.181,
+      "down": 0.48,
       "all": {
         "up": 0.32,
         "flat": 0.15,
@@ -1325,7 +771,7 @@
       },
       "median_move": -1.0,
       "low": -10.5,
-      "high": 13.2,
+      "high": 13.1,
       "baseline": "down",
       "baseline_p": 0.48
     }

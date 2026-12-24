@@ -2,11 +2,20 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-above-48000",
+      "id": "btc-above-50000",
       "asset": "BTC",
       "dir": "above",
+      "price": 50000,
+      "note": "Další hladina po prolomení 48 000 (2026-12-24)",
+      "auto": true
+    },
+    {
+      "id": "btc-below-48000",
+      "asset": "BTC",
+      "dir": "below",
       "price": 48000,
-      "note": "Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)"
+      "note": "Návrat pod prolomenou hladinu 48 000",
+      "auto": true
     },
     {
       "id": "btc-below-44000",
@@ -101,6 +110,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "btc-above-48000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 48000,
+      "note": "Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)",
+      "hit_date": "2026-12-24",
+      "hit_price": 48111.32
+    },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
@@ -273,16 +291,6 @@
       "note": "Návrat nad kulatých 7 000 (prolomeno 14. 12.); MA200 7 375 je další odpor",
       "hit_date": "2026-12-17",
       "hit_price": 7125.9502
-    },
-    {
-      "id": "eth-above-1400",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1400,
-      "note": "Další hladina po prolomení 1 350 (2026-12-16)",
-      "auto": true,
-      "hit_date": "2026-12-17",
-      "hit_price": 1401.23
     }
   ]
 }
