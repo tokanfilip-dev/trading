@@ -1,5 +1,40 @@
 [
   {
+    "generated": "2026-12-24T17:24+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin zkouší hranici 50 000 USD, shorty se zavírají",
+    "summary": [
+      "BTC 49 804 USD, od ranního emailu +4,2 %, 0,4 % pod hranicí 50 000",
+      "Likvidace na OKX za 24 h: shorty 26,3 mil. USD, longy 5,7 mil.",
+      "Index strachu u krypta je 13 ze 100 (extrémní strach), zítra expirace opcí"
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Bitcoin tlačí na 50 000, shorty jsou nuceně zavírány",
+        "what": "Za 24 h se na OKX zlikvidovalo 26,3 mil. USD shortů proti 5,7 mil. longů, největší short 2,55 mil. při 48 106. Zprávy mluví o výzkumu Anthropicu, který zmírnil obavy z kvantových počítačů, a o prodloužení obchodního příměří USA a Číny.",
+        "why": "Nucené odkupy shortů žene cenu výš, ale zítřejší vypršení opcí a extrémní strach (13 ze 100) nechávají prostor pro silné výkyvy.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "p_up": 0.38,
+        "p_flat": 0.27,
+        "p_down": 0.35,
+        "reasoning": "Držím se statistiky; odraz je silný, ale cena je stále 12,8 % pod 50denním průměrem a blíží se odpor 50 000.",
+        "invalidation": "Návrat pod 48 000 by znamenal, že dnešní průraz neudržel.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.38,
+        "range_low_pct": -9.9,
+        "range_high_pct": 13.3,
+        "price_at": 49804.29
+      }
+    ]
+  },
+  {
     "generated": "2026-12-24T15:25+00:00",
     "kind": "breaking",
     "headline": "Bitcoin +5,8 % a Nasdaq nad 28 000 před Vánoci",

@@ -174,13 +174,13 @@
     "ev:btc-qexp-2026-12-25:1",
     "alert:btc-above-48000:2026-12-24",
     "alert:NDX:28000:2026-12-24",
-    "BTC:2026-12-24"
+    "BTC:2026-12-24",
+    "move:BTC:2026-12-24:up"
   ],
   "last_sent": "2026-12-24",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-14-intraday-17",
     "2026-12-14-intraday-19",
     "2026-12-15-morning",
     "2026-12-15-intraday-13",
@@ -209,15 +209,10 @@
     "2026-12-23-intraday-17",
     "2026-12-24-morning",
     "2026-12-24-intraday-09",
-    "2026-12-24-intraday-15"
+    "2026-12-24-intraday-15",
+    "2026-12-24-intraday-17"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-04",
-      "slot": "intraday-15",
-      "kind": "breaking",
-      "headline": "AI čipy se propadají: NVIDIA -8,3 %, Broadcom -8,4 %, Nasdaq 100 -2,4 %"
-    },
     {
       "date": "2026-12-04",
       "slot": "intraday-17",
@@ -571,6 +566,12 @@
       "slot": "intraday-15",
       "kind": "breaking",
       "headline": "Bitcoin +5,8 % a Nasdaq nad 28 000 před Vánoci"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Bitcoin zkouší hranici 50 000 USD, shorty se zavírají"
     }
   ],
   "morning_prices": {
