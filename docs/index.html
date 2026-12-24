@@ -847,7 +847,7 @@ function renderLiq(liq, live) {
   if (!liq) { $('liq-chart').innerHTML = '<p class="muted" style="padding:40px 0;text-align:center">Likvidace se nepodařilo načíst.</p>'; $('liq-split').textContent = 'nedostupné'; return; }
   const tot = liq.long_usd + liq.short_usd;
   $('liq-tot').textContent = usdM(tot);
-  $('f-liq').textContent = usdM(tot); $('f-liq-l').textContent = `longy ${usdM(liq.long_usd)}, shorty ${usdM(liq.short_usd)} (OKX)`;
+  $('f-liq').textContent = usdM(tot); $('f-liq-l').textContent = `longy ${usdM(liq.long_usd)}, shorty ${usdM(liq.short_usd)} (OKX${live ? '' : ', poslední sběr'})`;
   $('liq-split').innerHTML = `<span style="color:var(--long);font-weight:600">longy ${usdM(liq.long_usd)}</span> · <span style="color:var(--short);font-weight:600">shorty ${usdM(liq.short_usd)}</span>${live ? '' : ' · z rána'}`;
 
   const nowH = Math.floor(Date.now() / 36e5), map = new Map(liq.hourly.map(r => [r[0] / 3600, r]));
@@ -939,6 +939,7 @@ async function loadLeverage(saved) {
     if (i >= 0) { stat.hl = +hl[1][i].funding; stat.hlOi = +hl[1][i].openInterest * +hl[1][i].markPx; }
   } else if (saved?.hl_funding_1h != null) { stat.hl = saved.hl_funding_1h; stat.hlOi = saved.hl_oi_usd; }
   renderLeverage(stat, saved);
+  if (saved?.okx_liq) renderLiq(saved.okx_liq, false); // the live history takes several seconds
   const live = await okxLiquidations();
   renderLiq(live || saved?.okx_liq || null, !!live);
 }
