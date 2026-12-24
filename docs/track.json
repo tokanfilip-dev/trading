@@ -1,131 +1,131 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stats": {
-    "resolved": 230,
-    "open": 96,
-    "hit_rate": 35.7,
-    "brier": 0.67,
+    "resolved": 246,
+    "open": 80,
+    "hit_rate": 35.4,
+    "brier": 0.665,
     "per_asset": {
       "BTC": {
-        "n": 16,
-        "hit_rate": 50.0,
+        "n": 17,
+        "hit_rate": 47.1,
         "brier": 0.664
       },
       "TSLA": {
-        "n": 16,
-        "hit_rate": 81.2,
-        "brier": 0.611
+        "n": 17,
+        "hit_rate": 82.4,
+        "brier": 0.61
       },
       "NVDA": {
-        "n": 16,
-        "hit_rate": 37.5,
+        "n": 17,
+        "hit_rate": 41.2,
         "brier": 0.587
       },
       "ETH": {
-        "n": 15,
-        "hit_rate": 46.7,
-        "brier": 0.606
+        "n": 16,
+        "hit_rate": 43.8,
+        "brier": 0.607
       },
       "AMZN": {
-        "n": 15,
-        "hit_rate": 46.7,
-        "brier": 0.634
+        "n": 16,
+        "hit_rate": 50.0,
+        "brier": 0.628
       },
       "AAPL": {
-        "n": 14,
-        "hit_rate": 28.6,
-        "brier": 0.728
+        "n": 15,
+        "hit_rate": 33.3,
+        "brier": 0.72
       },
       "MSFT": {
-        "n": 14,
-        "hit_rate": 14.3,
-        "brier": 0.737
+        "n": 15,
+        "hit_rate": 13.3,
+        "brier": 0.729
       },
       "GOOGL": {
-        "n": 14,
+        "n": 15,
         "hit_rate": 0.0,
-        "brier": 0.743
+        "brier": 0.732
       },
       "TSM": {
-        "n": 14,
-        "hit_rate": 35.7,
-        "brier": 0.634
+        "n": 15,
+        "hit_rate": 40.0,
+        "brier": 0.63
       },
       "AVGO": {
-        "n": 14,
-        "hit_rate": 50.0,
-        "brier": 0.6
+        "n": 15,
+        "hit_rate": 46.7,
+        "brier": 0.599
       },
       "META": {
-        "n": 14,
-        "hit_rate": 35.7,
-        "brier": 0.625
+        "n": 15,
+        "hit_rate": 33.3,
+        "brier": 0.623
       },
       "BRK.B": {
-        "n": 14,
-        "hit_rate": 28.6,
-        "brier": 0.84
+        "n": 15,
+        "hit_rate": 26.7,
+        "brier": 0.831
       },
       "SOL": {
-        "n": 14,
-        "hit_rate": 28.6,
-        "brier": 0.626
+        "n": 15,
+        "hit_rate": 26.7,
+        "brier": 0.623
       },
       "ADA": {
-        "n": 14,
-        "hit_rate": 50.0,
-        "brier": 0.593
+        "n": 15,
+        "hit_rate": 46.7,
+        "brier": 0.594
       },
       "SPX": {
-        "n": 13,
-        "hit_rate": 7.7,
-        "brier": 0.773
+        "n": 14,
+        "hit_rate": 7.1,
+        "brier": 0.763
       },
       "NDX": {
-        "n": 13,
-        "hit_rate": 15.4,
-        "brier": 0.754
+        "n": 14,
+        "hit_rate": 14.3,
+        "brier": 0.743
       }
     }
   },
   "learning": {
-    "resolved": 230,
-    "days": 16,
-    "ai_hit": 35.7,
-    "base_hit": 39.1,
-    "ai_brier": 0.67,
-    "base_brier": 0.689,
+    "resolved": 246,
+    "days": 17,
+    "ai_hit": 35.4,
+    "base_hit": 39.4,
+    "ai_brier": 0.665,
+    "base_brier": 0.687,
     "random_brier": 0.667,
     "new_format": 0,
     "outcomes": {
-      "up": 88,
+      "up": 104,
       "flat": 35,
       "down": 107
     },
     "calibration": [
       {
         "range": "0–20 %",
-        "n": 49,
+        "n": 51,
         "said": 18,
         "actual": 24
       },
       {
         "range": "20–30 %",
-        "n": 202,
+        "n": 216,
         "said": 24,
-        "actual": 28
+        "actual": 26
       },
       {
         "range": "30–40 %",
-        "n": 250,
+        "n": 273,
         "said": 36,
-        "actual": 36
+        "actual": 38
       },
       {
         "range": "40–50 %",
-        "n": 164,
+        "n": 173,
         "said": 42,
-        "actual": 39
+        "actual": 38
       },
       {
         "range": "50–60 %",
@@ -142,158 +142,158 @@
     ],
     "per_asset": {
       "BTC": {
-        "n": 16,
+        "n": 17,
         "ai": 0.664,
-        "base": 0.655
+        "base": 0.652
       },
       "TSLA": {
-        "n": 16,
-        "ai": 0.611,
-        "base": 0.615
+        "n": 17,
+        "ai": 0.61,
+        "base": 0.611
       },
       "NVDA": {
-        "n": 16,
+        "n": 17,
         "ai": 0.587,
-        "base": 0.623
+        "base": 0.612
       },
       "ETH": {
-        "n": 15,
-        "ai": 0.606,
-        "base": 0.627
+        "n": 16,
+        "ai": 0.607,
+        "base": 0.624
       },
       "AMZN": {
-        "n": 15,
-        "ai": 0.634,
-        "base": 0.651
+        "n": 16,
+        "ai": 0.628,
+        "base": 0.652
       },
       "AAPL": {
-        "n": 14,
-        "ai": 0.728,
-        "base": 0.728
+        "n": 15,
+        "ai": 0.72,
+        "base": 0.727
       },
       "MSFT": {
-        "n": 14,
-        "ai": 0.737,
-        "base": 0.74
+        "n": 15,
+        "ai": 0.729,
+        "base": 0.735
       },
       "GOOGL": {
-        "n": 14,
-        "ai": 0.743,
-        "base": 0.701
+        "n": 15,
+        "ai": 0.732,
+        "base": 0.692
       },
       "TSM": {
-        "n": 14,
-        "ai": 0.634,
-        "base": 0.641
+        "n": 15,
+        "ai": 0.63,
+        "base": 0.631
       },
       "AVGO": {
-        "n": 14,
-        "ai": 0.6,
-        "base": 0.536
+        "n": 15,
+        "ai": 0.599,
+        "base": 0.533
       },
       "META": {
-        "n": 14,
-        "ai": 0.625,
-        "base": 0.606
+        "n": 15,
+        "ai": 0.623,
+        "base": 0.602
       },
       "BRK.B": {
-        "n": 14,
-        "ai": 0.84,
-        "base": 0.897
+        "n": 15,
+        "ai": 0.831,
+        "base": 0.912
       },
       "SOL": {
-        "n": 14,
-        "ai": 0.626,
+        "n": 15,
+        "ai": 0.623,
         "base": 0.612
       },
       "ADA": {
-        "n": 14,
-        "ai": 0.593,
-        "base": 0.609
+        "n": 15,
+        "ai": 0.594,
+        "base": 0.616
       },
       "SPX": {
-        "n": 13,
-        "ai": 0.773,
+        "n": 14,
+        "ai": 0.763,
         "base": 1.078
       },
       "NDX": {
-        "n": 13,
-        "ai": 0.754,
-        "base": 0.777
+        "n": 14,
+        "ai": 0.743,
+        "base": 0.773
       }
     },
     "recent_misses": [
       {
-        "date": "2026-12-16",
-        "asset": "AAPL",
-        "said": "flat",
-        "prob": 0.42,
-        "actual": "up",
-        "change": 4.23,
-        "why": "Statistika říká flat 46 %; stahuji o 4 body po minulém minutí o -7,5 %."
-      },
-      {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "asset": "MSFT",
         "said": "flat",
-        "prob": 0.38,
+        "prob": 0.36,
         "actual": "up",
-        "change": 8.67,
-        "why": "Statistika říká flat 40 %, bez odchylky; RSI 26 po -11 % hrozí odrazem i dalším poklesem."
+        "change": 8.98,
+        "why": "Statistika říká flat 40 %, snižuji: RSI 24 nahrává odrazu, trend je ale silně dolů a flat minulý týden minul o 7,8 %."
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "asset": "GOOGL",
         "said": "flat",
-        "prob": 0.37,
+        "prob": 0.34,
         "actual": "up",
-        "change": 10.42,
-        "why": "Statistika říká flat 39 %, rozdíly mezi směry jsou malé, bez odchylky."
+        "change": 8.8,
+        "why": "Statistika říká flat 38 %, snižuji: flat u GOOGL dosud netrefil a trend je slabý (-11 % pod MA50)."
       },
       {
-        "date": "2026-12-16",
-        "asset": "META",
+        "date": "2026-12-17",
+        "asset": "AVGO",
         "said": "down",
-        "prob": 0.37,
+        "prob": 0.4,
         "actual": "up",
-        "change": 11.3,
-        "why": "Statistika říká down 37 % (medián -0,7 %); po -4,1 % za den a RSI 65 se jí držím."
+        "change": 10.8,
+        "why": "Statistika říká down 41 %, držím se jí: po +14 % za týden je RSI 72 a cena u MA200 367,6."
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
+        "asset": "META",
+        "said": "flat",
+        "prob": 0.34,
+        "actual": "up",
+        "change": 7.72,
+        "why": "Statistika říká flat 37 %, snižuji: RSI 67 a cena u 30denního maxima drží riziko poklesu, pohyb nad ±2 % je u META běžný."
+      },
+      {
+        "date": "2026-12-17",
         "asset": "BRK.B",
         "said": "flat",
-        "prob": 0.65,
+        "prob": 0.45,
         "actual": "up",
-        "change": 5.4,
-        "why": "Statistika říká flat 79 %, ale minule jsem minul o -4 %; stahuji na 65 %."
+        "change": 4.88,
+        "why": "Statistika říká flat 61 %, ale minule flat 65 % nevyšel (-2,3 %) a kalibrace nad 45 % je špatná, proto jen 45 %."
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "asset": "ETH",
         "said": "down",
-        "prob": 0.44,
+        "prob": 0.42,
         "actual": "up",
-        "change": 9.26,
-        "why": "Statistika říká down 46 %, 2 body níž kvůli extrémnímu strachu a ceně u 90denního minima 1 328."
+        "change": 10.37,
+        "why": "Statistika říká down 46 %, snižuji: ETH se vrátil nad 1 400 a extrémní strach nahrává krátkému odrazu, trend (-22 % pod MA50) ale drží down."
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "asset": "SOL",
         "said": "down",
-        "prob": 0.44,
+        "prob": 0.42,
         "actual": "up",
-        "change": 5.63,
-        "why": "Statistika říká down 46 %, 2 body níž kvůli RSI 25 a možnému odrazu."
+        "change": 7.1,
+        "why": "Statistika říká down 46 %, snižuji ze stejného důvodu jako u ETH; cena je u 90denního minima 54,87."
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "asset": "ADA",
         "said": "down",
         "prob": 0.42,
         "actual": "up",
-        "change": 5.22,
-        "why": "Statistika říká down 44 % (obecně 50 %), 2 body níž kvůli extrémnímu strachu."
+        "change": 3.85,
+        "why": "Statistika říká down 50 %, snižuji o 8 bodů: včerejších +3,3 % a extrémní strach dávají prostor odrazu, medián -2,1 % ale drží sklon dolů."
       }
     ]
   },
