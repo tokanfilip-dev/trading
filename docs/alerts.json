@@ -10,11 +10,11 @@
       "auto": true
     },
     {
-      "id": "btc-below-50000",
+      "id": "btc-above-50000",
       "asset": "BTC",
-      "dir": "below",
+      "dir": "above",
       "price": 50000,
-      "note": "Návrat pod prolomenou hladinu 50 000",
+      "note": "Návrat nad prolomenou hladinu 50 000",
       "auto": true
     },
     {
@@ -82,11 +82,11 @@
       "auto": true
     },
     {
-      "id": "eth-below-1600",
+      "id": "eth-above-1600",
       "asset": "ETH",
-      "dir": "below",
+      "dir": "above",
       "price": 1600,
-      "note": "Návrat pod prolomenou hladinu 1 600",
+      "note": "Návrat nad prolomenou hladinu 1 600",
       "auto": true
     },
     {
@@ -119,6 +119,26 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1600",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1600,
+      "note": "Návrat pod prolomenou hladinu 1 600",
+      "auto": true,
+      "hit_date": "2026-12-25",
+      "hit_price": 1586.12
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true,
+      "hit_date": "2026-12-25",
+      "hit_price": 49543.91
+    },
     {
       "id": "eth-above-1600",
       "asset": "ETH",
@@ -282,24 +302,6 @@
       "note": "Návrat nad prolomenou hladinu 45 000; první odpor 46 000, kde odraz minule skončil",
       "hit_date": "2026-12-18",
       "hit_price": 45642.13
-    },
-    {
-      "id": "btc-below-45000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 45000,
-      "note": "Kulatá opora pod dnešním odrazem; návrat pod ni by znamenal, že 46 000 neudržel (největší long likvidace 45 240)",
-      "hit_date": "2026-12-18",
-      "hit_price": 44876.66
-    },
-    {
-      "id": "btc-above-46000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 46000,
-      "note": "Návrat nad ztracenou 46 000 by byl první znamením odrazu; MA20 je výrazně výš",
-      "hit_date": "2026-12-17",
-      "hit_price": 46176.65
     }
   ]
 }
