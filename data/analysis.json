@@ -1,214 +1,54 @@
 {
  "date": "2026-12-25",
- "slot": "morning",
- "email": "daily",
- "reason": "Pátek ráno, běžný denní email; BTC má dnes čtvrtletní expiraci opcí.",
- "headline": "BTC se drží u 50 000, dnes expirují opce za 9 mld. USD",
- "lede": "Bitcoin se po odrazu drží těsně pod 50 000 a dnes ráno expirují opce za zhruba 9 mld. dolarů, což může přidat výkyvy. Akcie rostly na prodloužení obchodního příměří USA–Čína, dnes jsou burzy zavřené.",
+ "slot": "intraday-11",
+ "email": "breaking",
+ "reason": "Překročené hlídané hladiny: BTC nad 50 000 a ETH nad 1 600 (must_publish).",
+ "headline": "Bitcoin je poprvé za dva týdny nad 50 000, Ethereum nad 1 600",
+ "lede": "Bitcoin dnes dopoledne vystoupil nad 50 000 dolarů a Ethereum nad 1 600. Táhne je vánoční odraz, mírnější napětí ve světě a příliv peněz do bitcoinových fondů.",
  "summary": [
-  "BTC +4,5 % za 24 h, extrémní strach (15 ze 100), dnes expirace opcí.",
-  "S&P 500 +0,7 %, Nasdaq +0,5 %: prodloužené příměří USA–Čína, čipy rostly.",
-  "Výnos 10letých dluhopisů 5,03 %, trhy čekají další zvyšování sazeb Fedu."
+  "BTC 50 288 USD, +4,2 % za 24 h; ETH 1 608 USD, +3,0 %.",
+  "Fondy na bitcoin získaly na Štědrý den 282 mil. USD.",
+  "Trh má pořád extrémní strach (15 ze 100); dnes expirují opce."
  ],
  "points": [
   {
    "asset": "BTC",
-   "title": "Expirace BTC opcí za zhruba 9 mld. USD",
-   "what": "Vánoční expirace na Deribitu je dnes v 9:00 pražského času, celkem asi 9,8 mld. USD, přes více burz až 12 mld. Odhady max pain (58–66 tis. USD) se u zdrojů liší.",
-   "why": "Max pain není cíl ceny, ale kolem vypořádání může kolísání vzrůst.",
-   "impact": "neutrální"
-  },
-  {
-   "asset": "SPX",
-   "title": "Příměří USA–Čína prodlouženo o půl roku",
-   "what": "Ministr financí Bessent oznámil prodloužení obchodního příměří do 10. 7. Wall Street 24. 12. rostla, vedly čipové akcie.",
-   "why": "Menší riziko cel podporuje technologické megacapy.",
+   "title": "BTC poprvé za 2 týdny nad 50 000",
+   "what": "Bitcoin stojí na 50 288 USD (+4,2 % za 24 h, k 13:21 pražského času), Ethereum na 1 608 USD (+3,0 %). Zprávy mluví o vánočním odrazu, ústupu napětí ve světě a levnější ropě.",
+   "why": "Příliv 282 mil. USD do bitcoinových fondů a shorty za 31,6 mil. USD likvidované na OKX přidaly na síle růstu, ale dnešní expirace opcí může kolísání zvýšit.",
    "impact": "pozitivní"
-  },
-  {
-   "asset": "NVDA",
-   "title": "SpaceX údajně koupí čipy Nvidie za 250 mld.",
-   "what": "Podle NYT chce SpaceX v roce 2027 utratit asi 250 mld. USD za produkty Nvidie. Oficiálně to nikdo nepotvrdil.",
-   "why": "Naznačuje silnou poptávku po AI čipech.",
-   "impact": "pozitivní"
-  },
-  {
-   "asset": "Makro",
-   "title": "Trhy čekají další zvyšování sazeb Fedu",
-   "what": "Fed v září sazby zvedl, trhy čekají další dvě zvýšení v roce 2027. Výnos 10letých dluhopisů je 5,03 %.",
-   "why": "Vysoké výnosy tlačí na ocenění akcií i rizikových aktiv.",
-   "impact": "negativní"
   }
  ],
  "forecasts": [
   {
    "asset": "BTC",
    "p_up": 0.37,
-   "p_flat": 0.26,
-   "p_down": 0.37,
-   "reasoning": "Statistika dává 36/27/36. Dnešní expirace opcí za zhruba 9 mld. USD mírně zvyšuje šanci na výkyv, proto o bod uberám z „do ±2 %“.",
-   "invalidation": "Pád pod 48 000 s rostoucími likvidacemi longů by zvedl šanci poklesu.",
-   "highlight": false
-  },
-  {
-   "asset": "SPX",
-   "p_up": 0.21,
-   "p_flat": 0.65,
-   "p_down": 0.14,
-   "reasoning": "Burzy jsou dnes zavřené a VIX 14,8 je klidný, proto beru čísla statistiky beze změny.",
-   "invalidation": "Denní pohyb nad 1,5 % nebo skok VIX by statistiku zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "NDX",
-   "p_up": 0.32,
-   "p_flat": 0.47,
-   "p_down": 0.21,
-   "reasoning": "Bez čerstvého důvodu ponechána statistika; cena je těsně nad 28 000.",
-   "invalidation": "Uzavření pod MA50 (27 655) by zvýšilo šanci poklesu.",
-   "highlight": false
-  },
-  {
-   "asset": "AAPL",
-   "p_up": 0.32,
-   "p_flat": 0.46,
-   "p_down": 0.22,
-   "reasoning": "Žádná událost ani zpráva mimo historická data, držím statistiku.",
-   "invalidation": "Firemní zpráva s pohybem nad 4 % za den.",
-   "highlight": false
-  },
-  {
-   "asset": "NVDA",
-   "p_up": 0.46,
-   "p_flat": 0.21,
-   "p_down": 0.33,
-   "reasoning": "Vysoká rozkolísanost (4,4 % za den) už je ve statistice. Zprávy o SpaceX nejsou oficiálně potvrzené.",
-   "invalidation": "Nová regulace čipů nebo otřes u AI zákazníků.",
+   "p_flat": 0.27,
+   "p_down": 0.36,
+   "reasoning": "Cena je 11 % pod MA50 a trh má extrémní strach, odraz tak může narazit. Držím se statistiky.",
+   "invalidation": "Návrat pod 48 000 by znamenal, že dnešní průraz neudržel.",
    "highlight": true
-  },
-  {
-   "asset": "MSFT",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Bez konkrétního důvodu ponechána statistika (o bod zaokrouhleno).",
-   "invalidation": "Zpráva o výsledcích nebo regulaci s pohybem nad 3 %.",
-   "highlight": false
-  },
-  {
-   "asset": "GOOGL",
-   "p_up": 0.38,
-   "p_flat": 0.34,
-   "p_down": 0.28,
-   "reasoning": "Bez čerstvého důvodu ponechána statistika.",
-   "invalidation": "Právní spor nebo zpráva o AI konkurenci s pohybem nad 4 %.",
-   "highlight": false
-  },
-  {
-   "asset": "AMZN",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Přehřátí podle RSI samo není důvod k odchylce, držím statistiku.",
-   "invalidation": "Prudký pokles pod MA20 po zprávě o spotřebě.",
-   "highlight": false
-  },
-  {
-   "asset": "TSM",
-   "p_up": 0.43,
-   "p_flat": 0.26,
-   "p_down": 0.31,
-   "reasoning": "Bez čerstvého důvodu, rozkolísanost je už započtená.",
-   "invalidation": "Geopolitická zpráva o Tchaj-wanu nebo exportních omezeních.",
-   "highlight": false
-  },
-  {
-   "asset": "AVGO",
-   "p_up": 0.43,
-   "p_flat": 0.24,
-   "p_down": 0.33,
-   "reasoning": "Vysoké RSI (83) samo není podle strategie důvod k odchylce; statistika zůstává.",
-   "invalidation": "Pokles pod MA20 nebo zpráva o zákaznících.",
-   "highlight": true
-  },
-  {
-   "asset": "META",
-   "p_up": 0.38,
-   "p_flat": 0.32,
-   "p_down": 0.3,
-   "reasoning": "Skvělý prosinec je v cenách a RSI není důvod; ponechána statistika.",
-   "invalidation": "Regulace nebo rozpočet na AI s pohybem nad 4 %.",
-   "highlight": false
-  },
-  {
-   "asset": "TSLA",
-   "p_up": 0.4,
-   "p_flat": 0.23,
-   "p_down": 0.37,
-   "reasoning": "Bez konkrétní zprávy, rozkolísanost je už ve statistice.",
-   "invalidation": "Dodávky nebo regulace s pohybem nad 5 %.",
-   "highlight": false
-  },
-  {
-   "asset": "BRK.B",
-   "p_up": 0.2,
-   "p_flat": 0.66,
-   "p_down": 0.14,
-   "reasoning": "Nízká rozkolísanost (0,9 % za den), bez důvodu k odchylce.",
-   "invalidation": "Pohyb nad 2 % za den by znamenal podhodnocenou rozkolísanost.",
-   "highlight": false
   },
   {
    "asset": "ETH",
    "p_up": 0.38,
-   "p_flat": 0.23,
-   "p_down": 0.39,
-   "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku.",
-   "invalidation": "Pád pod 1 500 s rostoucími likvidacemi.",
-   "highlight": false
-  },
-  {
-   "asset": "SOL",
-   "p_up": 0.38,
-   "p_flat": 0.19,
-   "p_down": 0.43,
-   "reasoning": "Bez samostatného důvodu ponechána statistika.",
-   "invalidation": "Pokles BTC pod 48 000 by táhl SOL níž.",
-   "highlight": false
-  },
-  {
-   "asset": "ADA",
-   "p_up": 0.34,
-   "p_flat": 0.18,
-   "p_down": 0.48,
-   "reasoning": "Bez samostatného důvodu ponechána statistika; pokles je nejpravděpodobnější z celé sestavy.",
-   "invalidation": "Odraz BTC nad 50 000 by šanci poklesu snížil.",
-   "highlight": false
+   "p_flat": 0.24,
+   "p_down": 0.38,
+   "reasoning": "Odpor je u MA50 1 663 a 30denního maxima 1 688. Bez zvláštního důvodu zůstávám u statistiky.",
+   "invalidation": "Návrat pod 1 500 by odraz zpochybnil.",
+   "highlight": true
   }
  ],
  "event_forecasts": [],
  "event_results": [],
  "watch_next": [
-  "BTC kolem expirace opcí (9:00 a 16:00 pražského času)",
-  "BTC nad 50 000 nebo zpět pod 48 000",
-  "Návrat burz v pondělí po svátcích"
+  "Cena BTC kolem hladiny 50 000 po expiraci opcí",
+  "ETH u odporu 1 663–1 688"
  ],
  "sources": [
   {
-   "title": "Chip stocks rebound to lift Wall Street before Christmas",
-   "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
-  },
-  {
-   "title": "Bitcoin Options: About $12 Billion Expires on Christmas Day at 08:00 UTC",
-   "url": "https://financefeeds.com/bitcoin-options-about-12-billion-expires-on-christmas-day-at-0800-utc/"
-  },
-  {
-   "title": "SpaceX Reportedly Plans to Buy $250 Billion Worth of Nvidia AI Chips in 2027",
-   "url": "https://www.gadgetreview.com/spacex-reportedly-plans-to-buy-250-billion-worth-of-nvidia-ai-chips-in-2027"
-  },
-  {
-   "title": "Fed Hike Raises HELOC Costs While Mortgage Rates Stay Near 7%",
-   "url": "https://nationalmortgageprofessional.com/news/fed-hike-raises-heloc-costs-while-mortgage-rates-stay-near-7"
+   "title": "CoinDesk: Bitcoin zooms above $50,000 in Christmas rally",
+   "url": "https://www.coindesk.com"
   }
  ]
 }
