@@ -1,42 +1,43 @@
 {
-  "generated": "2026-12-24T06:26+00:00",
+  "generated": "2026-12-25T06:25+00:00",
   "kind": "daily",
   "slot": "morning",
-  "reason": "Čtvrtek ráno (všední den) a zítra expirace BTC opcí a futures, kterou kontext označuje jako spouštěč.",
-  "headline": "BTC před vánoční expirací opcí za ~9 mld. USD, trhy čekají zvýšení sazeb",
+  "reason": "Pátek ráno, běžný denní email; BTC má dnes čtvrtletní expiraci opcí.",
+  "headline": "BTC se drží u 50 000, dnes expirují opce za 9 mld. USD",
+  "lede": "Bitcoin se po odrazu drží těsně pod 50 000 a dnes ráno expirují opce za zhruba 9 mld. dolarů, což může přidat výkyvy. Akcie rostly na prodloužení obchodního příměří USA–Čína, dnes jsou burzy zavřené.",
   "summary": [
-    "BTC 47 812 USD (+1,3 % za 24 h); zítra expirace opcí za zhruba 9–10 mld. USD.",
-    "S&P 500 7 378 (+0,8 %), Nasdaq 100 27 865 (+1,2 %); Dow poprvé nad 50 000.",
-    "Výnos 10letých dluhopisů 5,03 %, trh čeká v lednu další zvýšení sazeb Fedu."
+    "BTC +4,5 % za 24 h, extrémní strach (15 ze 100), dnes expirace opcí.",
+    "S&P 500 +0,7 %, Nasdaq +0,5 %: prodloužené příměří USA–Čína, čipy rostly.",
+    "Výnos 10letých dluhopisů 5,03 %, trhy čekají další zvyšování sazeb Fedu."
   ],
   "points": [
     {
       "asset": "BTC",
-      "title": "Opce za 9–10 mld. USD expirují zítra",
-      "what": "Čtvrtletní expirace BTC opcí a futures je 25. 12. (Deribit 9:00, CME 16:00 pražského času). Převažují put opce, tedy zajištění proti poklesu.",
-      "why": "Při svátečním nízkém objemu expirace zvyšuje kolísání kolem hlavních strike hladin.",
+      "title": "Expirace BTC opcí za zhruba 9 mld. USD",
+      "what": "Vánoční expirace na Deribitu je dnes v 9:00 pražského času, celkem asi 9,8 mld. USD, přes více burz až 12 mld. Odhady max pain (58–66 tis. USD) se u zdrojů liší.",
+      "why": "Max pain není cíl ceny, ale kolem vypořádání může kolísání vzrůst.",
       "impact": "neutrální"
     },
     {
-      "asset": "BTC",
-      "title": "Sázky na zvýšení sazeb brzdí bitcoin",
-      "what": "Core PCE vyšla 3,4 % meziročně a trh počítá s lednovým zvýšením sazeb. Index strachu a chamtivosti je na 13 ze 100, tedy extrémní strach.",
-      "why": "Vyšší sazby a výnosy (5,03 %) snižují chuť k riziku.",
-      "impact": "negativní"
+      "asset": "SPX",
+      "title": "Příměří USA–Čína prodlouženo o půl roku",
+      "what": "Ministr financí Bessent oznámil prodloužení obchodního příměří do 10. 7. Wall Street 24. 12. rostla, vedly čipové akcie.",
+      "why": "Menší riziko cel podporuje technologické megacapy.",
+      "impact": "pozitivní"
     },
     {
       "asset": "NVDA",
-      "title": "Nvidia: čínské čipy a vyšetřování",
-      "what": "Titulky mluví o vyšetřování kolem vedení kvůli čipům v Číně a omezení exportu. Akcie přesto včera vzrostla o 4,4 % na 140,81 USD (uzávěrka 23. 12.).",
-      "why": "Regulatorní riziko zvyšuje šanci na prudký pohyb, odraz od minima 119 USD je však silný.",
-      "impact": "negativní"
+      "title": "SpaceX údajně koupí čipy Nvidie za 250 mld.",
+      "what": "Podle NYT chce SpaceX v roce 2027 utratit asi 250 mld. USD za produkty Nvidie. Oficiálně to nikdo nepotvrdil.",
+      "why": "Naznačuje silnou poptávku po AI čipech.",
+      "impact": "pozitivní"
     },
     {
-      "asset": "SPX",
-      "title": "Wall Street roste, inflace budí opatrnost",
-      "what": "Akcie zavřely výš díky technologiím a poklesu ropy, Dow poprvé přes 50 000. Obchodní příměří USA–Čína bylo prodlouženo.",
-      "why": "Rally táhnou technologie, sázky na sazby ale drží trh opatrný.",
-      "impact": "pozitivní"
+      "asset": "Makro",
+      "title": "Trhy čekají další zvyšování sazeb Fedu",
+      "what": "Fed v září sazby zvedl, trhy čekají další dvě zvýšení v roce 2027. Výnos 10letých dluhopisů je 5,03 %.",
+      "why": "Vysoké výnosy tlačí na ocenění akcií i rizikových aktiv.",
+      "impact": "negativní"
     }
   ],
   "forecasts": [
@@ -45,227 +46,247 @@
       "p_up": 0.37,
       "p_flat": 0.26,
       "p_down": 0.37,
-      "reasoning": "Statistika je vyrovnaná. Zítřejší expirace opcí za zhruba 9–10 mld. USD při svátečním nízkém objemu zvyšuje šanci na velký pohyb oběma směry, proto beru 2 body z „do ±2 %“.",
-      "invalidation": "Pokles pod 44 000 nebo zavření nad 50 000 by znamenalo, že expirace rozhodla směr.",
+      "reasoning": "Statistika dává 36/27/36. Dnešní expirace opcí za zhruba 9 mld. USD mírně zvyšuje šanci na výkyv, proto o bod uberám z „do ±2 %“.",
+      "invalidation": "Pád pod 48 000 s rostoucími likvidacemi longů by zvedl šanci poklesu.",
       "highlight": false,
       "direction": "up",
       "probability": 0.37,
-      "range_low_pct": -9.6,
-      "range_high_pct": 12.9
+      "range_low_pct": -9.9,
+      "range_high_pct": 13.2,
+      "price_at": 49685.27
     },
     {
       "asset": "SPX",
-      "p_up": 0.22,
-      "p_flat": 0.63,
-      "p_down": 0.15,
-      "reasoning": "Držím se statistiky (65 % do ±2 %), jen o bod níž: sázky na zvýšení sazeb v lednu a výnos 5,03 % dělají klid křehčí.",
-      "invalidation": "Zavření pod 7 000 nebo nad 7 500 do týdne.",
+      "p_up": 0.21,
+      "p_flat": 0.65,
+      "p_down": 0.14,
+      "reasoning": "Burzy jsou dnes zavřené a VIX 14,8 je klidný, proto beru čísla statistiky beze změny.",
+      "invalidation": "Denní pohyb nad 1,5 % nebo skok VIX by statistiku zpochybnil.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.63,
+      "probability": 0.65,
       "range_low_pct": -3.2,
-      "range_high_pct": 3.6
+      "range_high_pct": 3.5,
+      "price_at": 7430.93
     },
     {
       "asset": "NDX",
-      "p_up": 0.33,
-      "p_flat": 0.44,
-      "p_down": 0.23,
-      "reasoning": "Prakticky statistika, bez zvláštního důvodu k odchylce.",
-      "invalidation": "Zavření pod 27 000 nebo nad 28 000.",
+      "p_up": 0.32,
+      "p_flat": 0.47,
+      "p_down": 0.21,
+      "reasoning": "Bez čerstvého důvodu ponechána statistika; cena je těsně nad 28 000.",
+      "invalidation": "Uzavření pod MA50 (27 655) by zvýšilo šanci poklesu.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.44,
+      "probability": 0.47,
       "range_low_pct": -4.7,
-      "range_high_pct": 5.6
+      "range_high_pct": 5.5,
+      "price_at": 28003.512
     },
     {
       "asset": "AAPL",
       "p_up": 0.32,
-      "p_flat": 0.45,
-      "p_down": 0.23,
-      "reasoning": "Statistika bez odchylky, o bod do ocasů kvůli svátečnímu řídkému obchodu.",
-      "invalidation": "Pohyb mimo ±2 % (cena mimo 335–349).",
+      "p_flat": 0.46,
+      "p_down": 0.22,
+      "reasoning": "Žádná událost ani zpráva mimo historická data, držím statistiku.",
+      "invalidation": "Firemní zpráva s pohybem nad 4 % za den.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.45,
+      "probability": 0.46,
       "range_low_pct": -3.6,
-      "range_high_pct": 4.2
+      "range_high_pct": 4.2,
+      "price_at": 345.67
     },
     {
       "asset": "NVDA",
-      "p_up": 0.44,
-      "p_flat": 0.19,
-      "p_down": 0.37,
-      "reasoning": "Čerstvé zprávy mimo ceny: vyšetřování kolem vedení a čipová omezení vůči Číně zvyšují riziko poklesu, proto +4 body k poklesu. Odraz o 14 % za týden ale drží růst jako nejpravděpodobnější.",
-      "invalidation": "Zavření nad 150 by oslabilo riziko poklesu, pod 130 by ho potvrdilo.",
+      "p_up": 0.46,
+      "p_flat": 0.21,
+      "p_down": 0.33,
+      "reasoning": "Vysoká rozkolísanost (4,4 % za den) už je ve statistice. Zprávy o SpaceX nejsou oficiálně potvrzené.",
+      "invalidation": "Nová regulace čipů nebo otřes u AI zákazníků.",
       "highlight": true,
       "direction": "up",
-      "probability": 0.44,
-      "range_low_pct": -11.9,
-      "range_high_pct": 14.7
+      "probability": 0.46,
+      "range_low_pct": -11.6,
+      "range_high_pct": 14.3,
+      "price_at": 141.83
     },
     {
       "asset": "MSFT",
       "p_up": 0.34,
-      "p_flat": 0.38,
-      "p_down": 0.28,
-      "reasoning": "Statistika bez zásadní odchylky.",
-      "invalidation": "Zavření mimo 450–470.",
+      "p_flat": 0.4,
+      "p_down": 0.26,
+      "reasoning": "Bez konkrétního důvodu ponechána statistika (o bod zaokrouhleno).",
+      "invalidation": "Zpráva o výsledcích nebo regulaci s pohybem nad 3 %.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.38,
-      "range_low_pct": -5.4,
-      "range_high_pct": 6.1
+      "probability": 0.4,
+      "range_low_pct": -5.3,
+      "range_high_pct": 6.1,
+      "price_at": 466.63
     },
     {
       "asset": "GOOGL",
       "p_up": 0.38,
-      "p_flat": 0.33,
-      "p_down": 0.29,
-      "reasoning": "Statistika bez zásadní odchylky.",
-      "invalidation": "Pohyb mimo ±2 % (cena mimo 284–295).",
+      "p_flat": 0.34,
+      "p_down": 0.28,
+      "reasoning": "Bez čerstvého důvodu ponechána statistika.",
+      "invalidation": "Právní spor nebo zpráva o AI konkurenci s pohybem nad 4 %.",
       "highlight": false,
       "direction": "up",
       "probability": 0.38,
-      "range_low_pct": -6.3,
-      "range_high_pct": 7.3
+      "range_low_pct": -6.2,
+      "range_high_pct": 7.2,
+      "price_at": 292.91
     },
     {
       "asset": "AMZN",
-      "p_up": 0.35,
-      "p_flat": 0.38,
-      "p_down": 0.27,
-      "reasoning": "Statistika bez zásadní odchylky.",
-      "invalidation": "Zavření mimo 268–279.",
+      "p_up": 0.34,
+      "p_flat": 0.4,
+      "p_down": 0.26,
+      "reasoning": "Přehřátí podle RSI samo není důvod k odchylce, držím statistiku.",
+      "invalidation": "Prudký pokles pod MA20 po zprávě o spotřebě.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.38,
-      "range_low_pct": -5.3,
-      "range_high_pct": 6.4
+      "probability": 0.4,
+      "range_low_pct": -5.2,
+      "range_high_pct": 6.3,
+      "price_at": 274.21
     },
     {
       "asset": "TSM",
       "p_up": 0.43,
-      "p_flat": 0.24,
-      "p_down": 0.33,
-      "reasoning": "Statistika, o 2 body víc k poklesu: napjaté vztahy USA–Čína kolem čipových exportů zvyšují riziko.",
-      "invalidation": "Zavření pod 340 nebo nad 357.",
+      "p_flat": 0.26,
+      "p_down": 0.31,
+      "reasoning": "Bez čerstvého důvodu, rozkolísanost je už započtená.",
+      "invalidation": "Geopolitická zpráva o Tchaj-wanu nebo exportních omezeních.",
       "highlight": false,
       "direction": "up",
       "probability": 0.43,
-      "range_low_pct": -8.7,
-      "range_high_pct": 10.9
+      "range_low_pct": -8.5,
+      "range_high_pct": 10.7,
+      "price_at": 348.11
     },
     {
       "asset": "AVGO",
       "p_up": 0.43,
       "p_flat": 0.24,
       "p_down": 0.33,
-      "reasoning": "Statistika, stejný posun jako TSM kvůli čipovým exportům. Momentum +33 % důvodem není.",
-      "invalidation": "Silný pohyb po novinkách o čipových exportech.",
+      "reasoning": "Vysoké RSI (83) samo není podle strategie důvod k odchylce; statistika zůstává.",
+      "invalidation": "Pokles pod MA20 nebo zpráva o zákaznících.",
       "highlight": true,
       "direction": "up",
       "probability": 0.43,
-      "range_low_pct": -8.9,
-      "range_high_pct": 11.0
+      "range_low_pct": -8.7,
+      "range_high_pct": 10.8,
+      "price_at": 398.38
     },
     {
       "asset": "META",
       "p_up": 0.38,
-      "p_flat": 0.31,
-      "p_down": 0.31,
-      "reasoning": "Statistika bez odchylky. RSI 77 jako důvod nepoužívám, zpětný test ho vyvrátil.",
-      "invalidation": "Zavření mimo 715–745.",
+      "p_flat": 0.32,
+      "p_down": 0.3,
+      "reasoning": "Skvělý prosinec je v cenách a RSI není důvod; ponechána statistika.",
+      "invalidation": "Regulace nebo rozpočet na AI s pohybem nad 4 %.",
       "highlight": false,
       "direction": "up",
       "probability": 0.38,
-      "range_low_pct": -6.7,
-      "range_high_pct": 7.7
+      "range_low_pct": -6.6,
+      "range_high_pct": 7.6,
+      "price_at": 736.89
     },
     {
       "asset": "TSLA",
       "p_up": 0.4,
       "p_flat": 0.23,
       "p_down": 0.37,
-      "reasoning": "Statistika, jen srovnaný součet.",
-      "invalidation": "Zavření mimo 386–402.",
+      "reasoning": "Bez konkrétní zprávy, rozkolísanost je už ve statistice.",
+      "invalidation": "Dodávky nebo regulace s pohybem nad 5 %.",
       "highlight": false,
       "direction": "up",
       "probability": 0.4,
-      "range_low_pct": -8.6,
-      "range_high_pct": 10.4
+      "range_low_pct": -8.5,
+      "range_high_pct": 10.2,
+      "price_at": 393.52
     },
     {
       "asset": "BRK.B",
-      "p_up": 0.21,
-      "p_flat": 0.65,
+      "p_up": 0.2,
+      "p_flat": 0.66,
       "p_down": 0.14,
-      "reasoning": "Statistika (65 % do ±2 %), jen o bod níž, ať se nezvyšuje jistota nad vyhodnocenou kalibraci.",
-      "invalidation": "Pokles pod 571 nebo růst nad 600.",
+      "reasoning": "Nízká rozkolísanost (0,9 % za den), bez důvodu k odchylce.",
+      "invalidation": "Pohyb nad 2 % za den by znamenal podhodnocenou rozkolísanost.",
       "highlight": false,
       "direction": "flat",
-      "probability": 0.65,
-      "range_low_pct": -2.4,
-      "range_high_pct": 3.0
+      "probability": 0.66,
+      "range_low_pct": -2.3,
+      "range_high_pct": 3.0,
+      "price_at": 587.84
     },
     {
       "asset": "ETH",
-      "p_up": 0.39,
-      "p_flat": 0.21,
-      "p_down": 0.4,
-      "reasoning": "Expirace opcí na BTC přenáší rozptyl i na ETH, proto 2 body z „do ±2 %“ rozděleny na obě strany.",
-      "invalidation": "Zavření pod 1 400 nebo nad 1 700.",
+      "p_up": 0.38,
+      "p_flat": 0.23,
+      "p_down": 0.39,
+      "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku.",
+      "invalidation": "Pád pod 1 500 s rostoucími likvidacemi.",
       "highlight": false,
       "direction": "down",
-      "probability": 0.4,
+      "probability": 0.39,
       "range_low_pct": -10.5,
-      "range_high_pct": 12.3
+      "range_high_pct": 12.2,
+      "price_at": 1570.96
     },
     {
       "asset": "SOL",
       "p_up": 0.38,
-      "p_flat": 0.18,
-      "p_down": 0.44,
-      "reasoning": "Statistika, o bod z „do ±2 %“ k poklesu kvůli expiraci a výnosům 5 %. Extrémní strach je jen protiargument, směr neměním.",
-      "invalidation": "Zavření pod 54,15 potvrdí pokles, nad 65 ho vyvrátí.",
+      "p_flat": 0.19,
+      "p_down": 0.43,
+      "reasoning": "Bez samostatného důvodu ponechána statistika.",
+      "invalidation": "Pokles BTC pod 48 000 by táhl SOL níž.",
       "highlight": false,
       "direction": "down",
-      "probability": 0.44,
+      "probability": 0.43,
       "range_low_pct": -9.9,
-      "range_high_pct": 14.3
+      "range_high_pct": 14.4,
+      "price_at": 61.64
     },
     {
       "asset": "ADA",
       "p_up": 0.34,
-      "p_flat": 0.17,
-      "p_down": 0.49,
-      "reasoning": "Statistika bez zásadní odchylky: pokles zůstává nejpravděpodobnější, ale kalibrace nad 45 % je slabá, takže nejde výš.",
-      "invalidation": "Zavření nad 0,1484 vyvrátí pokles.",
+      "p_flat": 0.18,
+      "p_down": 0.48,
+      "reasoning": "Bez samostatného důvodu ponechána statistika; pokles je nejpravděpodobnější z celé sestavy.",
+      "invalidation": "Odraz BTC nad 50 000 by šanci poklesu snížil.",
       "highlight": false,
       "direction": "down",
-      "probability": 0.49,
+      "probability": 0.48,
       "range_low_pct": -10.5,
-      "range_high_pct": 13.2
+      "range_high_pct": 13.2,
+      "price_at": 0.13227
     }
   ],
   "watch_next": [
-    "Expirace BTC opcí a futures 25. 12.",
-    "Hladina BTC 48 000 nahoru a 44 000 dolů",
-    "Zprávy o čipových exportech do Číny"
+    "BTC kolem expirace opcí (9:00 a 16:00 pražského času)",
+    "BTC nad 50 000 nebo zpět pod 48 000",
+    "Návrat burz v pondělí po svátcích"
   ],
   "sources": [
     {
-      "title": "Core PCE listopad 2026, HDP Q3",
-      "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+      "title": "Chip stocks rebound to lift Wall Street before Christmas",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
     },
     {
-      "title": "BTC expirace opcí",
-      "url": "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/"
+      "title": "Bitcoin Options: About $12 Billion Expires on Christmas Day at 08:00 UTC",
+      "url": "https://financefeeds.com/bitcoin-options-about-12-billion-expires-on-christmas-day-at-0800-utc/"
     },
     {
-      "title": "Core PCE a sázky na zvýšení sazeb",
-      "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"
+      "title": "SpaceX Reportedly Plans to Buy $250 Billion Worth of Nvidia AI Chips in 2027",
+      "url": "https://www.gadgetreview.com/spacex-reportedly-plans-to-buy-250-billion-worth-of-nvidia-ai-chips-in-2027"
+    },
+    {
+      "title": "Fed Hike Raises HELOC Costs While Mortgage Rates Stay Near 7%",
+      "url": "https://nationalmortgageprofessional.com/news/fed-hike-raises-heloc-costs-while-mortgage-rates-stay-near-7"
     }
   ],
   "strategy_changes": []

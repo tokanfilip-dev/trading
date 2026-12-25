@@ -175,13 +175,13 @@
     "alert:btc-above-48000:2026-12-24",
     "alert:NDX:28000:2026-12-24",
     "BTC:2026-12-24",
-    "move:BTC:2026-12-24:up"
+    "move:BTC:2026-12-24:up",
+    "ev:btc-qexp-2026-12-25:0"
   ],
-  "last_sent": "2026-12-24",
+  "last_sent": "2026-12-25",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-14-intraday-19",
     "2026-12-15-morning",
     "2026-12-15-intraday-13",
     "2026-12-15-intraday-19",
@@ -210,15 +210,10 @@
     "2026-12-24-morning",
     "2026-12-24-intraday-09",
     "2026-12-24-intraday-15",
-    "2026-12-24-intraday-17"
+    "2026-12-24-intraday-17",
+    "2026-12-25-morning"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-04",
-      "slot": "intraday-17",
-      "kind": "breaking",
-      "headline": "Microsoft -3,2 % na 452,03 USD, na minimu 30 dní"
-    },
     {
       "date": "2026-12-04",
       "slot": "intraday-19",
@@ -572,6 +567,12 @@
       "slot": "intraday-17",
       "kind": "breaking",
       "headline": "Bitcoin zkouší hranici 50 000 USD, shorty se zavírají"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "BTC se drží u 50 000, dnes expirují opce za 9 mld. USD"
     }
   ],
   "morning_prices": {
