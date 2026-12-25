@@ -1,5 +1,54 @@
 [
   {
+    "generated": "2026-12-25T11:24+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin je poprvé za dva týdny nad 50 000, Ethereum nad 1 600",
+    "summary": [
+      "BTC 50 288 USD, +4,2 % za 24 h; ETH 1 608 USD, +3,0 %.",
+      "Fondy na bitcoin získaly na Štědrý den 282 mil. USD.",
+      "Trh má pořád extrémní strach (15 ze 100); dnes expirují opce."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "BTC poprvé za 2 týdny nad 50 000",
+        "what": "Bitcoin stojí na 50 288 USD (+4,2 % za 24 h, k 13:21 pražského času), Ethereum na 1 608 USD (+3,0 %). Zprávy mluví o vánočním odrazu, ústupu napětí ve světě a levnější ropě.",
+        "why": "Příliv 282 mil. USD do bitcoinových fondů a shorty za 31,6 mil. USD likvidované na OKX přidaly na síle růstu, ale dnešní expirace opcí může kolísání zvýšit.",
+        "impact": "pozitivní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "p_up": 0.37,
+        "p_flat": 0.27,
+        "p_down": 0.36,
+        "reasoning": "Cena je 11 % pod MA50 a trh má extrémní strach, odraz tak může narazit. Držím se statistiky.",
+        "invalidation": "Návrat pod 48 000 by znamenal, že dnešní průraz neudržel.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.37,
+        "range_low_pct": -9.6,
+        "range_high_pct": 12.9,
+        "price_at": 50287.69
+      },
+      {
+        "asset": "ETH",
+        "p_up": 0.38,
+        "p_flat": 0.24,
+        "p_down": 0.38,
+        "reasoning": "Odpor je u MA50 1 663 a 30denního maxima 1 688. Bez zvláštního důvodu zůstávám u statistiky.",
+        "invalidation": "Návrat pod 1 500 by odraz zpochybnil.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.38,
+        "range_low_pct": -10.3,
+        "range_high_pct": 12.0,
+        "price_at": 1608.36
+      }
+    ]
+  },
+  {
     "generated": "2026-12-25T06:25+00:00",
     "kind": "daily",
     "headline": "BTC se drží u 50 000, dnes expirují opce za 9 mld. USD",

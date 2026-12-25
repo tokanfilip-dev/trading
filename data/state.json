@@ -176,13 +176,14 @@
     "alert:NDX:28000:2026-12-24",
     "BTC:2026-12-24",
     "move:BTC:2026-12-24:up",
-    "ev:btc-qexp-2026-12-25:0"
+    "ev:btc-qexp-2026-12-25:0",
+    "alert:BTC:50000:2026-12-25",
+    "alert:ETH:1600:2026-12-25"
   ],
   "last_sent": "2026-12-25",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-15-morning",
     "2026-12-15-intraday-13",
     "2026-12-15-intraday-19",
     "2026-12-16-morning",
@@ -211,15 +212,10 @@
     "2026-12-24-intraday-09",
     "2026-12-24-intraday-15",
     "2026-12-24-intraday-17",
-    "2026-12-25-morning"
+    "2026-12-25-morning",
+    "2026-12-25-intraday-11"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-04",
-      "slot": "intraday-19",
-      "kind": "breaking",
-      "headline": "Bitcoin pod 50 000 USD: 49 384, nové minimum za 90 dní"
-    },
     {
       "date": "2026-12-05",
       "slot": "morning",
@@ -573,6 +569,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "BTC se drží u 50 000, dnes expirují opce za 9 mld. USD"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "intraday-11",
+      "kind": "breaking",
+      "headline": "Bitcoin je poprvé za dva týdny nad 50 000, Ethereum nad 1 600"
     }
   ],
   "morning_prices": {
