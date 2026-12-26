@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T06:21+00:00",
+  "updated": "2026-12-26T09:21+00:00",
   "prices": {
     "BTC": {
-      "price": 48935.83,
-      "d1": -1.56,
+      "price": 49089.12,
+      "d1": -2.49,
       "date": "2026-12-26"
     },
     "SPX": {
@@ -67,29 +67,29 @@
       "date": "2026-12-24"
     },
     "ETH": {
-      "price": 1558.55,
-      "d1": -0.88,
+      "price": 1567.51,
+      "d1": -1.77,
       "date": "2026-12-26"
     },
     "SOL": {
-      "price": 59.85,
-      "d1": -2.94,
+      "price": 60.0,
+      "d1": -3.27,
       "date": "2026-12-26"
     },
     "ADA": {
-      "price": 0.12797,
-      "d1": -2.79,
+      "price": 0.12737,
+      "d1": -4.36,
       "date": "2026-12-26"
     }
   },
   "tech": {
     "BTC": {
-      "vs_ma20": 4.5,
-      "vs_ma50": -13.5,
-      "vs_ma200": -28.5,
-      "mom20": 13.7,
-      "rsi": 56.0,
-      "vol": 3.8,
+      "vs_ma20": 4.4,
+      "vs_ma50": -12.5,
+      "vs_ma200": -28.2,
+      "mom20": 5.8,
+      "rsi": 55.0,
+      "vol": 3.4,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SPX": {
@@ -202,48 +202,48 @@
     },
     "ETH": {
       "vs_ma20": 5.7,
-      "vs_ma50": -6.2,
-      "vs_ma200": -23.4,
-      "mom20": 17.4,
+      "vs_ma50": -5.0,
+      "vs_ma200": -23.0,
+      "mom20": 9.5,
       "rsi": 60.0,
-      "vol": 3.6,
+      "vol": 3.2,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SOL": {
-      "vs_ma20": 2.4,
-      "vs_ma50": -11.7,
-      "vs_ma200": -29.5,
-      "mom20": 5.9,
+      "vs_ma20": 2.6,
+      "vs_ma50": -10.7,
+      "vs_ma200": -29.4,
+      "mom20": -2.1,
       "rsi": 57.0,
-      "vol": 3.7,
-      "state": "pod MA50, momentum ↑, RSI 30–70"
+      "vol": 3.1,
+      "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "ADA": {
-      "vs_ma20": 0.8,
-      "vs_ma50": -10.4,
-      "vs_ma200": -30.2,
-      "mom20": 4.8,
-      "rsi": 53.0,
-      "vol": 3.2,
-      "state": "pod MA50, momentum ↑, RSI 30–70"
+      "vs_ma20": 0.3,
+      "vs_ma50": -10.2,
+      "vs_ma200": -30.5,
+      "mom20": -1.4,
+      "rsi": 54.0,
+      "vol": 2.9,
+      "state": "pod MA50, momentum ↓, RSI 30–70"
     }
   },
   "base_rates": {
     "BTC": {
       "condition": "běžná rozkolísanost",
-      "n": 3585,
+      "n": 3586,
       "horizon": 7,
-      "up": 0.364,
-      "flat": 0.276,
-      "down": 0.36,
+      "up": 0.363,
+      "flat": 0.278,
+      "down": 0.359,
       "all": {
         "up": 0.31,
         "flat": 0.31,
         "down": 0.37
       },
       "median_move": 0.5,
-      "low": -9.5,
-      "high": 12.8,
+      "low": -9.4,
+      "high": 12.6,
       "baseline": "up",
       "baseline_p": 0.36
     },
@@ -465,55 +465,55 @@
     },
     "ETH": {
       "condition": "běžná rozkolísanost",
-      "n": 3267,
+      "n": 3268,
       "horizon": 7,
-      "up": 0.379,
-      "flat": 0.228,
-      "down": 0.393,
+      "up": 0.378,
+      "flat": 0.23,
+      "down": 0.392,
       "all": {
         "up": 0.36,
         "flat": 0.23,
         "down": 0.41
       },
       "median_move": 0.1,
-      "low": -10.2,
-      "high": 11.9,
+      "low": -10.0,
+      "high": 11.7,
       "baseline": "down",
       "baseline_p": 0.39
     },
     "SOL": {
       "condition": "klidnější než obvykle",
-      "n": 2384,
+      "n": 2385,
       "horizon": 7,
-      "up": 0.383,
-      "flat": 0.19,
-      "down": 0.427,
+      "up": 0.382,
+      "flat": 0.193,
+      "down": 0.425,
       "all": {
         "up": 0.36,
         "flat": 0.19,
-        "down": 0.46
+        "down": 0.45
       },
-      "median_move": -0.0,
-      "low": -9.7,
-      "high": 14.1,
+      "median_move": -0.1,
+      "low": -9.5,
+      "high": 13.9,
       "baseline": "down",
-      "baseline_p": 0.43
+      "baseline_p": 0.42
     },
     "ADA": {
       "condition": "klidnější než obvykle",
-      "n": 3267,
+      "n": 3268,
       "horizon": 7,
-      "up": 0.338,
-      "flat": 0.181,
-      "down": 0.481,
+      "up": 0.337,
+      "flat": 0.184,
+      "down": 0.479,
       "all": {
         "up": 0.32,
         "flat": 0.15,
         "down": 0.53
       },
       "median_move": -1.0,
-      "low": -10.4,
-      "high": 13.0,
+      "low": -10.2,
+      "high": 12.8,
       "baseline": "down",
       "baseline_p": 0.48
     }
