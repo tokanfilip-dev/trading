@@ -6,16 +6,14 @@
       "asset": "BTC",
       "dir": "above",
       "price": 52500,
-      "note": "Další hladina po prolomení 50 000 (2026-12-25)",
-      "auto": true
+      "note": "Mezistupeň nad 50 000 před MA50 56 586 a 30denním maximem 60 495"
     },
     {
       "id": "btc-above-50000",
       "asset": "BTC",
       "dir": "above",
       "price": 50000,
-      "note": "Návrat nad prolomenou hladinu 50 000",
-      "auto": true
+      "note": "Kulatý odpor; 24h maximum 50 681, dnešní dotek neudržel"
     },
     {
       "id": "btc-below-48000",
@@ -78,16 +76,14 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1700,
-      "note": "Další hladina po prolomení 1 600 (2026-12-25)",
-      "auto": true
+      "note": "Odpor u 30denního maxima 1 688 a MA50 1 662"
     },
     {
       "id": "eth-above-1600",
       "asset": "ETH",
       "dir": "above",
       "price": 1600,
-      "note": "Návrat nad prolomenou hladinu 1 600",
-      "auto": true
+      "note": "Kulatý odpor těsně nad cenou 1 559; první test po odrazu"
     },
     {
       "id": "eth-below-1500",

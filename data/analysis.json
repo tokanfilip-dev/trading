@@ -1,54 +1,168 @@
 {
- "date": "2026-12-25",
- "slot": "intraday-11",
- "email": "breaking",
- "reason": "Překročené hlídané hladiny: BTC nad 50 000 a ETH nad 1 600 (must_publish).",
- "headline": "Bitcoin je poprvé za dva týdny nad 50 000, Ethereum nad 1 600",
- "lede": "Bitcoin dnes dopoledne vystoupil nad 50 000 dolarů a Ethereum nad 1 600. Táhne je vánoční odraz, mírnější napětí ve světě a příliv peněz do bitcoinových fondů.",
+ "date": "2026-12-26",
+ "slot": "morning",
+ "email": "none",
+ "reason": "Víkend: BTC za 24 h jen −1,6 %, likvidace $25 M a žádná zásadní zpráva, takže email nemá smysl.",
+ "headline": "Bitcoin drží u 49 000, trh je po svátcích klidný",
+ "lede": "Bitcoin se po dotyku 50 000 vrací k 49 000 a index strachu je stále extrémní. Akciové indexy zakončily zkrácený svátečním týden výš a nic zásadního se nečeká.",
  "summary": [
-  "BTC 50 288 USD, +4,2 % za 24 h; ETH 1 608 USD, +3,0 %.",
-  "Fondy na bitcoin získaly na Štědrý den 282 mil. USD.",
-  "Trh má pořád extrémní strach (15 ze 100); dnes expirují opce."
+  "BTC 48 936 USD (−1,6 % za 24 h), dotkl se 50 000; likvidace jen $25 M.",
+  "S&P 500 +0,7 % na 7 431, Nasdaq 100 +0,5 % na 28 004 (24. 12.).",
+  "V příštích 48 h žádný důležitý americký údaj; 2. 1. dodávky Tesly."
  ],
- "points": [
-  {
-   "asset": "BTC",
-   "title": "BTC poprvé za 2 týdny nad 50 000",
-   "what": "Bitcoin stojí na 50 288 USD (+4,2 % za 24 h, k 13:21 pražského času), Ethereum na 1 608 USD (+3,0 %). Zprávy mluví o vánočním odrazu, ústupu napětí ve světě a levnější ropě.",
-   "why": "Příliv 282 mil. USD do bitcoinových fondů a shorty za 31,6 mil. USD likvidované na OKX přidaly na síle růstu, ale dnešní expirace opcí může kolísání zvýšit.",
-   "impact": "pozitivní"
-  }
- ],
+ "points": [],
  "forecasts": [
   {
    "asset": "BTC",
-   "p_up": 0.37,
-   "p_flat": 0.27,
+   "p_up": 0.364,
+   "p_flat": 0.276,
    "p_down": 0.36,
-   "reasoning": "Cena je 11 % pod MA50 a trh má extrémní strach, odraz tak může narazit. Držím se statistiky.",
-   "invalidation": "Návrat pod 48 000 by znamenal, že dnešní průraz neudržel.",
+   "reasoning": "Držím statistiku: žádná nová zpráva ani extrémní páka, likvidace jsou jen $25 M a funding je kolem nuly. Extrémní strach (15 ze 100) a odraz k 50 000 se vzájemně ruší.",
+   "invalidation": "Návrat pod 48 000 s rostoucími likvidacemi longů by zpochybnil odraz.",
+   "highlight": false
+  },
+  {
+   "asset": "SPX",
+   "p_up": 0.208,
+   "p_flat": 0.652,
+   "p_down": 0.14,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Pokles pod 7 000 by zrušil dosavadní odraz.",
+   "highlight": false
+  },
+  {
+   "asset": "NDX",
+   "p_up": 0.319,
+   "p_flat": 0.468,
+   "p_down": 0.213,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Pokles pod 27 000 by zrušil odraz.",
+   "highlight": false
+  },
+  {
+   "asset": "AAPL",
+   "p_up": 0.322,
+   "p_flat": 0.46,
+   "p_down": 0.218,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "NVDA",
+   "p_up": 0.461,
+   "p_flat": 0.206,
+   "p_down": 0.333,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "MSFT",
+   "p_up": 0.342,
+   "p_flat": 0.393,
+   "p_down": 0.265,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "GOOGL",
+   "p_up": 0.383,
+   "p_flat": 0.339,
+   "p_down": 0.278,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "AMZN",
+   "p_up": 0.344,
+   "p_flat": 0.394,
+   "p_down": 0.262,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "TSM",
+   "p_up": 0.432,
+   "p_flat": 0.256,
+   "p_down": 0.312,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "AVGO",
+   "p_up": 0.426,
+   "p_flat": 0.239,
+   "p_down": 0.335,
+   "reasoning": "Držím statistiku; přehřátí (RSI 83) samo o sobě není důvod k odchylce podle zpětného testu.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "META",
+   "p_up": 0.384,
+   "p_flat": 0.321,
+   "p_down": 0.295,
+   "reasoning": "Držím statistiku; dvanáctiprocentní běh za sedm seancí je v minulých cenách.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
+   "asset": "TSLA",
+   "p_up": 0.413,
+   "p_flat": 0.206,
+   "p_down": 0.381,
+   "reasoning": "Dodávky za Q4 vyjdou 2. ledna, tedy v horizontu týdne; událost zvyšuje šanci na velký pohyb oběma směry, ubírám z klidu a přidávám na oba okraje.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
    "highlight": true
   },
   {
+   "asset": "BRK.B",
+   "p_up": 0.2,
+   "p_flat": 0.664,
+   "p_down": 0.136,
+   "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
+   "invalidation": "Prudký pohyb o více než 2× běžný denní rozsah proti směru předpovědi nebo nová zpráva o firmě.",
+   "highlight": false
+  },
+  {
    "asset": "ETH",
-   "p_up": 0.38,
-   "p_flat": 0.24,
-   "p_down": 0.38,
-   "reasoning": "Odpor je u MA50 1 663 a 30denního maxima 1 688. Bez zvláštního důvodu zůstávám u statistiky.",
-   "invalidation": "Návrat pod 1 500 by odraz zpochybnil.",
+   "p_up": 0.379,
+   "p_flat": 0.228,
+   "p_down": 0.393,
+   "reasoning": "Držím statistiku; ETH sleduje BTC a nemá vlastní zprávu, která by posunula šance. Cena je 6 % pod průměrem 50 dní.",
+   "invalidation": "Prolomení nových minim BTC by zhoršilo i altcoiny.",
    "highlight": true
+  },
+  {
+   "asset": "SOL",
+   "p_up": 0.383,
+   "p_flat": 0.19,
+   "p_down": 0.427,
+   "reasoning": "Držím statistiku; bez vlastní zprávy, cena 12 % pod průměrem 50 dní.",
+   "invalidation": "Prolomení nových minim BTC by zhoršilo i altcoiny.",
+   "highlight": false
+  },
+  {
+   "asset": "ADA",
+   "p_up": 0.338,
+   "p_flat": 0.181,
+   "p_down": 0.481,
+   "reasoning": "Držím statistiku; bez vlastní zprávy, cena 10 % pod průměrem 50 dní.",
+   "invalidation": "Prolomení nových minim BTC by zhoršilo i altcoiny.",
+   "highlight": false
   }
  ],
  "event_forecasts": [],
  "event_results": [],
  "watch_next": [
-  "Cena BTC kolem hladiny 50 000 po expiraci opcí",
-  "ETH u odporu 1 663–1 688"
+  "BTC nad 50 000 / pod 48 000",
+  "Dodávky Tesly za Q4 (2. 1.)",
+  "Návrat likvidity po svátcích"
  ],
- "sources": [
-  {
-   "title": "CoinDesk: Bitcoin zooms above $50,000 in Christmas rally",
-   "url": "https://www.coindesk.com"
-  }
- ]
+ "sources": []
 }
