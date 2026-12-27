@@ -740,12 +740,12 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
             cells = "".join(
                 f'<td style="width:{max(p[k] * 100, 1):.0f}%;height:10px;font-size:0;line-height:0;background:{c};border-right:2px solid #fff">&nbsp;</td>'
                 for k, c in (("down", C["dn"]), ("flat", C["flat"]), ("up", C["up"])))
+            best = max(p, key=p.get)
+            lab_ = {"down": "pokles", "flat": "klid (do ±2&nbsp;%)", "up": "růst"}[best]
             out += (f'<div style="{row}"><table {table}><tr><td style="font-size:16px;font-weight:700">{esc(BY_SYM[f["asset"]]["name"])}</td>'
                     f'<td style="text-align:right;font-size:16px;white-space:nowrap">{rng}</td></tr></table>'
                     f'<table {table}><tr><td colspan="3" style="height:7px;font-size:0;line-height:0">&nbsp;</td></tr><tr>{cells}</tr></table>'
-                    f'<table {table}><tr><td style="{note};padding-top:5px;width:33%">pokles {p["down"]*100:.0f}&nbsp;%</td>'
-                    f'<td style="{note};padding-top:5px;text-align:center">do ±2&nbsp;% {p["flat"]*100:.0f}&nbsp;%</td>'
-                    f'<td style="{note};padding-top:5px;text-align:right;width:33%">růst {p["up"]*100:.0f}&nbsp;%</td></tr></table>'
+                    f'<div style="font-size:15px;padding-top:6px"><b>Nejspíš {lab_}: {p[best]*100:.0f}&nbsp;%</b></div>'
                     + (f'<div style="font-size:16px;line-height:1.5;color:{C["mut"]};margin-top:6px">{esc(f["reasoning"])}</div>' if with_reason else "")
                     + '</div>')
         return out
