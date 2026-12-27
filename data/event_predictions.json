@@ -319,7 +319,15 @@
   "nowcast": null,
   "reasoning": "Konsenzus 0,2 % leží pod minulými 0,3 %, a takové konsenzy se bývají k minulé hodnotě táhnout, proto lehce vyšší šance nad. Bez trhu Kalshi a nowcastu vycházím z konsenzu.",
   "impact": "Překvapení nahoru by zvedlo výnosy a tlačilo na Nasdaq a BTC, pod konsenzem by naopak ulevilo.",
-  "resolved": false
+  "resolved": true,
+  "outcome": "inline",
+  "actual": 0.2,
+  "ai_brier": 0.3758,
+  "naive_brier": 0.375,
+  "market_brier": null,
+  "hit": true,
+  "ai_err": 0.0,
+  "cons_err": 0.0
  },
  {
   "id": "2026-12-23-final-gdp-q-q",

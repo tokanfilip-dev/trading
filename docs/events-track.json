@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T06:24+00:00",
+ "updated": "2026-12-27T06:24+00:00",
  "stats": {
-  "resolved": 10,
-  "open": 1,
-  "hit_rate": 70,
-  "ai_brier": 0.458,
-  "naive_brier": 0.475,
+  "resolved": 11,
+  "open": 0,
+  "hit_rate": 73,
+  "ai_brier": 0.451,
+  "naive_brier": 0.466,
   "market_brier": 0.388,
   "ai_brier_vs_market": 0.384,
   "n_market": 5,
@@ -13,7 +13,7 @@
   "tie_consensus": 100,
   "outcomes": {
    "above": 2,
-   "inline": 8,
+   "inline": 9,
    "below": 0
   },
   "per_event": {
@@ -36,6 +36,12 @@
     "below": 0
    },
    "Core CPI y/y": {
+    "n": 1,
+    "hit": 100,
+    "above": 0,
+    "below": 0
+   },
+   "Core PCE Price Index m/m": {
     "n": 1,
     "hit": 100,
     "above": 0,
@@ -96,10 +102,10 @@
    "nowcast": null,
    "reasoning": "Konsenzus 0,2 % leží pod minulými 0,3 %, a takové konsenzy se bývají k minulé hodnotě táhnout, proto lehce vyšší šance nad. Bez trhu Kalshi a nowcastu vycházím z konsenzu.",
    "impact": "Překvapení nahoru by zvedlo výnosy a tlačilo na Nasdaq a BTC, pod konsenzem by naopak ulevilo.",
-   "resolved": false,
-   "outcome": null,
-   "actual": null,
-   "hit": null
+   "resolved": true,
+   "outcome": "inline",
+   "actual": 0.2,
+   "hit": true
   },
   {
    "id": "2026-12-23-final-gdp-q-q",
