@@ -9742,7 +9742,7 @@
       7
     ],
     "reasoning": "Statistika říká down 36 %, cena je 22,6 % pod MA50 a Fear & Greed je 13. Drobně nad statistiku kvůli slabému trendu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.36,
     "base_probs": {
@@ -9755,7 +9755,14 @@
       "flat": 0.258,
       "down": 0.4
     },
-    "derived": true
+    "derived": true,
+    "price_end": 49213.43,
+    "change": 5.57,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6595,
+    "base_brier": 0.6106,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-20-SPX",
@@ -9770,7 +9777,7 @@
       3
     ],
     "reasoning": "Statistika flat 73 %, odraz po +3,3 % za 5 dní je pod MA50. Pod statistikou kvůli chybám u indexů (flat trefen jen 10 %).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.64,
     "base_probs": {
@@ -9783,7 +9790,14 @@
       "flat": 0.55,
       "down": 0.18
     },
-    "derived": true
+    "derived": true,
+    "price_end": 7430.93,
+    "change": 1.78,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.3078,
+    "base_brier": 0.1992,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-20-NDX",
@@ -9798,7 +9812,7 @@
       4
     ],
     "reasoning": "Statistika flat 55 %, ale volatilita 2,8 %/den a +5,8 % za 5 dní; drženo pod statistikou.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.46,
     "base_probs": {
@@ -9811,7 +9825,14 @@
       "flat": 0.48,
       "down": 0.21
     },
-    "derived": true
+    "derived": true,
+    "price_end": 28003.512,
+    "change": 0.64,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.4106,
+    "base_brier": 0.4461,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-20-AAPL",
@@ -9826,7 +9847,7 @@
       4.5
     ],
     "reasoning": "Statistika flat 46 %, cena pod MA50 s RSI 35.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.45,
     "base_probs": {
@@ -9839,7 +9860,14 @@
       "flat": 0.43,
       "down": 0.232
     },
-    "derived": true
+    "derived": true,
+    "price_end": 345.67,
+    "change": 2.34,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.677,
+    "base_brier": 0.7074,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-NVDA",
@@ -9854,7 +9882,7 @@
       12
     ],
     "reasoning": "Statistika up 46 %, odraz od minima 119, ale vysoká volatilita a politické riziko slyšení.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.46,
     "base_probs": {
@@ -9867,7 +9895,14 @@
       "flat": 0.22,
       "down": 0.36
     },
-    "derived": true
+    "derived": true,
+    "price_end": 141.83,
+    "change": 0.43,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9144,
+    "base_brier": 0.9584,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-MSFT",
@@ -9882,7 +9917,7 @@
       5
     ],
     "reasoning": "Statistika flat 42 %, cena 9,9 % pod MA50.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.39,
     "base_probs": {
@@ -9895,7 +9930,14 @@
       "flat": 0.4,
       "down": 0.264
     },
-    "derived": true
+    "derived": true,
+    "price_end": 466.63,
+    "change": 3.2,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6706,
+    "base_brier": 0.6522,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-GOOGL",
@@ -9910,7 +9952,7 @@
       6
     ],
     "reasoning": "Statistika flat 38 % a up 36 %, bez konkrétního důvodu odchylky.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.39,
     "base_probs": {
@@ -9923,7 +9965,14 @@
       "flat": 0.38,
       "down": 0.262
     },
-    "derived": true
+    "derived": true,
+    "price_end": 292.91,
+    "change": 3.69,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6252,
+    "base_brier": 0.5654,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-20-AMZN",
@@ -9938,7 +9987,7 @@
       4.5
     ],
     "reasoning": "Statistika flat 46 %, nad MA50 s rostoucím momentem.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.39,
     "base_probs": {
@@ -9951,7 +10000,14 @@
       "flat": 0.45,
       "down": 0.239
     },
-    "derived": true
+    "derived": true,
+    "price_end": 274.21,
+    "change": 3.72,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.7343,
+    "base_brier": 0.649,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-TSM",
@@ -9966,7 +10022,7 @@
       9
     ],
     "reasoning": "Statistika up 42 % (bez podmínky), odraz +7 % za 5 dní, volatilita 5,2 %/den.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.43,
     "base_probs": {
@@ -9979,7 +10035,14 @@
       "flat": 0.268,
       "down": 0.332
     },
-    "derived": true
+    "derived": true,
+    "price_end": 348.11,
+    "change": -1.96,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.806,
+    "base_brier": 0.8443,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-AVGO",
@@ -9994,7 +10057,7 @@
       6
     ],
     "reasoning": "Statistika down 41 %, RSI 73 a cena 17,6 % nad MA20.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.43,
     "base_probs": {
@@ -10007,7 +10070,14 @@
       "flat": 0.206,
       "down": 0.42
     },
-    "derived": true
+    "derived": true,
+    "price_end": 398.38,
+    "change": 1.87,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9467,
+    "base_brier": 0.882,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-META",
@@ -10022,7 +10092,7 @@
       5
     ],
     "reasoning": "Statistika down 37 % a flat 37 %, RSI 69, medián -0,7 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.39,
     "base_probs": {
@@ -10035,7 +10105,14 @@
       "flat": 0.266,
       "down": 0.4
     },
-    "derived": true
+    "derived": true,
+    "price_end": 736.89,
+    "change": 3.43,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6743,
+    "base_brier": 0.5594,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-20-TSLA",
@@ -10050,7 +10127,7 @@
       7
     ],
     "reasoning": "Statistika down 43 %, medián -0,9 % po +12,7 % za 5 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.41,
     "base_probs": {
@@ -10063,7 +10140,14 @@
       "flat": 0.199,
       "down": 0.43
     },
-    "derived": true
+    "derived": true,
+    "price_end": 393.52,
+    "change": 0.05,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9641,
+    "base_brier": 0.9177,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-BRK.B",
@@ -10078,7 +10162,7 @@
       3
     ],
     "reasoning": "Statistika flat 73 %, nízká volatilita 0,9 %/den; sníženo kvůli kalibraci vysokých pásem.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.66,
     "base_probs": {
@@ -10091,7 +10175,14 @@
       "flat": 0.55,
       "down": 0.184
     },
-    "derived": true
+    "derived": true,
+    "price_end": 587.84,
+    "change": 2.03,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.8751,
+    "base_brier": 1.0894,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-ETH",
@@ -10106,7 +10197,7 @@
       9
     ],
     "reasoning": "Statistika down 46 %, RSI 69 po +12 % za 5 dní, cena 11 % pod MA50.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.4,
     "base_probs": {
@@ -10119,7 +10210,14 @@
       "flat": 0.207,
       "down": 0.44
     },
-    "derived": true
+    "derived": true,
+    "price_end": 1576.53,
+    "change": 1.59,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9471,
+    "base_brier": 0.9057,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-SOL",
@@ -10134,7 +10232,7 @@
       10
     ],
     "reasoning": "Statistika down 42 %, 17 % pod MA50.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.43,
     "base_probs": {
@@ -10147,7 +10245,14 @@
       "flat": 0.197,
       "down": 0.4
     },
-    "derived": true
+    "derived": true,
+    "price_end": 59.9,
+    "change": 0.71,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9672,
+    "base_brier": 0.9944,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-20-ADA",
@@ -10162,7 +10267,7 @@
       10
     ],
     "reasoning": "Statistika down 50 %, medián -2,2 %, RSI 61 po odrazu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.48,
     "base_probs": {
@@ -10175,7 +10280,14 @@
       "flat": 0.185,
       "down": 0.46
     },
-    "derived": true
+    "derived": true,
+    "price_end": 0.12643,
+    "change": -3.99,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.4519,
+    "base_brier": 0.4142,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-BTC",
