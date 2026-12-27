@@ -34,6 +34,8 @@ if ctx and an:
     stats = b.track_stats(b.load_json(b.PREDICTIONS_FILE, []))
     html = b.build_email("breaking", {**an, "points": []}, ctx, stats)
     check("breaking email bez bodů se vykreslí (záloha na headline)", len(html) > 500)
+    nr = {**an, "forecasts": [{k: v for k, v in f.items() if k not in ("range_low_pct", "range_high_pct")} for f in an.get("forecasts", [])]}
+    check("email se vykreslí i u předpovědi bez rozpětí", len(b.build_email("summary", nr, ctx, stats)) > 500)
     for kind in ("daily", "summary", "breaking"):
         try:
             html = b.build_email(kind, an, ctx, stats)

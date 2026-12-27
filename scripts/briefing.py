@@ -732,8 +732,11 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
         for f in items:
             p = {k: float(f[f"p_{k}"]) for k in CLASSES} if f.get("p_up") is not None else forecast_probs(f, None)
             at = f.get("price_at") or ctx.get("prices", {}).get(f["asset"], {}).get("price")
-            lo, hi = f["range_low_pct"], f["range_high_pct"]
-            rng = (f'{fmt_price(at * (1 + lo / 100))} až {fmt_price(at * (1 + hi / 100))}' if at else f'{pct(lo, 0)} až {pct(hi, 0)}')
+            lo, hi = f.get("range_low_pct"), f.get("range_high_pct")
+            if lo is None or hi is None:  # forecast without a range (e.g. unnormalized analysis): show no range instead of crashing
+                rng = ""
+            else:
+                rng = (f'{fmt_price(at * (1 + lo / 100))} až {fmt_price(at * (1 + hi / 100))}' if at else f'{pct(lo, 0)} až {pct(hi, 0)}')
             cells = "".join(
                 f'<td style="width:{max(p[k] * 100, 1):.0f}%;height:10px;font-size:0;line-height:0;background:{c};border-right:2px solid #fff">&nbsp;</td>'
                 for k, c in (("down", C["dn"]), ("flat", C["flat"]), ("up", C["up"])))
