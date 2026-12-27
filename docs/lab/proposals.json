@@ -1,4 +1,28 @@
 {
   "_napoveda": "Návrhy vylepšení ve dvou variantách. Připravuje je nedělní vylepšovatel (IMPROVER.md), Filip vybírá v emailu nebo na dashboardu, scripts/choose.py vybranou variantu nasadí.",
-  "proposals": []
+  "proposals": [
+    {
+      "id": "2026-12-27-karta",
+      "date": "2026-12-27",
+      "title": "Přehlednější karta předpovědi",
+      "what": "Karta „Kde může být cena za týden“ je dnes plná čísel; ukážeme hlavní závěr rychleji.",
+      "status": "open",
+      "variants": [
+        {
+          "key": "a",
+          "label": "Pruh a závěr",
+          "desc": "Barevný pruh zůstane a pod ním jedna věta, co je nejpravděpodobnější.",
+          "preview": "lab/2026-12-27-karta/a.html",
+          "branch": "claude/variant-2026-12-27-karta-a"
+        },
+        {
+          "key": "b",
+          "label": "Jen tři čísla",
+          "desc": "Bez pruhu, jen šipky s procenty pro pokles, klid a růst.",
+          "preview": "lab/2026-12-27-karta/b.html",
+          "branch": "claude/variant-2026-12-27-karta-b"
+        }
+      ]
+    }
+  ]
 }
