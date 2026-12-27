@@ -9,11 +9,12 @@
       "note": "Mezistupeň nad 50 000 před MA50 56 586 a 30denním maximem 60 495"
     },
     {
-      "id": "btc-below-50000",
+      "id": "btc-above-50000",
       "asset": "BTC",
-      "dir": "below",
+      "dir": "above",
       "price": 50000,
-      "note": "Návrat pod 50 000 by znamenal, že dnešní průraz neudržel; další opora 48 000"
+      "note": "Návrat nad prolomenou hladinu 50 000",
+      "auto": true
     },
     {
       "id": "btc-below-48000",
@@ -79,11 +80,12 @@
       "note": "Nad 30denním maximem 1 663 a MA50 1 637; po prolomení 1 600 první větší odpor"
     },
     {
-      "id": "eth-below-1600",
+      "id": "eth-above-1600",
       "asset": "ETH",
-      "dir": "below",
+      "dir": "above",
       "price": 1600,
-      "note": "Návrat pod prolomenou 1 600 (těsně pod cenou); další opora 1 500"
+      "note": "Návrat nad prolomenou hladinu 1 600",
+      "auto": true
     },
     {
       "id": "eth-below-1500",
@@ -108,6 +110,24 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1600",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1600,
+      "note": "Návrat pod prolomenou 1 600 (těsně pod cenou); další opora 1 500",
+      "hit_date": "2026-12-27",
+      "hit_price": 1590.02
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod 50 000 by znamenal, že dnešní průraz neudržel; další opora 48 000",
+      "hit_date": "2026-12-27",
+      "hit_price": 49766.31
+    },
     {
       "id": "eth-above-1600",
       "asset": "ETH",
@@ -273,25 +293,6 @@
       "auto": true,
       "hit_date": "2026-12-21",
       "hit_price": 44980.27
-    },
-    {
-      "id": "btc-above-45000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 45000,
-      "note": "Návrat nad prolomenou hladinu 45 000",
-      "auto": true,
-      "hit_date": "2026-12-21",
-      "hit_price": 45018.72
-    },
-    {
-      "id": "btc-below-45000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 45000,
-      "note": "Kulatá opora přímo pod cenou (45 301); návrat pod ni by znamenal, že odraz od 43 018 neudržel",
-      "hit_date": "2026-12-21",
-      "hit_price": 44971.89
     }
   ]
 }
