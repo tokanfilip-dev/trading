@@ -742,10 +742,10 @@ def build_email(kind: str, analysis: dict, ctx: dict, stats: dict) -> str:
                 for k, c in (("down", C["dn"]), ("flat", C["flat"]), ("up", C["up"])))
             out += (f'<div style="{row}"><table {table}><tr><td style="font-size:16px;font-weight:700">{esc(BY_SYM[f["asset"]]["name"])}</td>'
                     f'<td style="text-align:right;font-size:16px;white-space:nowrap">{rng}</td></tr></table>'
-                    f'<table {table}><tr><td colspan="3" style="height:7px;font-size:0;line-height:0">&nbsp;</td></tr><tr>{cells}</tr></table>'
-                    f'<table {table}><tr><td style="{note};padding-top:5px;width:33%">pokles {p["down"]*100:.0f}&nbsp;%</td>'
-                    f'<td style="{note};padding-top:5px;text-align:center">do ±2&nbsp;% {p["flat"]*100:.0f}&nbsp;%</td>'
-                    f'<td style="{note};padding-top:5px;text-align:right;width:33%">růst {p["up"]*100:.0f}&nbsp;%</td></tr></table>'
+                    f'<div style="font-size:15px;padding-top:6px;white-space:nowrap">'
+                    f'<span style="color:{C["dn"]}">▼ {p["down"]*100:.0f}&nbsp;%</span> &nbsp; '
+                    f'<span style="color:{C["mut"]}">▬ {p["flat"]*100:.0f}&nbsp;%</span> &nbsp; '
+                    f'<span style="color:{C["up"]}">▲ {p["up"]*100:.0f}&nbsp;%</span></div>'
                     + (f'<div style="font-size:16px;line-height:1.5;color:{C["mut"]};margin-top:6px">{esc(f["reasoning"])}</div>' if with_reason else "")
                     + '</div>')
         return out
