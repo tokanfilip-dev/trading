@@ -1,178 +1,30 @@
 {
- "date": "2026-12-27",
- "slot": "morning",
- "email": "none",
- "reason": "Neděle a BTC se za 24 h pohnul jen o +0,6 %, žádné velké likvidace ani důležitá krypto zpráva.",
- "headline": "Bitcoin drží kolem 49 200 dolarů, o víkendu klid",
- "lede": "Bitcoin se po týdenním odrazu drží pod hranicí 50 000 dolarů a trh je opatrný. Americké indexy skončily před svátky v plusu a víkend nic nového nepřinesl.",
- "summary": [
-  "BTC +0,6 % za 24 h, za týden +9,4 %; index strachu 16 ze 100",
-  "Indexy: S&P 500 +0,7 %, Nasdaq 100 +0,5 % k uzávěrce 24. 12.",
-  "Žádné důležité americké údaje v příštích 48 h"
- ],
- "points": [],
- "forecasts": [
-  {
-   "asset": "BTC",
-   "p_up": 0.36,
-   "p_flat": 0.28,
-   "p_down": 0.36,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "SPX",
-   "p_up": 0.21,
-   "p_flat": 0.65,
-   "p_down": 0.14,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "NDX",
-   "p_up": 0.32,
-   "p_flat": 0.47,
-   "p_down": 0.21,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AAPL",
-   "p_up": 0.32,
-   "p_flat": 0.46,
-   "p_down": 0.22,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "NVDA",
-   "p_up": 0.46,
-   "p_flat": 0.21,
-   "p_down": 0.33,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": true
-  },
-  {
-   "asset": "MSFT",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "GOOGL",
-   "p_up": 0.38,
-   "p_flat": 0.34,
-   "p_down": 0.28,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AMZN",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "TSM",
-   "p_up": 0.43,
-   "p_flat": 0.26,
-   "p_down": 0.31,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AVGO",
-   "p_up": 0.42,
-   "p_flat": 0.24,
-   "p_down": 0.34,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "META",
-   "p_up": 0.38,
-   "p_flat": 0.32,
-   "p_down": 0.3,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "TSLA",
-   "p_up": 0.4,
-   "p_flat": 0.23,
-   "p_down": 0.37,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "BRK.B",
-   "p_up": 0.2,
-   "p_flat": 0.66,
-   "p_down": 0.14,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "ETH",
-   "p_up": 0.38,
-   "p_flat": 0.23,
-   "p_down": 0.39,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "SOL",
-   "p_up": 0.38,
-   "p_flat": 0.19,
-   "p_down": 0.43,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  },
-  {
-   "asset": "ADA",
-   "p_up": 0.34,
-   "p_flat": 0.18,
-   "p_down": 0.48,
-   "reasoning": "Beze zvláštního důvodu k odchylce držím statistiku z 10 let dat. Nic konkrétního mimo minulé ceny tu zatím nevidím.",
-   "invalidation": "Zásadní zpráva nebo prudký pohyb ceny by pravděpodobnosti změnil.",
-   "highlight": false
-  }
- ],
- "event_forecasts": [],
- "event_results": [
-  {
-   "id": "2026-12-23-core-pce-price-index-m-m",
-   "actual": "0.2"
-  }
- ],
- "strategy_changes": [],
- "watch_next": [
-  "Dodávky Tesly za 4. čtvrtletí 2. 1.",
-  "Test 50 000 u BTC"
- ],
- "sources": [
-  {
-   "title": "Core PCE listopad 2026",
-   "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/"
-  }
- ]
+  "date": "2026-12-27",
+  "slot": "intraday-13",
+  "email": "breaking",
+  "reason": "Automatický spouštěč: Bitcoin je znovu pod hlídanou hladinou 50 000 a hladina dnes ještě nebyla hlášena v tomto směru.",
+  "headline": "Bitcoin se vrátil pod 50 000 dolarů",
+  "lede": "Bitcoin zase klesl těsně pod 50 000 dolarů, o víkendu je ale obchodování tenké a pohyby jsou malé. Akciové indexy jsou zavřené, poslední uzávěrka byla pozitivní.",
+  "summary": [
+    "BTC 49 785 $, za 24 h +0,77 %, za 5 dní +3,75 %",
+    "Extrémní strach na krypto trhu: 16 ze 100",
+    "Likvidace na OKX malé: longy 1,6 mil. $, shorty 3,6 mil. $"
+  ],
+  "points": [
+    {
+      "asset": "BTC",
+      "title": "Bitcoin znovu těsně pod 50 000",
+      "what": "Cena je k 14:21 pražského času 49 785 $, tedy asi 0,4 % pod kulatou hladinou. Likvidace jsou malé a funding u OKX je kolem nuly, žádná páka tlak nezvyšuje.",
+      "why": "Hladina 50 000 je psychologický odpor; o víkendu s nízkým objemem ji cena snadno přeběhne tam i zpět.",
+      "impact": "neutrální"
+    }
+  ],
+  "forecasts": [],
+  "event_forecasts": [],
+  "event_results": [],
+  "watch_next": [
+    "Návrat nad 50 000 a pak 52 500",
+    "Pokles pod 48 000 by znamenal neudržený odraz"
+  ],
+  "sources": []
 }
