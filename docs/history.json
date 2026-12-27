@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-27T19:25+00:00",
+    "kind": "breaking",
+    "headline": "Ethereum vystoupal nad 1 600 dolarů",
+    "summary": [
+      "ETH 1 607 USD, za 24 h +1,74 %, za 5 dní +4,01 %",
+      "Cena je těsně nad 1 600, MA50 je 1 637",
+      "Index strachu u krypta 16 ze 100, extrémní strach"
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "Ethereum nad hladinou 1 600 dolarů",
+        "what": "ETH stoupl na 1 607 USD (+1,74 % za 24 h) a překonal kulatou hladinu 1 600. Nad ním je 30denní maximum 1 663 a průměr za 50 dní 1 637.",
+        "why": "Odraz táhne celý krypto trh včetně bitcoinu nad 50 000, hladina ale zatím není potvrzená, cena je těsně nad ní.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-27T13:24+00:00",
     "kind": "breaking",
     "headline": "Bitcoin se vrátil pod 50 000 dolarů",

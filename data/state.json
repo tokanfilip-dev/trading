@@ -180,13 +180,13 @@
     "alert:BTC:50000:2026-12-25",
     "alert:ETH:1600:2026-12-25",
     "ev:btc-qexp-2026-12-25:-1",
-    "alert:BTC:50000:2026-12-27"
+    "alert:BTC:50000:2026-12-27",
+    "alert:ETH:1600:2026-12-27"
   ],
   "last_sent": "2026-12-27",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-16-intraday-11",
     "2026-12-16-intraday-13",
     "2026-12-16-intraday-15",
     "2026-12-16-intraday-19",
@@ -215,15 +215,10 @@
     "2026-12-25-intraday-11",
     "2026-12-26-morning",
     "2026-12-27-morning",
-    "2026-12-27-intraday-13"
+    "2026-12-27-intraday-13",
+    "2026-12-27-intraday-19"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-05",
-      "slot": "intraday-13",
-      "kind": "breaking",
-      "headline": "Bitcoin pod 42 000, Ethereum pod 1 300: kapitulace krypta pokračuje"
-    },
     {
       "date": "2026-12-05",
       "slot": "intraday-17",
@@ -577,6 +572,12 @@
       "slot": "intraday-13",
       "kind": "breaking",
       "headline": "Bitcoin se vrátil pod 50 000 dolarů"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "intraday-19",
+      "kind": "breaking",
+      "headline": "Ethereum vystoupal nad 1 600 dolarů"
     }
   ],
   "morning_prices": {
