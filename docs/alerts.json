@@ -72,13 +72,6 @@
       "note": "Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům"
     },
     {
-      "id": "eth-above-1700",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1700,
-      "note": "Odpor u 30denního maxima 1 688 a MA50 1 662"
-    },
-    {
       "id": "eth-above-1600",
       "asset": "ETH",
       "dir": "above",
@@ -105,13 +98,6 @@
       "dir": "below",
       "price": 140,
       "note": "Kulatá opora u dobyté 140; návrat pod ni by po sondě a čipových omezeních zpochybnil odraz od minima 119,22"
-    },
-    {
-      "id": "btc-below-42000",
-      "asset": "BTC",
-      "dir": "below",
-      "price": 42000,
-      "note": "Pod 30denním minimem 43 018; kulatá opora, prolomení by znamenalo nová minima"
     }
   ],
   "hit": [
