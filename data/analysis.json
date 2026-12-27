@@ -1,21 +1,21 @@
 {
   "date": "2026-12-27",
-  "slot": "intraday-13",
+  "slot": "intraday-19",
   "email": "breaking",
-  "reason": "Automatický spouštěč: Bitcoin je znovu pod hlídanou hladinou 50 000 a hladina dnes ještě nebyla hlášena v tomto směru.",
-  "headline": "Bitcoin se vrátil pod 50 000 dolarů",
-  "lede": "Bitcoin zase klesl těsně pod 50 000 dolarů, o víkendu je ale obchodování tenké a pohyby jsou malé. Akciové indexy jsou zavřené, poslední uzávěrka byla pozitivní.",
+  "reason": "Ethereum překonal hlídanou hladinu 1 600 dolarů a dnes to ještě nebylo hlášeno.",
+  "headline": "Ethereum vystoupal nad 1 600 dolarů",
+  "lede": "Ethereum o víkendu překonalo kulatou hladinu 1 600 dolarů, bitcoin drží kolem 50 tisíc. Pohyb je mírný a trh je v extrémním strachu.",
   "summary": [
-    "BTC 49 785 $, za 24 h +0,77 %, za 5 dní +3,75 %",
-    "Extrémní strach na krypto trhu: 16 ze 100",
-    "Likvidace na OKX malé: longy 1,6 mil. $, shorty 3,6 mil. $"
+    "ETH 1 607 USD, za 24 h +1,74 %, za 5 dní +4,01 %",
+    "Cena je těsně nad 1 600, MA50 je 1 637",
+    "Index strachu u krypta 16 ze 100, extrémní strach"
   ],
   "points": [
     {
-      "asset": "BTC",
-      "title": "Bitcoin znovu těsně pod 50 000",
-      "what": "Cena je k 14:21 pražského času 49 785 $, tedy asi 0,4 % pod kulatou hladinou. Likvidace jsou malé a funding u OKX je kolem nuly, žádná páka tlak nezvyšuje.",
-      "why": "Hladina 50 000 je psychologický odpor; o víkendu s nízkým objemem ji cena snadno přeběhne tam i zpět.",
+      "asset": "ETH",
+      "title": "Ethereum nad hladinou 1 600 dolarů",
+      "what": "ETH stoupl na 1 607 USD (+1,74 % za 24 h) a překonal kulatou hladinu 1 600. Nad ním je 30denní maximum 1 663 a průměr za 50 dní 1 637.",
+      "why": "Odraz táhne celý krypto trh včetně bitcoinu nad 50 000, hladina ale zatím není potvrzená, cena je těsně nad ní.",
       "impact": "neutrální"
     }
   ],
@@ -23,8 +23,9 @@
   "event_forecasts": [],
   "event_results": [],
   "watch_next": [
-    "Návrat nad 50 000 a pak 52 500",
-    "Pokles pod 48 000 by znamenal neudržený odraz"
+    "ETH nad 1 637 (průměr 50 dní) a 1 700",
+    "Návrat ETH pod 1 600",
+    "BTC nad 52 500 nebo pod 50 000"
   ],
   "sources": []
 }

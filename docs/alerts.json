@@ -13,8 +13,7 @@
       "asset": "BTC",
       "dir": "below",
       "price": 50000,
-      "note": "Návrat pod prolomenou hladinu 50 000",
-      "auto": true
+      "note": "Návrat pod 50 000 by znamenal, že dnešní průraz neudržel; další opora 48 000"
     },
     {
       "id": "btc-below-48000",
@@ -77,16 +76,14 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1700,
-      "note": "Další hladina po prolomení 1 600 (2026-12-27)",
-      "auto": true
+      "note": "Nad 30denním maximem 1 663 a MA50 1 637; po prolomení 1 600 první větší odpor"
     },
     {
       "id": "eth-below-1600",
       "asset": "ETH",
       "dir": "below",
       "price": 1600,
-      "note": "Návrat pod prolomenou hladinu 1 600",
-      "auto": true
+      "note": "Návrat pod prolomenou 1 600 (těsně pod cenou); další opora 1 500"
     },
     {
       "id": "eth-below-1500",
