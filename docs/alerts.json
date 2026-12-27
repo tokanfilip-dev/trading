@@ -9,11 +9,12 @@
       "note": "Mezistupeň nad 50 000 před MA50 56 586 a 30denním maximem 60 495"
     },
     {
-      "id": "btc-above-50000",
+      "id": "btc-below-50000",
       "asset": "BTC",
-      "dir": "above",
+      "dir": "below",
       "price": 50000,
-      "note": "Kulatý odpor; 24h maximum 50 681, dnešní dotek neudržel"
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true
     },
     {
       "id": "btc-below-48000",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor; 24h maximum 50 681, dnešní dotek neudržel",
+      "hit_date": "2026-12-27",
+      "hit_price": 50046.72
+    },
     {
       "id": "eth-below-1600",
       "asset": "ETH",
@@ -275,15 +285,6 @@
       "note": "Kulatý odpor +7 % nad cenou; ETH je 22 % pod MA50 (1 799), odraz by musel být výrazný",
       "hit_date": "2026-12-19",
       "hit_price": 1563.04
-    },
-    {
-      "id": "btc-above-45000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 45000,
-      "note": "Návrat nad prolomenou hladinu 45 000; první odpor 46 000, kde odraz minule skončil",
-      "hit_date": "2026-12-18",
-      "hit_price": 45642.13
     }
   ]
 }
