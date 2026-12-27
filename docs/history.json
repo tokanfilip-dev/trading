@@ -1,5 +1,25 @@
 [
   {
+    "generated": "2026-12-27T13:24+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin se vrátil pod 50 000 dolarů",
+    "summary": [
+      "BTC 49 785 $, za 24 h +0,77 %, za 5 dní +3,75 %",
+      "Extrémní strach na krypto trhu: 16 ze 100",
+      "Likvidace na OKX malé: longy 1,6 mil. $, shorty 3,6 mil. $"
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Bitcoin znovu těsně pod 50 000",
+        "what": "Cena je k 14:21 pražského času 49 785 $, tedy asi 0,4 % pod kulatou hladinou. Likvidace jsou malé a funding u OKX je kolem nuly, žádná páka tlak nezvyšuje.",
+        "why": "Hladina 50 000 je psychologický odpor; o víkendu s nízkým objemem ji cena snadno přeběhne tam i zpět.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": []
+  },
+  {
     "generated": "2026-12-27T06:24+00:00",
     "kind": "daily",
     "headline": "Bitcoin drží kolem 49 200 dolarů, o víkendu klid",
