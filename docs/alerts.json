@@ -117,15 +117,25 @@
       "auto": true
     },
     {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Návrat pod prolomenou hladinu 140,00",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
       "note": "Návrat nad prolomenou hladinu 140,00",
-      "auto": true
-    }
-  ],
-  "hit": [
+      "auto": true,
+      "hit_date": "2026-12-28",
+      "hit_price": 140.19
+    },
     {
       "id": "nvda-below-140",
       "asset": "NVDA",
@@ -299,15 +309,6 @@
       "note": "Návrat nad 140 by znamenal, že dnešní pokles po zprávě o exportním zákonu byl jen výkyv; MA20 je blízko (~139), MA50 174 daleko",
       "hit_date": "2026-12-23",
       "hit_price": 141.44
-    },
-    {
-      "id": "eth-above-1500",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1500,
-      "note": "Návrat nad prolomenou 1 500 by znamenal, že dnešní pokles byl falešný; další odpor MA50 1 722",
-      "hit_date": "2026-12-22",
-      "hit_price": 1539.47
     }
   ]
 }
