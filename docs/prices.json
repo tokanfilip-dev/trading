@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T06:21+00:00",
+  "updated": "2026-12-28T09:21+00:00",
   "prices": {
     "BTC": {
-      "price": 48380.01,
-      "d1": -1.85,
+      "price": 48237.62,
+      "d1": -2.82,
       "date": "2026-12-28"
     },
     "SPX": {
@@ -67,28 +67,28 @@
       "date": "2026-12-24"
     },
     "ETH": {
-      "price": 1555.04,
-      "d1": -1.64,
+      "price": 1535.85,
+      "d1": -3.53,
       "date": "2026-12-28"
     },
     "SOL": {
-      "price": 59.09,
-      "d1": -1.57,
+      "price": 58.64,
+      "d1": -2.72,
       "date": "2026-12-28"
     },
     "ADA": {
-      "price": 0.12366,
-      "d1": -2.76,
+      "price": 0.1225,
+      "d1": -3.55,
       "date": "2026-12-28"
     }
   },
   "tech": {
     "BTC": {
-      "vs_ma20": 2.8,
-      "vs_ma50": -12.9,
-      "vs_ma200": -29.2,
-      "mom20": 2.1,
-      "rsi": 52.0,
+      "vs_ma20": 2.3,
+      "vs_ma50": -12.3,
+      "vs_ma200": -29.3,
+      "mom20": 2.0,
+      "rsi": 58.0,
       "vol": 3.4,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
@@ -201,29 +201,29 @@
       "state": "nad MA50, momentum ↑, RSI 30–70"
     },
     "ETH": {
-      "vs_ma20": 4.5,
-      "vs_ma50": -4.9,
-      "vs_ma200": -23.6,
-      "mom20": 7.8,
-      "rsi": 57.0,
-      "vol": 3.2,
+      "vs_ma20": 2.7,
+      "vs_ma50": -5.5,
+      "vs_ma200": -24.5,
+      "mom20": 7.5,
+      "rsi": 65.0,
+      "vol": 3.3,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SOL": {
-      "vs_ma20": 1.1,
-      "vs_ma50": -11.3,
-      "vs_ma200": -30.4,
-      "mom20": -0.3,
-      "rsi": 54.0,
+      "vs_ma20": 0.5,
+      "vs_ma50": -11.1,
+      "vs_ma200": -30.8,
+      "mom20": -1.5,
+      "rsi": 58.0,
       "vol": 3.1,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "ADA": {
-      "vs_ma20": -2.3,
+      "vs_ma20": -2.8,
       "vs_ma50": -12.0,
-      "vs_ma200": -32.4,
-      "mom20": -4.3,
-      "rsi": 50.0,
+      "vs_ma200": -32.8,
+      "mom20": -3.7,
+      "rsi": 56.0,
       "vol": 3.0,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     }
@@ -231,10 +231,10 @@
   "base_rates": {
     "BTC": {
       "condition": "běžná rozkolísanost",
-      "n": 3585,
+      "n": 3586,
       "horizon": 7,
-      "up": 0.362,
-      "flat": 0.28,
+      "up": 0.361,
+      "flat": 0.282,
       "down": 0.358,
       "all": {
         "up": 0.31,
@@ -242,8 +242,8 @@
         "down": 0.37
       },
       "median_move": 0.5,
-      "low": -9.2,
-      "high": 12.3,
+      "low": -9.0,
+      "high": 12.1,
       "baseline": "up",
       "baseline_p": 0.36
     },
@@ -465,65 +465,65 @@
     },
     "ETH": {
       "condition": "klidnější než obvykle",
-      "n": 3269,
+      "n": 3270,
       "horizon": 7,
       "up": 0.377,
       "flat": 0.233,
-      "down": 0.391,
+      "down": 0.39,
       "all": {
         "up": 0.36,
-        "flat": 0.24,
+        "flat": 0.23,
         "down": 0.41
       },
       "median_move": 0.1,
-      "low": -9.9,
-      "high": 11.5,
+      "low": -9.8,
+      "high": 11.4,
       "baseline": "down",
       "baseline_p": 0.39
     },
     "SOL": {
       "condition": "klidnější než obvykle",
-      "n": 2386,
+      "n": 2387,
       "horizon": 7,
-      "up": 0.381,
-      "flat": 0.195,
-      "down": 0.424,
+      "up": 0.38,
+      "flat": 0.197,
+      "down": 0.422,
       "all": {
         "up": 0.36,
         "flat": 0.19,
         "down": 0.45
       },
-      "median_move": -0.1,
-      "low": -9.4,
-      "high": 13.6,
+      "median_move": -0.0,
+      "low": -9.2,
+      "high": 13.4,
       "baseline": "down",
       "baseline_p": 0.42
     },
     "ADA": {
       "condition": "klidnější než obvykle",
-      "n": 3269,
+      "n": 3270,
       "horizon": 7,
-      "up": 0.336,
-      "flat": 0.185,
+      "up": 0.334,
+      "flat": 0.187,
       "down": 0.479,
       "all": {
-        "up": 0.32,
+        "up": 0.31,
         "flat": 0.15,
         "down": 0.53
       },
       "median_move": -1.0,
-      "low": -10.1,
-      "high": 12.7,
+      "low": -9.9,
+      "high": 12.5,
       "baseline": "down",
       "baseline_p": 0.48
     }
   },
   "macro": {
     "VIX": {
-      "value": 14.82,
-      "d1": -0.86,
-      "d5": -5.56,
-      "y_pct": 5
+      "value": 17.11,
+      "d1": 2.29,
+      "d5": -0.28,
+      "y_pct": 43
     },
     "US10Y": {
       "value": 5.03,
@@ -532,9 +532,9 @@
       "y_pct": 87
     },
     "DXY": {
-      "value": 106.34,
-      "d1": 0.28,
-      "d5": 0.05,
+      "value": 106.42,
+      "d1": 0.36,
+      "d5": 0.13,
       "y_pct": 99
     }
   }
