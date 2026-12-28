@@ -10302,7 +10302,7 @@
       6
     ],
     "reasoning": "Statistika říká down 36 % (pod MA50 −23 %, momentum záporné, odtoky z ETF, Fear & Greed 14); přidávám jen 2 b. za shodu zpráv. Páka je nízká, bez extrému. Nejistotu přidává expirace opcí a futures 25. 12. a hladina 45 000 těsně pod cenou.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.36,
     "base_probs": {
@@ -10315,7 +10315,14 @@
       "flat": 0.268,
       "down": 0.38
     },
-    "derived": true
+    "derived": true,
+    "price_end": 48380.01,
+    "change": 5.42,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6361,
+    "base_brier": 0.6123,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-SPX",
@@ -10330,7 +10337,7 @@
       3
     ],
     "reasoning": "Statistika flat 73 %, strop flat je 40 % (flat trefil jen 21 %) a po týdenním odrazu +3,3 % hrozí pohyb za ±2 %. Týden PCE přidá volatilitu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.64,
     "base_probs": {
@@ -10343,7 +10350,14 @@
       "flat": 0.4,
       "down": 0.24
     },
-    "derived": true
+    "derived": true,
+    "price_end": 7430.93,
+    "change": 1.78,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5472,
+    "base_brier": 0.1992,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-NDX",
@@ -10358,7 +10372,7 @@
       3.5
     ],
     "reasoning": "Statistika flat 55 %, snižuji na strop 40 % po odrazu +5,8 % za týden. Cena je u MA50 a pod MA200 28 224.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.46,
     "base_probs": {
@@ -10371,7 +10385,14 @@
       "flat": 0.4,
       "down": 0.242
     },
-    "derived": true
+    "derived": true,
+    "price_end": 28003.512,
+    "change": 0.64,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5467,
+    "base_brier": 0.4461,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-AAPL",
@@ -10386,7 +10407,7 @@
       4
     ],
     "reasoning": "Statistika flat 46 %, strop 40 %; RSI 35 a medián +1,1 % dávají mírný náklon nahoru, ale směr nemění.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.45,
     "base_probs": {
@@ -10399,7 +10420,14 @@
       "flat": 0.4,
       "down": 0.244
     },
-    "derived": true
+    "derived": true,
+    "price_end": 345.67,
+    "change": 2.34,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6343,
+    "base_brier": 0.7074,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-NVDA",
@@ -10414,7 +10442,7 @@
       12
     ],
     "reasoning": "Statistika up 46 %; srážím na 38 % kvůli extrémní volatilitě a pondělnímu hlasování Sněmovny o exportu čipů (zprávy negativní). Odraz od 119 pokračuje, 140 je zatím jen dobytá.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.46,
     "base_probs": {
@@ -10427,7 +10455,14 @@
       "flat": 0.235,
       "down": 0.385
     },
-    "derived": true
+    "derived": true,
+    "price_end": 141.83,
+    "change": 0.43,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8779,
+    "base_brier": 0.9584,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-MSFT",
@@ -10442,7 +10477,7 @@
       4
     ],
     "reasoning": "Statistika flat 42 %, snižuji kvůli stropu flat; medián −0,3 % a cena −9,9 % pod MA50 brání růstu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.39,
     "base_probs": {
@@ -10455,7 +10490,14 @@
       "flat": 0.38,
       "down": 0.273
     },
-    "derived": true
+    "derived": true,
+    "price_end": 466.63,
+    "change": 3.2,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6453,
+    "base_brier": 0.6522,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-GOOGL",
@@ -10470,7 +10512,7 @@
       5
     ],
     "reasoning": "Statistika flat 38 %, up 36 %; vyrovnané šance po odrazu +5 %, GOOGL se mi dosud netrefoval.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.39,
     "base_probs": {
@@ -10483,7 +10525,14 @@
       "flat": 0.36,
       "down": 0.27
     },
-    "derived": true
+    "derived": true,
+    "price_end": 292.91,
+    "change": 3.69,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.5994,
+    "base_brier": 0.5654,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-AMZN",
@@ -10498,7 +10547,7 @@
       3.5
     ],
     "reasoning": "Statistika flat 46 %, srážím na strop 40 %. Cena je blízko 30denního maxima 270,87.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.39,
     "base_probs": {
@@ -10511,7 +10560,14 @@
       "flat": 0.4,
       "down": 0.261
     },
-    "derived": true
+    "derived": true,
+    "price_end": 274.21,
+    "change": 3.72,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.665,
+    "base_brier": 0.649,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-TSM",
@@ -10526,7 +10582,7 @@
       9
     ],
     "reasoning": "Statistika up 42 %; o 6 b. níž kvůli volatilitě a čerstvým omezením exportu čipů. Cena je pod MA50 i MA200.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.43,
     "base_probs": {
@@ -10539,7 +10595,14 @@
       "flat": 0.286,
       "down": 0.354
     },
-    "derived": true
+    "derived": true,
+    "price_end": 348.11,
+    "change": -1.96,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.7647,
+    "base_brier": 0.8443,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-AVGO",
@@ -10554,7 +10617,7 @@
       6
     ],
     "reasoning": "Statistika down 41 % (RSI 73, +17 % nad MA50); snižuji, protože momentum je silné po +11 % za 5 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.43,
     "base_probs": {
@@ -10567,7 +10630,14 @@
       "flat": 0.22,
       "down": 0.38
     },
-    "derived": true
+    "derived": true,
+    "price_end": 398.38,
+    "change": 1.87,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9128,
+    "base_brier": 0.882,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-META",
@@ -10582,7 +10652,7 @@
       4
     ],
     "reasoning": "Statistika flat 37 %, down 37 %, medián −0,7 %; po +19,5 % za 20 dní a RSI 69 kloním riziko dolů.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.39,
     "base_probs": {
@@ -10595,7 +10665,14 @@
       "flat": 0.284,
       "down": 0.36
     },
-    "derived": true
+    "derived": true,
+    "price_end": 736.89,
+    "change": 3.43,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.625,
+    "base_brier": 0.5594,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-21-TSLA",
@@ -10610,7 +10687,7 @@
       6
     ],
     "reasoning": "Statistika down 43 % (medián −0,9 %); po +13 % za týden hrozí vybírání zisků. Držím se statistiky, jejíž trefa u TSLA je 83 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
     "baseline_p": 0.41,
     "base_probs": {
@@ -10623,7 +10700,14 @@
       "flat": 0.199,
       "down": 0.43
     },
-    "derived": true
+    "derived": true,
+    "price_end": 393.52,
+    "change": 0.05,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9641,
+    "base_brier": 0.9177,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-BRK.B",
@@ -10638,7 +10722,7 @@
       3
     ],
     "reasoning": "Statistika flat 73 % při volatilitě 0,9 %/den, ale strop flat 40 % (minule +2,8 %). Bez blízké události.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
     "baseline_p": 0.66,
     "base_probs": {
@@ -10651,7 +10735,14 @@
       "flat": 0.4,
       "down": 0.246
     },
-    "derived": true
+    "derived": true,
+    "price_end": 587.84,
+    "change": 2.03,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6378,
+    "base_brier": 1.0894,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-ETH",
@@ -10666,7 +10757,7 @@
       8
     ],
     "reasoning": "Statistika down 46 %; srážím na 42 % po odrazu +10 % za 5 dní, který down minul. Fear & Greed 14 drží tlak.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.4,
     "base_probs": {
@@ -10679,7 +10770,14 @@
       "flat": 0.215,
       "down": 0.42
     },
-    "derived": true
+    "derived": true,
+    "price_end": 1555.04,
+    "change": 2.39,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6259,
+    "base_brier": 0.5906,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-SOL",
@@ -10694,7 +10792,7 @@
       9
     ],
     "reasoning": "Statistika down 42 % (up 40 %, vyrovnané); mírně níž po odrazu +8 %. Pod MA50 −16,5 %.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.43,
     "base_probs": {
@@ -10707,7 +10805,14 @@
       "flat": 0.199,
       "down": 0.4
     },
-    "derived": true
+    "derived": true,
+    "price_end": 59.09,
+    "change": -0.39,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9624,
+    "base_brier": 0.9878,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-21-ADA",
@@ -10722,7 +10827,7 @@
       9
     ],
     "reasoning": "Statistika down 50 %; srážím na 44 % po odrazu +9,6 % za týden. Trend pod MA50 i MA200 zůstává záporný.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
     "baseline_p": 0.48,
     "base_probs": {
@@ -10735,7 +10840,14 @@
       "flat": 0.194,
       "down": 0.44
     },
-    "derived": true
+    "derived": true,
+    "price_end": 0.12366,
+    "change": -5.7,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.4852,
+    "base_brier": 0.4153,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-23-BTC",
