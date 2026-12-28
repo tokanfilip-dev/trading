@@ -1,5 +1,40 @@
 [
   {
+    "generated": "2026-12-28T15:24+00:00",
+    "kind": "breaking",
+    "headline": "NVIDIA zpět nad 140 dolarů, ale jen o vlásek",
+    "summary": [
+      "NVIDIA 140,19 USD, dnes -1,2 %, od minima 119,22 zůstává v odrazu",
+      "Hladina 140 je jen o 0,19 USD pod cenou, snadno se prolomí zpět",
+      "Nasdaq 100 -0,6 %, S&P 500 -0,3 %; titulky zmiňují omezení exportu čipů"
+    ],
+    "points": [
+      {
+        "asset": "NVDA",
+        "title": "NVIDIA se vrátila nad hlídanou hladinu 140",
+        "what": "Cena 140,19 USD (stav 15:21 UTC) je těsně nad hlídanou úrovní 140, ale za den -1,2 %. Titulky z Yahoo zmiňují tlak na akcie kvůli americkému omezení exportu čipů; přesnou příčinu dnešního pohybu se ověřit nepodařilo.",
+        "why": "Kulatá hladina funguje jako psychologická hranice; návrat pod ni by znamenal, že odraz od minima 119,22 neudržel.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NVDA",
+        "p_up": 0.44,
+        "p_flat": 0.22,
+        "p_down": 0.34,
+        "reasoning": "Držím se statistiky (růst 46 %, pokles 33 %); cena je hluboko pod MA50 165,67, ale odraz od minima trvá. Vysoká volatilita 4,4 % denně dává široké rozpětí.",
+        "invalidation": "Uzavření pod 130 dolarů by odraz zpochybnilo.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.44,
+        "range_low_pct": -11.4,
+        "range_high_pct": 14.0,
+        "price_at": 140.19
+      }
+    ]
+  },
+  {
     "generated": "2026-12-28T06:26+00:00",
     "kind": "summary",
     "headline": "Bitcoin zase pod 48 500 dolarů, akcie končí rok nahoře",
