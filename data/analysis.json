@@ -1,31 +1,203 @@
 {
-  "date": "2026-12-27",
-  "slot": "intraday-19",
-  "email": "breaking",
-  "reason": "Ethereum překonal hlídanou hladinu 1 600 dolarů a dnes to ještě nebylo hlášeno.",
-  "headline": "Ethereum vystoupal nad 1 600 dolarů",
-  "lede": "Ethereum o víkendu překonalo kulatou hladinu 1 600 dolarů, bitcoin drží kolem 50 tisíc. Pohyb je mírný a trh je v extrémním strachu.",
-  "summary": [
-    "ETH 1 607 USD, za 24 h +1,74 %, za 5 dní +4,01 %",
-    "Cena je těsně nad 1 600, MA50 je 1 637",
-    "Index strachu u krypta 16 ze 100, extrémní strach"
-  ],
-  "points": [
-    {
-      "asset": "ETH",
-      "title": "Ethereum nad hladinou 1 600 dolarů",
-      "what": "ETH stoupl na 1 607 USD (+1,74 % za 24 h) a překonal kulatou hladinu 1 600. Nad ním je 30denní maximum 1 663 a průměr za 50 dní 1 637.",
-      "why": "Odraz táhne celý krypto trh včetně bitcoinu nad 50 000, hladina ale zatím není potvrzená, cena je těsně nad ní.",
-      "impact": "neutrální"
-    }
-  ],
-  "forecasts": [],
-  "event_forecasts": [],
-  "event_results": [],
-  "watch_next": [
-    "ETH nad 1 637 (průměr 50 dní) a 1 700",
-    "Návrat ETH pod 1 600",
-    "BTC nad 52 500 nebo pod 50 000"
-  ],
-  "sources": []
+ "date": "2026-12-28",
+ "slot": "morning",
+ "email": "summary",
+ "reason": "Pondělí, podle editorial.md vždy týdenní souhrn.",
+ "headline": "Bitcoin zase pod 48 500 dolarů, akcie končí rok nahoře",
+ "lede": "Bitcoin ztrácí po vánočním pokusu o růst a trh je v extrémním strachu. Akciové indexy za týden vzrostly, tlačí je ale čipový zákon proti Číně a vysoké výnosy.",
+ "summary": [
+  "BTC 48 380 USD, za den -1,85 %, strach 13 ze 100.",
+  "S&P 500 +3,3 % a Nasdaq +2,2 % za 5 dní, k uzávěrce 24. 12.",
+  "Čipy pod tlakem zákona proti Číně; Tesla dodávky 2. 1."
+ ],
+ "points": [
+  {
+   "asset": "NVDA",
+   "title": "Čipový zákon proti Číně prochází",
+   "what": "Sněmovna schválila omezení vývozu AI čipů 331:0 a Trump řekl, že zákon nechá projít. Po hlasování NVDA ztratila 4,6 % a AMD 5,8 %.",
+   "why": "Přísnější kontroly vývozu ohrožují tržby výrobců čipů. Podpis jsem nenašel potvrzený, zprávy jsou z 22.–25. 12.",
+   "impact": "negativní"
+  },
+  {
+   "asset": "BTC",
+   "title": "BTC klesá, velryby přikupují",
+   "what": "Větší držitelé po 17. 12. přikoupili přes 80 000 BTC (Santiment), cena přesto klesla pod vánoční úroveň. Podle kontextu je BTC 48 380 USD.",
+   "why": "Vánoční růst vyprchal a trh je v extrémním strachu, přikupování velryb zatím nestačí.",
+   "impact": "neutrální"
+  },
+  {
+   "asset": "TSLA",
+   "title": "Tesla před dodávkami za Q4",
+   "what": "Dodávky za Q4 2026 vyjdou kolem 2. 1. 2027. Trh se přou o Cybercab a roční ztrátu akcie.",
+   "why": "Číslo dodávek je hlavní krátkodobý hybatel ceny.",
+   "impact": "neutrální"
+  }
+ ],
+ "forecasts": [
+  {
+   "asset": "BTC",
+   "p_up": 0.36,
+   "p_flat": 0.28,
+   "p_down": 0.36,
+   "reasoning": "Držím se statistiky. Extrémní strach (13 ze 100) i svátečně tenký trh jsou už v ní, žádný konkrétní důvod k odchylce není.",
+   "invalidation": "Pád pod 44 000 nebo velké likvidace longů by posunuly šance dolů.",
+   "highlight": false
+  },
+  {
+   "asset": "SPX",
+   "p_up": 0.21,
+   "p_flat": 0.65,
+   "p_down": 0.14,
+   "reasoning": "Statistika bez změny. Klidný VIX 14,8 a výnos 5,03 % jsou už v cenách, nový důvod nemám.",
+   "invalidation": "Prolomení 7 000 nebo skok výnosů nad 5,2 % by zvýšil šanci poklesu.",
+   "highlight": false
+  },
+  {
+   "asset": "NDX",
+   "p_up": 0.32,
+   "p_flat": 0.47,
+   "p_down": 0.21,
+   "reasoning": "Statistika bez změny. Zpráva o čipovém zákonu je z minulého týdne a trh na ni zareagoval.",
+   "invalidation": "Návrat pod 27 000 by zvýšil šanci poklesu.",
+   "highlight": false
+  },
+  {
+   "asset": "AAPL",
+   "p_up": 0.32,
+   "p_flat": 0.46,
+   "p_down": 0.22,
+   "reasoning": "Statistika bez změny, na příští týden není žádná událost.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "NVDA",
+   "p_up": 0.43,
+   "p_flat": 0.21,
+   "p_down": 0.36,
+   "reasoning": "O 3 body víc na pokles kvůli čipovému zákonu proti Číně (po hlasování akcie ztratily 4,6 %). Větší odchylku nedávám, část reakce je v ceně.",
+   "invalidation": "Udržení nad 150 by ukázalo, že trh zákon ignoruje.",
+   "highlight": true
+  },
+  {
+   "asset": "MSFT",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Statistika bez změny, bez události.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "GOOGL",
+   "p_up": 0.38,
+   "p_flat": 0.34,
+   "p_down": 0.28,
+   "reasoning": "Statistika bez změny, bez katalyzátoru v týdnu.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "AMZN",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Statistika bez změny. Vysoké RSI 72 samo o sobě důvod není.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "TSM",
+   "p_up": 0.43,
+   "p_flat": 0.26,
+   "p_down": 0.31,
+   "reasoning": "Statistika bez změny. Dopad čipového zákona je nepřímý a už započtený.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "AVGO",
+   "p_up": 0.43,
+   "p_flat": 0.24,
+   "p_down": 0.33,
+   "reasoning": "Statistika bez změny, pro odchylku nemám konkrétní důvod.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "META",
+   "p_up": 0.38,
+   "p_flat": 0.32,
+   "p_down": 0.3,
+   "reasoning": "Statistika bez změny, bez události v týdnu.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "TSLA",
+   "p_up": 0.42,
+   "p_flat": 0.2,
+   "p_down": 0.38,
+   "reasoning": "Dodávky za Q4 vyjdou 2. 1. a zvyšují rozptyl, proto 3 body ubráno z pohybu do ±2 % a rozdělily se na obě strany.",
+   "invalidation": "Dodávky jasně v souladu s odhady by přidaný rozptyl zrušily.",
+   "highlight": true
+  },
+  {
+   "asset": "BRK.B",
+   "p_up": 0.2,
+   "p_flat": 0.66,
+   "p_down": 0.14,
+   "reasoning": "Statistika bez změny, nízká rozkolísanost aktiva.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "ETH",
+   "p_up": 0.38,
+   "p_flat": 0.23,
+   "p_down": 0.39,
+   "reasoning": "Statistika bez změny. Extrémní strach a nízká likvidita se vyvažují.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "SOL",
+   "p_up": 0.38,
+   "p_flat": 0.2,
+   "p_down": 0.42,
+   "reasoning": "Statistika bez změny, bez čerstvého důvodu.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  },
+  {
+   "asset": "ADA",
+   "p_up": 0.34,
+   "p_flat": 0.18,
+   "p_down": 0.48,
+   "reasoning": "Statistika bez změny, převaha poklesu je už v číslech.",
+   "invalidation": "Silná zpráva nebo skok volatility by dnešní odhad změnily.",
+   "highlight": false
+  }
+ ],
+ "event_forecasts": [],
+ "event_results": [],
+ "strategy_changes": [
+  "2026-12-27: bez změny pravidel, vzorek 20 dnů je pod 40.",
+  "2026-12-23: nový model statistiky a tři pravděpodobnosti."
+ ],
+ "watch_next": [
+  "Dodávky Tesly za Q4 (2. 1.)",
+  "Podpis čipového zákona a reakce Číny",
+  "BTC kolem 48 000 a 50 000"
+ ],
+ "sources": [
+  {
+   "title": "Trump set to sign bill seeking AI chip curbs on China (Al Jazeera)",
+   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+  },
+  {
+   "title": "Bitcoin's big holders are buying again (FXStreet)",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-big-holders-are-buying-again-will-wall-street-follow-202612241455"
+  }
+ ]
 }
