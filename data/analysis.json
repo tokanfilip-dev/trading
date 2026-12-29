@@ -1,45 +1,200 @@
 {
- "date": "2026-12-28",
- "slot": "intraday-15",
- "email": "breaking",
- "reason": "Spouštěč: NVIDIA se vrátila nad hlídanou hladinu 140 dolarů (must_publish).",
- "headline": "NVIDIA zpět nad 140 dolarů, ale jen o vlásek",
- "lede": "Akcie NVIDIA se dostaly těsně nad 140 dolarů, přesto dnes klesají o 1,2 %. Bitcoin zůstává kolem 48 600 dolarů a indexy jsou mírně dole.",
+ "date": "2026-12-29",
+ "slot": "morning",
+ "email": "daily",
+ "reason": "Úterý, běžný pracovní den, ranní krátký email.",
+ "headline": "Bitcoin drží u 49 000, trh čeká na zápis z Fedu",
+ "lede": "Bitcoin se po propadu pod 50 000 dolarů mírně odrazil a trh kryptoměn je v extrémním strachu. Akciové indexy jsou skoro beze změny a investoři čekají na středeční zápis z jednání Fedu.",
  "summary": [
-  "NVIDIA 140,19 USD, dnes -1,2 %, od minima 119,22 zůstává v odrazu",
-  "Hladina 140 je jen o 0,19 USD pod cenou, snadno se prolomí zpět",
-  "Nasdaq 100 -0,6 %, S&P 500 -0,3 %; titulky zmiňují omezení exportu čipů"
+  "BTC +1,3 % za 24 h; index strachu 12 ze 100, pod 50denním průměrem o 11 %.",
+  "S&P 500 −0,2 %, Nasdaq −0,3 % k uzávěrce; zápis z Fedu ve středu 20:00.",
+  "Tesla vydá dodávky za Q4 2. 1.; reakce trhu až 4. 1."
  ],
  "points": [
   {
-   "asset": "NVDA",
-   "title": "NVIDIA se vrátila nad hlídanou hladinu 140",
-   "what": "Cena 140,19 USD (stav 15:21 UTC) je těsně nad hlídanou úrovní 140, ale za den -1,2 %. Titulky z Yahoo zmiňují tlak na akcie kvůli americkému omezení exportu čipů; přesnou příčinu dnešního pohybu se ověřit nepodařilo.",
-   "why": "Kulatá hladina funguje jako psychologická hranice; návrat pod ni by znamenal, že odraz od minima 119,22 neudržel.",
+   "asset": "SPX",
+   "title": "Zápis z Fedu vychází ve středu",
+   "what": "Zápis z prosincového jednání FOMC vyjde 30. 12. ve 20:00 pražského času. Trh zkoumá, jak silná je chuť k dalšímu zvyšování sazeb.",
+   "why": "Výnos 10letých dluhopisů je 5,04 % a tón zápisu může pohnout akciemi i kryptem.",
+   "impact": "neutrální"
+  },
+  {
+   "asset": "TSM",
+   "title": "TSMC prý zdražuje čipy o 10 %",
+   "what": "Podle neoficiálních zpráv (Nikkei, Reuters) chce TSMC od roku 2027 zvýšit ceny pokročilých čipů až o 10 %. Oficiální potvrzení zatím není.",
+   "why": "Vyšší ceny podpoří marže TSMC, zákazníkům zvýší náklady.",
+   "impact": "neutrální"
+  },
+  {
+   "asset": "TSLA",
+   "title": "Tesla: dodávky za Q4 už 2. ledna",
+   "what": "Čísla dodávek bývají prvním větším pohybem roku u Tesly. Akcie včera klesly o 2 %.",
+   "why": "Dodávky ukážou, zda poptávka drží krok s očekáváním trhu.",
    "impact": "neutrální"
   }
  ],
  "forecasts": [
   {
+   "asset": "BTC",
+   "p_up": 0.36,
+   "p_flat": 0.28,
+   "p_down": 0.36,
+   "reasoning": "Držím se statistiky: zhruba stejná šance na růst i pokles nad 2 %. Extrémní strach (12 ze 100) směr sám neurčuje.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "SPX",
+   "p_up": 0.2,
+   "p_flat": 0.66,
+   "p_down": 0.14,
+   "reasoning": "Statistika: nejpravděpodobnější je klid do ±2 %. Zápis z FOMC 30. 12. je zatím bez konsenzu, proto bez odchylky.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "NDX",
+   "p_up": 0.32,
+   "p_flat": 0.47,
+   "p_down": 0.21,
+   "reasoning": "Statistika při vyšší rozkolísanosti: klid je nejpravděpodobnější, přesto je značná šance na růst. Neověřené zprávy o čipových omezeních jsem do čísel nepromítl.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "AAPL",
+   "p_up": 0.32,
+   "p_flat": 0.46,
+   "p_down": 0.22,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
    "asset": "NVDA",
-   "p_up": 0.44,
-   "p_flat": 0.22,
-   "p_down": 0.34,
-   "reasoning": "Držím se statistiky (růst 46 %, pokles 33 %); cena je hluboko pod MA50 165,67, ale odraz od minima trvá. Vysoká volatilita 4,4 % denně dává široké rozpětí.",
-   "invalidation": "Uzavření pod 130 dolarů by odraz zpochybnilo.",
+   "p_up": 0.46,
+   "p_flat": 0.21,
+   "p_down": 0.33,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "MSFT",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "GOOGL",
+   "p_up": 0.38,
+   "p_flat": 0.34,
+   "p_down": 0.28,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "AMZN",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "TSM",
+   "p_up": 0.43,
+   "p_flat": 0.26,
+   "p_down": 0.31,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "AVGO",
+   "p_up": 0.43,
+   "p_flat": 0.24,
+   "p_down": 0.33,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
    "highlight": true
+  },
+  {
+   "asset": "META",
+   "p_up": 0.38,
+   "p_flat": 0.33,
+   "p_down": 0.29,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "TSLA",
+   "p_up": 0.41,
+   "p_flat": 0.2,
+   "p_down": 0.39,
+   "reasoning": "Dodávky za Q4 vycházejí 2. 1. (reakce trhu až 4. 1.), proto mírně ubírám z klidu a přidávám na obě strany.",
+   "invalidation": "Dodávky v souladu s odhady a pohyb akcií do 2 % by znamenaly, že klid byl podceněn.",
+   "highlight": true
+  },
+  {
+   "asset": "BRK.B",
+   "p_up": 0.2,
+   "p_flat": 0.67,
+   "p_down": 0.13,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "ETH",
+   "p_up": 0.38,
+   "p_flat": 0.23,
+   "p_down": 0.39,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "SOL",
+   "p_up": 0.38,
+   "p_flat": 0.2,
+   "p_down": 0.42,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
+  },
+  {
+   "asset": "ADA",
+   "p_up": 0.33,
+   "p_flat": 0.19,
+   "p_down": 0.48,
+   "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat.",
+   "invalidation": "Nová ověřená zpráva nebo velký pohyb po zápisu z FOMC by předpověď změnil.",
+   "highlight": false
   }
  ],
  "event_forecasts": [],
  "event_results": [],
+ "strategy_changes": [],
  "watch_next": [
-  "NVDA: udrží se nad 140, nebo se vrátí pod?",
-  "Tesla: dodávky za Q4 (2. 1.)"
+  "Zápis z FOMC 30. 12. ve 20:00",
+  "Dodávky Tesly 2. 1.",
+  "BTC kolem hladin 48 000 a 50 000"
  ],
  "sources": [
   {
-   "title": "Yahoo Finance – Stocks under pressure from strikes on Cuba, US chip export ban",
-   "url": "https://finance.yahoo.com/"
+   "title": "Newsquawk: FOMC minutes primer",
+   "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+  },
+  {
+   "title": "TechSpot: TSMC plans up to 10% price increases",
+   "url": "https://www.techspot.com/news/113195-tsmc-plans-up-10-price-increases-advanced-mature.html"
   }
  ]
 }
