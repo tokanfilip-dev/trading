@@ -24,11 +24,11 @@
       "auto": true
     },
     {
-      "id": "btc-above-48000",
+      "id": "btc-below-48000",
       "asset": "BTC",
-      "dir": "above",
+      "dir": "below",
       "price": 48000,
-      "note": "Návrat nad prolomenou hladinu 48 000",
+      "note": "Návrat pod prolomenou hladinu 48 000",
       "auto": true
     },
     {
@@ -109,15 +109,35 @@
       "note": "Opora mezi 140 a minimem 119,22; pád pod ni by otevřel cestu k novým minimům"
     },
     {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Návrat pod prolomenou hladinu 140,00",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
       "id": "nvda-above-140",
       "asset": "NVDA",
       "dir": "above",
       "price": 140,
       "note": "Návrat nad prolomenou hladinu 140,00",
-      "auto": true
-    }
-  ],
-  "hit": [
+      "auto": true,
+      "hit_date": "2026-12-29",
+      "hit_price": 140.11
+    },
+    {
+      "id": "btc-above-48000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 48000,
+      "note": "Návrat nad prolomenou hladinu 48 000",
+      "auto": true,
+      "hit_date": "2026-12-29",
+      "hit_price": 48189.13
+    },
     {
       "id": "nvda-below-140",
       "asset": "NVDA",
@@ -283,24 +303,6 @@
       "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních",
       "hit_date": "2026-12-23",
       "hit_price": 140.81
-    },
-    {
-      "id": "eth-above-1500",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1500,
-      "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou",
-      "hit_date": "2026-12-23",
-      "hit_price": 1504.06
-    },
-    {
-      "id": "eth-below-1500",
-      "asset": "ETH",
-      "dir": "below",
-      "price": 1500,
-      "note": "Návrat pod 1 500 by znamenal, že dnešní odraz neudržel; opora 1 400 a 90denní minimum 1 328",
-      "hit_date": "2026-12-23",
-      "hit_price": 1484.69
     }
   ]
 }
