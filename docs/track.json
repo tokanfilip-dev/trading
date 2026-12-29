@@ -2,7 +2,7 @@
   "updated": "2026-12-29",
   "stats": {
     "resolved": 310,
-    "open": 96,
+    "open": 112,
     "hit_rate": 31.9,
     "brier": 0.674,
     "per_asset": {
@@ -298,6 +298,326 @@
     ]
   },
   "recent": [
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.48,
+      "probs": {
+        "up": 0.33,
+        "flat": 0.19,
+        "down": 0.48
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.48,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "SOL",
+      "direction": "down",
+      "probability": 0.42,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.2,
+        "down": 0.42
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.42,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.39,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.23,
+        "down": 0.39
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.39,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.67,
+      "probs": {
+        "up": 0.2,
+        "flat": 0.67,
+        "down": 0.13
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.67,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "TSLA",
+      "direction": "up",
+      "probability": 0.41,
+      "probs": {
+        "up": 0.41,
+        "flat": 0.2,
+        "down": 0.39
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.4,
+      "baseline_hit": null,
+      "reasoning": "Dodávky za Q4 vycházejí 2. 1. (reakce trhu až 4. 1.), proto mírně ubírám z klidu a přidávám na obě strany."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "META",
+      "direction": "up",
+      "probability": 0.38,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.33,
+        "down": 0.29
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.38,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "AVGO",
+      "direction": "up",
+      "probability": 0.43,
+      "probs": {
+        "up": 0.43,
+        "flat": 0.24,
+        "down": 0.33
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.43,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.43,
+      "probs": {
+        "up": 0.43,
+        "flat": 0.26,
+        "down": 0.31
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.43,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "AMZN",
+      "direction": "flat",
+      "probability": 0.4,
+      "probs": {
+        "up": 0.34,
+        "flat": 0.4,
+        "down": 0.26
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.4,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "GOOGL",
+      "direction": "up",
+      "probability": 0.38,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.34,
+        "down": 0.28
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.38,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.4,
+      "probs": {
+        "up": 0.34,
+        "flat": 0.4,
+        "down": 0.26
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.4,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.46,
+      "probs": {
+        "up": 0.46,
+        "flat": 0.21,
+        "down": 0.33
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.46,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "AAPL",
+      "direction": "flat",
+      "probability": 0.46,
+      "probs": {
+        "up": 0.32,
+        "flat": 0.46,
+        "down": 0.22
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.46,
+      "baseline_hit": null,
+      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "NDX",
+      "direction": "flat",
+      "probability": 0.47,
+      "probs": {
+        "up": 0.32,
+        "flat": 0.47,
+        "down": 0.21
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.47,
+      "baseline_hit": null,
+      "reasoning": "Statistika při vyšší rozkolísanosti: klid je nejpravděpodobnější, přesto je značná šance na růst. Neověřené zprávy o čipových omezeních jsem do čísel nepromítl."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "SPX",
+      "direction": "flat",
+      "probability": 0.66,
+      "probs": {
+        "up": 0.2,
+        "flat": 0.66,
+        "down": 0.14
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.66,
+      "baseline_hit": null,
+      "reasoning": "Statistika: nejpravděpodobnější je klid do ±2 %. Zápis z FOMC 30. 12. je zatím bez konsenzu, proto bez odchylky."
+    },
+    {
+      "created": "2026-12-29",
+      "due": "2027-01-05",
+      "asset": "BTC",
+      "direction": "up",
+      "probability": 0.36,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.28,
+        "down": 0.36
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.36,
+      "baseline_hit": null,
+      "reasoning": "Držím se statistiky: zhruba stejná šance na růst i pokles nad 2 %. Extrémní strach (12 ze 100) směr sám neurčuje."
+    },
     {
       "created": "2026-12-28",
       "due": "2027-01-04",
@@ -1177,326 +1497,6 @@
       "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla."
-    },
-    {
-      "created": "2026-12-26",
-      "due": "2027-01-02",
-      "asset": "AAPL",
-      "direction": "flat",
-      "probability": 0.46,
-      "probs": {
-        "up": 0.322,
-        "flat": 0.46,
-        "down": 0.218
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.46,
-      "baseline_hit": null,
-      "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla."
-    },
-    {
-      "created": "2026-12-26",
-      "due": "2027-01-02",
-      "asset": "NDX",
-      "direction": "flat",
-      "probability": 0.468,
-      "probs": {
-        "up": 0.319,
-        "flat": 0.468,
-        "down": 0.213
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.47,
-      "baseline_hit": null,
-      "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla."
-    },
-    {
-      "created": "2026-12-26",
-      "due": "2027-01-02",
-      "asset": "SPX",
-      "direction": "flat",
-      "probability": 0.652,
-      "probs": {
-        "up": 0.208,
-        "flat": 0.652,
-        "down": 0.14
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.65,
-      "baseline_hit": null,
-      "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla."
-    },
-    {
-      "created": "2026-12-26",
-      "due": "2027-01-02",
-      "asset": "BTC",
-      "direction": "up",
-      "probability": 0.364,
-      "probs": {
-        "up": 0.364,
-        "flat": 0.276,
-        "down": 0.36
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.36,
-      "baseline_hit": null,
-      "reasoning": "Držím statistiku: žádná nová zpráva ani extrémní páka, likvidace jsou jen $25 M a funding je kolem nuly. Extrémní strach (15 ze 100) a odraz k 50 000 se vzájemně ruší."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "ADA",
-      "direction": "down",
-      "probability": 0.48,
-      "probs": {
-        "up": 0.34,
-        "flat": 0.18,
-        "down": 0.48
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.48,
-      "baseline_hit": null,
-      "reasoning": "Bez samostatného důvodu ponechána statistika; pokles je nejpravděpodobnější z celé sestavy."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "SOL",
-      "direction": "down",
-      "probability": 0.43,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.19,
-        "down": 0.43
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.43,
-      "baseline_hit": null,
-      "reasoning": "Bez samostatného důvodu ponechána statistika."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "ETH",
-      "direction": "down",
-      "probability": 0.39,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.23,
-        "down": 0.39
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.39,
-      "baseline_hit": null,
-      "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "BRK.B",
-      "direction": "flat",
-      "probability": 0.66,
-      "probs": {
-        "up": 0.2,
-        "flat": 0.66,
-        "down": 0.14
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.66,
-      "baseline_hit": null,
-      "reasoning": "Nízká rozkolísanost (0,9 % za den), bez důvodu k odchylce."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "TSLA",
-      "direction": "up",
-      "probability": 0.4,
-      "probs": {
-        "up": 0.4,
-        "flat": 0.23,
-        "down": 0.37
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.4,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétní zprávy, rozkolísanost je už ve statistice."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "META",
-      "direction": "up",
-      "probability": 0.38,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.32,
-        "down": 0.3
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.38,
-      "baseline_hit": null,
-      "reasoning": "Skvělý prosinec je v cenách a RSI není důvod; ponechána statistika."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "AVGO",
-      "direction": "up",
-      "probability": 0.43,
-      "probs": {
-        "up": 0.43,
-        "flat": 0.24,
-        "down": 0.33
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.43,
-      "baseline_hit": null,
-      "reasoning": "Vysoké RSI (83) samo není podle strategie důvod k odchylce; statistika zůstává."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "TSM",
-      "direction": "up",
-      "probability": 0.43,
-      "probs": {
-        "up": 0.43,
-        "flat": 0.26,
-        "down": 0.31
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.43,
-      "baseline_hit": null,
-      "reasoning": "Bez čerstvého důvodu, rozkolísanost je už započtená."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "AMZN",
-      "direction": "flat",
-      "probability": 0.4,
-      "probs": {
-        "up": 0.34,
-        "flat": 0.4,
-        "down": 0.26
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.39,
-      "baseline_hit": null,
-      "reasoning": "Přehřátí podle RSI samo není důvod k odchylce, držím statistiku."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "GOOGL",
-      "direction": "up",
-      "probability": 0.38,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.34,
-        "down": 0.28
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.38,
-      "baseline_hit": null,
-      "reasoning": "Bez čerstvého důvodu ponechána statistika."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "MSFT",
-      "direction": "flat",
-      "probability": 0.4,
-      "probs": {
-        "up": 0.34,
-        "flat": 0.4,
-        "down": 0.26
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.39,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního důvodu ponechána statistika (o bod zaokrouhleno)."
-    },
-    {
-      "created": "2026-12-25",
-      "due": "2027-01-01",
-      "asset": "NVDA",
-      "direction": "up",
-      "probability": 0.46,
-      "probs": {
-        "up": 0.46,
-        "flat": 0.21,
-        "down": 0.33
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.46,
-      "baseline_hit": null,
-      "reasoning": "Vysoká rozkolísanost (4,4 % za den) už je ve statistice. Zprávy o SpaceX nejsou oficiálně potvrzené."
     }
   ]
 }
