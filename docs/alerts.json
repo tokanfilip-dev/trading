@@ -1,296 +1,306 @@
 {
- "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
- "alerts": [
-  {
-   "id": "btc-above-52500",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 52500,
-   "note": "Mezistupeň nad 50 000 před MA50 55 528 a 30denním maximem 59 959"
-  },
-  {
-   "id": "btc-above-50000",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 50000,
-   "note": "Kulatý odpor těsně nad cenou; návrat nad 50 000 by znamenal, že pád pod ni vyprchal. Další odpor 52 500 a MA50 55 528"
-  },
-  {
-   "id": "btc-below-48000",
-   "asset": "BTC",
-   "dir": "below",
-   "price": 48000,
-   "note": "Návrat pod prolomenou 48 000 by znamenal, že dnešní průraz neudržel"
-  },
-  {
-   "id": "btc-below-44000",
-   "asset": "BTC",
-   "dir": "below",
-   "price": 44000,
-   "note": "Opora těsně nad 30denním minimem 43 018; návrat pod ni by zpochybnil dnešní odraz"
-  },
-  {
-   "id": "spx-above-7500",
-   "asset": "SPX",
-   "dir": "above",
-   "price": 7500,
-   "note": "Odpor u 30denního maxima 7 619 a MA50 7 447; MA200 7 377 je první test po odrazu"
-  },
-  {
-   "id": "spx-below-7000",
-   "asset": "SPX",
-   "dir": "below",
-   "price": 7000,
-   "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
-  },
-  {
-   "id": "ndx-above-28300",
-   "asset": "NDX",
-   "dir": "above",
-   "price": 28300,
-   "note": "Odpor: 30denní maximum 28 289 a MA200 28 299; po prolomení 28 000 první větší test"
-  },
-  {
-   "id": "ndx-above-28000",
-   "asset": "NDX",
-   "dir": "above",
-   "price": 28000,
-   "note": "Kulatý odpor těsně nad cenou 27 838; nad ním už jen 30denní maximum 28 004 a MA200 28 315"
-  },
-  {
-   "id": "ndx-below-27000",
-   "asset": "NDX",
-   "dir": "below",
-   "price": 27000,
-   "note": "Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil"
-  },
-  {
-   "id": "eth-below-1400",
-   "asset": "ETH",
-   "dir": "below",
-   "price": 1400,
-   "note": "Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům"
-  },
-  {
-   "id": "eth-above-1600",
-   "asset": "ETH",
-   "dir": "above",
-   "price": 1600,
-   "note": "Kulatý odpor; návrat nad 1 600 by vrátil ETH k MA50 1 636 a 30denní maximum 1 663"
-  },
-  {
-   "id": "eth-below-1500",
-   "asset": "ETH",
-   "dir": "below",
-   "price": 1500,
-   "note": "Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328"
-  },
-  {
-   "id": "nvda-above-150",
-   "asset": "NVDA",
-   "dir": "above",
-   "price": 150,
-   "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
-  },
-  {
-   "id": "nvda-below-130",
-   "asset": "NVDA",
-   "dir": "below",
-   "price": 130,
-   "note": "Opora mezi 140 a minimem 119,22; pád pod ni by otevřel cestu k novým minimům"
-  },
-  {
-   "id": "nvda-below-140",
-   "asset": "NVDA",
-   "dir": "below",
-   "price": 140,
-   "note": "Návrat pod 140 by znamenal, že dnešní návrat nad ni neudržel; opora 30denní minimum 119,22"
-  }
- ],
- "hit": [
-  {
-   "id": "nvda-above-140",
-   "asset": "NVDA",
-   "dir": "above",
-   "price": 140,
-   "note": "Návrat nad prolomenou hladinu 140,00",
-   "auto": true,
-   "hit_date": "2026-12-28",
-   "hit_price": 140.19
-  },
-  {
-   "id": "nvda-below-140",
-   "asset": "NVDA",
-   "dir": "below",
-   "price": 140,
-   "note": "Kulatá opora u dobyté 140; návrat pod ni by po sondě a čipových omezeních zpochybnil odraz od minima 119,22",
-   "hit_date": "2026-12-28",
-   "hit_price": 138.645
-  },
-  {
-   "id": "ndx-below-28000",
-   "asset": "NDX",
-   "dir": "below",
-   "price": 28000,
-   "note": "Návrat pod prolomenou 28 000 by znamenal, že dnešní průraz neudržel; MA50 27 655 je další opora",
-   "hit_date": "2026-12-28",
-   "hit_price": 27679.566
-  },
-  {
-   "id": "eth-below-1600",
-   "asset": "ETH",
-   "dir": "below",
-   "price": 1600,
-   "note": "Návrat pod prolomenou 1 600 (těsně pod cenou); další opora 1 500",
-   "hit_date": "2026-12-27",
-   "hit_price": 1590.02
-  },
-  {
-   "id": "btc-below-50000",
-   "asset": "BTC",
-   "dir": "below",
-   "price": 50000,
-   "note": "Návrat pod 50 000 by znamenal, že dnešní průraz neudržel; další opora 48 000",
-   "hit_date": "2026-12-27",
-   "hit_price": 49766.31
-  },
-  {
-   "id": "eth-above-1600",
-   "asset": "ETH",
-   "dir": "above",
-   "price": 1600,
-   "note": "Kulatý odpor těsně nad cenou 1 559; první test po odrazu",
-   "hit_date": "2026-12-27",
-   "hit_price": 1606.97
-  },
-  {
-   "id": "btc-above-50000",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 50000,
-   "note": "Kulatý odpor těsně nad cenou; návrat nad něj by potvrdil odraz od 30denního minima 43 018, další odpor 52 500",
-   "hit_date": "2026-12-27",
-   "hit_price": 50123.45
-  },
-  {
-   "id": "btc-below-50000",
-   "asset": "BTC",
-   "dir": "below",
-   "price": 50000,
-   "note": "Návrat pod prolomenou hladinu 50 000",
-   "auto": true,
-   "hit_date": "2026-12-27",
-   "hit_price": 49784.77
-  },
-  {
-   "id": "btc-above-50000",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 50000,
-   "note": "Kulatý odpor; 24h maximum 50 681, dnešní dotek neudržel",
-   "hit_date": "2026-12-27",
-   "hit_price": 50046.72
-  },
-  {
-   "id": "eth-below-1600",
-   "asset": "ETH",
-   "dir": "below",
-   "price": 1600,
-   "note": "Návrat pod prolomenou hladinu 1 600",
-   "auto": true,
-   "hit_date": "2026-12-25",
-   "hit_price": 1586.12
-  },
-  {
-   "id": "btc-below-50000",
-   "asset": "BTC",
-   "dir": "below",
-   "price": 50000,
-   "note": "Návrat pod prolomenou hladinu 50 000",
-   "auto": true,
-   "hit_date": "2026-12-25",
-   "hit_price": 49543.91
-  },
-  {
-   "id": "eth-above-1600",
-   "asset": "ETH",
-   "dir": "above",
-   "price": 1600,
-   "note": "Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu",
-   "hit_date": "2026-12-25",
-   "hit_price": 1608.36
-  },
-  {
-   "id": "btc-above-50000",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 50000,
-   "note": "Kulatý odpor; po dnešním prolomení 48 000 první větší test, MA50 je daleko (57 104)",
-   "hit_date": "2026-12-25",
-   "hit_price": 50287.69
-  },
-  {
-   "id": "ndx-above-28000",
-   "asset": "NDX",
-   "dir": "above",
-   "price": 28000,
-   "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu",
-   "hit_date": "2026-12-24",
-   "hit_price": 28063.238
-  },
-  {
-   "id": "btc-above-48000",
-   "asset": "BTC",
-   "dir": "above",
-   "price": 48000,
-   "note": "Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)",
-   "hit_date": "2026-12-24",
-   "hit_price": 48111.32
-  },
-  {
-   "id": "nvda-above-140",
-   "asset": "NVDA",
-   "dir": "above",
-   "price": 140,
-   "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních",
-   "hit_date": "2026-12-23",
-   "hit_price": 140.81
-  },
-  {
-   "id": "eth-above-1500",
-   "asset": "ETH",
-   "dir": "above",
-   "price": 1500,
-   "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou",
-   "hit_date": "2026-12-23",
-   "hit_price": 1504.06
-  },
-  {
-   "id": "eth-below-1500",
-   "asset": "ETH",
-   "dir": "below",
-   "price": 1500,
-   "note": "Návrat pod 1 500 by znamenal, že dnešní odraz neudržel; opora 1 400 a 90denní minimum 1 328",
-   "hit_date": "2026-12-23",
-   "hit_price": 1484.69
-  },
-  {
-   "id": "nvda-below-140",
-   "asset": "NVDA",
-   "dir": "below",
-   "price": 140,
-   "note": "Návrat pod 140 USD po zprávě o čipových omezeních by znamenal, že odraz od minima 119,22 selhal; MA20 ~139",
-   "hit_date": "2026-12-23",
-   "hit_price": 134.93
-  },
-  {
-   "id": "nvda-above-140",
-   "asset": "NVDA",
-   "dir": "above",
-   "price": 140,
-   "note": "Návrat nad 140 by znamenal, že dnešní pokles po zprávě o exportním zákonu byl jen výkyv; MA20 je blízko (~139), MA50 174 daleko",
-   "hit_date": "2026-12-23",
-   "hit_price": 141.44
-  }
- ]
+  "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
+  "alerts": [
+    {
+      "id": "btc-above-52500",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 52500,
+      "note": "Mezistupeň nad 50 000 před MA50 55 528 a 30denním maximem 59 959"
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor těsně nad cenou; návrat nad 50 000 by znamenal, že pád pod ni vyprchal. Další odpor 52 500 a MA50 55 528"
+    },
+    {
+      "id": "btc-below-46000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 46000,
+      "note": "Další hladina po prolomení 48 000 (2026-12-29)",
+      "auto": true
+    },
+    {
+      "id": "btc-above-48000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 48000,
+      "note": "Návrat nad prolomenou hladinu 48 000",
+      "auto": true
+    },
+    {
+      "id": "btc-below-44000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 44000,
+      "note": "Opora těsně nad 30denním minimem 43 018; návrat pod ni by zpochybnil dnešní odraz"
+    },
+    {
+      "id": "spx-above-7500",
+      "asset": "SPX",
+      "dir": "above",
+      "price": 7500,
+      "note": "Odpor u 30denního maxima 7 619 a MA50 7 447; MA200 7 377 je první test po odrazu"
+    },
+    {
+      "id": "spx-below-7000",
+      "asset": "SPX",
+      "dir": "below",
+      "price": 7000,
+      "note": "Návrat pod 7 000 by znamenal, že odraz (7 197) neudržel; opora 30denní minimum 6 893"
+    },
+    {
+      "id": "ndx-above-28300",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 28300,
+      "note": "Odpor: 30denní maximum 28 289 a MA200 28 299; po prolomení 28 000 první větší test"
+    },
+    {
+      "id": "ndx-above-28000",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 28000,
+      "note": "Kulatý odpor těsně nad cenou 27 838; nad ním už jen 30denní maximum 28 004 a MA200 28 315"
+    },
+    {
+      "id": "ndx-below-27000",
+      "asset": "NDX",
+      "dir": "below",
+      "price": 27000,
+      "note": "Kulatá opora pod cenou 27 827; návrat pod ni by odraz z 25 029 zpochybnil"
+    },
+    {
+      "id": "eth-below-1400",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1400,
+      "note": "Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům"
+    },
+    {
+      "id": "eth-above-1600",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1600,
+      "note": "Kulatý odpor; návrat nad 1 600 by vrátil ETH k MA50 1 636 a 30denní maximum 1 663"
+    },
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328"
+    },
+    {
+      "id": "nvda-above-150",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 150,
+      "note": "Kulatý odpor nad dobytou 140; MA50 174 je daleko, odraz začal od minima 119,22"
+    },
+    {
+      "id": "nvda-below-130",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 130,
+      "note": "Opora mezi 140 a minimem 119,22; pád pod ni by otevřel cestu k novým minimům"
+    },
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 140,
+      "note": "Návrat nad prolomenou hladinu 140,00",
+      "auto": true
+    }
+  ],
+  "hit": [
+    {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Návrat pod 140 by znamenal, že dnešní návrat nad ni neudržel; opora 30denní minimum 119,22",
+      "hit_date": "2026-12-29",
+      "hit_price": 139.915
+    },
+    {
+      "id": "btc-below-48000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 48000,
+      "note": "Návrat pod prolomenou 48 000 by znamenal, že dnešní průraz neudržel",
+      "hit_date": "2026-12-29",
+      "hit_price": 47896.43
+    },
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 140,
+      "note": "Návrat nad prolomenou hladinu 140,00",
+      "auto": true,
+      "hit_date": "2026-12-28",
+      "hit_price": 140.19
+    },
+    {
+      "id": "nvda-below-140",
+      "asset": "NVDA",
+      "dir": "below",
+      "price": 140,
+      "note": "Kulatá opora u dobyté 140; návrat pod ni by po sondě a čipových omezeních zpochybnil odraz od minima 119,22",
+      "hit_date": "2026-12-28",
+      "hit_price": 138.645
+    },
+    {
+      "id": "ndx-below-28000",
+      "asset": "NDX",
+      "dir": "below",
+      "price": 28000,
+      "note": "Návrat pod prolomenou 28 000 by znamenal, že dnešní průraz neudržel; MA50 27 655 je další opora",
+      "hit_date": "2026-12-28",
+      "hit_price": 27679.566
+    },
+    {
+      "id": "eth-below-1600",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1600,
+      "note": "Návrat pod prolomenou 1 600 (těsně pod cenou); další opora 1 500",
+      "hit_date": "2026-12-27",
+      "hit_price": 1590.02
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod 50 000 by znamenal, že dnešní průraz neudržel; další opora 48 000",
+      "hit_date": "2026-12-27",
+      "hit_price": 49766.31
+    },
+    {
+      "id": "eth-above-1600",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1600,
+      "note": "Kulatý odpor těsně nad cenou 1 559; první test po odrazu",
+      "hit_date": "2026-12-27",
+      "hit_price": 1606.97
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor těsně nad cenou; návrat nad něj by potvrdil odraz od 30denního minima 43 018, další odpor 52 500",
+      "hit_date": "2026-12-27",
+      "hit_price": 50123.45
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true,
+      "hit_date": "2026-12-27",
+      "hit_price": 49784.77
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor; 24h maximum 50 681, dnešní dotek neudržel",
+      "hit_date": "2026-12-27",
+      "hit_price": 50046.72
+    },
+    {
+      "id": "eth-below-1600",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1600,
+      "note": "Návrat pod prolomenou hladinu 1 600",
+      "auto": true,
+      "hit_date": "2026-12-25",
+      "hit_price": 1586.12
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
+      "price": 50000,
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true,
+      "hit_date": "2026-12-25",
+      "hit_price": 49543.91
+    },
+    {
+      "id": "eth-above-1600",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1600,
+      "note": "Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu",
+      "hit_date": "2026-12-25",
+      "hit_price": 1608.36
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor; po dnešním prolomení 48 000 první větší test, MA50 je daleko (57 104)",
+      "hit_date": "2026-12-25",
+      "hit_price": 50287.69
+    },
+    {
+      "id": "ndx-above-28000",
+      "asset": "NDX",
+      "dir": "above",
+      "price": 28000,
+      "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu",
+      "hit_date": "2026-12-24",
+      "hit_price": 28063.238
+    },
+    {
+      "id": "btc-above-48000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 48000,
+      "note": "Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)",
+      "hit_date": "2026-12-24",
+      "hit_price": 48111.32
+    },
+    {
+      "id": "nvda-above-140",
+      "asset": "NVDA",
+      "dir": "above",
+      "price": 140,
+      "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních",
+      "hit_date": "2026-12-23",
+      "hit_price": 140.81
+    },
+    {
+      "id": "eth-above-1500",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1500,
+      "note": "Zpětný test prolomené hladiny 1 500; nad ní by se vrátil dnešní odraz, MA20 je jen 2 % pod cenou",
+      "hit_date": "2026-12-23",
+      "hit_price": 1504.06
+    },
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod 1 500 by znamenal, že dnešní odraz neudržel; opora 1 400 a 90denní minimum 1 328",
+      "hit_date": "2026-12-23",
+      "hit_price": 1484.69
+    }
+  ]
 }
