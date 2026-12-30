@@ -184,11 +184,10 @@
     "alert:ETH:1600:2026-12-27",
     "alert:NVDA:140:2026-12-28"
   ],
-  "last_sent": "2026-12-29",
+  "last_sent": "2026-12-30",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-17-morning",
     "2026-12-17-intraday-15",
     "2026-12-17-intraday-17",
     "2026-12-18-morning",
@@ -217,15 +216,10 @@
     "2026-12-27-intraday-19",
     "2026-12-28-morning",
     "2026-12-28-intraday-15",
-    "2026-12-29-morning"
+    "2026-12-29-morning",
+    "2026-12-30-morning"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-06",
-      "slot": "intraday-13",
-      "kind": "breaking",
-      "headline": "BTC nad 46 000: odraz +10 % za den, ETH a SOL také"
-    },
     {
       "date": "2026-12-06",
       "slot": "intraday-15",
@@ -579,6 +573,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Bitcoin drží u 49 000, trh čeká na zápis z Fedu"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "morning",
+      "kind": "daily",
+      "headline": "Bitcoin drží 48 000, akcie čekají na zápis z Fedu"
     }
   ],
   "morning_prices": {

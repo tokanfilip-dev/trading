@@ -14000,5 +14000,437 @@
     "resolved": false,
     "baseline": "down",
     "baseline_p": 0.48
+  },
+  {
+    "id": "2026-12-30-BTC",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "BTC",
+    "direction": "up",
+    "probability": 0.359,
+    "price_at": 48772.27,
+    "probs": {
+      "up": 0.359,
+      "flat": 0.285,
+      "down": 0.356
+    },
+    "base_probs": {
+      "up": 0.359,
+      "flat": 0.285,
+      "down": 0.356
+    },
+    "range": [
+      -8.8,
+      11.8
+    ],
+    "reasoning": "Extrémní strach (10 ze 100) a svátečně nízké objemy nedávají směrový důvod, držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.36
+  },
+  {
+    "id": "2026-12-30-SPX",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "SPX",
+    "direction": "flat",
+    "probability": 0.663,
+    "price_at": 7393.4,
+    "probs": {
+      "up": 0.2,
+      "flat": 0.663,
+      "down": 0.137
+    },
+    "base_probs": {
+      "up": 0.2,
+      "flat": 0.663,
+      "down": 0.137
+    },
+    "range": [
+      -3.1,
+      3.4
+    ],
+    "reasoning": "Bez ověřeného důvodu k odchylce, držím statistiku. Týden mezi svátky bývá klidný.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.66
+  },
+  {
+    "id": "2026-12-30-NDX",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "NDX",
+    "direction": "flat",
+    "probability": 0.455,
+    "price_at": 27755.77,
+    "probs": {
+      "up": 0.324,
+      "flat": 0.455,
+      "down": 0.221
+    },
+    "base_probs": {
+      "up": 0.314,
+      "flat": 0.475,
+      "down": 0.21
+    },
+    "range": [
+      -4.5,
+      5.2
+    ],
+    "reasoning": "Vysoké výnosy dluhopisů a obavy z čipů mírně zvyšují šanci většího pohybu obojím směrem, ubírám 2 body z klidu.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-30-AAPL",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "AAPL",
+    "direction": "flat",
+    "probability": 0.466,
+    "price_at": 343.4,
+    "probs": {
+      "up": 0.318,
+      "flat": 0.466,
+      "down": 0.216
+    },
+    "base_probs": {
+      "up": 0.318,
+      "flat": 0.466,
+      "down": 0.216
+    },
+    "range": [
+      -3.5,
+      4.1
+    ],
+    "reasoning": "Žádná zpráva specifická pro Apple, držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2026-12-30-NVDA",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "NVDA",
+    "direction": "up",
+    "probability": 0.459,
+    "price_at": 140.11,
+    "probs": {
+      "up": 0.459,
+      "flat": 0.21,
+      "down": 0.331
+    },
+    "base_probs": {
+      "up": 0.459,
+      "flat": 0.21,
+      "down": 0.331
+    },
+    "range": [
+      -11.1,
+      13.7
+    ],
+    "reasoning": "Vyšetřování vývozu čipů Blackwell a CES 6. 1. jsou v rozsahu statistiky, držím ji.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2026-12-30-MSFT",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "MSFT",
+    "direction": "flat",
+    "probability": 0.398,
+    "price_at": 461.84,
+    "probs": {
+      "up": 0.339,
+      "flat": 0.398,
+      "down": 0.263
+    },
+    "base_probs": {
+      "up": 0.339,
+      "flat": 0.398,
+      "down": 0.263
+    },
+    "range": [
+      -5.1,
+      5.9
+    ],
+    "reasoning": "Bez nového katalyzátoru držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2026-12-30-GOOGL",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "GOOGL",
+    "direction": "up",
+    "probability": 0.381,
+    "price_at": 285.55,
+    "probs": {
+      "up": 0.381,
+      "flat": 0.343,
+      "down": 0.276
+    },
+    "base_probs": {
+      "up": 0.381,
+      "flat": 0.343,
+      "down": 0.276
+    },
+    "range": [
+      -6.0,
+      7.0
+    ],
+    "reasoning": "Bez specifického důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2026-12-30-AMZN",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "AMZN",
+    "direction": "flat",
+    "probability": 0.399,
+    "price_at": 273.99,
+    "probs": {
+      "up": 0.342,
+      "flat": 0.399,
+      "down": 0.259
+    },
+    "base_probs": {
+      "up": 0.342,
+      "flat": 0.399,
+      "down": 0.26
+    },
+    "range": [
+      -5.0,
+      6.1
+    ],
+    "reasoning": "Žádná událost specifická pro Amazon, držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2026-12-30-TSM",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "TSM",
+    "direction": "up",
+    "probability": 0.43,
+    "price_at": 342.59,
+    "probs": {
+      "up": 0.43,
+      "flat": 0.259,
+      "down": 0.311
+    },
+    "base_probs": {
+      "up": 0.43,
+      "flat": 0.259,
+      "down": 0.311
+    },
+    "range": [
+      -8.2,
+      10.3
+    ],
+    "reasoning": "Obavy z čipů jsou už v rozkolísanosti statistiky, držím ji.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.43
+  },
+  {
+    "id": "2026-12-30-AVGO",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "AVGO",
+    "direction": "up",
+    "probability": 0.425,
+    "price_at": 397.98,
+    "probs": {
+      "up": 0.425,
+      "flat": 0.244,
+      "down": 0.331
+    },
+    "base_probs": {
+      "up": 0.425,
+      "flat": 0.244,
+      "down": 0.331
+    },
+    "range": [
+      -8.4,
+      10.4
+    ],
+    "reasoning": "Silný růst posledních týdnů sám o sobě není důvod k odchylce, držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-30-META",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "META",
+    "direction": "up",
+    "probability": 0.383,
+    "price_at": 722.07,
+    "probs": {
+      "up": 0.383,
+      "flat": 0.324,
+      "down": 0.293
+    },
+    "base_probs": {
+      "up": 0.383,
+      "flat": 0.324,
+      "down": 0.293
+    },
+    "range": [
+      -6.4,
+      7.4
+    ],
+    "reasoning": "Bez katalyzátoru držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2026-12-30-TSLA",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "TSLA",
+    "direction": "up",
+    "probability": 0.415,
+    "price_at": 384.24,
+    "probs": {
+      "up": 0.415,
+      "flat": 0.2,
+      "down": 0.385
+    },
+    "base_probs": {
+      "up": 0.401,
+      "flat": 0.231,
+      "down": 0.368
+    },
+    "range": [
+      -8.2,
+      9.8
+    ],
+    "reasoning": "Dodávky za čtvrtý kvartál 2. 1. bývají prvním větším pohybem roku, proto ubírám 3 body z klidu na obě strany.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2026-12-30-BRK.B",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "BRK.B",
+    "direction": "flat",
+    "probability": 0.672,
+    "price_at": 590.88,
+    "probs": {
+      "up": 0.196,
+      "flat": 0.672,
+      "down": 0.132
+    },
+    "base_probs": {
+      "up": 0.196,
+      "flat": 0.672,
+      "down": 0.132
+    },
+    "range": [
+      -2.3,
+      2.9
+    ],
+    "reasoning": "Defenzivní akcie bez události, držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.67
+  },
+  {
+    "id": "2026-12-30-ETH",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "ETH",
+    "direction": "down",
+    "probability": 0.388,
+    "price_at": 1578.73,
+    "probs": {
+      "up": 0.376,
+      "flat": 0.236,
+      "down": 0.388
+    },
+    "base_probs": {
+      "up": 0.376,
+      "flat": 0.236,
+      "down": 0.388
+    },
+    "range": [
+      -9.4,
+      11.0
+    ],
+    "reasoning": "Extrémní strach nedává směrový důvod, držím statistiku.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.39
+  },
+  {
+    "id": "2026-12-30-SOL",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "SOL",
+    "direction": "down",
+    "probability": 0.421,
+    "price_at": 60.3,
+    "probs": {
+      "up": 0.38,
+      "flat": 0.199,
+      "down": 0.421
+    },
+    "base_probs": {
+      "up": 0.38,
+      "flat": 0.199,
+      "down": 0.421
+    },
+    "range": [
+      -9.0,
+      13.1
+    ],
+    "reasoning": "Bez zprávy specifické pro SOL držím statistiku.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2026-12-30-ADA",
+    "created": "2026-12-30",
+    "due": "2027-01-06",
+    "asset": "ADA",
+    "direction": "down",
+    "probability": 0.46,
+    "price_at": 0.12441,
+    "probs": {
+      "up": 0.35,
+      "flat": 0.19,
+      "down": 0.46
+    },
+    "base_probs": {
+      "up": 0.334,
+      "flat": 0.187,
+      "down": 0.479
+    },
+    "range": [
+      -9.8,
+      12.3
+    ],
+    "reasoning": "Statistika dává pokles 48 %, snižuji o 2 body: úspěšnost „pokles“ u ADA minule minula a kalibrace jistoty je zatím přehnaná.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.48
   }
 ]
