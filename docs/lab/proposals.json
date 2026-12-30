@@ -6,7 +6,7 @@
       "date": "2026-12-27",
       "title": "Přehlednější karta předpovědi",
       "what": "Karta „Kde může být cena za týden“ je dnes plná čísel; ukážeme hlavní závěr rychleji.",
-      "status": "open",
+      "status": "chosen",
       "variants": [
         {
           "key": "a",
@@ -22,7 +22,10 @@
           "preview": "lab/2026-12-27-karta/b.html",
           "branch": "claude/variant-2026-12-27-karta-b"
         }
-      ]
+      ],
+      "chosen": "a",
+      "decided": "2026-12-30",
+      "note": ""
     }
   ]
 }
