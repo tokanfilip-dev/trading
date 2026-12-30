@@ -1,5 +1,54 @@
 [
   {
+    "generated": "2026-12-30T11:24+00:00",
+    "kind": "breaking",
+    "headline": "Dnes večer vyjde zápis z Fedu: trh hledá signál o dalších sazbách",
+    "summary": [
+      "Zápis z Fedu vyjde ve 20:00 pražského času, konsenzus není.",
+      "S&P 500 -0,34 %, Nasdaq 100 -0,60 % k včerejšímu zavření.",
+      "Výnos 10letých dluhopisů 5,06 %, dolarový index 106,9."
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Zápis z Fedu dnes ve 20:00",
+        "what": "Fed zveřejní zápis ze zasedání z prosince, kde se podle očekávání zvyšovaly sazby o čtvrt bodu. Trh sleduje, zda členové zvažují další zvyšování v roce 2027.",
+        "why": "Tvrdší tón by zvedl výnosy dluhopisů a dolar, což tlačí na technologické akcie i krypto.",
+        "impact": "neutrální"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "p_up": 0.36,
+        "p_flat": 0.28,
+        "p_down": 0.36,
+        "reasoning": "Držím statistiku: cena se po odrazu z 47 640 drží nad 48 000 a zápis z Fedu může směr změnit na obě strany.",
+        "invalidation": "Pád pod 48 000 po zápisu by odraz zpochybnil.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.36,
+        "range_low_pct": -8.7,
+        "range_high_pct": 11.6,
+        "price_at": 48774.33
+      },
+      {
+        "asset": "NDX",
+        "p_up": 0.3,
+        "p_flat": 0.48,
+        "p_down": 0.22,
+        "reasoning": "Statistika s malým posunem dolů, protože výnosy jsou vysoko (5,06 %) a technologie jsou na zápis citlivé.",
+        "invalidation": "Měkčí tón Fedu a pokles výnosů by posunul vzhůru.",
+        "highlight": false,
+        "direction": "flat",
+        "probability": 0.48,
+        "range_low_pct": -4.5,
+        "range_high_pct": 5.2,
+        "price_at": 27755.77
+      }
+    ]
+  },
+  {
     "generated": "2026-12-30T06:26+00:00",
     "kind": "daily",
     "headline": "Bitcoin drží 48 000, akcie čekají na zápis z Fedu",

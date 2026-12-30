@@ -359,5 +359,28 @@
   "hit": true,
   "ai_err": 0.0,
   "cons_err": 0.0
+ },
+ {
+  "id": "2026-12-30-fomc-meeting-minutes",
+  "title": "FOMC Meeting Minutes",
+  "cz": "FOMC Meeting Minutes",
+  "time": "2026-12-30T14:00:00-05:00",
+  "created": "2026-12-30T11:21+00:00",
+  "consensus": null,
+  "consensus_raw": "",
+  "previous": null,
+  "forecast": null,
+  "probs": {
+   "above": 0.25,
+   "inline": 0.55,
+   "below": 0.2
+  },
+  "market": null,
+  "market_median": null,
+  "kalshi_ticker": null,
+  "nowcast": null,
+  "reasoning": "Zápis nemá číselný konsenzus. Zasedání bylo široce očekávané a prodiskutované, takže překvapení je méně pravděpodobné, ale zápis může ukázat větší shodu na dalším zvyšování.",
+  "impact": "Jestřábí zápis (nad očekáváním) by tlačil výnosy a dolar nahoru a zatížil Nasdaq i BTC, měkčí tón by je naopak podpořil.",
+  "resolved": false
  }
 ]
