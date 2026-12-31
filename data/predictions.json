@@ -11432,9 +11432,16 @@
       12.9
     ],
     "reasoning": "Statistika je vyrovnaná. Zítřejší expirace opcí za zhruba 9–10 mld. USD při svátečním nízkém objemu zvyšuje šanci na velký pohyb oběma směry, proto beru 2 body z „do ±2 %“.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.36
+    "baseline_p": 0.36,
+    "price_end": 51108.2,
+    "change": 6.89,
+    "actual": "up",
+    "hit": true,
+    "brier": 0.6014,
+    "base_brier": 0.6104,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-SPX",
@@ -11459,9 +11466,16 @@
       3.6
     ],
     "reasoning": "Držím se statistiky (65 % do ±2 %), jen o bod níž: sázky na zvýšení sazeb v lednu a výnos 5,03 % dělají klid křehčí.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.65
+    "baseline_p": 0.65,
+    "price_end": 7331.44,
+    "change": -0.64,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.2078,
+    "base_brier": 0.1876,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-NDX",
@@ -11486,9 +11500,16 @@
       5.6
     ],
     "reasoning": "Prakticky statistika, bez zvláštního důvodu k odchylce.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 27555.184,
+    "change": -1.11,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.4754,
+    "base_brier": 0.4364,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-AAPL",
@@ -11513,9 +11534,16 @@
       4.2
     ],
     "reasoning": "Statistika bez odchylky, o bod do ocasů kvůli svátečnímu řídkému obchodu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 339.98,
+    "change": -0.72,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.4578,
+    "base_brier": 0.4445,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-NVDA",
@@ -11540,9 +11568,16 @@
       14.7
     ],
     "reasoning": "Čerstvé zprávy mimo ceny: vyšetřování kolem vedení a čipová omezení vůči Číně zvyšují riziko poklesu, proto +4 body k poklesu. Odraz o 14 % za týden ale drží růst jako nejpravděpodobnější.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 136.67,
+    "change": -2.94,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6266,
+    "base_brier": 0.6986,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-MSFT",
@@ -11567,9 +11602,16 @@
       6.1
     ],
     "reasoning": "Statistika bez zásadní odchylky.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 462.17,
+    "change": 0.43,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5784,
+    "base_brier": 0.5581,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-GOOGL",
@@ -11594,9 +11636,16 @@
       7.3
     ],
     "reasoning": "Statistika bez zásadní odchylky.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 282.05,
+    "change": -2.55,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7574,
+    "base_brier": 0.7808,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-AMZN",
@@ -11621,9 +11670,16 @@
       6.4
     ],
     "reasoning": "Statistika bez zásadní odchylky.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 271.84,
+    "change": -0.51,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5798,
+    "base_brier": 0.5598,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-TSM",
@@ -11648,9 +11704,16 @@
       10.9
     ],
     "reasoning": "Statistika, o 2 body víc k poklesu: napjaté vztahy USA–Čína kolem čipových exportů zvyšují riziko.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 341.38,
+    "change": -2.42,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6914,
+    "base_brier": 0.7253,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-AVGO",
@@ -11675,9 +11738,16 @@
       11.0
     ],
     "reasoning": "Statistika, stejný posun jako TSM kvůli čipovým exportům. Momentum +33 % důvodem není.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 393.69,
+    "change": -1.49,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8714,
+    "base_brier": 0.8774,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-META",
@@ -11702,9 +11772,16 @@
       7.7
     ],
     "reasoning": "Statistika bez odchylky. RSI 77 jako důvod nepoužívám, zpětný test ho vyvrátil.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 705.19,
+    "change": -3.43,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7166,
+    "base_brier": 0.745,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-TSLA",
@@ -11729,9 +11806,16 @@
       10.4
     ],
     "reasoning": "Statistika, jen srovnaný součet.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.41
+    "baseline_p": 0.41,
+    "price_end": 387.54,
+    "change": -1.64,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8898,
+    "base_brier": 0.9061,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-BRK.B",
@@ -11756,9 +11840,16 @@
       3.0
     ],
     "reasoning": "Statistika (65 % do ±2 %), jen o bod níž, ať se nezvyšuje jistota nad vyhodnocenou kalibraci.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.66
+    "baseline_p": 0.66,
+    "price_end": 591.36,
+    "change": 1.01,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.1862,
+    "base_brier": 0.1734,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-24-ETH",
@@ -11783,9 +11874,16 @@
       12.3
     ],
     "reasoning": "Expirace opcí na BTC přenáší rozptyl i na ETH, proto 2 body z „do ±2 %“ rozděleny na obě strany.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 1646.04,
+    "change": 6.44,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.5762,
+    "base_brier": 0.5907,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-SOL",
@@ -11810,9 +11908,16 @@
       14.3
     ],
     "reasoning": "Statistika, o bod z „do ±2 %“ k poklesu kvůli expiraci a výnosům 5 %. Extrémní strach je jen protiargument, směr neměním.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 61.2,
+    "change": 2.68,
+    "actual": "up",
+    "hit": false,
+    "brier": 0.6104,
+    "base_brier": 0.6012,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-24-ADA",
@@ -11837,9 +11942,16 @@
       13.2
     ],
     "reasoning": "Statistika bez zásadní odchylky: pokles zůstává nejpravděpodobnější, ale kalibrace nad 45 % je slabá, takže nejde výš.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 0.12895,
+    "change": -0.03,
+    "actual": "flat",
+    "hit": false,
+    "brier": 1.0446,
+    "base_brier": 1.0187,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-BTC",

@@ -9,11 +9,20 @@
       "note": "Mezistupeň nad 50 000 před MA50 55 528 a 30denním maximem 59 959"
     },
     {
-      "id": "btc-above-50000",
+      "id": "btc-above-55000",
       "asset": "BTC",
       "dir": "above",
+      "price": 55000,
+      "note": "Další hladina po prolomení 50 000 (2026-12-31)",
+      "auto": true
+    },
+    {
+      "id": "btc-below-50000",
+      "asset": "BTC",
+      "dir": "below",
       "price": 50000,
-      "note": "Kulatý odpor těsně nad cenou; návrat nad 50 000 by znamenal, že pád pod ni vyprchal. Další odpor 52 500 a MA50 55 528"
+      "note": "Návrat pod prolomenou hladinu 50 000",
+      "auto": true
     },
     {
       "id": "btc-below-48000",
@@ -65,11 +74,20 @@
       "note": "Opora mezi prolomenou 1 500 a 90denním minimem 1 328; pád pod ni by otevřel cestu k novým minimům"
     },
     {
-      "id": "eth-above-1600",
+      "id": "eth-above-1700",
       "asset": "ETH",
       "dir": "above",
+      "price": 1700,
+      "note": "Další hladina po prolomení 1 600 (2026-12-31)",
+      "auto": true
+    },
+    {
+      "id": "eth-below-1600",
+      "asset": "ETH",
+      "dir": "below",
       "price": 1600,
-      "note": "Kulatý odpor; návrat nad 1 600 by vrátil ETH k MA50 1 636 a 30denní maximum 1 663"
+      "note": "Návrat pod prolomenou hladinu 1 600",
+      "auto": true
     },
     {
       "id": "eth-below-1500",
@@ -94,6 +112,24 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1600",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1600,
+      "note": "Kulatý odpor; návrat nad 1 600 by vrátil ETH k MA50 1 636 a 30denní maximum 1 663",
+      "hit_date": "2026-12-31",
+      "hit_price": 1646.04
+    },
+    {
+      "id": "btc-above-50000",
+      "asset": "BTC",
+      "dir": "above",
+      "price": 50000,
+      "note": "Kulatý odpor těsně nad cenou; návrat nad 50 000 by znamenal, že pád pod ni vyprchal. Další odpor 52 500 a MA50 55 528",
+      "hit_date": "2026-12-31",
+      "hit_price": 51108.2
+    },
     {
       "id": "nvda-above-140",
       "asset": "NVDA",
@@ -261,24 +297,6 @@
       "note": "Kulatý odpor těsně pod MA200 28 224 a MA50 27 920; první větší test odrazu",
       "hit_date": "2026-12-24",
       "hit_price": 28063.238
-    },
-    {
-      "id": "btc-above-48000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 48000,
-      "note": "Odpor nad 46 000; 48 000 byla hladina z 10. 12., MA50 je daleko (60 209)",
-      "hit_date": "2026-12-24",
-      "hit_price": 48111.32
-    },
-    {
-      "id": "nvda-above-140",
-      "asset": "NVDA",
-      "dir": "above",
-      "price": 140,
-      "note": "Návrat nad 140 USD (zhruba MA20 ~139) by smazal dnešní pokles po zprávě o čipových omezeních",
-      "hit_date": "2026-12-23",
-      "hit_price": 140.81
     }
   ]
 }
