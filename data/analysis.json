@@ -1,189 +1,25 @@
 {
- "date": "2026-12-31",
- "slot": "morning",
- "email": "daily",
- "reason": "Čtvrtek, všední ráno; BTC +5 % po likvidaci shortů a jestřábí zápis z Fedu.",
- "headline": "Bitcoin se vrátil nad 50 000, akcie ale slábnou",
- "lede": "Bitcoin vyskočil nad 50 000 dolarů, když se likvidovaly sázky na pokles. Akciové indexy druhý den klesají kvůli obavám z umělé inteligence a jestřábímu zápisu z Fedu.",
- "summary": [
-  "BTC +5,1 % za den, shorty za 29,4 mil. USD zlikvidovány, strach 19 ze 100.",
-  "S&P 500 −0,84 %, Nasdaq −0,72 %: obavy z AI a zvyšování sazeb Fedu.",
-  "Tesla: dodávky za 4. čtvrtletí vyjdou 2. 1. a akcie míří k roční ztrátě."
- ],
- "points": [
-  {
-   "asset": "BTC",
-   "title": "Bitcoin znovu nad 50 000",
-   "what": "Cena stoupla o 5,1 % za 24 h, na OKX se zlikvidovaly shorty za 29,4 mil. USD proti longům za 5,1 mil. Index strachu zůstává 19 ze 100.",
-   "why": "Nucené zavírání sázek na pokles pohánělo cenu nahoru.",
-   "impact": "pozitivní"
-  },
-  {
-   "asset": "SPX",
-   "title": "Fed a AI tlačí akcie dolů",
-   "what": "S&P 500 ztratil 0,84 % a Nasdaq 100 0,72 %. Titulky (nepotvrzeno vlastním ověřením) mluví o zápisu z Fedu s náklonem ke zvyšování sazeb.",
-   "why": "Vyšší sazby a výnos 10letých dluhopisů 5,06 % tlačí na ocenění technologií.",
-   "impact": "negativní"
-  }
- ],
- "forecasts": [
-  {
-   "asset": "BTC",
-   "p_up": 0.36,
-   "p_flat": 0.28,
-   "p_down": 0.36,
-   "reasoning": "Statistika je téměř půl na půl a odraz po likvidaci shortů je už v ceně. Jestřábí Fed a výnos 5,06 % brání vyšší jistotě.",
-   "invalidation": "Pád zpět pod 50 000 by znamenal, že odraz vyprchal.",
-   "highlight": false
-  },
-  {
-   "asset": "SPX",
-   "p_up": 0.2,
-   "p_flat": 0.64,
-   "p_down": 0.16,
-   "reasoning": "Zápis z Fedu naznačuje další zvyšování sazeb, proto o 2 body méně klidu a o 2 víc poklesu. Klid je i tak nejpravděpodobnější, ale ne jistý.",
-   "invalidation": "Uzavření nad 7 500 by ukázalo, že obavy z Fedu jsou v ceně.",
-   "highlight": false
-  },
-  {
-   "asset": "NDX",
-   "p_up": 0.31,
-   "p_flat": 0.48,
-   "p_down": 0.21,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AAPL",
-   "p_up": 0.32,
-   "p_flat": 0.47,
-   "p_down": 0.21,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "NVDA",
-   "p_up": 0.46,
-   "p_flat": 0.21,
-   "p_down": 0.33,
-   "reasoning": "Bez čerstvého důvodu držím statistiku. Akcie je rozkolísaná, takže široké rozpětí výsledků je přirozené.",
-   "invalidation": "Cena pod 130 by otevřela cestu k novým minimům.",
-   "highlight": true
-  },
-  {
-   "asset": "MSFT",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "GOOGL",
-   "p_up": 0.38,
-   "p_flat": 0.34,
-   "p_down": 0.28,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AMZN",
-   "p_up": 0.34,
-   "p_flat": 0.4,
-   "p_down": 0.26,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "TSM",
-   "p_up": 0.43,
-   "p_flat": 0.26,
-   "p_down": 0.31,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "AVGO",
-   "p_up": 0.42,
-   "p_flat": 0.25,
-   "p_down": 0.33,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "META",
-   "p_up": 0.38,
-   "p_flat": 0.33,
-   "p_down": 0.29,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "TSLA",
-   "p_up": 0.41,
-   "p_flat": 0.2,
-   "p_down": 0.39,
-   "reasoning": "Dodávky za čtvrtletí vyjdou 2. 1., takže ubírám z klidu a přidávám na obě strany. Akcie míří k největšímu ročnímu poklesu od roku 2022.",
-   "invalidation": "Dodávky blízko očekávání a cena v pásmu 380–395 by velký pohyb nepotvrdily.",
-   "highlight": true
-  },
-  {
-   "asset": "BRK.B",
-   "p_up": 0.19,
-   "p_flat": 0.68,
-   "p_down": 0.13,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "ETH",
-   "p_up": 0.38,
-   "p_flat": 0.23,
-   "p_down": 0.39,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "SOL",
-   "p_up": 0.38,
-   "p_flat": 0.2,
-   "p_down": 0.42,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  },
-  {
-   "asset": "ADA",
-   "p_up": 0.33,
-   "p_flat": 0.19,
-   "p_down": 0.48,
-   "reasoning": "Bez konkrétního důvodu nechávám čísla statistiky.",
-   "invalidation": "Silný pohyb proti statistice by ji zpochybnil.",
-   "highlight": false
-  }
- ],
- "event_forecasts": [],
- "event_results": [],
- "strategy_changes": [],
- "watch_next": [
-  "Dodávky Tesly za 4. čtvrtletí (2. 1.)",
-  "Hladina 50 000 u BTC a 52 500 nad ní",
-  "CES 2027 (6. 1.)"
- ],
- "sources": [
-  {
-   "title": "NSA, CISA quantum guidance (BTC sell-off)",
-   "url": "https://cryptobriefing.com/bitcoin-slides-nsa-quantum-warning/"
-  }
- ]
+  "date": "2026-12-31",
+  "slot": "intraday-17",
+  "email": "breaking",
+  "reason": "Nasdaq 100 od ranního emailu klesl o 1,6 % (spouštěč nad 1,5 %), tlak přichází od rostoucích výnosů dluhopisů.",
+  "headline": "Akcie slábnou: Nasdaq o 1,6 % níž, výnosy dluhopisů rostou",
+  "lede": "Technologické akcie dnes padají, protože výnosy dluhopisů vyskočily na 5,18 % a dolar posiluje. Bitcoin se drží kolem 49 000 a s akciemi dnes nepadá.",
+  "summary": [
+    "Nasdaq 100 27 108 (−1,6 % od rána), S&P 500 7 236 (−1,3 %).",
+    "Výnos 10letých dluhopisů 5,18 % (+0,13 b. za den), dolarový index 107,4.",
+    "Bitcoin 49 121 (+1,6 % za 24 h), index strachu u kryptoměn 19."
+  ],
+  "points": [
+    {"asset": "NDX", "title": "Technologie táhnou trh dolů", "what": "Nasdaq 100 klesl na 27 108 (−1,6 %), S&P 500 na 7 236 (−1,3 %). Padají všechny velké firmy, nejvíc Broadcom (−1,8 %) a Microsoft (−1,8 %).", "why": "Výnosy 10letých dluhopisů vyskočily na 5,18 % a dolar posiluje, což tlačí na ceny růstových akcií; přesnou příčinu dnešního dne web search nepotvrdil, jde o výklad z dat.", "impact": "negativní"}
+  ],
+  "forecasts": [
+    {"asset": "NDX", "p_up": 0.33, "p_flat": 0.45, "p_down": 0.22, "reasoning": "Vycházím ze statistiky (31/48/21 %), jen jsem mírně přidal růstu po dnešním poklesu. Vysoké výnosy dluhopisů ale brání silnějšímu odrazu.", "invalidation": "Nasdaq pod 27 000 by znamenal, že odraz z 25 029 neudržel.", "highlight": true},
+    {"asset": "SPX", "p_up": 0.22, "p_flat": 0.63, "p_down": 0.15, "reasoning": "Blízko statistiky (20/66/14 %). Dnešní pokles o 1,3 % ji nijak výrazně neposouvá.", "invalidation": "S&P 500 pod 7 000 by zpochybnil odraz od 6 893.", "highlight": true}
+  ],
+  "event_forecasts": [],
+  "event_results": [],
+  "strategy_changes": [],
+  "watch_next": ["Výnos 10letých dluhopisů nad 5,2 %", "Nasdaq 100 kolem 27 000", "Dodávky Tesly za 4. čtvrtletí 2. ledna"],
+  "sources": []
 }
