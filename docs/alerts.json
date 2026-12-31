@@ -88,11 +88,11 @@
       "note": "Nad 30denním maximem 1 662 a MA50 1 605; další odpor kulatých 1 800"
     },
     {
-      "id": "eth-above-1600",
+      "id": "eth-below-1600",
       "asset": "ETH",
-      "dir": "above",
+      "dir": "below",
       "price": 1600,
-      "note": "Návrat nad prolomenou hladinu 1 600",
+      "note": "Návrat pod prolomenou hladinu 1 600",
       "auto": true
     },
     {
@@ -118,6 +118,16 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-above-1600",
+      "asset": "ETH",
+      "dir": "above",
+      "price": 1600,
+      "note": "Návrat nad prolomenou hladinu 1 600",
+      "auto": true,
+      "hit_date": "2026-12-31",
+      "hit_price": 1603.32
+    },
     {
       "id": "eth-below-1600",
       "asset": "ETH",
@@ -294,15 +304,6 @@
       "auto": true,
       "hit_date": "2026-12-25",
       "hit_price": 49543.91
-    },
-    {
-      "id": "eth-above-1600",
-      "asset": "ETH",
-      "dir": "above",
-      "price": 1600,
-      "note": "Odpor po návratu nad 1 500; MA50 1 707 a 30denní maximum 1 709 jsou další test odrazu",
-      "hit_date": "2026-12-25",
-      "hit_price": 1608.36
     }
   ]
 }
