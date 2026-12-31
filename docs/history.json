@@ -1,5 +1,54 @@
 [
   {
+    "generated": "2026-12-31T17:24+00:00",
+    "kind": "breaking",
+    "headline": "Akcie slábnou: Nasdaq o 1,6 % níž, výnosy dluhopisů rostou",
+    "summary": [
+      "Nasdaq 100 27 108 (−1,6 % od rána), S&P 500 7 236 (−1,3 %).",
+      "Výnos 10letých dluhopisů 5,18 % (+0,13 b. za den), dolarový index 107,4.",
+      "Bitcoin 49 121 (+1,6 % za 24 h), index strachu u kryptoměn 19."
+    ],
+    "points": [
+      {
+        "asset": "NDX",
+        "title": "Technologie táhnou trh dolů",
+        "what": "Nasdaq 100 klesl na 27 108 (−1,6 %), S&P 500 na 7 236 (−1,3 %). Padají všechny velké firmy, nejvíc Broadcom (−1,8 %) a Microsoft (−1,8 %).",
+        "why": "Výnosy 10letých dluhopisů vyskočily na 5,18 % a dolar posiluje, což tlačí na ceny růstových akcií; přesnou příčinu dnešního dne web search nepotvrdil, jde o výklad z dat.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "NDX",
+        "p_up": 0.33,
+        "p_flat": 0.45,
+        "p_down": 0.22,
+        "reasoning": "Vycházím ze statistiky (31/48/21 %), jen jsem mírně přidal růstu po dnešním poklesu. Vysoké výnosy dluhopisů ale brání silnějšímu odrazu.",
+        "invalidation": "Nasdaq pod 27 000 by znamenal, že odraz z 25 029 neudržel.",
+        "highlight": true,
+        "direction": "flat",
+        "probability": 0.45,
+        "range_low_pct": -4.4,
+        "range_high_pct": 5.1,
+        "price_at": 27108.375
+      },
+      {
+        "asset": "SPX",
+        "p_up": 0.22,
+        "p_flat": 0.63,
+        "p_down": 0.15,
+        "reasoning": "Blízko statistiky (20/66/14 %). Dnešní pokles o 1,3 % ji nijak výrazně neposouvá.",
+        "invalidation": "S&P 500 pod 7 000 by zpochybnil odraz od 6 893.",
+        "highlight": true,
+        "direction": "flat",
+        "probability": 0.63,
+        "range_low_pct": -3.0,
+        "range_high_pct": 3.3,
+        "price_at": 7235.78
+      }
+    ]
+  },
+  {
     "generated": "2026-12-31T06:26+00:00",
     "kind": "daily",
     "headline": "Bitcoin se vrátil nad 50 000, akcie ale slábnou",

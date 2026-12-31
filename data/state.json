@@ -186,13 +186,13 @@
     "econ:2026-12-30-fomc-meeting-minutes",
     "alert:BTC:50000:2026-12-31",
     "alert:ETH:1600:2026-12-31",
-    "BTC:2026-12-31"
+    "BTC:2026-12-31",
+    "move:NDX:2026-12-31:down"
   ],
   "last_sent": "2026-12-31",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-18-morning",
     "2026-12-18-intraday-17",
     "2026-12-18-intraday-19",
     "2026-12-19-morning",
@@ -221,15 +221,10 @@
     "2026-12-29-morning",
     "2026-12-30-morning",
     "2026-12-30-intraday-11",
-    "2026-12-31-morning"
+    "2026-12-31-morning",
+    "2026-12-31-intraday-17"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-07",
-      "slot": "intraday-15",
-      "kind": "breaking",
-      "headline": "Tesla -10 %: podle Yahoo skončila jednání o spojení se SpaceX"
-    },
     {
       "date": "2026-12-07",
       "slot": "intraday-17",
@@ -583,6 +578,12 @@
       "slot": "morning",
       "kind": "daily",
       "headline": "Bitcoin se vrátil nad 50 000, akcie ale slábnou"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "intraday-17",
+      "kind": "breaking",
+      "headline": "Akcie slábnou: Nasdaq o 1,6 % níž, výnosy dluhopisů rostou"
     }
   ],
   "morning_prices": {
