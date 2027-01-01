@@ -1,25 +1,186 @@
 {
-  "date": "2026-12-31",
-  "slot": "intraday-17",
-  "email": "breaking",
-  "reason": "Nasdaq 100 od ranního emailu klesl o 1,6 % (spouštěč nad 1,5 %), tlak přichází od rostoucích výnosů dluhopisů.",
-  "headline": "Akcie slábnou: Nasdaq o 1,6 % níž, výnosy dluhopisů rostou",
-  "lede": "Technologické akcie dnes padají, protože výnosy dluhopisů vyskočily na 5,18 % a dolar posiluje. Bitcoin se drží kolem 49 000 a s akciemi dnes nepadá.",
-  "summary": [
-    "Nasdaq 100 27 108 (−1,6 % od rána), S&P 500 7 236 (−1,3 %).",
-    "Výnos 10letých dluhopisů 5,18 % (+0,13 b. za den), dolarový index 107,4.",
-    "Bitcoin 49 121 (+1,6 % za 24 h), index strachu u kryptoměn 19."
-  ],
-  "points": [
-    {"asset": "NDX", "title": "Technologie táhnou trh dolů", "what": "Nasdaq 100 klesl na 27 108 (−1,6 %), S&P 500 na 7 236 (−1,3 %). Padají všechny velké firmy, nejvíc Broadcom (−1,8 %) a Microsoft (−1,8 %).", "why": "Výnosy 10letých dluhopisů vyskočily na 5,18 % a dolar posiluje, což tlačí na ceny růstových akcií; přesnou příčinu dnešního dne web search nepotvrdil, jde o výklad z dat.", "impact": "negativní"}
-  ],
-  "forecasts": [
-    {"asset": "NDX", "p_up": 0.33, "p_flat": 0.45, "p_down": 0.22, "reasoning": "Vycházím ze statistiky (31/48/21 %), jen jsem mírně přidal růstu po dnešním poklesu. Vysoké výnosy dluhopisů ale brání silnějšímu odrazu.", "invalidation": "Nasdaq pod 27 000 by znamenal, že odraz z 25 029 neudržel.", "highlight": true},
-    {"asset": "SPX", "p_up": 0.22, "p_flat": 0.63, "p_down": 0.15, "reasoning": "Blízko statistiky (20/66/14 %). Dnešní pokles o 1,3 % ji nijak výrazně neposouvá.", "invalidation": "S&P 500 pod 7 000 by zpochybnil odraz od 6 893.", "highlight": true}
-  ],
-  "event_forecasts": [],
-  "event_results": [],
-  "strategy_changes": [],
-  "watch_next": ["Výnos 10letých dluhopisů nad 5,2 %", "Nasdaq 100 kolem 27 000", "Dodávky Tesly za 4. čtvrtletí 2. ledna"],
-  "sources": []
+ "date": "2027-01-01",
+ "slot": "morning",
+ "email": "daily",
+ "reason": "Pátek ráno je všední den, navíc ETH spadl pod hlídanou hladinu 1 600 a zítra jsou dodávky Tesly.",
+ "headline": "Bitcoin drží u 49 000, akcie začínají rok po čtyřech ztrátách",
+ "lede": "Bitcoin zůstává pod tlakem silného dolaru a vysokých výnosů dluhopisů, trh je ve strachu. Americké akcie dnes nehandlují, poslední seance roku skončila ztrátou.",
+ "summary": [
+  "BTC −3,4 % za den, index strachu 19 ze 100, longy likvidovány za 21,5 mil. USD.",
+  "S&P 500 −0,9 % a Nasdaq −1,1 % v poslední seanci roku; dnes je US svátek.",
+  "ETH klesl pod 1 600; zítra dodávky Tesly za Q4, od 6. 1. CES."
+ ],
+ "points": [
+  {
+   "asset": "BTC",
+   "title": "Bitcoin uzavírá druhý roční propad",
+   "what": "BTC míří ke druhé roční ztrátě za sebou. ETF mají za rok čisté odlivy, zdroje se rozcházejí v částce.",
+   "why": "Tlačí ho obavy z kvantových počítačů, napětí kolem Íránu a vyšší výnosy.",
+   "impact": "negativní"
+  },
+  {
+   "asset": "SPX",
+   "title": "Akcie končí rok sérií ztrát",
+   "what": "S&P 500 klesl v poslední seanci o 0,9 %, Nasdaq 100 o 1,1 %. Za rok je S&P 500 v plusu.",
+   "why": "Tlačí je slábnoucí velké technologie a rostoucí výnosy dluhopisů.",
+   "impact": "negativní"
+  },
+  {
+   "asset": "NVDA",
+   "title": "Nvidia končí nejhorší rok od 2022",
+   "what": "Akcie jsou za rok výrazně v minusu, podle jediného zdroje kolem −25 % (nepotvrzeno).",
+   "why": "Investoři řeší exportní omezení čipů a ocenění AI.",
+   "impact": "negativní"
+  }
+ ],
+ "forecasts": [
+  {
+   "asset": "BTC",
+   "p_up": 0.36,
+   "p_flat": 0.29,
+   "p_down": 0.35,
+   "reasoning": "Silný dolar a vysoké výnosy tlačí dolů, extrémní strach a vyčištěné longy zase k odrazu; vyruší se to, držím statistiku.",
+   "invalidation": "Další vlna likvidací longů s dolarem nad 108 by posunula výhled k poklesu."
+  },
+  {
+   "asset": "SPX",
+   "p_up": 0.2,
+   "p_flat": 0.66,
+   "p_down": 0.14,
+   "reasoning": "Vyšší výnosy a drahá ropa jsou riziko, ale statistika už počítá se zvýšenou rozkolísaností; odchylka jen o bod.",
+   "invalidation": "Pokles výnosů pod 5 % by vrátil statistiku."
+  },
+  {
+   "asset": "NDX",
+   "p_up": 0.31,
+   "p_flat": 0.47,
+   "p_down": 0.22,
+   "reasoning": "Technologie jsou citlivé na výnosy, proto o bod víc na pokles; jinak statistika.",
+   "invalidation": "Pokles výnosů a úspěšný CES by odchylku zrušil."
+  },
+  {
+   "asset": "AAPL",
+   "p_up": 0.32,
+   "p_flat": 0.47,
+   "p_down": 0.21,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Výrazný pohyb dolaru nebo nová zpráva k firmě."
+  },
+  {
+   "asset": "NVDA",
+   "p_up": 0.45,
+   "p_flat": 0.2,
+   "p_down": 0.35,
+   "reasoning": "CES 6.–9. 1. zvyšuje šanci většího pohybu oběma směry, proto o bod méně na klid; jinak statistika.",
+   "invalidation": "Klidný CES bez reakce ceny."
+  },
+  {
+   "asset": "MSFT",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Nová zpráva k firmě nebo výprodej celého sektoru."
+  },
+  {
+   "asset": "GOOGL",
+   "p_up": 0.38,
+   "p_flat": 0.35,
+   "p_down": 0.27,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Nová zpráva k firmě nebo výprodej celého sektoru."
+  },
+  {
+   "asset": "AMZN",
+   "p_up": 0.34,
+   "p_flat": 0.4,
+   "p_down": 0.26,
+   "reasoning": "Vysoké RSI samo není důvod, držím statistiku.",
+   "invalidation": "Nová zpráva k firmě."
+  },
+  {
+   "asset": "TSM",
+   "p_up": 0.43,
+   "p_flat": 0.26,
+   "p_down": 0.31,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Nová exportní omezení čipů."
+  },
+  {
+   "asset": "AVGO",
+   "p_up": 0.42,
+   "p_flat": 0.25,
+   "p_down": 0.33,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Nová zpráva k firmě nebo CES."
+  },
+  {
+   "asset": "META",
+   "p_up": 0.38,
+   "p_flat": 0.33,
+   "p_down": 0.29,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Nová zpráva k firmě."
+  },
+  {
+   "asset": "TSLA",
+   "p_up": 0.4,
+   "p_flat": 0.21,
+   "p_down": 0.39,
+   "reasoning": "Zítřejší dodávky za Q4 jsou událost s vysokým dopadem, proto o 3 body méně na klid a kousek na obě strany.",
+   "invalidation": "Dodávky blízko očekávání a malá reakce ceny.",
+   "highlight": true
+  },
+  {
+   "asset": "BRK.B",
+   "p_up": 0.19,
+   "p_flat": 0.68,
+   "p_down": 0.13,
+   "reasoning": "Nízká rozkolísanost, žádný důvod k odchylce.",
+   "invalidation": "Ostrý výprodej celého trhu."
+  },
+  {
+   "asset": "ETH",
+   "p_up": 0.38,
+   "p_flat": 0.24,
+   "p_down": 0.38,
+   "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku.",
+   "invalidation": "Prolomení 1 500 nebo návrat nad 1 660.",
+   "highlight": true
+  },
+  {
+   "asset": "SOL",
+   "p_up": 0.38,
+   "p_flat": 0.2,
+   "p_down": 0.42,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Výrazná zpráva o Solaně nebo likvidační vlna."
+  },
+  {
+   "asset": "ADA",
+   "p_up": 0.33,
+   "p_flat": 0.19,
+   "p_down": 0.48,
+   "reasoning": "Bez konkrétního důvodu držím statistiku.",
+   "invalidation": "Výrazná zpráva o Cardanu nebo obrat krypto trhu."
+  }
+ ],
+ "event_forecasts": [],
+ "event_results": [],
+ "strategy_changes": [],
+ "watch_next": [
+  "Dodávky Tesly za Q4 (2. 1.)",
+  "Návrat BTC nad 50 000",
+  "CES od 6. 1."
+ ],
+ "sources": [
+  {
+   "title": "Wall Street's losses mount in final stretch of 2026",
+   "url": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+  },
+  {
+   "title": "Bitcoin heads toward back-to-back annual losses",
+   "url": "https://www.briefs.co/news/bitcoin-heads-toward-back-to-back-annual-losses-despite-etf/"
+  }
+ ]
 }
