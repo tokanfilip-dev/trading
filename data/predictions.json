@@ -11976,9 +11976,16 @@
       13.2
     ],
     "reasoning": "Statistika dává 36/27/36. Dnešní expirace opcí za zhruba 9 mld. USD mírně zvyšuje šanci na výkyv, proto o bod uberám z „do ±2 %“.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.36
+    "baseline_p": 0.36,
+    "price_end": 49176.4,
+    "change": -1.02,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8214,
+    "base_brier": 0.795,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-SPX",
@@ -12003,9 +12010,16 @@
       3.5
     ],
     "reasoning": "Burzy jsou dnes zavřené a VIX 14,8 je klidný, proto beru čísla statistiky beze změny.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.65
+    "baseline_p": 0.65,
+    "price_end": 7265.61,
+    "change": -2.22,
+    "actual": "down",
+    "hit": false,
+    "brier": 1.2062,
+    "base_brier": 1.208,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-NDX",
@@ -12030,9 +12044,16 @@
       5.5
     ],
     "reasoning": "Bez čerstvého důvodu ponechána statistika; cena je těsně nad 28 000.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 27264.361,
+    "change": -2.64,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.9474,
+    "base_brier": 0.9402,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-AAPL",
@@ -12057,9 +12078,16 @@
       4.2
     ],
     "reasoning": "Žádná událost ani zpráva mimo historická data, držím statistiku.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 337.33,
+    "change": -2.41,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.9224,
+    "base_brier": 0.9268,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-NVDA",
@@ -12084,9 +12112,16 @@
       14.3
     ],
     "reasoning": "Vysoká rozkolísanost (4,4 % za den) už je ve statistice. Zprávy o SpaceX nejsou oficiálně potvrzené.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 134.85,
+    "change": -4.92,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7046,
+    "base_brier": 0.6998,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-MSFT",
@@ -12111,9 +12146,16 @@
       6.1
     ],
     "reasoning": "Bez konkrétního důvodu ponechána statistika (o bod zaokrouhleno).",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 457.31,
+    "change": -2.0,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5432,
+    "base_brier": 0.5556,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-25-GOOGL",
@@ -12138,9 +12180,16 @@
       7.2
     ],
     "reasoning": "Bez čerstvého důvodu ponechána statistika.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 281.25,
+    "change": -3.98,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7784,
+    "base_brier": 0.7829,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-AMZN",
@@ -12165,9 +12214,16 @@
       6.3
     ],
     "reasoning": "Přehřátí podle RSI samo není důvod k odchylce, držím statistiku.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 270.02,
+    "change": -1.53,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5432,
+    "base_brier": 0.5542,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-25-TSM",
@@ -12192,9 +12248,16 @@
       10.7
     ],
     "reasoning": "Bez čerstvého důvodu, rozkolísanost je už započtená.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 339.09,
+    "change": -2.59,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7286,
+    "base_brier": 0.7255,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-AVGO",
@@ -12219,9 +12282,16 @@
       10.8
     ],
     "reasoning": "Vysoké RSI (83) samo není podle strategie důvod k odchylce; statistika zůstává.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 386.85,
+    "change": -2.89,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6914,
+    "base_brier": 0.6808,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-META",
@@ -12246,9 +12316,16 @@
       7.6
     ],
     "reasoning": "Skvělý prosinec je v cenách a RSI není důvod; ponechána statistika.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 703.13,
+    "change": -4.58,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7368,
+    "base_brier": 0.7475,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-TSLA",
@@ -12273,9 +12350,16 @@
       10.2
     ],
     "reasoning": "Bez konkrétní zprávy, rozkolísanost je už ve statistice.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.4
+    "baseline_p": 0.4,
+    "price_end": 389.99,
+    "change": -0.9,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8898,
+    "base_brier": 0.8991,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-BRK.B",
@@ -12300,9 +12384,16 @@
       3.0
     ],
     "reasoning": "Nízká rozkolísanost (0,9 % za den), bez důvodu k odchylce.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.66
+    "baseline_p": 0.66,
+    "price_end": 587.01,
+    "change": -0.14,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.1752,
+    "base_brier": 0.1714,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-25-ETH",
@@ -12327,9 +12418,16 @@
       12.2
     ],
     "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 1596.42,
+    "change": 1.62,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.8894,
+    "base_brier": 0.8972,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-25-SOL",
@@ -12354,9 +12452,16 @@
       14.4
     ],
     "reasoning": "Bez samostatného důvodu ponechána statistika.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 59.93,
+    "change": -2.77,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.5054,
+    "base_brier": 0.5111,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-25-ADA",
@@ -12381,9 +12486,16 @@
       13.2
     ],
     "reasoning": "Bez samostatného důvodu ponechána statistika; pokles je nejpravděpodobnější z celé sestavy.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 0.12405,
+    "change": -6.21,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.4184,
+    "base_brier": 0.4167,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-BTC",
