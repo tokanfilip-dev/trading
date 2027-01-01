@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T17:20+00:00",
+  "updated": "2027-01-01T18:33+00:00",
   "prices": {
     "BTC": {
-      "price": 49245.32,
-      "d1": 0.34,
+      "price": 49062.22,
+      "d1": 0.01,
       "date": "2027-01-01"
     },
     "SPX": {
@@ -67,28 +67,28 @@
       "date": "2026-12-31"
     },
     "ETH": {
-      "price": 1621.67,
-      "d1": 2.58,
+      "price": 1613.94,
+      "d1": 2.26,
       "date": "2027-01-01"
     },
     "SOL": {
-      "price": 61.08,
-      "d1": 3.0,
+      "price": 60.76,
+      "d1": 2.84,
       "date": "2027-01-01"
     },
     "ADA": {
-      "price": 0.13,
-      "d1": 5.29,
+      "price": 0.12835,
+      "d1": 4.27,
       "date": "2027-01-01"
     }
   },
   "tech": {
     "BTC": {
-      "vs_ma20": 3.8,
-      "vs_ma50": -7.2,
-      "vs_ma200": -27.5,
-      "mom20": 3.5,
-      "rsi": 62.0,
+      "vs_ma20": 3.5,
+      "vs_ma50": -7.6,
+      "vs_ma200": -27.8,
+      "mom20": 3.1,
+      "rsi": 61.0,
       "vol": 2.8,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
@@ -201,29 +201,29 @@
       "state": "nad MA50, momentum ↑, RSI>70"
     },
     "ETH": {
-      "vs_ma20": 6.6,
-      "vs_ma50": 2.2,
-      "vs_ma200": -20.1,
-      "mom20": 11.3,
-      "rsi": 63.0,
+      "vs_ma20": 6.1,
+      "vs_ma50": 1.7,
+      "vs_ma200": -20.6,
+      "mom20": 10.7,
+      "rsi": 62.0,
       "vol": 3.0,
       "state": "nad MA50, momentum ↑, RSI 30–70"
     },
     "SOL": {
-      "vs_ma20": 3.9,
-      "vs_ma50": -4.9,
-      "vs_ma200": -27.9,
-      "mom20": 7.0,
+      "vs_ma20": 3.3,
+      "vs_ma50": -5.4,
+      "vs_ma200": -28.3,
+      "mom20": 6.4,
       "rsi": 60.0,
       "vol": 2.4,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "ADA": {
-      "vs_ma20": 2.8,
-      "vs_ma50": -4.1,
-      "vs_ma200": -28.4,
-      "mom20": 5.3,
-      "rsi": 49.0,
+      "vs_ma20": 1.6,
+      "vs_ma50": -5.3,
+      "vs_ma200": -29.3,
+      "mom20": 4.0,
+      "rsi": 47.0,
       "vol": 2.9,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     }
@@ -467,8 +467,8 @@
       "condition": "klidnější než obvykle",
       "n": 3274,
       "horizon": 7,
-      "up": 0.376,
-      "flat": 0.237,
+      "up": 0.375,
+      "flat": 0.238,
       "down": 0.387,
       "all": {
         "up": 0.36,
@@ -476,7 +476,7 @@
         "down": 0.41
       },
       "median_move": 0.1,
-      "low": -9.3,
+      "low": -9.2,
       "high": 10.8,
       "baseline": "down",
       "baseline_p": 0.39
@@ -494,8 +494,8 @@
         "down": 0.45
       },
       "median_move": -0.1,
-      "low": -8.7,
-      "high": 12.6,
+      "low": -8.6,
+      "high": 12.5,
       "baseline": "down",
       "baseline_p": 0.42
     },
@@ -504,16 +504,16 @@
       "n": 3274,
       "horizon": 7,
       "up": 0.333,
-      "flat": 0.189,
-      "down": 0.478,
+      "flat": 0.19,
+      "down": 0.477,
       "all": {
         "up": 0.31,
         "flat": 0.16,
         "down": 0.53
       },
       "median_move": -1.0,
-      "low": -9.8,
-      "high": 12.3,
+      "low": -9.6,
+      "high": 12.1,
       "baseline": "down",
       "baseline_p": 0.48
     }
