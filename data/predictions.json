@@ -15088,5 +15088,437 @@
     "resolved": false,
     "baseline": "down",
     "baseline_p": 0.48
+  },
+  {
+    "id": "2027-01-01-BTC",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "BTC",
+    "direction": "up",
+    "probability": 0.36,
+    "price_at": 49176.4,
+    "probs": {
+      "up": 0.36,
+      "flat": 0.29,
+      "down": 0.35
+    },
+    "base_probs": {
+      "up": 0.359,
+      "flat": 0.286,
+      "down": 0.355
+    },
+    "range": [
+      -8.7,
+      11.7
+    ],
+    "reasoning": "Silný dolar a vysoké výnosy tlačí dolů, extrémní strach a vyčištěné longy zase k odrazu; vyruší se to, držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.36
+  },
+  {
+    "id": "2027-01-01-SPX",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "SPX",
+    "direction": "flat",
+    "probability": 0.66,
+    "price_at": 7265.61,
+    "probs": {
+      "up": 0.2,
+      "flat": 0.66,
+      "down": 0.14
+    },
+    "base_probs": {
+      "up": 0.198,
+      "flat": 0.668,
+      "down": 0.134
+    },
+    "range": [
+      -3.0,
+      3.3
+    ],
+    "reasoning": "Vyšší výnosy a drahá ropa jsou riziko, ale statistika už počítá se zvýšenou rozkolísaností; odchylka jen o bod.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.67
+  },
+  {
+    "id": "2027-01-01-NDX",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "NDX",
+    "direction": "flat",
+    "probability": 0.47,
+    "price_at": 27264.361,
+    "probs": {
+      "up": 0.31,
+      "flat": 0.47,
+      "down": 0.22
+    },
+    "base_probs": {
+      "up": 0.31,
+      "flat": 0.482,
+      "down": 0.208
+    },
+    "range": [
+      -4.3,
+      5.1
+    ],
+    "reasoning": "Technologie jsou citlivé na výnosy, proto o bod víc na pokles; jinak statistika.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.48
+  },
+  {
+    "id": "2027-01-01-AAPL",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "AAPL",
+    "direction": "flat",
+    "probability": 0.47,
+    "price_at": 337.33,
+    "probs": {
+      "up": 0.32,
+      "flat": 0.47,
+      "down": 0.21
+    },
+    "base_probs": {
+      "up": 0.316,
+      "flat": 0.47,
+      "down": 0.214
+    },
+    "range": [
+      -3.4,
+      4.0
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.47
+  },
+  {
+    "id": "2027-01-01-NVDA",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "NVDA",
+    "direction": "up",
+    "probability": 0.45,
+    "price_at": 134.85,
+    "probs": {
+      "up": 0.45,
+      "flat": 0.2,
+      "down": 0.35
+    },
+    "base_probs": {
+      "up": 0.456,
+      "flat": 0.214,
+      "down": 0.33
+    },
+    "range": [
+      -10.7,
+      13.2
+    ],
+    "reasoning": "CES 6.–9. 1. zvyšuje šanci většího pohybu oběma směry, proto o bod méně na klid; jinak statistika.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.46
+  },
+  {
+    "id": "2027-01-01-MSFT",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "MSFT",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 457.31,
+    "probs": {
+      "up": 0.34,
+      "flat": 0.4,
+      "down": 0.26
+    },
+    "base_probs": {
+      "up": 0.335,
+      "flat": 0.404,
+      "down": 0.261
+    },
+    "range": [
+      -5.0,
+      5.7
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2027-01-01-GOOGL",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "GOOGL",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 281.25,
+    "probs": {
+      "up": 0.38,
+      "flat": 0.35,
+      "down": 0.27
+    },
+    "base_probs": {
+      "up": 0.378,
+      "flat": 0.348,
+      "down": 0.274
+    },
+    "range": [
+      -5.8,
+      6.8
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2027-01-01-AMZN",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "AMZN",
+    "direction": "flat",
+    "probability": 0.4,
+    "price_at": 270.02,
+    "probs": {
+      "up": 0.34,
+      "flat": 0.4,
+      "down": 0.26
+    },
+    "base_probs": {
+      "up": 0.338,
+      "flat": 0.406,
+      "down": 0.256
+    },
+    "range": [
+      -4.8,
+      5.8
+    ],
+    "reasoning": "Vysoké RSI samo není důvod, držím statistiku.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.41
+  },
+  {
+    "id": "2027-01-01-TSM",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "TSM",
+    "direction": "up",
+    "probability": 0.43,
+    "price_at": 339.09,
+    "probs": {
+      "up": 0.43,
+      "flat": 0.26,
+      "down": 0.31
+    },
+    "base_probs": {
+      "up": 0.429,
+      "flat": 0.263,
+      "down": 0.308
+    },
+    "range": [
+      -7.9,
+      9.9
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.43
+  },
+  {
+    "id": "2027-01-01-AVGO",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "AVGO",
+    "direction": "up",
+    "probability": 0.42,
+    "price_at": 386.85,
+    "probs": {
+      "up": 0.42,
+      "flat": 0.25,
+      "down": 0.33
+    },
+    "base_probs": {
+      "up": 0.423,
+      "flat": 0.249,
+      "down": 0.328
+    },
+    "range": [
+      -8.2,
+      10.1
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2027-01-01-META",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "META",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 703.13,
+    "probs": {
+      "up": 0.38,
+      "flat": 0.33,
+      "down": 0.29
+    },
+    "base_probs": {
+      "up": 0.382,
+      "flat": 0.326,
+      "down": 0.292
+    },
+    "range": [
+      -6.2,
+      7.3
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.38
+  },
+  {
+    "id": "2027-01-01-TSLA",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "TSLA",
+    "direction": "up",
+    "probability": 0.4,
+    "price_at": 389.99,
+    "probs": {
+      "up": 0.4,
+      "flat": 0.21,
+      "down": 0.39
+    },
+    "base_probs": {
+      "up": 0.399,
+      "flat": 0.235,
+      "down": 0.366
+    },
+    "range": [
+      -7.9,
+      9.4
+    ],
+    "reasoning": "Zítřejší dodávky za Q4 jsou událost s vysokým dopadem, proto o 3 body méně na klid a kousek na obě strany.",
+    "resolved": false,
+    "baseline": "up",
+    "baseline_p": 0.4
+  },
+  {
+    "id": "2027-01-01-BRK.B",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "BRK.B",
+    "direction": "flat",
+    "probability": 0.68,
+    "price_at": 587.01,
+    "probs": {
+      "up": 0.19,
+      "flat": 0.68,
+      "down": 0.13
+    },
+    "base_probs": {
+      "up": 0.192,
+      "flat": 0.677,
+      "down": 0.131
+    },
+    "range": [
+      -2.2,
+      2.8
+    ],
+    "reasoning": "Nízká rozkolísanost, žádný důvod k odchylce.",
+    "resolved": false,
+    "baseline": "flat",
+    "baseline_p": 0.68
+  },
+  {
+    "id": "2027-01-01-ETH",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "ETH",
+    "direction": "up",
+    "probability": 0.38,
+    "price_at": 1596.42,
+    "probs": {
+      "up": 0.38,
+      "flat": 0.24,
+      "down": 0.38
+    },
+    "base_probs": {
+      "up": 0.376,
+      "flat": 0.236,
+      "down": 0.388
+    },
+    "range": [
+      -9.4,
+      11.0
+    ],
+    "reasoning": "Hýbe se s BTC; vlastní důvod nemám, držím statistiku.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.39
+  },
+  {
+    "id": "2027-01-01-SOL",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "SOL",
+    "direction": "down",
+    "probability": 0.42,
+    "price_at": 59.93,
+    "probs": {
+      "up": 0.38,
+      "flat": 0.2,
+      "down": 0.42
+    },
+    "base_probs": {
+      "up": 0.38,
+      "flat": 0.201,
+      "down": 0.419
+    },
+    "range": [
+      -8.7,
+      12.7
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.42
+  },
+  {
+    "id": "2027-01-01-ADA",
+    "created": "2027-01-01",
+    "due": "2027-01-08",
+    "asset": "ADA",
+    "direction": "down",
+    "probability": 0.48,
+    "price_at": 0.12405,
+    "probs": {
+      "up": 0.33,
+      "flat": 0.19,
+      "down": 0.48
+    },
+    "base_probs": {
+      "up": 0.333,
+      "flat": 0.189,
+      "down": 0.478
+    },
+    "range": [
+      -9.7,
+      12.2
+    ],
+    "reasoning": "Bez konkrétního důvodu držím statistiku.",
+    "resolved": false,
+    "baseline": "down",
+    "baseline_p": 0.48
   }
 ]
