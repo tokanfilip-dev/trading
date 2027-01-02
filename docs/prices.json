@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T13:21+00:00",
+  "updated": "2027-01-02T13:58+00:00",
   "prices": {
     "BTC": {
-      "price": 46988.13,
-      "d1": -5.02,
+      "price": 46845.24,
+      "d1": -5.31,
       "date": "2027-01-02"
     },
     "SPX": {
@@ -67,29 +67,29 @@
       "date": "2026-12-31"
     },
     "ETH": {
-      "price": 1526.01,
-      "d1": -5.8,
+      "price": 1523.83,
+      "d1": -5.93,
       "date": "2027-01-02"
     },
     "SOL": {
-      "price": 57.49,
-      "d1": -5.65,
+      "price": 57.48,
+      "d1": -5.66,
       "date": "2027-01-02"
     },
     "ADA": {
-      "price": 0.11804,
-      "d1": -9.46,
+      "price": 0.11868,
+      "d1": -8.97,
       "date": "2027-01-02"
     }
   },
   "tech": {
     "BTC": {
-      "vs_ma20": -0.6,
-      "vs_ma50": -10.7,
-      "vs_ma200": -30.7,
-      "mom20": -1.2,
-      "rsi": 50.0,
-      "vol": 2.9,
+      "vs_ma20": -0.9,
+      "vs_ma50": -10.9,
+      "vs_ma200": -30.9,
+      "mom20": -1.5,
+      "rsi": 49.0,
+      "vol": 3.0,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "SPX": {
@@ -201,29 +201,29 @@
       "state": "nad MA50, momentum ↑, RSI>70"
     },
     "ETH": {
-      "vs_ma20": 0.4,
-      "vs_ma50": -3.3,
-      "vs_ma200": -24.8,
-      "mom20": 3.9,
+      "vs_ma20": 0.2,
+      "vs_ma50": -3.4,
+      "vs_ma200": -24.9,
+      "mom20": 3.7,
       "rsi": 45.0,
       "vol": 3.1,
       "state": "pod MA50, momentum ↑, RSI 30–70"
     },
     "SOL": {
-      "vs_ma20": -2.0,
+      "vs_ma20": -2.1,
       "vs_ma50": -9.8,
-      "vs_ma200": -32.0,
-      "mom20": 0.0,
-      "rsi": 41.0,
+      "vs_ma200": -32.1,
+      "mom20": -0.0,
+      "rsi": 40.0,
       "vol": 2.5,
-      "state": "pod MA50, momentum ↑, RSI 30–70"
+      "state": "pod MA50, momentum ↓, RSI 30–70"
     },
     "ADA": {
-      "vs_ma20": -6.1,
-      "vs_ma50": -12.2,
-      "vs_ma200": -34.9,
-      "mom20": -4.6,
-      "rsi": 30.0,
+      "vs_ma20": -5.7,
+      "vs_ma50": -11.7,
+      "vs_ma200": -34.6,
+      "mom20": -4.1,
+      "rsi": 31.0,
       "vol": 2.9,
       "state": "pod MA50, momentum ↓, RSI 30–70"
     }
@@ -243,7 +243,7 @@
       },
       "median_move": 0.5,
       "low": -8.6,
-      "high": 11.5,
+      "high": 11.6,
       "baseline": "up",
       "baseline_p": 0.36
     },
@@ -503,8 +503,8 @@
       "condition": "klidnější než obvykle",
       "n": 3275,
       "horizon": 7,
-      "up": 0.333,
-      "flat": 0.189,
+      "up": 0.332,
+      "flat": 0.19,
       "down": 0.478,
       "all": {
         "up": 0.31,
@@ -512,7 +512,7 @@
         "down": 0.53
       },
       "median_move": -1.0,
-      "low": -9.6,
+      "low": -9.5,
       "high": 12.0,
       "baseline": "down",
       "baseline_p": 0.48
