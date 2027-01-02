@@ -1,5 +1,54 @@
 [
   {
+    "generated": "2027-01-02T15:25+00:00",
+    "kind": "breaking",
+    "headline": "Ethereum padá pod 1 500 dolarů, za den ztratil 7 %",
+    "summary": [
+      "Ethereum 1 497 USD, za den -7,3 %, denní minimum 1 489.",
+      "Solana -6,1 % a Cardano -9,0 %, celý krypto trh slábne.",
+      "Další opora ETH je 1 400, 90denní minimum 1 328."
+    ],
+    "points": [
+      {
+        "asset": "ETH",
+        "title": "Ethereum pod 1 500, nejhorší z velkých",
+        "what": "Ethereum za 24 hodin ztratilo 7,3 % na 1 497 USD a dnes poprvé sestoupilo pod hladinu 1 500. Bitcoin ve stejné době padá o 4,9 %.",
+        "why": "Prodeje táhne strach kolem Íránu a odliv z amerických Bitcoin ETF za celý loňský rok (7,3 mld. USD), kryptoměny s menším objemem padají víc.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ETH",
+        "p_up": 0.34,
+        "p_flat": 0.25,
+        "p_down": 0.41,
+        "reasoning": "Statistika dává 38 % růst a 39 % pokles; po prolomení 1 500 a při extrémním strachu jsem mírně přidal k poklesu. Ethereum je ale už 5 % pod průměrem 50 dní, takže odraz je možný.",
+        "invalidation": "Návrat nad 1 600 (oblast MA50) by pokles zpochybnil.",
+        "highlight": true,
+        "direction": "down",
+        "probability": 0.41,
+        "range_low_pct": -9.4,
+        "range_high_pct": 11.0,
+        "price_at": 1496.84
+      },
+      {
+        "asset": "BTC",
+        "p_up": 0.35,
+        "p_flat": 0.28,
+        "p_down": 0.37,
+        "reasoning": "Těsně u statistiky (36/29/36); dnešní pád o 4,9 % a extrémní strach jsou už v ceně, proto jen malý posun k poklesu.",
+        "invalidation": "Návrat nad 50 000 by ukázal, že šok je vstřebaný.",
+        "highlight": true,
+        "direction": "down",
+        "probability": 0.37,
+        "range_low_pct": -8.7,
+        "range_high_pct": 11.6,
+        "price_at": 46632.62
+      }
+    ]
+  },
+  {
     "generated": "2027-01-02T11:24+00:00",
     "kind": "breaking",
     "headline": "Cardano padá o 8 % a je na nejnižší ceně za 30 dní",
