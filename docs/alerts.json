@@ -79,11 +79,12 @@
       "note": "Zóna MA50 1 585 a 30denního maxima 1 611; návrat nad ni by potvrdil odraz"
     },
     {
-      "id": "eth-below-1500",
+      "id": "eth-above-1500",
       "asset": "ETH",
-      "dir": "below",
+      "dir": "above",
       "price": 1500,
-      "note": "Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328"
+      "note": "Návrat nad prolomenou hladinu 1 500",
+      "auto": true
     },
     {
       "id": "nvda-above-150",
@@ -101,6 +102,15 @@
     }
   ],
   "hit": [
+    {
+      "id": "eth-below-1500",
+      "asset": "ETH",
+      "dir": "below",
+      "price": 1500,
+      "note": "Návrat pod 1 500 (dnes už potřetí) by znamenal, že odraz neudržel; další opora 1 400, 90denní minimum 1 328",
+      "hit_date": "2027-01-02",
+      "hit_price": 1496.84
+    },
     {
       "id": "eth-below-1600",
       "asset": "ETH",
@@ -277,15 +287,6 @@
       "note": "Kulatý odpor těsně nad cenou 1 559; první test po odrazu",
       "hit_date": "2026-12-27",
       "hit_price": 1606.97
-    },
-    {
-      "id": "btc-above-50000",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 50000,
-      "note": "Kulatý odpor těsně nad cenou; návrat nad něj by potvrdil odraz od 30denního minima 43 018, další odpor 52 500",
-      "hit_date": "2026-12-27",
-      "hit_price": 50123.45
     }
   ]
 }
