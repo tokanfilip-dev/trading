@@ -1,5 +1,40 @@
 [
   {
+    "generated": "2027-01-02T11:24+00:00",
+    "kind": "breaking",
+    "headline": "Cardano padá o 8 % a je na nejnižší ceně za 30 dní",
+    "summary": [
+      "Cardano 0,1177 USD, za 24 hodin -8,1 %; bitcoin -4,6 %, ethereum -5,2 %",
+      "Cena je na 30denním minimu 0,1176 a 12 % pod 50denním průměrem",
+      "Index strachu na kryptu: extrémní strach (12 ze 100)"
+    ],
+    "points": [
+      {
+        "asset": "ADA",
+        "title": "Cardano nejvíc padá z velkých kryptoměn",
+        "what": "Cardano k 12:21 stálo 0,1177 USD, za 24 hodin -8,1 % (bitcoin -4,6 %, Solana -4,9 %). Dotklo se 30denního minima 0,1176.",
+        "why": "Zřejmě jde o prodeje celého trhu po úderech USA a Izraele na Írán; specifickou zprávu o Cardanu jsem nenašel.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "ADA",
+        "p_up": 0.36,
+        "p_flat": 0.19,
+        "p_down": 0.45,
+        "reasoning": "Statistika dává 48 % na pokles, ale po pádu o 8 % a s RSI 30 (přeprodanost) jsem mírně přidal růstu. Trend zůstává pod 50denním i 200denním průměrem.",
+        "invalidation": "Návrat nad 0,134 (50denní průměr) by oslabil medvědí scénář; pád pod 0,1176 ho potvrdí.",
+        "highlight": true,
+        "direction": "down",
+        "probability": 0.45,
+        "range_low_pct": -9.6,
+        "range_high_pct": 12.1,
+        "price_at": 0.11768
+      }
+    ]
+  },
+  {
     "generated": "2027-01-02T09:24+00:00",
     "kind": "breaking",
     "headline": "Bitcoin drží pod 47 000, likvidace longů dosáhly 27 milionů",

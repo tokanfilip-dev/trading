@@ -191,13 +191,13 @@
     "alert:ETH:1600:2027-01-01",
     "ev:tsla-deliveries-q4-2026:1",
     "ev:tsla-deliveries-q4-2026:0",
-    "BTC:2027-01-02"
+    "BTC:2027-01-02",
+    "ADA:2027-01-02"
   ],
   "last_sent": "2027-01-02",
   "alerts_on": [],
   "published": "2026-11-30",
   "published_keys": [
-    "2026-12-20-morning",
     "2026-12-21-morning",
     "2026-12-21-intraday-09",
     "2026-12-21-intraday-11",
@@ -226,15 +226,10 @@
     "2026-12-31-intraday-17",
     "2027-01-01-morning",
     "2027-01-02-morning",
-    "2027-01-02-intraday-09"
+    "2027-01-02-intraday-09",
+    "2027-01-02-intraday-11"
   ],
   "sent_log": [
-    {
-      "date": "2026-12-08",
-      "slot": "intraday-19",
-      "kind": "breaking",
-      "headline": "Microsoft roste o 3,7 % na 475,56 USD"
-    },
     {
       "date": "2026-12-09",
       "slot": "morning",
@@ -588,6 +583,12 @@
       "slot": "intraday-09",
       "kind": "breaking",
       "headline": "Bitcoin drží pod 47 000, likvidace longů dosáhly 27 milionů"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "intraday-11",
+      "kind": "breaking",
+      "headline": "Cardano padá o 8 % a je na nejnižší ceně za 30 dní"
     }
   ],
   "morning_prices": {
