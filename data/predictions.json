@@ -12520,9 +12520,16 @@
       12.8
     ],
     "reasoning": "Držím statistiku: žádná nová zpráva ani extrémní páka, likvidace jsou jen $25 M a funding je kolem nuly. Extrémní strach (15 ze 100) a odraz k 50 000 se vzájemně ruší.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.36
+    "baseline_p": 0.36,
+    "price_end": 46900.38,
+    "change": -4.16,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6183,
+    "base_brier": 0.6183,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-SPX",
@@ -12547,9 +12554,16 @@
       3.5
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.65
+    "baseline_p": 0.65,
+    "price_end": 7265.61,
+    "change": -2.22,
+    "actual": "down",
+    "hit": false,
+    "brier": 1.208,
+    "base_brier": 1.208,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-NDX",
@@ -12574,9 +12588,16 @@
       5.5
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.47
+    "baseline_p": 0.47,
+    "price_end": 27264.361,
+    "change": -2.64,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.9402,
+    "base_brier": 0.9402,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-AAPL",
@@ -12601,9 +12622,16 @@
       4.2
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 337.33,
+    "change": -2.41,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.9268,
+    "base_brier": 0.9268,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-NVDA",
@@ -12628,9 +12656,16 @@
       14.3
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.46
+    "baseline_p": 0.46,
+    "price_end": 134.85,
+    "change": -4.92,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6998,
+    "base_brier": 0.6998,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-MSFT",
@@ -12655,9 +12690,16 @@
       6.1
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 457.31,
+    "change": -2.0,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5556,
+    "base_brier": 0.5556,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-GOOGL",
@@ -12682,9 +12724,16 @@
       7.2
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 281.25,
+    "change": -3.98,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7829,
+    "base_brier": 0.7829,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-AMZN",
@@ -12709,9 +12758,16 @@
       6.3
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 270.02,
+    "change": -1.53,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.5542,
+    "base_brier": 0.5542,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-TSM",
@@ -12736,9 +12792,16 @@
       10.7
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 339.09,
+    "change": -2.59,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7255,
+    "base_brier": 0.7255,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-AVGO",
@@ -12763,9 +12826,16 @@
       10.8
     ],
     "reasoning": "Držím statistiku; přehřátí (RSI 83) samo o sobě není důvod k odchylce podle zpětného testu.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 386.85,
+    "change": -2.89,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.6808,
+    "base_brier": 0.6808,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-META",
@@ -12790,9 +12860,16 @@
       7.6
     ],
     "reasoning": "Držím statistiku; dvanáctiprocentní běh za sedm seancí je v minulých cenách.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.38
+    "baseline_p": 0.38,
+    "price_end": 703.13,
+    "change": -4.58,
+    "actual": "down",
+    "hit": false,
+    "brier": 0.7475,
+    "base_brier": 0.7475,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-TSLA",
@@ -12817,9 +12894,16 @@
       10.2
     ],
     "reasoning": "Dodávky za Q4 vyjdou 2. ledna, tedy v horizontu týdne; událost zvyšuje šanci na velký pohyb oběma směry, ubírám z klidu a přidávám na oba okraje.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "up",
-    "baseline_p": 0.4
+    "baseline_p": 0.4,
+    "price_end": 389.99,
+    "change": -0.9,
+    "actual": "flat",
+    "hit": false,
+    "brier": 0.9462,
+    "base_brier": 0.8991,
+    "baseline_hit": false
   },
   {
     "id": "2026-12-26-BRK.B",
@@ -12844,9 +12928,16 @@
       3.0
     ],
     "reasoning": "Držím statistiku z 10 let dat; žádná čerstvá zpráva ani událost, která by v minulých cenách nebyla.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "flat",
-    "baseline_p": 0.66
+    "baseline_p": 0.66,
+    "price_end": 587.01,
+    "change": -0.14,
+    "actual": "flat",
+    "hit": true,
+    "brier": 0.1714,
+    "base_brier": 0.1714,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-ETH",
@@ -12871,9 +12962,16 @@
       11.9
     ],
     "reasoning": "Držím statistiku; ETH sleduje BTC a nemá vlastní zprávu, která by posunula šance. Cena je 6 % pod průměrem 50 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.39
+    "baseline_p": 0.39,
+    "price_end": 1525.32,
+    "change": -2.13,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.5641,
+    "base_brier": 0.5641,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-SOL",
@@ -12898,9 +12996,16 @@
       14.1
     ],
     "reasoning": "Držím statistiku; bez vlastní zprávy, cena 12 % pod průměrem 50 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.43
+    "baseline_p": 0.43,
+    "price_end": 57.42,
+    "change": -4.06,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.5111,
+    "base_brier": 0.5111,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-26-ADA",
@@ -12925,9 +13030,16 @@
       13.0
     ],
     "reasoning": "Držím statistiku; bez vlastní zprávy, cena 10 % pod průměrem 50 dní.",
-    "resolved": false,
+    "resolved": true,
     "baseline": "down",
-    "baseline_p": 0.48
+    "baseline_p": 0.48,
+    "price_end": 0.11935,
+    "change": -6.74,
+    "actual": "down",
+    "hit": true,
+    "brier": 0.4164,
+    "base_brier": 0.4164,
+    "baseline_hit": true
   },
   {
     "id": "2026-12-27-BTC",
