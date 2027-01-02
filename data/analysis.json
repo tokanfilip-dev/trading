@@ -1,26 +1,55 @@
 {
   "date": "2027-01-02",
-  "slot": "intraday-11",
+  "slot": "intraday-15",
   "email": "breaking",
-  "reason": "Cardano spadl o 8,1 % za den, což je víc než dvojnásobek jeho běžného denního pohybu, a dotkl se 30denního minima.",
-  "headline": "Cardano padá o 8 % a je na nejnižší ceně za 30 dní",
-  "lede": "Cardano ztrácí nejvíc z velkých kryptoměn, bitcoin jen 4,6 %. Celý trh padá po úderech na Írán, index strachu je na 12 ze 100.",
+  "reason": "Ethereum spadl pod hlídanou hladinu 1 500 a za den ztratil 7,3 %, což je nad limitem 4 % pro krypto.",
+  "headline": "Ethereum padá pod 1 500 dolarů, za den ztratil 7 %",
+  "lede": "Ethereum se propadlo o 7,3 % a je těsně pod hladinou 1 500, Bitcoin ztrácí 4,9 %. Celý trh s kryptem je v extrémním strachu (12 ze 100).",
   "summary": [
-    "Cardano 0,1177 USD, za 24 hodin -8,1 %; bitcoin -4,6 %, ethereum -5,2 %",
-    "Cena je na 30denním minimu 0,1176 a 12 % pod 50denním průměrem",
-    "Index strachu na kryptu: extrémní strach (12 ze 100)"
+    "Ethereum 1 497 USD, za den -7,3 %, denní minimum 1 489.",
+    "Solana -6,1 % a Cardano -9,0 %, celý krypto trh slábne.",
+    "Další opora ETH je 1 400, 90denní minimum 1 328."
   ],
   "points": [
-    {"asset": "ADA", "title": "Cardano nejvíc padá z velkých kryptoměn", "what": "Cardano k 12:21 stálo 0,1177 USD, za 24 hodin -8,1 % (bitcoin -4,6 %, Solana -4,9 %). Dotklo se 30denního minima 0,1176.", "why": "Zřejmě jde o prodeje celého trhu po úderech USA a Izraele na Írán; specifickou zprávu o Cardanu jsem nenašel.", "impact": "negativní"}
+    {
+      "asset": "ETH",
+      "title": "Ethereum pod 1 500, nejhorší z velkých",
+      "what": "Ethereum za 24 hodin ztratilo 7,3 % na 1 497 USD a dnes poprvé sestoupilo pod hladinu 1 500. Bitcoin ve stejné době padá o 4,9 %.",
+      "why": "Prodeje táhne strach kolem Íránu a odliv z amerických Bitcoin ETF za celý loňský rok (7,3 mld. USD), kryptoměny s menším objemem padají víc.",
+      "impact": "negativní"
+    }
   ],
   "forecasts": [
-    {"asset": "ADA", "p_up": 0.36, "p_flat": 0.19, "p_down": 0.45,
-     "reasoning": "Statistika dává 48 % na pokles, ale po pádu o 8 % a s RSI 30 (přeprodanost) jsem mírně přidal růstu. Trend zůstává pod 50denním i 200denním průměrem.",
-     "invalidation": "Návrat nad 0,134 (50denní průměr) by oslabil medvědí scénář; pád pod 0,1176 ho potvrdí.", "highlight": true}
+    {
+      "asset": "ETH",
+      "p_up": 0.34,
+      "p_flat": 0.25,
+      "p_down": 0.41,
+      "reasoning": "Statistika dává 38 % růst a 39 % pokles; po prolomení 1 500 a při extrémním strachu jsem mírně přidal k poklesu. Ethereum je ale už 5 % pod průměrem 50 dní, takže odraz je možný.",
+      "invalidation": "Návrat nad 1 600 (oblast MA50) by pokles zpochybnil.",
+      "highlight": true
+    },
+    {
+      "asset": "BTC",
+      "p_up": 0.35,
+      "p_flat": 0.28,
+      "p_down": 0.37,
+      "reasoning": "Těsně u statistiky (36/29/36); dnešní pád o 4,9 % a extrémní strach jsou už v ceně, proto jen malý posun k poklesu.",
+      "invalidation": "Návrat nad 50 000 by ukázal, že šok je vstřebaný.",
+      "highlight": true
+    }
   ],
   "event_forecasts": [],
   "event_results": [],
-  "strategy_changes": [],
-  "watch_next": ["Otevření amerických trhů v pondělí po víkendových úderech na Írán", "Zda ADA udrží 0,1176 (30denní minimum)"],
-  "sources": []
+  "watch_next": [
+    "Udrží Ethereum 1 400, nebo zamíří k 90dennímu minimu 1 328?",
+    "Jak se krypto i akcie otevřou v pondělí po víkendovém pádu",
+    "Dodávky aut Tesla za čtvrtý kvartál"
+  ],
+  "sources": [
+    {
+      "title": "Ethereum falls below $1,500 as Bitcoin slips toward $45,000 (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/ethereum-falls-below-1500-bitcoin-slips/"
+    }
+  ]
 }
