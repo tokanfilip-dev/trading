@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "stats": {
     "resolved": 374,
-    "open": 96,
+    "open": 112,
     "hit_rate": 33.7,
     "brier": 0.672,
     "per_asset": {
@@ -298,6 +298,326 @@
     ]
   },
   "recent": [
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "ADA",
+      "direction": "down",
+      "probability": 0.48,
+      "probs": {
+        "up": 0.33,
+        "flat": 0.19,
+        "down": 0.48
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.48,
+      "baseline_hit": null,
+      "reasoning": "Nejslabší z kryptoměn (RSI 36, 5 % pod MA20), držím se statistiky a nejdu nad 50 %."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "SOL",
+      "direction": "down",
+      "probability": 0.42,
+      "probs": {
+        "up": 0.38,
+        "flat": 0.2,
+        "down": 0.42
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.42,
+      "baseline_hit": null,
+      "reasoning": "Cena je 10 % pod MA50, krypto je v tlaku, jinak držím statistiku."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "ETH",
+      "direction": "down",
+      "probability": 0.4,
+      "probs": {
+        "up": 0.37,
+        "flat": 0.23,
+        "down": 0.4
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "down",
+      "baseline_p": 0.39,
+      "baseline_hit": null,
+      "reasoning": "Krypto je pod tlakem z geopolitiky a extrémního strachu, ale statistika je téměř vyrovnaná, odchylka je malá."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "BRK.B",
+      "direction": "flat",
+      "probability": 0.66,
+      "probs": {
+        "up": 0.18,
+        "flat": 0.66,
+        "down": 0.16
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.68,
+      "baseline_hit": null,
+      "reasoning": "Nízká rozkolísanost (0,9 %/den) a defenzivní povaha, jen drobný posun od statistiky."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "TSLA",
+      "direction": "up",
+      "probability": 0.4,
+      "probs": {
+        "up": 0.4,
+        "flat": 0.21,
+        "down": 0.39
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.4,
+      "baseline_hit": null,
+      "reasoning": "Dnešní dodávky za Q4 (konsenzus kolem 480 tis. vozů) zvyšují šanci velkého pohybu, směr nepředpovídám."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "META",
+      "direction": "up",
+      "probability": 0.37,
+      "probs": {
+        "up": 0.37,
+        "flat": 0.33,
+        "down": 0.3
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.38,
+      "baseline_hit": null,
+      "reasoning": "Downgrade z Seeking Alpha je slabě negativní, cena je ale 8 % nad MA50."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "AVGO",
+      "direction": "up",
+      "probability": 0.41,
+      "probs": {
+        "up": 0.41,
+        "flat": 0.25,
+        "down": 0.34
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.42,
+      "baseline_hit": null,
+      "reasoning": "Po silném růstu za 20 dní je akcie volatilní, u AVGO ale statistika dosud fungovala lépe než můj odhad, proto téměř beze změny."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "TSM",
+      "direction": "up",
+      "probability": 0.41,
+      "probs": {
+        "up": 0.41,
+        "flat": 0.26,
+        "down": 0.33
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.43,
+      "baseline_hit": null,
+      "reasoning": "Exportní zákon a geopolitika jsou mírně negativní, ale cena je 8 % pod MA50 a odraz je otevřený."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "AMZN",
+      "direction": "flat",
+      "probability": 0.41,
+      "probs": {
+        "up": 0.33,
+        "flat": 0.41,
+        "down": 0.26
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.41,
+      "baseline_hit": null,
+      "reasoning": "Jediná akcie výrazně nad MA50, takže symbolická odchylka od statistiky."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "GOOGL",
+      "direction": "up",
+      "probability": 0.37,
+      "probs": {
+        "up": 0.37,
+        "flat": 0.35,
+        "down": 0.28
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.38,
+      "baseline_hit": null,
+      "reasoning": "Bez firemní zprávy, drží se statistika s drobným posunem kvůli riziku trhu."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "MSFT",
+      "direction": "flat",
+      "probability": 0.4,
+      "probs": {
+        "up": 0.33,
+        "flat": 0.4,
+        "down": 0.27
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.4,
+      "baseline_hit": null,
+      "reasoning": "Bez firemní zprávy, jen drobný posun kvůli makru."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "NVDA",
+      "direction": "up",
+      "probability": 0.45,
+      "probs": {
+        "up": 0.45,
+        "flat": 0.2,
+        "down": 0.35
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.46,
+      "baseline_hit": null,
+      "reasoning": "Čipový exportní zákon a CES 6. ledna zvyšují šanci velkého pohybu, cena je ale 16 % pod MA50, takže odraz zůstává možný."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "AAPL",
+      "direction": "flat",
+      "probability": 0.47,
+      "probs": {
+        "up": 0.31,
+        "flat": 0.47,
+        "down": 0.22
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.47,
+      "baseline_hit": null,
+      "reasoning": "Titulky o možném přecenění kvůli nákladům na paměti a slabé momentum jsou jen mírně negativní, zůstávám u statistiky."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "NDX",
+      "direction": "flat",
+      "probability": 0.47,
+      "probs": {
+        "up": 0.3,
+        "flat": 0.47,
+        "down": 0.23
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.48,
+      "baseline_hit": null,
+      "reasoning": "Technologie jsou citlivé na vysoké výnosy a silný dolar, jinak držím statistiku."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "SPX",
+      "direction": "flat",
+      "probability": 0.63,
+      "probs": {
+        "up": 0.2,
+        "flat": 0.63,
+        "down": 0.17
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "flat",
+      "baseline_p": 0.67,
+      "baseline_hit": null,
+      "reasoning": "Statistika dává 67 % klidu, ale rozkolísanost je vyšší a výnosy 10letých dluhopisů jsou na ročním maximu, proto jen mírně méně klidu a víc poklesu."
+    },
+    {
+      "created": "2027-01-02",
+      "due": "2027-01-09",
+      "asset": "BTC",
+      "direction": "down",
+      "probability": 0.37,
+      "probs": {
+        "up": 0.36,
+        "flat": 0.27,
+        "down": 0.37
+      },
+      "resolved": false,
+      "change": null,
+      "actual": null,
+      "hit": null,
+      "baseline": "up",
+      "baseline_p": 0.36,
+      "baseline_hit": null,
+      "reasoning": "Po zprávách o nových úderech na Írán BTC klesl o 4,9 % za 24 h, ale extrémní strach a vypláchnuté longy brání větší odchylce od statistiky."
+    },
     {
       "created": "2027-01-01",
       "due": "2027-01-08",
@@ -1177,326 +1497,6 @@
       "baseline_p": 0.46,
       "baseline_hit": null,
       "reasoning": "Vyšetřování vývozu čipů Blackwell a CES 6. 1. jsou v rozsahu statistiky, držím ji."
-    },
-    {
-      "created": "2026-12-30",
-      "due": "2027-01-06",
-      "asset": "AAPL",
-      "direction": "flat",
-      "probability": 0.466,
-      "probs": {
-        "up": 0.318,
-        "flat": 0.466,
-        "down": 0.216
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.47,
-      "baseline_hit": null,
-      "reasoning": "Žádná zpráva specifická pro Apple, držím statistiku."
-    },
-    {
-      "created": "2026-12-30",
-      "due": "2027-01-06",
-      "asset": "NDX",
-      "direction": "flat",
-      "probability": 0.455,
-      "probs": {
-        "up": 0.324,
-        "flat": 0.455,
-        "down": 0.221
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.47,
-      "baseline_hit": null,
-      "reasoning": "Vysoké výnosy dluhopisů a obavy z čipů mírně zvyšují šanci většího pohybu obojím směrem, ubírám 2 body z klidu."
-    },
-    {
-      "created": "2026-12-30",
-      "due": "2027-01-06",
-      "asset": "SPX",
-      "direction": "flat",
-      "probability": 0.663,
-      "probs": {
-        "up": 0.2,
-        "flat": 0.663,
-        "down": 0.137
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.66,
-      "baseline_hit": null,
-      "reasoning": "Bez ověřeného důvodu k odchylce, držím statistiku. Týden mezi svátky bývá klidný."
-    },
-    {
-      "created": "2026-12-30",
-      "due": "2027-01-06",
-      "asset": "BTC",
-      "direction": "up",
-      "probability": 0.359,
-      "probs": {
-        "up": 0.359,
-        "flat": 0.285,
-        "down": 0.356
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.36,
-      "baseline_hit": null,
-      "reasoning": "Extrémní strach (10 ze 100) a svátečně nízké objemy nedávají směrový důvod, držím statistiku."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "ADA",
-      "direction": "down",
-      "probability": 0.48,
-      "probs": {
-        "up": 0.33,
-        "flat": 0.19,
-        "down": 0.48
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.48,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "SOL",
-      "direction": "down",
-      "probability": 0.42,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.2,
-        "down": 0.42
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.42,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "ETH",
-      "direction": "down",
-      "probability": 0.39,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.23,
-        "down": 0.39
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "down",
-      "baseline_p": 0.39,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "BRK.B",
-      "direction": "flat",
-      "probability": 0.67,
-      "probs": {
-        "up": 0.2,
-        "flat": 0.67,
-        "down": 0.13
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.67,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "TSLA",
-      "direction": "up",
-      "probability": 0.41,
-      "probs": {
-        "up": 0.41,
-        "flat": 0.2,
-        "down": 0.39
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.4,
-      "baseline_hit": null,
-      "reasoning": "Dodávky za Q4 vycházejí 2. 1. (reakce trhu až 4. 1.), proto mírně ubírám z klidu a přidávám na obě strany."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "META",
-      "direction": "up",
-      "probability": 0.38,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.33,
-        "down": 0.29
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.38,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "AVGO",
-      "direction": "up",
-      "probability": 0.43,
-      "probs": {
-        "up": 0.43,
-        "flat": 0.24,
-        "down": 0.33
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.43,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "TSM",
-      "direction": "up",
-      "probability": 0.43,
-      "probs": {
-        "up": 0.43,
-        "flat": 0.26,
-        "down": 0.31
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.43,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "AMZN",
-      "direction": "flat",
-      "probability": 0.4,
-      "probs": {
-        "up": 0.34,
-        "flat": 0.4,
-        "down": 0.26
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.4,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "GOOGL",
-      "direction": "up",
-      "probability": 0.38,
-      "probs": {
-        "up": 0.38,
-        "flat": 0.34,
-        "down": 0.28
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.38,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "MSFT",
-      "direction": "flat",
-      "probability": 0.4,
-      "probs": {
-        "up": 0.34,
-        "flat": 0.4,
-        "down": 0.26
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "flat",
-      "baseline_p": 0.4,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
-    },
-    {
-      "created": "2026-12-29",
-      "due": "2027-01-05",
-      "asset": "NVDA",
-      "direction": "up",
-      "probability": 0.46,
-      "probs": {
-        "up": 0.46,
-        "flat": 0.21,
-        "down": 0.33
-      },
-      "resolved": false,
-      "change": null,
-      "actual": null,
-      "hit": null,
-      "baseline": "up",
-      "baseline_p": 0.46,
-      "baseline_hit": null,
-      "reasoning": "Bez konkrétního ověřeného důvodu k odchylce, platí statistika z 10 let dat."
     }
   ]
 }
