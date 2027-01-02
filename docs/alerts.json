@@ -2,13 +2,6 @@
   "_napoveda": "Hlídané cenové hladiny. dir = below (cena klesne pod) nebo above (cena stoupne nad). asset = BTC, SPX, NDX, AAPL, NVDA, MSFT, GOOGL, AMZN, TSM, AVGO, META, TSLA, BRK.B, ETH, SOL, ADA. Při překročení se hladina ohlásí, přesune do 'hit' a skript sám přidá další hladinu stejným směrem a hladinu návratu (auto: true). Ranní tým je pak upraví podle opor a odporů.",
   "alerts": [
     {
-      "id": "btc-above-52500",
-      "asset": "BTC",
-      "dir": "above",
-      "price": 52500,
-      "note": "Mezistupeň nad 50 000 před MA50 55 528 a 30denním maximem 59 959"
-    },
-    {
       "id": "btc-above-50000",
       "asset": "BTC",
       "dir": "above",
@@ -20,16 +13,14 @@
       "asset": "BTC",
       "dir": "below",
       "price": 46000,
-      "note": "Další hladina po prolomení 48 000 (2027-01-01)",
-      "auto": true
+      "note": "Kulatá opora těsně pod cenou; pád pod ni by otevřel 44 000 a 30denní minimum 43 018"
     },
     {
       "id": "btc-above-48000",
       "asset": "BTC",
       "dir": "above",
       "price": 48000,
-      "note": "Návrat nad prolomenou hladinu 48 000",
-      "auto": true
+      "note": "Návrat nad 48 000 (úroveň prolomená po úderech na Írán) by ukázal, že šok je vstřebaný; dál 50 000"
     },
     {
       "id": "btc-below-44000",
@@ -85,8 +76,7 @@
       "asset": "ETH",
       "dir": "above",
       "price": 1600,
-      "note": "Návrat nad prolomenou hladinu 1 600",
-      "auto": true
+      "note": "Zóna MA50 1 585 a 30denního maxima 1 611; návrat nad ni by potvrdil odraz"
     },
     {
       "id": "eth-below-1500",
