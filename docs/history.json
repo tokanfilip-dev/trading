@@ -1,5 +1,40 @@
 [
   {
+    "generated": "2027-01-02T09:24+00:00",
+    "kind": "breaking",
+    "headline": "Bitcoin drží pod 47 000, likvidace longů dosáhly 27 milionů",
+    "summary": [
+      "BTC 46 967 USD, -5,0 % za 24 h, -10,7 % pod 50denním průměrem",
+      "Likvidace na OKX: longy 26,6 mil. USD, shorty 4,0 mil. USD",
+      "Index strachu v kryptu 12 ze 100, výnos 10letých dluhopisů 5,2 %"
+    ],
+    "points": [
+      {
+        "asset": "BTC",
+        "title": "Bitcoin se blíží opoře 46 000",
+        "what": "Bitcoin je k 10:20 pražského času na 46 967 USD (-5,0 % za 24 h) a za den likvidace smazaly longy za 26,6 mil. USD na OKX, největší 0,94 mil. při 48 375. Ethereum (-5,2 %), Solana (-4,9 %) i Cardano (-6,2 %) padají stejně.",
+        "why": "Trh žene dolů extrémní strach (12 ze 100), dolarový index 107,45 a výnos 10letých dluhopisů 5,2 %; přesnou příčinu dnešního pádu jsem přes web search nepotvrdil.",
+        "impact": "negativní"
+      }
+    ],
+    "forecasts": [
+      {
+        "asset": "BTC",
+        "p_up": 0.36,
+        "p_flat": 0.29,
+        "p_down": 0.35,
+        "reasoning": "Držím se statistiky: po pádu o 5 % bývá odraz stejně pravděpodobný jako další pokles. Extrémní strach a vyčištěné longy mírně brání dalšímu propadu.",
+        "invalidation": "Uzávěrka pod 46 000 by otevřela 44 000 a 30denní minimum 43 018.",
+        "highlight": true,
+        "direction": "up",
+        "probability": 0.36,
+        "range_low_pct": -8.6,
+        "range_high_pct": 11.6,
+        "price_at": 46966.74
+      }
+    ]
+  },
+  {
     "generated": "2027-01-02T06:26+00:00",
     "kind": "daily",
     "headline": "Bitcoin padá o 5 % kvůli Íránu, trhy čekají na pondělí",
