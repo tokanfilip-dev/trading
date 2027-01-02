@@ -1,24 +1,26 @@
 {
   "date": "2027-01-02",
-  "slot": "intraday-09",
+  "slot": "intraday-11",
   "email": "breaking",
-  "reason": "Spouštěč: Bitcoin -5,0 % za den, cena se blíží hlídané opoře 46 000.",
-  "headline": "Bitcoin drží pod 47 000, likvidace longů dosáhly 27 milionů",
-  "lede": "Bitcoin za den ztratil 5 % a je jen 2 % nad hlídanou oporou 46 000. Výprodej doprovází silný dolar a vysoké výnosy dluhopisů, akcie se otevřou až v pondělí.",
+  "reason": "Cardano spadl o 8,1 % za den, což je víc než dvojnásobek jeho běžného denního pohybu, a dotkl se 30denního minima.",
+  "headline": "Cardano padá o 8 % a je na nejnižší ceně za 30 dní",
+  "lede": "Cardano ztrácí nejvíc z velkých kryptoměn, bitcoin jen 4,6 %. Celý trh padá po úderech na Írán, index strachu je na 12 ze 100.",
   "summary": [
-    "BTC 46 967 USD, -5,0 % za 24 h, -10,7 % pod 50denním průměrem",
-    "Likvidace na OKX: longy 26,6 mil. USD, shorty 4,0 mil. USD",
-    "Index strachu v kryptu 12 ze 100, výnos 10letých dluhopisů 5,2 %"
+    "Cardano 0,1177 USD, za 24 hodin -8,1 %; bitcoin -4,6 %, ethereum -5,2 %",
+    "Cena je na 30denním minimu 0,1176 a 12 % pod 50denním průměrem",
+    "Index strachu na kryptu: extrémní strach (12 ze 100)"
   ],
   "points": [
-    {"asset": "BTC", "title": "Bitcoin se blíží opoře 46 000", "what": "Bitcoin je k 10:20 pražského času na 46 967 USD (-5,0 % za 24 h) a za den likvidace smazaly longy za 26,6 mil. USD na OKX, největší 0,94 mil. při 48 375. Ethereum (-5,2 %), Solana (-4,9 %) i Cardano (-6,2 %) padají stejně.", "why": "Trh žene dolů extrémní strach (12 ze 100), dolarový index 107,45 a výnos 10letých dluhopisů 5,2 %; přesnou příčinu dnešního pádu jsem přes web search nepotvrdil.", "impact": "negativní"}
+    {"asset": "ADA", "title": "Cardano nejvíc padá z velkých kryptoměn", "what": "Cardano k 12:21 stálo 0,1177 USD, za 24 hodin -8,1 % (bitcoin -4,6 %, Solana -4,9 %). Dotklo se 30denního minima 0,1176.", "why": "Zřejmě jde o prodeje celého trhu po úderech USA a Izraele na Írán; specifickou zprávu o Cardanu jsem nenašel.", "impact": "negativní"}
   ],
   "forecasts": [
-    {"asset": "BTC", "p_up": 0.36, "p_flat": 0.29, "p_down": 0.35, "reasoning": "Držím se statistiky: po pádu o 5 % bývá odraz stejně pravděpodobný jako další pokles. Extrémní strach a vyčištěné longy mírně brání dalšímu propadu.", "invalidation": "Uzávěrka pod 46 000 by otevřela 44 000 a 30denní minimum 43 018.", "highlight": true}
+    {"asset": "ADA", "p_up": 0.36, "p_flat": 0.19, "p_down": 0.45,
+     "reasoning": "Statistika dává 48 % na pokles, ale po pádu o 8 % a s RSI 30 (přeprodanost) jsem mírně přidal růstu. Trend zůstává pod 50denním i 200denním průměrem.",
+     "invalidation": "Návrat nad 0,134 (50denní průměr) by oslabil medvědí scénář; pád pod 0,1176 ho potvrdí.", "highlight": true}
   ],
   "event_forecasts": [],
   "event_results": [],
   "strategy_changes": [],
-  "watch_next": ["Opora 46 000 a návrat nad 48 000", "Výnosy dluhopisů a dolar před pondělním otevřením akcií", "Dodávky Tesly za Q4"],
+  "watch_next": ["Otevření amerických trhů v pondělí po víkendových úderech na Írán", "Zda ADA udrží 0,1176 (30denní minimum)"],
   "sources": []
 }
